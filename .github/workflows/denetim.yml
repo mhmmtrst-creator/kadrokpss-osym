@@ -1,0 +1,38 @@
+name: Okuma denetimi bildirimi
+
+# Mac'in okuma denetimi (yapay_zeka/denetim.py, 2026-12-01) bir ilanı kendisi düzeltemezse ai/denetim.json'a yazar. Bu iş
+# yalnızca o dosya değişince çalışır ve listeye YENİ giren ilan varsa hata verir; GitHub da başarısız işi depo sahibine
+# e-postayla bildirir. Her yeni sorun için bir e-posta gider, aynı ilan yeniden bildirilmez. Ayrı bir iş: osym.yml'in
+# concurrency grubunda bekleyen bir yükleme, gelen zamanlanmış çalışmayla iptal edilip bildirimi kaybedebilirdi.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "ai/denetim.json"
+
+permissions:
+  contents: read
+
+jobs:
+  bildir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Yeni çözülemeyen ilan varsa hata ver (GitHub e-posta atar)
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          # Yüklemeden önceki kayıt (bir yüklemede birkaç kayıt olabilir); alınamazsa bir önceki kayıt.
+          base="$BEFORE"
+          if ! git cat-file -e "${base}^{commit}" 2>/dev/null; then
+            git fetch -q --depth=1 origin "$base" 2>/dev/null || base="HEAD~1"
+          fi
+          git cat-file -e "${base}^{commit}" 2>/dev/null || base="HEAD~1"
+          git show "${base}:ai/denetim.json" > "$RUNNER_TEMP/denetim-once.json" 2>/dev/null || echo '{"unresolved": []}' > "$RUNNER_TEMP/denetim-once.json"
+          node denetim-bildir.js "$RUNNER_TEMP/denetim-once.json" ai/denetim.json
