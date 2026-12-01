@@ -4,7 +4,7 @@
  "institution": "HAKİMLER VE SAVCILAR KURULU",
  "title": "8 MEMUR ALACAK",
  "range": "14 Aralık - 18 Aralık",
- "read_at": "2026-11-29T19:32:15Z",
+ "read_at": "2026-12-01T10:05:12Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 8,
@@ -117,8 +117,38 @@
     "age_rule": null,
     "license_classes": [],
     "other_conditions": [
-     "Yukarıdaki bölümlerden mezun olmayanlar için en az lise ve dengi okul mezunu olup, başvuru tarihinde Milli Eğitim Bakanlığınca onaylı ya da kamu kurum ve kuruluşlarınca düzenlenen kurslar sonucu verilen daktilo veya bilgisayar sertifikasına sahip olmak.",
-     "Belge: Daktilo veya bilgisayar sertifikası (usulüne uygun sertifika veya kurs bitirme belgesi) (bölüm şartını taşımayanlar için)",
+     "Lisans mezunları KPSSP3, ön lisans mezunları KPSSP93, lise mezunları KPSSP94 puan türünden en az 70 puan almış olmak.",
+     "Uygulama sınavında 3 dakikada yanlışsız en az 90 kelime yazmak (klavye sınavı)",
+     "9'uncu dereceli kadro."
+    ]
+   },
+   {
+    "code": null,
+    "title": "VERİ HAZIRLAMA VE KONTROL İŞLETMENİ, SERTİFİKA İLE",
+    "place": null,
+    "count": null,
+    "places": [],
+    "education": [
+     "ORTAOGRETIM",
+     "ONLISANS",
+     "LISANS"
+    ],
+    "kpss_types": [
+     "P3",
+     "P93",
+     "P94"
+    ],
+    "department_kpss": [],
+    "min_score": 70,
+    "departments": [],
+    "any_department": true,
+    "gender": null,
+    "age_years": null,
+    "age_rule": null,
+    "license_classes": [],
+    "other_conditions": [
+     "En az lise ve dengi okul mezunu olmak (bölüm şartı aranmaz).",
+     "Belge: Milli Eğitim Bakanlığınca onaylı ya da kamu kurum ve kuruluşlarınca düzenlenen kurslar sonucu verilen daktilo veya bilgisayar sertifikası",
      "Lisans mezunları KPSSP3, ön lisans mezunları KPSSP93, lise mezunları KPSSP94 puan türünden en az 70 puan almış olmak.",
      "Uygulama sınavında 3 dakikada yanlışsız en az 90 kelime yazmak (klavye sınavı)",
      "9'uncu dereceli kadro."
@@ -140,7 +170,8 @@
    "Türk Ceza Kanunu'nun 53'üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak, affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan mal varlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
    "Her aday eğitim durumuna göre yalnızca bir kadroya başvurabilir."
   ],
-  "notes": "Hakimler ve Savcılar Kurulu Genel Sekreterliği 657 sayılı Kanun 4/A kapsamında kadrolu personel. Veri Hazırlama ve Kontrol İşletmeni kadrosunda eğitim düzeyine göre KPSS türü değişir: lisans P3, ön lisans P93, lise P94. Bölüm-KPSS eşleşmesi (department_kpss) ilan metninden yorumlanmıştır: ilanda her bölümün hangi düzeye ait olduğu açıkça tablo halinde verilmemiştir. İstatistikçi için 'ilgili bölüm' ilanda tek tek sayılmamıştır."
+  "notes": "Hakimler ve Savcılar Kurulu Genel Sekreterliği 657 sayılı Kanun 4/A kapsamında kadrolu personel. Veri Hazırlama ve Kontrol İşletmeni kadrosunda eğitim düzeyine göre KPSS türü değişir: lisans P3, ön lisans P93, lise P94. Bölüm-KPSS eşleşmesi (department_kpss) ilan metninden yorumlanmıştır: ilanda her bölümün hangi düzeye ait olduğu açıkça tablo halinde verilmemiştir. İstatistikçi için 'ilgili bölüm' ilanda tek tek sayılmamıştır. Veri Hazırlama ve Kontrol İşletmeni iki yolla başvurulur: sayılan bölümlerden mezun olmak veya en az lise mezunu olup daktilo ya da bilgisayar sertifikasına sahip olmak (2026-11-30 elle düzeltildi; ikinci satır aynı 7 kadronun sertifika yolu)."
  },
- "reading": 3
+ "reading": 3,
+ "korunsun": true
 }
