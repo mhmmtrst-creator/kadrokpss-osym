@@ -1,5 +1,10 @@
 {
  "attempts": {
+  "3f77ce9414069bcb0dec|2026-12-03T21:02:21Z": {
+   "at": "2026-12-03T21:02:25Z",
+   "sonuc": "reddedildi",
+   "usd": 0.213
+  },
   "8e42b3b1f9203c6ec191|2026-12-01T07:23:32Z": {
    "at": "2026-12-01T20:49:42Z",
    "sonuc": "kabul",
@@ -113,6 +118,12 @@
    "read_at": "2026-11-23T18:47:37Z",
    "sonuc": "kapali"
   },
+  "2b4327ea83bd717427bc": {
+   "at": "2026-12-03T21:02:22Z",
+   "flags": [],
+   "read_at": "2026-12-03T21:02:21Z",
+   "sonuc": "temiz"
+  },
   "2d23ee1e3031fe7379ec": {
    "at": "2026-12-01T20:49:38Z",
    "flags": [],
@@ -146,6 +157,15 @@
    "flags": [],
    "read_at": "2026-11-27T16:08:24Z",
    "sonuc": "temiz"
+  },
+  "3f77ce9414069bcb0dec": {
+   "at": "2026-12-03T21:02:22Z",
+   "flags": [
+    "İlan 406 kişilik alım bildiriyor, okunan satırların toplamı 170."
+   ],
+   "neden": "düzeltme denendi (0.21 $), kabul edilmedi: kural denetiminden geçmedi: İlan 406 kişilik alım bildiriyor, okunan satırların toplamı 170.",
+   "read_at": "2026-12-03T21:02:21Z",
+   "sonuc": "cozulemedi"
   },
   "405697cb44f10c267ea6": {
    "at": "2026-12-01T20:49:35Z",
@@ -348,6 +368,11 @@
    "at": "2026-12-01T20:49:35Z",
    "read_at": "2026-11-23T18:47:37Z",
    "sonuc": "kapali"
+  },
+  "a2d89b99db0707bc45df": {
+   "at": "2026-12-03T21:02:22Z",
+   "read_at": "2026-12-03T21:02:21Z",
+   "sonuc": "atlandi"
   },
   "a3140698a5ab69419bae": {
    "at": "2026-12-01T20:52:04Z",
@@ -569,10 +594,11 @@
   }
  },
  "by_id": {
+  "3f77ce9414069bcb0dec": 1,
   "8e42b3b1f9203c6ec191": 1
  },
  "schema": 1,
  "spent": {
-  "2026-12": 0.8297
+  "2026-12": 1.0427
  }
 }
