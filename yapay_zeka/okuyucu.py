@@ -25,6 +25,7 @@ import re
 import sys
 import time
 import urllib.error
+from html import unescape
 import urllib.request
 from pathlib import Path
 
@@ -313,21 +314,137 @@ def trimmed(pdf: bytes, room: int) -> bytes:
     return buf.getvalue()
 
 
+# ---------------------------------------------------------------- Kariyer Kapısı
+# Bazı kurumlar portala yalnızca genel metni koyuyor; kadrolar Cumhurbaşkanlığı Kariyer Kapısı'ndaki ilan sayfasında
+# (Karayolları 14 sözleşmeli, 2026-12-03: belgede tek kadro yoktu, yalnızca bağlantı vardı). Belgesinde kadro bulunamayan
+# alım ilanı, Kariyer Kapısı'nın açık ilan listesinde aynı kurum ve tarihlerle aranır (günde en çok bir kez); bulunursa
+# o sayfanın metni ilanla birlikte bir kez okunur. Sayfa metni sonradan yüklediği için sitenin açık verisi kullanılır.
+KK_API = "https://api.kariyerkapisi.gov.tr/api"
+KK_PAGE = "https://kariyerkapisi.gov.tr/IlanDetay?i="
+AYLAR = {"ocak": 1, "subat": 2, "mart": 3, "nisan": 4, "mayis": 5, "haziran": 6, "temmuz": 7, "agustos": 8,
+         "eylul": 9, "ekim": 10, "kasim": 11, "aralik": 12}
+_FOLD = str.maketrans("çğıöşüâîû", "cgiosuaiu")
+NOT_HIRING = re.compile(r"\b(iptal|duzeltme|sonuc|ertele|degisiklik|zeyilname)", re.I)
+
+
+def fold(s: str) -> str:
+    """Harf farkları kalkar: 'KARAYOLLARI GENEL MÜDÜRLÜĞÜ' → 'karayollari genel mudurlugu' ('T.C.' baştan atılır)."""
+    s = (s or "").replace("İ", "i").replace("I", "ı").lower().translate(_FOLD)
+    return re.sub(r"^t c ", "", re.sub(r"[^a-z0-9]+", " ", s).strip())
+
+
+def kk_post(path: str, body: dict):
+    req = urllib.request.Request(KK_API + path, data=json.dumps(body).encode("utf-8"), method="POST", headers={
+        "Content-Type": "application/json", "Origin": "https://kariyerkapisi.gov.tr", "Referer": "https://kariyerkapisi.gov.tr/",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 14) Chrome/130 Mobile"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.loads(r.read(5_000_000).decode("utf-8"))
+
+
+def kk_listings() -> list:
+    """Kariyer Kapısı'ndaki açık ilanlar (guid, kurumAdi, ilanBaslik, basTarih, bitTarih). Alınamazsa boş liste."""
+    try:
+        d = kk_post("/ilan/GetIseAlimPage", {"krM_ID": 0, "searchText": "", "il": "0", "ilanTuru": "0"})
+    except Exception as e:
+        print(f"Kariyer Kapısı listesi alınamadı ({type(e).__name__})")
+        return []
+    rows = d.get("searchIlan") if isinstance(d, dict) else None
+    return [x for x in rows if isinstance(x, dict) and x.get("guid")] if isinstance(rows, list) else []
+
+
+def range_days(rng: str):
+    """'3 Aralık - 17 Aralık' → ((12, 3), (12, 17)); okunamazsa None."""
+    found = re.findall(r"(\d{1,2})\s+([^\W\d_]+)", rng or "")[:2]
+    days = [(AYLAR.get(fold(m)), int(d)) for d, m in found]
+    return tuple(days) if len(days) == 2 and all(m for m, _ in days) else None
+
+
+def kk_match(l: dict, rows: list):
+    """Portaldaki ilanın Kariyer Kapısı'ndaki eşi: aynı kurum (biri ötekini içerir), aynı son gün, ayrıca aynı ilk gün ya da
+    başlıkta aynı kişi sayısı. Birden çok aday kalırsa hiçbiri seçilmez: yanlış ilanı okumaktansa okumamak."""
+    days = range_days(l.get("range", ""))
+    want = fold(l.get("institution", ""))
+    if not days or not want:
+        return None
+    n = re.match(r"\s*(\d+)", l.get("title", ""))
+    found = []
+    for x in rows:
+        k = fold(x.get("kurumAdi") or "")
+        if not k or not (k == want or f" {k} " in f" {want} " or f" {want} " in f" {k} "):
+            continue
+        try:
+            s = dt.date.fromisoformat(str(x.get("basTarih"))[:10])
+            e = dt.date.fromisoformat(str(x.get("bitTarih"))[:10])
+        except ValueError:
+            continue
+        same_count = bool(n) and re.search(rf"(?<!\d){n.group(1)}(?!\d)", x.get("ilanBaslik") or "") is not None
+        if (e.month, e.day) == days[1] and ((s.month, s.day) == days[0] or same_count):
+            found.append((same_count, x))
+    if len(found) > 1:
+        found = [f for f in found if f[0]]
+    return found[0][1] if len(found) == 1 else None
+
+
+def bbcode_text(s: str) -> str:
+    """Kariyer Kapısı'nın BBCode metni → düz metin."""
+    s = (s or "").replace("\r\n", "\n").replace("\r", "\n")
+    s = re.sub(r"\[url=([^\]]+)\](.*?)\[/url\]", r"\2 (\1)", s, flags=re.S)
+    s = s.replace("[*]", "\n• ")
+    s = unescape(re.sub(r"\[/?[a-zA-Z]+(=[^\]]*)?\]", "", s))
+    s = re.sub(r"[ \t]+\n", "\n", s)
+    return re.sub(r"\n{3,}", "\n\n", s).strip()
+
+
+def kk_text(guid: str):
+    """Kariyer Kapısı ilanının metni: genel metin, sonra her unvanın kontenjan yerleri, değerlendirmesi, nitelik ve özel
+    şartları. Alınamazsa None."""
+    try:
+        a = kk_post("/ilan/GetIlanPreviewPublic", {"ilanGuid": guid})
+        subs = kk_post("/altilan/GetAltIlanInfoByIlanIdPublic", {"ilanGuid": guid})
+    except Exception as e:
+        print(f"Kariyer Kapısı ilanı alınamadı ({type(e).__name__})")
+        return None
+    if not isinstance(a, dict) or not a.get("ilanMetni"):
+        return None
+    lines = [f"{a.get('kurumAdi') or ''} - {a.get('birimAdi') or ''}".strip(" -"),
+             f"İlan: {a.get('ilanBaslik') or ''} ({a.get('ilN_NO') or ''}, {a.get('ilanTuru') or ''})",
+             f"Başvuru: {str(a.get('basTarih') or '')[:10]} - {str(a.get('bitTarih') or '')[:16].replace('T', ' ')}",
+             "", bbcode_text(a.get("ilanMetni")), "", "KADROLAR (Kariyer Kapısı'ndaki alt ilanlar):"]
+    for i, s in enumerate(subs if isinstance(subs, list) else [], 1):
+        if not isinstance(s, dict):
+            continue
+        lines += ["", f"{i}) {s.get('ilanBaslik') or ''}", f"Unvan: {s.get('unvan') or ''}"]
+        for k in s.get("kontenjanList") or []:
+            lines.append(f"Kontenjan: {k.get('il')}: {k.get('kontenjan')}")
+        for d in s.get("degerlemeAsamaList") or []:
+            lines.append(f"Değerleme: {d.get('asamaAdi')} %{d.get('agirlik')}")
+        lines.append(bbcode_text(s.get("ilanMetni")))
+    return "\n".join(lines)[:300_000]
+
+
 # ---------------------------------------------------------------- Claude
 
 def request_params(pdf: bytes, institution: str, title: str, extra: list = (), cut: int = 0) -> dict:
     """cut: bu ilanın yanıtı kaç kez sınırda kesildi. Büyük belgede ve kesilmiş ilanda düşünme payı azaltılır ki
     yanıtın tamamı (yüzlerce bölüm adı) sınıra sığsın (Jandarma 9000, 2026-11-23: 100 bin tokenin 80 bini düşünmeye gitti)."""
-    def doc(data: bytes) -> dict:
+    def doc(data) -> dict:
+        if isinstance(data, str):  # Kariyer Kapısı'ndaki ilan sayfasının metni (kk_text)
+            return {"type": "document", "source": {"type": "text", "media_type": "text/plain", "data": data}}
         return {"type": "document", "source": {"type": "base64", "media_type": "application/pdf", "data": base64.standard_b64encode(data).decode("ascii")}}
     content = [doc(pdf)]
     for url, data in extra:
-        content.append({"type": "text", "text": f"İlanın bağlantı verdiği belge: {url}"})
+        if isinstance(data, str):
+            content.append({"type": "text", "text": f"İlanın Kariyer Kapısı'ndaki sayfası: {url}"})
+        else:
+            content.append({"type": "text", "text": f"İlanın bağlantı verdiği belge: {url}"})
         content.append(doc(data))
     ask = "Bu ilanı oku ve bütün kadro satırlarını şemaya göre çıkar."
     if extra:
         ask += (" İlk belge ilanın kendisi; ötekiler ilanın bağlantı verdiği kılavuz ve ekler. Kadrolar ilanda değil de bu"
                 " belgelerdeyse onlardan çıkar. Bu ilana ait olmayan (başka yıl, başka alım) bir belgeyi kullanma ve notlarda söyle.")
+    if any(isinstance(data, str) for _, data in extra):
+        ask += (" Kariyer Kapısı sayfasında kadrolar metnin sonundaki alt ilanlardadır: her unvanın kontenjan yerleri,"
+                " nitelik ve özel şartları orada yazar.")
     content.append({"type": "text", "text": f"Kurum: {institution}\nİlan başlığı: {title}\n{ask}"})
     config = {"format": {"type": "json_schema", "schema": SCHEMA}}
     # Düşünme payı azaltılmaz: orta ayarda Jandarma 9000'in 45 kadrosu 10'a indi, İçişleri 1170'te hiç kadro yazılmadı
@@ -434,6 +551,18 @@ def postless(l: dict, state: dict) -> bool:
     return not r["result"].get("positions") and not r["result"].get("academic")
 
 
+def kk_due(l: dict, state: dict) -> bool:
+    """Okunmuş ama kadro bulunmamış alım ilanı: Kariyer Kapısı'nda günde en çok bir kez aranır. Bulunup sayfasıyla okunan
+    (meta "kk") bir daha aranmaz. İptal, düzeltme ve sonuç duyuruları aranmaz: onların kadrosu zaten yoktur."""
+    meta = state["listings"].get(l["id"], {})
+    if meta.get("kk") or meta.get("kk_bakildi") == today() or NOT_HIRING.search(fold(l.get("title", ""))):
+        return False
+    r = stored(l["id"])
+    if not r or r.get("korunsun") or not isinstance(r.get("result"), dict):
+        return False
+    return not r["result"].get("positions") and not r["result"].get("academic")
+
+
 def stale(l: dict) -> bool:
     """Eski talimatla okunmuş ilan: yeni talimatla bir kez daha okunur (korunanlar hariç)."""
     r = stored(l["id"])
@@ -461,6 +590,8 @@ def collect(client, state: dict, quiet: bool = False) -> None:
                 state["attempts"][lid] = state["attempts"].get(lid, 0) + 1
                 if r.result.type == "succeeded" and r.result.message.stop_reason == "max_tokens":
                     meta["kesildi"] = meta.get("kesildi", 0) + 1
+                # Kariyer Kapısı sayfasıyla okunamadıysa ertesi gün yeniden aranıp denenir (kk_due).
+                meta.pop("kk", None)
                 print(f"Okunamadı ({r.result.type}): {meta.get('institution', lid)} - {meta.get('title', '')}")
                 continue
             try:
@@ -496,6 +627,8 @@ def collect(client, state: dict, quiet: bool = False) -> None:
             }
             if meta.get("ekler"):
                 record["ekler"] = meta["ekler"]  # the guides and annexes read with it
+            if meta.get("kk"):
+                record["kariyer_kapisi"] = KK_PAGE + meta["kk"]  # the posts came from the Kariyer Kapısı page
             RESULTS.mkdir(parents=True, exist_ok=True)
             (RESULTS / f"{lid}.json").write_text(json.dumps(record, ensure_ascii=False, indent=1), encoding="utf-8")
             state["attempts"].pop(lid, None)
@@ -509,7 +642,7 @@ def submit(client, state: dict, listings: list, dry: bool) -> None:
 
     todo = [
         l for l in listings
-        if (not (RESULTS / f"{l['id']}.json").exists() or postless(l, state) or stale(l)) and l["id"] not in pending
+        if (not (RESULTS / f"{l['id']}.json").exists() or postless(l, state) or stale(l) or kk_due(l, state)) and l["id"] not in pending
         and state["attempts"].get(l["id"], 0) < MAX_ATTEMPTS and not (SKIP_ACADEMIC and ACADEMIC.search(l["title"]))
         and not state["listings"].get(l["id"], {}).get("kesildi")
     ][:MAX_PER_RUN]
@@ -520,10 +653,16 @@ def submit(client, state: dict, listings: list, dry: bool) -> None:
     if spent >= MONTHLY_LIMIT_USD:
         print(f"Bu ayın sınırı doldu ({spent:.2f} $ / {MONTHLY_LIMIT_USD} $): yeni ilan gönderilmedi")
         return
+    kk_rows = None  # Kariyer Kapısı'nın açık ilanları: gerekince bir kez alınır
     if dry:
         for l in todo:
-            print(f"  gönderilecek: {l['id']} | {l['institution']} | {l['title']} | {l['range']}")
-        print(f"Kuru çalıştırma: {len(todo)} ilan gönderilecekti")
+            note = ""
+            if (RESULTS / f"{l['id']}.json").exists() and kk_due(l, state):
+                kk_rows = kk_listings() if kk_rows is None else kk_rows
+                hit = kk_match(l, kk_rows)
+                note = f" | Kariyer Kapısı: {hit['ilanBaslik']}" if hit else " | Kariyer Kapısı'nda eşi yok"
+            print(f"  aday: {l['id']} | {l['institution']} | {l['title']} | {l['range']}{note}")
+        print(f"Kuru çalıştırma: {len(todo)} ilan aday")
         return
     o = opener()
     o.open(BASE, timeout=60).read()  # oturum çerezi
@@ -542,7 +681,8 @@ def submit(client, state: dict, listings: list, dry: bool) -> None:
         meta = state["listings"].setdefault(l["id"], {})
         meta.update({"institution": l["institution"], "title": l["title"], "range": l["range"], "seen": today()})
         extra = []
-        if (RESULTS / f"{l['id']}.json").exists() and (postless(l, state) or meta.get("ekler")):
+        has_reading = (RESULTS / f"{l['id']}.json").exists()
+        if has_reading and (postless(l, state) or meta.get("ekler")):
             # İlk okuma kadro bulamadı: ilanın bağlantı verdiği kılavuz ve ekler bulunup birlikte okunur (bir kez denenir).
             meta["ekler_denendi"] = True
             room = MAX_PAGES - page_count(pdf)
@@ -557,11 +697,25 @@ def submit(client, state: dict, listings: list, dry: bool) -> None:
                 room -= page_count(data)
                 size += len(data)
                 extra.append((url, data))
-            if not extra and not stale(l):
-                print(f"Kadro yok, bağlantılı belge de yok: {l['institution']} - {l['title']}")
-                continue
             meta["ekler"] = [u for u, _ in extra]
-            print(f"Bağlantılı belgelerle yeniden okunacak: {l['institution']} - {l['title']} ({len(extra)} belge)")
+            if extra:
+                print(f"Bağlantılı belgelerle yeniden okunacak: {l['institution']} - {l['title']} ({len(extra)} belge)")
+        if has_reading and (kk_due(l, state) or meta.get("kk")):
+            # Kadrolar ne ilanda ne bağlantılı belgelerde: Kariyer Kapısı'ndaki eşinin sayfası (yeniden okumada aynı sayfa).
+            guid = meta.get("kk")
+            if not guid:
+                meta["kk_bakildi"] = today()
+                kk_rows = kk_listings() if kk_rows is None else kk_rows
+                hit = kk_match(l, kk_rows)
+                guid = hit["guid"] if hit else None
+            text = kk_text(guid) if guid else None
+            if text:
+                meta["kk"] = guid
+                extra.append((KK_PAGE + guid, text))
+                print(f"Kariyer Kapısı'ndaki sayfasıyla okunacak: {l['institution']} - {l['title']}")
+        if has_reading and not extra and not stale(l):
+            print(f"Kadro yok; bağlantılı belge ya da Kariyer Kapısı'nda eşi de yok: {l['institution']} - {l['title']}")
+            continue
         requests.append({"custom_id": l["id"], "params": request_params(pdf, l["institution"], l["title"], extra, meta.get("kesildi", 0))})
         time.sleep(1.5)
     if not requests:

@@ -342,6 +342,12 @@ def fetch_documents(rec: dict):
             room -= okuyucu.page_count(data)
             size += len(data)
             extra.append((url, data))
+    kk = rec.get("kariyer_kapisi")
+    if kk:
+        # Kadrolar Kariyer Kapısı'ndaki sayfadan okunduysa düzeltme de aynı sayfayı görür (okuyucu.kk_text).
+        text = okuyucu.kk_text(kk.rsplit("=", 1)[-1])
+        if text:
+            extra.append((kk, text))
     return pdf, extra
 
 
