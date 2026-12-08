@@ -5,6 +5,11 @@
    "sonuc": "reddedildi",
    "usd": 0.213
   },
+  "8a9a31083259255fd565|2026-12-08T09:47:23Z": {
+   "at": "2026-12-08T09:47:28Z",
+   "sonuc": "reddedildi",
+   "usd": 0.0406
+  },
   "8e42b3b1f9203c6ec191|2026-12-01T07:23:32Z": {
    "at": "2026-12-01T20:49:42Z",
    "sonuc": "kabul",
@@ -175,6 +180,11 @@
    "flags": [],
    "read_at": "2026-11-27T16:08:24Z",
    "sonuc": "temiz"
+  },
+  "3975e09c7253da15b45c": {
+   "at": "2026-12-08T09:47:23Z",
+   "read_at": "2026-12-08T09:47:23Z",
+   "sonuc": "atlandi"
   },
   "3f77ce9414069bcb0dec": {
    "at": "2026-12-03T21:02:22Z",
@@ -349,6 +359,15 @@
    "flags": [],
    "read_at": "2026-11-27T16:35:22Z",
    "sonuc": "temiz"
+  },
+  "8a9a31083259255fd565": {
+   "at": "2026-12-08T09:47:24Z",
+   "flags": [
+    "Notlara göre 2026 ve 2027 KPSS'si kabul ediliyor, ama okumada yalnızca 2026 yazıyor ve şartlarda iki yılı birlikte yazan bir cümle yok."
+   ],
+   "neden": "düzeltme denendi (0.04 $), kabul edilmedi: kural denetiminden geçmedi: Notlara göre 2026 ve 2027 KPSS'si kabul ediliyor, ama okumada yalnızca 2026 yazıyor ve şartlarda iki yılı birlikte yazan bir cümle yok.",
+   "read_at": "2026-12-08T09:47:23Z",
+   "sonuc": "cozulemedi"
   },
   "8c1205b7836054a362e4": {
    "at": "2026-12-01T20:49:38Z",
@@ -671,10 +690,11 @@
  },
  "by_id": {
   "3f77ce9414069bcb0dec": 1,
+  "8a9a31083259255fd565": 1,
   "8e42b3b1f9203c6ec191": 1
  },
  "schema": 1,
  "spent": {
-  "2026-12": 1.0427
+  "2026-12": 1.0833
  }
 }
