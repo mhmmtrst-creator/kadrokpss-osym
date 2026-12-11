@@ -84,6 +84,7 @@ Rules:
 13. license_classes: driving licence classes asked ("B", "C", "D", "E"); when two must be held together ("D ve C birlikte") write "D+C"; list alternatives separately.
 14. other_conditions: every other requirement of the row, each as one short Turkish sentence that states the requirement itself, so that the candidate never has to open the announcement: certificates, licences and documents the candidate must already hold, with their exact names, each starting with "Belge: " ("Belge: Elektrik Tesisatçılığı ustalık belgesi"), experience, military service, language, health, height and weight with their numbers. Never write a reference ("Tablo-5'e göre", "ilanda belirtilen", "ekteki listede yer alan") without its content: copy the content instead. When the row may also be applied to with a document instead of KPSS (belge ile başvuru), write that route too and name every accepted document. Application paperwork (dilekçe, özgeçmiş, fotoğraf, başvuru formu, SGK hizmet dökümü, adli sicil kaydı, diploma or kimlik fotokopisi, taahhütname) is not a condition of the post: leave it out. Never write this schema's field names (departments, other_conditions) in the text. No limit on the number of items.
 14a. Every condition the announcement sets for a post belongs to that post, in a field or in other_conditions: read the annexes (EK, Tablo, liste) a post refers to and bring their content into the post. Do not shorten or summarize lists to save space; the output limit is large.
+14b. experience: null unless the post asks, as a condition to apply, for a minimum time of paid work (iş deneyimi, mesleki tecrübe, "… işlerinde en az 140 gün çalışmış olmak", "en az 2 yıl sigortalı çalışmış olmak"). It is not: how long a driving licence or a certificate has been held, the hours of a course, a rule about service after the appointment, or experience that only earns a higher pay or is "tercih sebebi" without being required. The sentence itself still goes into other_conditions as before. Fields: min_days: the minimum in SGK premium days: the number as written when it is in days, 30 for each month, 360 for each year (140 gün is 140, 6 ay is 180, 1 yıl is 360, 3 yıl is 1080); when the minimum differs by route, the lowest one that lets a candidate apply. jobs: every kind of work that counts toward the minimum, one or more of temizlik, garson (garson, servis), asci (aşçı, mutfak), boya (boya, badana), insaat (duvar, sıva, kalıp, demir, inşaat işleri), fayans (fayans, seramik, mermer, karo), elektrik, tesisat (su tesisatı, doğalgaz, ısıtma, iklimlendirme), kaynak (kaynak, metal), marangoz (marangoz, doğrama, mobilya), sofor (şoför: yolcu, yük, servis), is_makinesi (iş makinesi operatörü), guvenlik (güvenlik, bekçi, koruma), bahce (bahçe, peyzaj, tarım, orman işleri), bakim (hasta, yaşlı, çocuk bakımı), buro (büro, sekreter, veri giriş), muhasebe (muhasebe, finans), satis (satış, kasa, mağaza), depo (depo, yükleme, lojistik), uretim (üretim, fabrika, makine operatörü), tekstil (tekstil, dikiş), bilisim (yazılım, ağ, sistem, bilgi işlem), saglik, egitim (eğitim, öğretmenlik), oto (oto tamir, bakım); herhangi alone when any insured work counts whatever the job; diger alone when the work asked fits none of these. When the announcement names several kinds ("badana, boya ve duvar işleri"), list each that fits (boya, insaat). job_text: the work itself as the announcement words it, a short Turkish noun phrase without the words tecrübe, deneyim or çalışmak ("temizlik işleri", "şoförlük", "aşçılık", "badana, boya ve duvar işleri", "yazılım geliştirme"). sgk_codes: the SGK meslek kodları the announcement lists for this work, every one, each exactly as written ("9112.06"); empty when it lists none. sector: KAMU when only work in public institutions counts, OZEL when only private-sector work counts, HEPSI when the announcement says both count; null when it does not say. proof: the documents the announcement accepts as proof of the work, as a short Turkish phrase ("SGK hizmet dökümü ve işe giriş bildirgesi"); null when it names none. cutoff_ref: the day by which the time must be complete: "ilan" for the announcement's publication day ("ilanın yayımlandığı tarihten önce", "ilan tarihi itibarıyla"), "ilk" for the first application day, "son" for the last application day ("son başvuru tarihi itibarıyla"); null when it does not say. cutoff: that day as YYYY-MM-DD only when the announcement writes a calendar date for it; else null. instead: when the announcement accepts something else in place of the experience (a certificate, a diploma, a degree: "… en az 6 ay tecrübe veya MEB onaylı … belgesine sahip olmak"), that alternative as a short Turkish phrase; else null.
 15. declared_total: the total number of posts the announcement itself states ("181 sözleşmeli personel alınacaktır"); else null.
 16. academic: true when the posts are academic staff (öğretim üyesi, öğretim görevlisi, araştırma görevlisi).
 17. apply_start and apply_end: application dates as YYYY-MM-DD when stated; else null.
@@ -98,6 +99,24 @@ def nullable(schema: dict) -> dict:
 def strict_object(properties: dict) -> dict:
     return {"type": "object", "properties": properties, "required": list(properties), "additionalProperties": False}
 
+
+# Sigortalı çalışma şartı (2026-12-11, kullanıcı: "sigortalı çalıştığı zaman dilimi … kodlar meselesi"): telefon profildeki
+# çalışma geçmişinden gün sayısını hesaplar (EligibilityAnalyzer.special, WorkHistory). İş başlıkları uygulamadaki
+# listeyle aynıdır (WorkJobs); yeni alanı eski uygulama sürümleri yok sayar (ignoreUnknownKeys).
+JOBS = ["temizlik", "garson", "asci", "boya", "insaat", "fayans", "elektrik", "tesisat", "kaynak", "marangoz", "sofor", "is_makinesi",
+        "guvenlik", "bahce", "bakim", "buro", "muhasebe", "satis", "depo", "uretim", "tekstil", "bilisim", "saglik", "egitim", "oto",
+        "herhangi", "diger"]
+EXPERIENCE = strict_object({
+    "min_days": {"type": "integer"},
+    "jobs": {"type": "array", "items": {"type": "string", "enum": JOBS}},
+    "job_text": {"type": "string"},
+    "sgk_codes": {"type": "array", "items": {"type": "string"}},
+    "sector": nullable({"type": "string", "enum": ["KAMU", "OZEL", "HEPSI"]}),
+    "proof": nullable({"type": "string"}),
+    "cutoff_ref": nullable({"type": "string", "enum": ["ilan", "ilk", "son"]}),
+    "cutoff": nullable({"type": "string"}),
+    "instead": nullable({"type": "string"}),
+})
 
 POSITION = strict_object({
     "code": nullable({"type": "string"}),
@@ -116,6 +135,7 @@ POSITION = strict_object({
     "age_rule": nullable({"type": "string"}),
     "license_classes": {"type": "array", "items": {"type": "string"}},
     "other_conditions": {"type": "array", "items": {"type": "string"}},
+    "experience": nullable(EXPERIENCE),
 })
 
 SCHEMA = strict_object({

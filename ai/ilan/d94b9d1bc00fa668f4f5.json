@@ -4,7 +4,7 @@
  "institution": "SELÇUK ÜNİVERSİTESİ",
  "title": "2 ALACAK",
  "range": "27 Kasım - 14 Aralık",
- "read_at": "2026-11-27T16:35:22Z",
+ "read_at": "2026-12-11T18:10:49Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -45,7 +45,20 @@
      "Docker ve Nginx gibi bulut ve altyapı araçlarını kullanabilmek; CI/CD (GitLab CI, GitHub Actions) süreçleri hakkında bilgi ve tecrübe sahibi olmak.",
      "Oracle, SQL ve MongoDB veritabanı sistemleri üzerinde bilgi ve tecrübe sahibi olmak.",
      "Mesleki tecrübeyi belgelemek ve başvuru tarihi itibarıyla tecrübe süresini doldurmuş olmak (ücret tavanının 2 katını geçmeyecek adaylar için en az 5 yıl)."
-    ]
+    ],
+    "experience": {
+     "min_days": 1800,
+     "jobs": [
+      "bilisim"
+     ],
+     "job_text": "bilişim alanında frontend, backend, mobil uygulama geliştirme veya yazılım mühendisliği mesleki tecrübesi (lisans mezuniyetinden sonra)",
+     "sgk_codes": [],
+     "sector": "HEPSI",
+     "proof": "barkotlu SGK hizmet dökümü; kamuda ilgili kurumdan alınan belge; özel sektörde kaşe ve imzalı veya e-imzalı mesleki tecrübe belgesi",
+     "cutoff_ref": "son",
+     "cutoff": null,
+     "instead": null
+    }
    },
    {
     "code": "02",
@@ -79,7 +92,20 @@
      "Git tabanlı sürüm kontrol sistemleri ve CI/CD süreçlerini kullanabilmek; geliştirilen yapay zeka uygulamalarının sürdürülebilir biçimde yönetilmesi ve güncellenmesi konusunda bilgi sahibi olmak.",
      "Model hata ayıklama, veri keşfi ve operasyonel analizi desteklemek amacıyla görselleştirme araçları ile veri etiketleme uygulamaları geliştirebilmek.",
      "Mesleki tecrübeyi belgelemek ve başvuru tarihi itibarıyla tecrübe süresini doldurmuş olmak (ücret tavanının 3 katını geçmeyecek adaylar için en az 5 yıl)."
-    ]
+    ],
+    "experience": {
+     "min_days": 1800,
+     "jobs": [
+      "bilisim"
+     ],
+     "job_text": "yapay zeka veya yazılım mühendisliği alanında mesleki tecrübe (lisans mezuniyetinden sonra)",
+     "sgk_codes": [],
+     "sector": "HEPSI",
+     "proof": "barkotlu SGK hizmet dökümü; kamuda ilgili kurumdan alınan belge; özel sektörde kaşe ve imzalı veya e-imzalı mesleki tecrübe belgesi",
+     "cutoff_ref": null,
+     "cutoff": null,
+     "instead": null
+    }
    }
   ],
   "general_conditions": [
@@ -99,5 +125,6 @@
   ],
   "notes": "Mezuniyet için aranan bölümler ilanda sayılmamış, yalnızca Yönetmeliğin 6. maddesinin (b) ve (c) bentlerine atıf yapılmıştır; bu nedenle departments boş bırakıldı. Görev yeri belirtilmemiştir. KPSS P3 (2026) belgesi 'var ise' istenir; zorunlu değildir, KPSS puanı olmayan adayın puanı 70 sayılır, bu yüzden kpss_types boş bırakıldı. Yabancı dil (YDS) belgesi de zorunlu değildir, puanlamaya girer."
  },
- "reading": 3
+ "reading": 3,
+ "deneyim": 1
 }
