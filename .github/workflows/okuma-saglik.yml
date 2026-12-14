@@ -1,0 +1,27 @@
+name: Mac okuma sağlığı
+# 2026-12-14: Mac'in yapay zekâ okuması 11-14 Aralık'ta 2,5 gün durdu ve fark edilmedi. Okuyucu durumunu ai/saglik.json'a
+# yazar; bu iş (okuma-saglik.py) okuma bozulunca ya da Mac'ten 4 saat haber gelmeyince hata verir, GitHub da depo
+# sahibine e-posta atar. Okuma kendiliğinden düzelirse e-posta gitmez.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "ai/saglik.json"
+  schedule:
+    - cron: "40 */2 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 2
+      - name: Mac okuması durdu mu
+        env:
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+        run: python3 okuma-saglik.py

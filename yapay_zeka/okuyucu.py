@@ -500,6 +500,103 @@ def cost_of(usage) -> float:
     return sum(u[k] * PRICE[k] for k in u) / 1e6 * BATCH_DISCOUNT
 
 
+# ---------------------------------------------------------------- sağlık
+
+# 2026-12-11 21:12 – 12-14 15:15 Mac hiçbir ilanı okuyamadı (şema API'nin sınırını aştı) ve bunu kimse fark etmedi;
+# okunamayan ilanlar 4 denemede "okunmayacak" sayılıp telefonların kendi okumasına kaldı. Bundan sonra:
+#  - Şema, talimat ya da model değişince ilk toplu işten önce küçük bir deneme isteği (canary) gönderilir; okunamazsa
+#    toplu iş gönderilmez.
+#  - Bir toplu işte hiçbir ilan okunamazsa yine deneme isteği gönderilir. Deneme de okunamıyorsa sorun ilanlarda değil
+#    bizde ya da API'dedir: ilanların deneme hakkı yanmaz, sorun düzelince kendiliğinden okunurlar. Geçici API hataları,
+#    iptal ve süre dolması da hak yakmaz.
+#  - Okuma üst üste FAILS_TO_ALERT çalıştırmada başarısızsa ai/saglik.json "bozuk" olur; GitHub (okuma-saglik.yml) hatanın
+#    metniyle e-posta atar. Dosyadaki nabız PULSE_HOURS saatte bir tazelenir; eskirse (Mac kapalı, internetsiz, GitHub'a
+#    ulaşamıyor) GitHub yine e-posta atar.
+HEALTH = OUT / "saglik.json"
+FAILS_TO_ALERT = 3
+PULSE_HOURS = 2
+TRANSIENT = {"overloaded_error", "api_error", "rate_limit_error", "timeout_error"}
+CANARY_TEXT = ("Kurum: DENEME KURUMU\nİlan başlığı: 1 TEMİZLİK PERSONELİ ALACAK\n"
+               "İlan metni: Temizlik personeli (1 kişi), en az ilköğretim mezunu, temizlik işlerinde en az 140 gün sigortalı"
+               " çalışmış olmak. Başvurular 15-19 Aralık 2026.\nBu ilanı oku ve bütün kadro satırlarını şemaya göre çıkar.")
+
+
+def clean(s: str) -> str:
+    """Kayda ve ai/saglik.json'a (herkese açık depo) giden hata metni: anahtar asla, en çok 300 harf."""
+    return KEY.sub("[ANAHTAR]", re.sub(r"\s+", " ", s or "")).strip()[:300]
+
+
+def config_key() -> str:
+    """Okuma isteğinin biçimini belirleyen her şey; biri değişince ilk toplu işten önce deneme isteği gönderilir."""
+    return hashlib.sha1(json.dumps([MODEL, SYSTEM, SCHEMA], ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()[:12]
+
+
+def canary(client, state: dict):
+    """Okuyucunun kendi modeli, talimatı ve şemasıyla küçük bir doğrudan istek (yaklaşık 0,03 $; reddedilen istek ücretsiz).
+    Okunursa None, okunamazsa nedeni."""
+    p = request_params(b"", "DENEME KURUMU", "1 TEMİZLİK PERSONELİ ALACAK")
+    p["max_tokens"] = 4000
+    p["messages"] = [{"role": "user", "content": [{"type": "text", "text": CANARY_TEXT}]}]
+    try:
+        msg = client.messages.create(**p)
+    except Exception as e:  # noqa: BLE001 - her hata okumayı durdurur, metni kayda geçer
+        return clean(f"{type(e).__name__}: {e}")
+    state["spent"][month()] = round(state["spent"].get(month(), 0.0) + cost_of(msg.usage) / BATCH_DISCOUNT, 4)
+    try:
+        r = restore_nulls(json.loads(next(x.text for x in msg.content if x.type == "text")))
+    except (StopIteration, ValueError) as e:
+        return clean(f"deneme yanıtı bozuk ({msg.stop_reason}): {e}")
+    return None if isinstance(r, dict) and r.get("positions") else "deneme ilanında kadro bulunamadı"
+
+
+def result_error(r) -> tuple:
+    """Okunamayan bir toplu iş sonucunun türü ve API'nin mesajı."""
+    t = r.result.type
+    if t == "succeeded":
+        return r.result.message.stop_reason or t, ""
+    if t == "errored":
+        e = getattr(r.result, "error", None)
+        inner = getattr(e, "error", None) or e
+        return getattr(inner, "type", None) or t, clean(str(getattr(inner, "message", "") or ""))
+    return t, ""
+
+
+def health(state: dict, ok: bool, error: str = "") -> None:
+    """Okumanın sonucu: başarısızlıklar üst üste sayılır, bir başarı sıfırlar."""
+    if os.environ.get("GITHUB_ACTIONS"):
+        return
+    h = state.setdefault("saglik", {})
+    if ok:
+        h.update(hatali=0, hata="", ilk_hata="", son_okuma=now_iso())
+    else:
+        if not h.get("hatali"):
+            h["ilk_hata"] = now_iso()
+        h["hatali"] = h.get("hatali", 0) + 1
+        h["hata"] = clean(error)
+
+
+def write_health(state: dict) -> None:
+    """ai/saglik.json yalnızca durum değişince ya da nabız eskiyince yazılır: her yazış GitHub'a bir yüklemedir."""
+    if os.environ.get("GITHUB_ACTIONS"):
+        return
+    h = state.get("saglik") or {}
+    status = "bozuk" if h.get("hatali", 0) >= FAILS_TO_ALERT else "iyi"
+    try:
+        old = json.loads(HEALTH.read_text(encoding="utf-8"))
+        at = dt.datetime.fromisoformat(old["nabiz"].replace("Z", "+00:00"))
+        age = (dt.datetime.now(dt.timezone.utc) - at).total_seconds() / 3600
+    except (OSError, ValueError, KeyError, AttributeError, TypeError):
+        old, age = {}, 99.0
+    if old.get("durum") == status and age < PULSE_HOURS:
+        return
+    bad = status == "bozuk"
+    OUT.mkdir(parents=True, exist_ok=True)
+    HEALTH.write_text(json.dumps({
+        "durum": status, "hata": h.get("hata", "") if bad else "", "hata_baslangici": h.get("ilk_hata", "") if bad else "",
+        "son_okuma": h.get("son_okuma", ""), "nabiz": now_iso(),
+    }, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 # ---------------------------------------------------------------- durum
 
 def load_state() -> dict:
@@ -615,20 +712,26 @@ def collect(client, state: dict, quiet: bool = False) -> None:
                 print(f"Toplu iş sürüyor: {len(p['ids'])} ilan, gönderildi {p['sent']}")
             still.append(p)
             continue
-        got = 0
+        got, answered, failed = 0, 0, []
         for r in client.messages.batches.results(p["batch"]):
             lid = r.custom_id
             meta = state["listings"].get(lid, {})
             ok = r.result.type == "succeeded" and r.result.message.stop_reason not in ("refusal", "max_tokens")
             if r.result.type == "succeeded":
+                answered += 1
                 state["spent"][month()] = round(state["spent"].get(month(), 0.0) + cost_of(r.result.message.usage), 4)
             if not ok:
-                state["attempts"][lid] = state["attempts"].get(lid, 0) + 1
-                if r.result.type == "succeeded" and r.result.message.stop_reason == "max_tokens":
-                    meta["kesildi"] = meta.get("kesildi", 0) + 1
+                kind, why = result_error(r)
+                if r.result.type == "succeeded":
+                    # Yanıt geldi ama ilan bu haliyle okunamıyor (reddedildi ya da sınırda kesildi): ilanın kendi sorunu.
+                    state["attempts"][lid] = state["attempts"].get(lid, 0) + 1
+                    if r.result.message.stop_reason == "max_tokens":
+                        meta["kesildi"] = meta.get("kesildi", 0) + 1
+                elif r.result.type == "errored" and kind not in TRANSIENT:
+                    failed.append(lid)  # hakkı aşağıda, toplu işin geri kalanına ve deneme isteğine göre yanar
                 # Kariyer Kapısı sayfasıyla okunamadıysa ertesi gün yeniden aranıp denenir (kk_due).
                 meta.pop("kk", None)
-                print(f"Okunamadı ({r.result.type}): {meta.get('institution', lid)} - {meta.get('title', '')}")
+                print(f"Okunamadı ({kind}{': ' + why if why else ''}): {meta.get('institution', lid)} - {meta.get('title', '')}")
                 continue
             try:
                 text = next(x.text for x in r.result.message.content if x.type == "text")
@@ -670,6 +773,19 @@ def collect(client, state: dict, quiet: bool = False) -> None:
             state["attempts"].pop(lid, None)
             got += 1
         print(f"Toplu iş bitti: {got} / {len(p['ids'])} ilan okundu")
+        err = None
+        if failed and not answered:
+            # Hiçbir ilan okunamadı: sorun ilanlarda mı, bizde ya da API'de mi? Deneme isteği söyler.
+            err = canary(client, state)
+            if err:
+                print(f"Deneme isteği de okunamadı; ilanların deneme hakkı yanmadı, sorun düzelince okunacaklar: {err}")
+        if not err:
+            for lid in failed:
+                state["attempts"][lid] = state["attempts"].get(lid, 0) + 1
+        if answered or (failed and not err):
+            health(state, True)
+        else:
+            health(state, False, err or "toplu işte hiçbir ilan okunamadı (geçici API hatası, iptal ya da süre doldu)")
     state["pending"] = still
 
 
@@ -688,6 +804,7 @@ def submit(client, state: dict, listings: list, dry: bool) -> None:
     spent = state["spent"].get(month(), 0.0)
     if spent >= MONTHLY_LIMIT_USD:
         print(f"Bu ayın sınırı doldu ({spent:.2f} $ / {MONTHLY_LIMIT_USD} $): yeni ilan gönderilmedi")
+        health(state, False, f"bu ayın harcama sınırı doldu ({spent:.2f} $ / {MONTHLY_LIMIT_USD} $)")
         return
     kk_rows = None  # Kariyer Kapısı'nın açık ilanları: gerekince bir kez alınır
     if dry:
@@ -700,6 +817,15 @@ def submit(client, state: dict, listings: list, dry: bool) -> None:
             print(f"  aday: {l['id']} | {l['institution']} | {l['title']} | {l['range']}{note}")
         print(f"Kuru çalıştırma: {len(todo)} ilan aday")
         return
+    if state.get("config") != config_key():
+        # Şema, talimat ya da model değişti: önce küçük bir deneme isteği (2026-12-11'deki gibi her okuma hata vermesin).
+        err = canary(client, state)
+        if err:
+            print(f"Yeni okuma ayarıyla deneme isteği okunamadı, toplu iş gönderilmedi: {err}")
+            health(state, False, err)
+            return
+        state["config"] = config_key()
+        print("Yeni okuma ayarı denendi: çalışıyor")
     o = opener()
     o.open(BASE, timeout=60).read()  # oturum çerezi
     requests = []
@@ -815,9 +941,15 @@ def main() -> None:
     a = ap.parse_args()
     try:
         html = Path(a.sayfa).read_text(encoding="utf-8") if a.sayfa else opener().open(BASE, timeout=60).read().decode("utf-8", "replace")
-    except urllib.error.HTTPError as e:
-        # Portal yurt dışındaki sunuculara (GitHub) 403 veriyor: hata sayılmaz, bu makineden okunamıyor demektir.
-        print(f"Portal erişimi reddetti (HTTP {e.code}): bu makineden ilan okunamıyor")
+    except OSError as e:  # urllib.error.URLError / HTTPError, zaman aşımı
+        # Portal yurt dışındaki sunuculara (GitHub) 403 veriyor: orada sağlık yazılmaz (health, write_health).
+        why = f"HTTP {e.code}" if isinstance(e, urllib.error.HTTPError) else clean(f"{type(e).__name__}: {e}")
+        print(f"Portal açılmadı ({why}): bu çalıştırmada ilan okunamadı")
+        if not a.sayfa and not a.kuru:
+            state = load_state()
+            health(state, False, f"kamuilan portalı açılmadı ({why})")
+            save_state(state)
+            write_health(state)
         return
     listings = parse_timeline(html)
     print(f"Portalda {len(listings)} ilan")
@@ -835,6 +967,10 @@ def main() -> None:
     m = KEY.search(raw)
     if not m:
         print("ANTHROPIC_API_KEY yok: hiçbir şey okunmadı")
+        if not a.sayfa:
+            health(state, False, "Claude API anahtarı bulunamadı (~/.kadrokpss/anthropic_api_key.txt)")
+            save_state(state)
+            write_health(state)
         return
     os.environ["ANTHROPIC_API_KEY"] = m.group(0)
     import anthropic
@@ -843,9 +979,11 @@ def main() -> None:
         run(client, state, listings, a.bekle, portal=not a.sayfa)
     except Exception as e:  # the message never carries the key
         print("Okuma yarıda kaldı:", KEY.sub("[ANAHTAR]", f"{type(e).__name__}: {e}")[:300])
+        health(state, False, f"okuma yarıda kaldı: {type(e).__name__}: {e}")
         save_state(state)
         if not a.sayfa:
             write_portal(listings, state)
+            write_health(state)
         sys.exit(1)
 
 
@@ -863,6 +1001,7 @@ def run(client, state: dict, listings: list, wait_minutes: int, portal: bool = T
     save_state(state)
     if portal:
         write_portal(listings, state)
+        write_health(state)
     print(f"Bu ay harcanan: {state['spent'].get(month(), 0.0):.2f} $")
 
 
