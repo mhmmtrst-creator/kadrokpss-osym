@@ -434,7 +434,7 @@ def correct(client, rec: dict, flags: list, audit: dict, reader: dict, engine, f
     if msg.stop_reason in ("refusal", "max_tokens"):
         return refuse(f"yanıt tamamlanmadı ({msg.stop_reason})")
     try:
-        result = json.loads(next(x.text for x in msg.content if x.type == "text"))
+        result = okuyucu.restore_nulls(json.loads(next(x.text for x in msg.content if x.type == "text")))
         if not isinstance(result, dict) or not isinstance(result.get("positions"), list):
             raise ValueError("şemaya uymuyor")
     except (StopIteration, ValueError) as e:
