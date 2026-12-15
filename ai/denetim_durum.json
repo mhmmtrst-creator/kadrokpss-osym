@@ -19,6 +19,11 @@
    "at": "2026-12-01T20:49:42Z",
    "sonuc": "kabul",
    "usd": 0.8297
+  },
+  "ef0b99c3fe387d59a67b|2026-12-15T08:48:49Z": {
+   "at": "2026-12-15T08:48:54Z",
+   "sonuc": "reddedildi",
+   "usd": 0.4995
   }
  },
  "audited": {
@@ -794,6 +799,15 @@
    "read_at": "2026-11-30T08:18:48Z",
    "sonuc": "temiz"
   },
+  "ef0b99c3fe387d59a67b": {
+   "at": "2026-12-15T08:48:50Z",
+   "flags": [
+    "İlan 22 kişilik alım bildiriyor, okunan satırların toplamı 0."
+   ],
+   "neden": "düzeltme denendi (0.50 $), kabul edilmedi: kural denetiminden geçmedi: İlan 22 kişilik alım bildiriyor, okunan satırların toplamı 0.",
+   "read_at": "2026-12-15T08:48:49Z",
+   "sonuc": "cozulemedi"
+  },
   "f0adecaef054facf90e6": {
    "at": "2026-12-01T20:52:04Z",
    "flags": [],
@@ -843,10 +857,11 @@
  "by_id": {
   "3f77ce9414069bcb0dec": 2,
   "8a9a31083259255fd565": 1,
-  "8e42b3b1f9203c6ec191": 1
+  "8e42b3b1f9203c6ec191": 1,
+  "ef0b99c3fe387d59a67b": 1
  },
  "schema": 1,
  "spent": {
-  "2026-12": 1.0833
+  "2026-12": 1.5828
  }
 }
