@@ -4,7 +4,7 @@
  "institution": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ",
  "title": "2 MÜFETTİŞ YARDIMCISI ALACAK",
  "range": "7 Aralık - 18 Aralık",
- "read_at": "2026-12-06T21:02:12Z",
+ "read_at": "2026-12-15T16:05:00Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -12,6 +12,7 @@
   "kpss_year": 2025,
   "apply_start": "2026-12-07",
   "apply_end": "2026-12-18",
+  "age_ref_date": "2027-01-01",
   "positions": [
    {
     "code": null,
@@ -83,5 +84,7 @@
   ],
   "notes": "Her bölüm grubu için 1 kadro ayrılmıştır; kullanılmayan kontenjan Sınav Kurulu Kararıyla diğer bölüm mezunları için kullanılabilir. KPSS yılı 2025 veya 2026 olarak belirtilmiştir; kpss_year için 2025 yazıldı. Hukuk, iktisat vb. için fakülte adları bölüm olarak yazıldı; bölüme göre farklı KPSS türü yoktur."
  },
- "reading": 3
+ "reading": 3,
+ "korunsun": true,
+ "reading_note": "Elle (2026-12-15): yaşın sayıldığı gün (sınav yılı 2027'nin 1 Ocak'ı) age_ref_date olarak eklendi."
 }

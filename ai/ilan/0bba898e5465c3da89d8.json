@@ -4,7 +4,7 @@
  "institution": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
  "title": "2 (İKİ) ADET SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "8 Aralık - 22 Aralık",
- "read_at": "2026-12-11T18:09:07Z",
+ "read_at": "2026-12-15T16:05:00Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -12,6 +12,7 @@
   "kpss_year": 2026,
   "apply_start": "2026-12-08",
   "apply_end": "2026-12-22",
+  "apply_end_hour": "13:00",
   "positions": [
    {
     "code": "TS1",
@@ -78,10 +79,9 @@
     "experience": {
      "min_days": 720,
      "jobs": [
-      "kaynak",
-      "uretim"
+      "diger"
      ],
-     "job_text": "Freze Tezgâhı Ayarcı-Operatörü (Metal İşçiliği), CNC Freze Tezgâhı Operatörü, Bilgisayarlı Nümerik Kontrol (CNC) Teknisyeni veya Bilgisayarlı Makine (CNC Operatörü) işleri",
+     "job_text": "Freze Tezgâhı Ayarcı-Operatörü (Metal İşçiliği), CNC Freze Tezgâhı Operatörü, Bilgisayarlı Nümerik Kontrol (CNC) Teknisyeni, Bilgisayarlı Makine (CNC Operatörü)",
      "sgk_codes": [],
      "sector": null,
      "proof": "e-Devlet barkodlu SGK Tescil ve Hizmet Dökümü",
@@ -108,5 +108,7 @@
   "notes": "Her iki kadro da ortaöğretim, erkek, KPSS P94 en az 60 puan; ilan KPSS puan sıralamasına göre alım yapar. Başvuru tarihleri saat bilgisiyle: 08/12/2026 09:00 - 22/12/2026 13:00."
  },
  "reading": 3,
- "deneyim": 1
+ "deneyim": 1,
+ "korunsun": true,
+ "reading_note": "Elle (2026-12-15): TS2'nin deneyim şartı geniş iş başlıkları (kaynak, üretim) yerine \"diger\" ile, ilandaki dört meslek adıyla yazıldı; son günün kapanış saati (13:00) apply_end_hour olarak eklendi."
 }

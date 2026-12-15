@@ -4,7 +4,7 @@
  "institution": "REKABET KURUMU BAŞKANLIĞI",
  "title": "55 REKABET UZMAN YARDIMCISI ALACAK",
  "range": "7 Aralık - 21 Aralık",
- "read_at": "2026-11-27T16:35:22Z",
+ "read_at": "2026-12-15T16:05:00Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 55,
@@ -12,6 +12,7 @@
   "kpss_year": null,
   "apply_start": "2026-12-07",
   "apply_end": "2026-12-21",
+  "age_ref_date": "2027-01-01",
   "positions": [
    {
     "code": null,
@@ -166,5 +167,7 @@
   ],
   "notes": "KPSS yılı 2025-2026 olarak belirtilmiş, tek yıl olmadığı için kpss_year null bırakıldı. Her kadroda en yüksek puanlı 300 (bilişimde 200) kişi içinde olma şartı ilgili kadronun koşullarına yazıldı."
  },
- "reading": 3
+ "reading": 3,
+ "korunsun": true,
+ "reading_note": "Elle (2026-12-15): yaşın sayıldığı gün (sınav yılı 2027'nin 1 Ocak'ı) age_ref_date olarak eklendi."
 }
