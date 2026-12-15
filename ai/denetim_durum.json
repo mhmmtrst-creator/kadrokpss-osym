@@ -1,5 +1,10 @@
 {
  "attempts": {
+  "39c7a74d5bf127b6b10e|2026-12-15T09:03:15Z": {
+   "at": "2026-12-15T09:03:19Z",
+   "sonuc": "reddedildi",
+   "usd": 0.1961
+  },
   "3f77ce9414069bcb0dec|2026-12-03T21:02:21Z": {
    "at": "2026-12-03T21:02:25Z",
    "sonuc": "reddedildi",
@@ -231,6 +236,15 @@
    "at": "2026-12-08T09:47:23Z",
    "read_at": "2026-12-08T09:47:23Z",
    "sonuc": "atlandi"
+  },
+  "39c7a74d5bf127b6b10e": {
+   "at": "2026-12-15T09:03:16Z",
+   "flags": [
+    "İlan 18 kişilik alım bildiriyor, okunan satırların toplamı 0."
+   ],
+   "neden": "düzeltme denendi (0.20 $), kabul edilmedi: kural denetiminden geçmedi: İlan 18 kişilik alım bildiriyor, okunan satırların toplamı 0.",
+   "read_at": "2026-12-15T09:03:15Z",
+   "sonuc": "cozulemedi"
   },
   "3f77ce9414069bcb0dec": {
    "at": "2026-12-11T18:15:08Z",
@@ -855,6 +869,7 @@
   }
  },
  "by_id": {
+  "39c7a74d5bf127b6b10e": 1,
   "3f77ce9414069bcb0dec": 2,
   "8a9a31083259255fd565": 1,
   "8e42b3b1f9203c6ec191": 1,
@@ -862,6 +877,6 @@
  },
  "schema": 1,
  "spent": {
-  "2026-12": 1.5828
+  "2026-12": 1.7789
  }
 }
