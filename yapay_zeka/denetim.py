@@ -8,7 +8,11 @@ mezunu" yolu yalnızca bir cümlede kalmış, sertifikalı adaylar reddedilmişt
 Her (ilan, read_at) EN ÇOK BİR KEZ denetlenir (ai/denetim_durum.json):
   1. Kural denetimi (Claude yok): toplam ≠ satırların toplamı; ikiz satırı olmayan ikinci yol cümlesi ("mezun olmayanlar",
      "bölüm şartını taşımayanlar", "veya en az … sertifika"); yalnızca notlarda kalan birkaç KPSS yılı; belirsiz bölüm
-     ("ilgili bölüm": yalnızca uyarı, düzeltme yapılmaz).
+     ("ilgili bölüm": yalnızca uyarı, düzeltme yapılmaz). 2026-12-15'ten beri ayrıca: portaldan 2 günden çok geç son
+     başvuru (notlarda uzatma yoksa; iki aşamalı başvuru), "ve"/"birlikte" ile istenen ama ayrı yazılmış ehliyet sınıfları
+     (hata); dar meslek geniş başlıkla, okunmamış kapanış saati, öğrenim düzeyi ya da bölümü olmayan kadro, portaldan erken
+     son başvuru, gerçek bir gün olmayan ya da başvurudan iki yıldan uzak yaş hesabı günü (age_ref_date) (yalnızca uyarı).
+     Yeni kurallar yalnızca YENİ okumalara (yeni read_at) uygulanır.
   2. Motor denetimi: uygulamanın kendi motoru (kmp core, denetim.jar) her satıra uyan bir aday kurar; aday reddediliyorsa
      okuma kendi içinde çelişiyordur.
   3. Düzeltme (Claude'un TEK kullanımı): 1 ya da 2'de işaretlenen ilan için PDF, eldeki okuma ve işaretlerle tek bir
@@ -22,7 +26,10 @@ HARCAMA KORUMALARI (kullanıcı 2026-12-01: "sürekli tekrara düşüp 100 dolar
   - denetimin kendi aylık sınırı AUDIT_MONTHLY_LIMIT_USD; harcaması ayrıca okuyucunun aylık toplamına da eklenir;
   - okuyucunun MONTHLY_LIMIT_USD sınırı dolduysa hiç çağrı yapılmaz;
   - bir çağrının en kötü maliyeti (RESERVE_USD) sınıra sığmıyorsa çağrı yapılmaz: sınır aşılmaz;
-  - API hatası hakkı kullanılmış sayar ve o çalıştırmada başka çağrı yapılmaz.
+  - API hatası hakkı kullanılmış sayar ve o çalıştırmada başka çağrı yapılmaz. Tek istisna (2026-12-15, Neon 23):
+    faturalanmayan geçici hata (bağlantı, zaman aşımı, 429, 5xx, 529; yanıt akmaya başlamadan) hakkı geri verir; okuma
+    "ertelendi" olur ve SONRAKİ çalıştırmalarda yeniden denenir, okuma başına en çok MAX_TRANSIENT_RETRIES kez. Üçüncü
+    geçici hata ve faturalanmış olabilecek her hata eskisi gibi hakkı kullanır.
   Bir koruma düzeltmeyi durdurduğunda ilan "çözülemedi" listesine girer ve HİÇBİR ŞEY onu yeniden denemez.
 
 Çıktı: ai/denetim.json {schema, checked_at, unresolved: [{id, institution, title, flags, first_seen, why}]}. Dosya yalnızca
@@ -56,12 +63,21 @@ MAX_CORRECTIONS_PER_ID = 2       # bir ilan (bütün okumaları boyunca) en çok
 # Tek bir çağrının en kötü maliyeti: 128 bin token yanıt (1,28 $) + 100 sayfalık PDF ve ekleri (~0,6 $) + pay. Sınıra bu
 # kadar yer kalmadıysa çağrı yapılmaz; böylece sınırlar çağrıdan sonra da aşılmış olmaz.
 RESERVE_USD = 2.5
+# Faturalanmayan geçici API hatasından sonra bir okumanın sonraki çalıştırmalarda en çok kaç kez yeniden deneneceği
+# (durumdaki "gecici" sayacı). Her deneme yukarıdaki bütün korumalardan (aylık sınırlar dahil) yeniden geçer.
+MAX_TRANSIENT_RETRIES = 2
 STATE_SCHEMA = 1
 
 ERROR, WARNING = "hata", "uyari"
 
-# Sonuç adları (denetim_durum.json "sonuc").
+# Sonuç adları (denetim_durum.json "sonuc"). "ertelendi": geçici API hatası, okuma sonraki çalıştırmada yeniden denetlenir.
 CLEAN, WARNED, FIXED, UNRESOLVED, CLOSED, SKIPPED = "temiz", "uyari", "duzeltildi", "cozulemedi", "kapali", "atlandi"
+DEFERRED = "ertelendi"
+# correct()'in özel dönüşleri ve guard()'ın "çalıştırma durdu" nedeni.
+# TRANSIENT_SPENT: geçici hata ama bu okumanın yeniden deneme hakları bitti (hak kullanılır; çalıştırmanın öteki okumaları ertelenir).
+API_ERROR, TRANSIENT_ERROR, TRANSIENT_SPENT = "API_HATASI", "GECICI_HATA", "GECICI_HATA_TUKENDI"
+HALTED = "bu çalıştırmada bir çağrı hata verdi: başka çağrı yapılmadı"
+UNTESTED = "okuma ayarı değişti, okuyucu onu henüz denemedi"
 
 
 def state_path() -> Path:
@@ -87,9 +103,14 @@ MONTHS = {"ocak": 1, "şubat": 2, "mart": 3, "nisan": 4, "mayıs": 5, "haziran":
           "ekim": 10, "kasım": 11, "aralık": 12}
 
 
-def end_day(rec: dict):
-    """Başvurunun son günü. Önce portalın tarih aralığı ("14 Aralık - 18 Aralık": ilanın kimliği de ondan), yoksa
-    okumanın apply_end'i. Portal yıl yazmaz: okuma tarihinden en çok iki ay geride kalan gün bir sonraki yıla aittir."""
+def tr_today() -> dt.date:
+    """Türkiye'de bugün (okuyucu.today ile aynı gün)."""
+    return dt.date.fromisoformat(okuyucu.today())
+
+
+def portal_end_day(rec: dict):
+    """Portalın tarih aralığının son günü ("14 Aralık - 18 Aralık": ilanın kimliği de ondan), yoksa None. Portal yıl yazmaz:
+    okuma tarihinden en çok iki ay geride kalan gün bir sonraki yıla aittir."""
     m = re.findall(r"(\d{1,2})\s+([A-Za-zÇĞİÖŞÜçğıöşü]+)", rec.get("range") or "")
     if m:
         day, month = int(m[-1][0]), MONTHS.get(tr_lower(m[-1][1]))
@@ -97,7 +118,7 @@ def end_day(rec: dict):
             try:
                 read = dt.date.fromisoformat((rec.get("read_at") or "")[:10])
             except ValueError:
-                read = dt.date.today()
+                read = tr_today()
             for year in (read.year, read.year + 1):
                 try:
                     d = dt.date(year, month, day)
@@ -105,14 +126,31 @@ def end_day(rec: dict):
                     continue
                 if d >= read - dt.timedelta(days=62):
                     return d
+    return None
+
+
+def apply_end_day(rec: dict):
+    """Okumanın apply_end'i (belgenin yazdığı son başvuru günü), yoksa None."""
     try:
         return dt.date.fromisoformat(((rec.get("result") or {}).get("apply_end") or "")[:10])
-    except ValueError:
+    except (ValueError, TypeError):
         return None
 
 
+def end_day(rec: dict):
+    """Başvurunun son günü: portalın aralığı ya da okumanın apply_end'i, hangisi daha geçse (2026-12-15, Neon 28). İlan,
+    ikisinden biri açık diyorsa açıktır: portal yalnızca ilk haftayı gösteren ilanlarda (Kaymakam adaylığı: portal 7 Aralık,
+    başvuru 21 Aralık) telefon ilanı apply_end ile açık gösterirken denetim onu kapalı sayıp atlıyordu."""
+    days = [d for d in (portal_end_day(rec), apply_end_day(rec)) if d is not None]
+    return max(days) if days else None
+
+
 def ended(rec: dict, today: dt.date, on_portal) -> bool:
-    """Başvuru süresi bitmiş ya da portaldan kalkmış ilan: denetlenmez, düzeltilmez, listede tutulmaz."""
+    """Başvuru süresi bitmiş ya da portaldan kalkmış ilan: denetlenmez, düzeltilmez, listede tutulmaz. Belgenin son başvuru
+    günü (apply_end) gelmediyse portaldan kalkmış olsa da açıktır (portal iki aşamalı ilanlarda yalnızca ilk haftayı gösterir)."""
+    last = apply_end_day(rec)
+    if last is not None and last >= today:
+        return False
     if on_portal is not None and rec.get("id") not in on_portal:
         return True
     d = end_day(rec)
@@ -133,6 +171,79 @@ EQUIVALENCE = re.compile(r"denkli|eşdeğer")
 TWIN = re.compile(r"SERTİFİKA İLE|BELGE İLE")
 VAGUE = re.compile(r"\bilgili\s+(?:bölüm|fakülte|alan|program|lisans|ön\s*lisans|dal)")
 YEAR = re.compile(r"20[1-4]\d")
+# Bir metnin parçaları: cümle sonu (nokta, ünlem, soru işaretinden sonra boşluk), noktalı virgül, satır sonu. "01.01.2026"
+# bölünmez (noktadan sonra boşluk yok).
+PIECES = re.compile(r"[;\n\r]+|(?<=[.!?])\s+")
+
+
+# Kapanış saati (2026-12-15, Neon 6): son başvuru gününün hemen yanında bir saat ("18 Aralık 2026 saat 16.00",
+# "22/12/2026 13:00", "28 Aralık 2026 (saat 23.59)") ya da "başvuru bitiş saati 17.00". "24 saat", "mesai saatleri" sayılmaz.
+TIME = r"(?:[01]?\d|2[0-3])[.:][0-5]\d"
+CLOSING = re.compile(r"(?:son\s+başvuru|bitiş|kapanış)\s+saati?\s*:?\s*" + TIME)
+MONTH_NAMES = {v: k for k, v in MONTHS.items()}
+
+
+def beside_last_day(day: dt.date):
+    """Son başvuru gününü (gün ay yıl, gg.aa.yyyy, gg/aa/yyyy) hemen ardından gelen bir saatle arayan ifade (küçük harfli metin)."""
+    forms = [rf"\b0?{day.day}[./]0?{day.month}[./]{day.year}", rf"\b0?{day.day}\s+{MONTH_NAMES[day.month]}(?:\s+{day.year})?"]
+    return re.compile("(?:" + "|".join(forms) + r")\W{0,12}(?:saat\w*\W{0,3})?" + TIME)
+
+
+def licences_together(p: dict):
+    """Birlikte istenen ehliyet sınıfları ayrı (biri yeter) yazılmış mı (2026-12-15, Neon 5; Munzur 55984f9f: "Belge: E ve G
+    sınıfı sürücü belgeleri", license_classes ["E", "G"]). İki ya da daha çok tek sınıf (+'sız) ve satırın bir cümlesi onları
+    "ve" / "ile" / "birlikte" ile bağlıyorsa o cümle; arada "veya" / "ya da" varsa ya da cümle yoksa None."""
+    singles = sorted({c.strip().upper() for c in p.get("license_classes") or [] if isinstance(c, str) and c.strip() and "+" not in c},
+                     key=len, reverse=True)
+    if len(singles) < 2:
+        return None
+    token = re.compile(r"(?<![A-Za-zÇĞİÖŞÜçğıöşü0-9])(?:" + "|".join(map(re.escape, singles)) + r")(?![A-Za-zÇĞİÖŞÜçğıöşü0-9+])")
+    for text in [p.get("title") or ""] + list(p.get("other_conditions") or []):
+        for piece in PIECES.split(text or ""):
+            hits = list(token.finditer(piece))
+            if len({m.group(0) for m in hits}) < 2:
+                continue
+            span = tr_lower(piece[hits[0].start():hits[-1].end()])
+            if re.search(r"\bveya\b|\bya da\b|/", span):
+                continue
+            if re.search(r"\bve\b|\bile\b", span) or "birlikte" in tr_lower(piece):
+                return piece.strip()
+    return None
+
+
+# Dar meslek, geniş başlık (2026-12-15, Neon 14; 0bba898e teknisyen: "CNC Freze Tezgâhı Operatörü …" işleri uretim ve kaynak
+# yazılmış, her fabrika ya da kaynak işçisi uygun sayılıyor). Genel bir kural yanlış alarm verir: geniş başlığın kelimesi dar
+# metnin içinde de geçer ("Metal İşçiliği", "Makine Operatörü") ve iki başlık doğru da olabilir (c7f59cc8: "badana, boya ve
+# duvar işleri" → boya, insaat). Bu yüzden yalnızca talaşlı imalat tezgâhlarının adlarına bakılır ve yalnızca uyarıdır.
+NARROW_TRADE = re.compile(r"\bcnc\b|freze|torna|tezgah|n[uü]merik")
+BROAD_JOBS = {"uretim", "kaynak", "insaat", "tesisat", "elektrik", "marangoz", "oto", "bakim", "depo"}
+
+
+def no_level(p: dict) -> bool:
+    """Kadronun öğrenim düzeyi yok."""
+    return not p.get("education")
+
+
+def no_departments(p: dict) -> bool:
+    """Ön lisans ya da üstünü isteyen (lise kabul etmeyen) kadroda ne bölüm listesi, ne bölüme göre puan türü, ne de "her bölüm" var."""
+    edu = set(p.get("education") or [])
+    return bool(edu) and "ORTAOGRETIM" not in edu and not p.get("departments") and not p.get("any_department") and not p.get("department_kpss")
+
+
+# Yaşın sayıldığı gün (age_ref_date) başvuru tarihlerinden bu kadar günden uzaksa uyarı (iki yıl).
+AGE_DAY_SPAN = 731
+
+
+def reading_day(value):
+    """Okumadaki "YYYY-MM-DD" gün; gerçek bir gün değilse None (okuyucu.day ile aynı ölçü)."""
+    v = okuyucu.day(value)
+    return dt.date.fromisoformat(v) if v else None
+
+
+def ends_early(rec: dict) -> bool:
+    """Okumanın son başvuru günü portalın son gününden en az bir gün önce."""
+    portal_end, last = portal_end_day(rec), apply_end_day(rec)
+    return bool(portal_end and last and (portal_end - last).days >= 1)
 
 
 def flag(code: str, level: str, text: str) -> dict:
@@ -140,15 +251,18 @@ def flag(code: str, level: str, text: str) -> dict:
 
 
 def kpss_years(sentences) -> set:
-    """Aynı cümlede birlikte kabul edilen KPSS yılları (uygulamanın AiReading.severalKpssYears'ı gibi)."""
+    """Aynı cümlede birlikte kabul edilen KPSS yılları (uygulamanın AiReading.severalKpssYears'ı gibi). Her metin cümlelere,
+    noktalı virgüllere ve satırlara bölünür; iki yıl ancak KPSS'yi anan TEK bir parçadaysa sayılır (2026-12-15, Neon 24:
+    "Başvuru tarihleri belgede 2027 olarak yazılmıştır …; KPSS yılı 2026 olarak belirtilmiştir." yanlış "yil" hatası veriyordu)."""
     out = set()
     for s in sentences:
-        low = tr_lower(s)
-        if "kpss" not in low and "kamu personel" not in low:
-            continue
-        ys = {int(y) for y in YEAR.findall(low) if 2015 <= int(y) <= 2040}
-        if len(ys) >= 2:
-            out |= ys
+        for piece in PIECES.split(s or ""):
+            low = tr_lower(piece)
+            if "kpss" not in low and "kamu personel" not in low:
+                continue
+            ys = {int(y) for y in YEAR.findall(low) if 2015 <= int(y) <= 2040}
+            if len(ys) >= 2:
+                out |= ys
     return out
 
 
@@ -189,6 +303,61 @@ def rule_flags(rec: dict) -> list:
         vague = [d for d in (p.get("departments") or []) if VAGUE.search(tr_lower(d))]
         if vague:
             out.append(flag("belirsiz", WARNING, f"\"{p.get('title')}\" kadrosunda bölüm adı belirsiz: \"{vague[0][:120]}\""))
+    # e) Son başvuru portaldan geç (2026-12-15): iki aşamalı başvuruda (ön başvuru, nihai başvuru) apply_end ilk aşamanın
+    #    sonudur; telefon ilanı apply_end'e kadar açık gösterir (Kaymakam adayı 879efe17: portal 7 Aralık, okuma 21 Aralık).
+    #    Notlar bir süre uzatımı söylüyorsa doğrudur.
+    portal_end, last = portal_end_day(rec), apply_end_day(rec)
+    if portal_end and last and (last - portal_end).days > 2 and not okuyucu.names_extension(r.get("notes") or ""):
+        out.append(flag("tarih", ERROR, f"Son başvuru portaldan geç: okumada {last:%d.%m.%Y}, portalda son gün {portal_end:%d.%m.%Y};"
+                                        " notlarda süre uzatımı yok."))
+    # f) Birlikte istenen ehliyetler ayrı yazılmış: telefon birini taşıyan adayı uygun sayar (bkz. licences_together).
+    for p in posts:
+        joined = licences_together(p)
+        if joined:
+            out.append(flag("ehliyet", ERROR, f"\"{p.get('title')}\" kadrosunda ehliyet sınıfları birlikte isteniyor ama ayrı yazılmış "
+                                              f"({', '.join(p.get('license_classes') or [])}; biri yeter sayılıyor): \"{joined[:160]}\""))
+    # h) Dar meslek geniş başlıkla (bkz. NARROW_TRADE).
+    for p in posts:
+        e = p.get("experience")
+        if isinstance(e, dict) and not e.get("sgk_codes") and BROAD_JOBS & set(e.get("jobs") or []) \
+                and NARROW_TRADE.search(tr_lower(e.get("job_text") or "").replace("â", "a")):
+            out.append(flag("meslek", WARNING, f"\"{p.get('title')}\" kadrosunda dar bir meslek geniş başlıkla yazılmış ({', '.join(e.get('jobs') or [])}),"
+                                              f" SGK kodu da yok: \"{(e.get('job_text') or '')[:120]}\""))
+    # i) Okuma boşlukları (2026-12-15), yalnızca uyarı: ilan öyle yazıyor olabilir (bölümleri yönetmeliğe gönderen bilişim
+    #    ilanları, öğrenim şartı yazmayan pilot ilanı), düzeltme çağrısı yapılmaz.
+    for p in posts:
+        if no_level(p):
+            out.append(flag("egitim", WARNING, f"\"{p.get('title')}\" kadrosunda öğrenim düzeyi yok: uygulama öğrenim şartını değerlendiremez."))
+        elif no_departments(p):
+            out.append(flag("bolum", WARNING, f"\"{p.get('title')}\" kadrosu ön lisans ya da üstünü istiyor ama ne bölüm listesi ne de"
+                                              " \"her bölüm\" (any_department) var: uygulama bölüm şartını değerlendiremez."))
+    if ends_early(rec):
+        out.append(flag("erken", WARNING, f"Son başvuru portaldan erken: okumada {last:%d.%m.%Y}, portalda son gün {portal_end:%d.%m.%Y}."))
+    # g) Kapanış saati okunmamış: son gün bir saatle yazılmış ama apply_end_hour boş. Yalnızca uyarı (telefon saati henüz
+    #    kullanmıyor; yeni okumalar talimatın 17b kuralıyla yazar).
+    if last and not r.get("apply_end_hour"):
+        near = beside_last_day(last)
+        texts = [r.get("notes") or ""] + list(r.get("general_conditions") or []) + [c for p in posts for c in (p.get("other_conditions") or [])]
+        piece = next((x for t in texts for x in PIECES.split(t or "") if near.search(tr_lower(x)) or CLOSING.search(tr_lower(x))), None)
+        if piece:
+            out.append(flag("saat", WARNING, f"Son başvurunun kapanış saati yazılmış ama okumada yok (apply_end_hour): \"{piece.strip()[:160]}\""))
+    # j) Yaşın sayıldığı gün (age_ref_date, 2026-12-15; talimatın 12a kuralı), yalnızca uyarı: gerçek bir gün değilse telefon
+    #    onu yok sayar; başvuru tarihlerinden iki yıldan uzaksa yılı büyük olasılıkla yanlıştır (doğum tarihi sınırı ya da
+    #    yazım hatası). Okumanın genelindeki gün ve her satırınki ayrı ayrı bakılır.
+    around = [d for d in (reading_day(str(r.get("apply_start") or "")[:10]), last) if d] or ([portal_end] if portal_end else [])
+    for where, d in [("", r)] + [(f"\"{p.get('title')}\" kadrosunda ", p) for p in posts]:
+        value = d.get("age_ref_date")
+        if value is None:
+            continue
+        ref = reading_day(value)
+        if ref is None:
+            text = f"{where}yaş hesabı günü (age_ref_date) gerçek bir tarih değil: \"{str(value)[:40]}\"; uygulama onu yok sayar."
+        elif around and min(abs((ref - x).days) for x in around) > AGE_DAY_SPAN:
+            text = (f"{where}yaş hesabı günü (age_ref_date) {ref:%d.%m.%Y}, başvuru tarihlerinden "
+                    f"({', '.join(f'{x:%d.%m.%Y}' for x in around)}) iki yıldan uzak: yılı yanlış olabilir.")
+        else:
+            continue
+        out.append(flag("yas", WARNING, text if where else text[0].upper() + text[1:]))
     # Aynı kadro birkaç satırda yazılıysa aynı işaret bir kez.
     return list({x["text"]: x for x in out}.values())
 
@@ -245,8 +414,11 @@ def engine_flags(item) -> list:
 # ---------------------------------------------------------------- durum
 
 def load_audit_state() -> dict:
-    p = state_path()
-    s = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    """Denetimin durumu. Okunamıyorsa okuyucu.BozukDurum (2026-12-15): boş bir durumla devam edilmez, yoksa her okumanın
+    düzeltme hakkı ve aylık harcama sıfırlanır, aynı ilanlar yeniden ücretli düzeltilirdi (bkz. stop_broken). Git'ten geri
+    konan durumda kaybolan, bozuk dosyayı yazan turun kayıtlarıdır: o turda yapılıp kabul edilmemiş bir düzeltme (en çok
+    MAX_CORRECTIONS_PER_RUN çağrı) bir kez daha denenebilir; kabul edilen düzeltme "denetlendi" okumadır, yeniden düzeltilmez."""
+    s = okuyucu.read_state_file(state_path(), {})
     s.setdefault("schema", STATE_SCHEMA)
     for k in ("audited", "attempts", "by_id", "spent"):
         s.setdefault(k, {})
@@ -261,7 +433,7 @@ def save_audit_state(s: dict) -> None:
     """Yalnızca değişince yazılır: 15 dakikada bir boş yere yükleme olmasın."""
     p, text = state_path(), dump(s)
     if not p.exists() or p.read_text(encoding="utf-8") != text:
-        p.write_text(text, encoding="utf-8")
+        okuyucu.write_atomic(p, text)
 
 
 def load_report() -> dict:
@@ -283,7 +455,7 @@ def save_report(unresolved: dict) -> bool:
         old = None
     if old == rows or (old is None and not rows):
         return False
-    p.write_text(dump({"schema": 1, "checked_at": okuyucu.now_iso(), "unresolved": rows}), encoding="utf-8")
+    okuyucu.write_atomic(p, dump({"schema": 1, "checked_at": okuyucu.now_iso(), "unresolved": rows}))
     return True
 
 
@@ -293,6 +465,8 @@ HINTS = {
     "yol": "A post with a second way in must be two entries (rules 2c and 2d): the bölüm route without the certificate, then the same title with \", SERTİFİKA İLE\" (or \", KPSS'SİZ BELGE İLE\"), count null, departments empty, any_department true, and the document as a \"Belge:\" line. Remove the alternative-route sentence from the first entry.",
     "toplam": "Re-count the table: every row and every place of every page; the rows must add up to the total the announcement states, unless the document itself does not add up (then say so in notes).",
     "yil": "The schema holds one kpss_year. When the announcement accepts several years, also write one general_conditions sentence that names all of them (for example \"2025 veya 2026 yılı KPSS'den en az 70 puan almış olmak\").",
+    "tarih": "apply_start and apply_end are the dates of the first stage every candidate must complete (the ön başvuru when there is one); write each later stage (nihai başvuru, geç başvuru) with its dates in notes. Only an extension of the application period (süre uzatımı) moves apply_end past the portal's dates; then say so in notes.",
+    "ehliyet": "When the document asks for several licence classes together (\"E ve G sınıfı\", \"birlikte\"), write them as one item joined with + (\"E+G\"), as rule 13 says; list classes separately only when any one of them is enough (\"veya\").",
     "motor": "For each flagged post check its education levels, KPSS types, score, departments, gender, age and licence fields against the document: a candidate who meets what the row itself says must not be refused by those same fields (for example an ön lisans post must carry P93, not P3; a post must carry its own education level).",
 }
 
@@ -365,9 +539,26 @@ def make_client():
 
 
 def call_claude(client, params: dict):
-    """Tek doğrudan çağrı (toplu iş değil). 128 bin tokenlik yanıt sınırı akışla istenir; yanıtın tamamı döner."""
+    """Tek doğrudan çağrı (toplu iş değil). 128 bin tokenlik yanıt sınırı akışla istenir; yanıtın tamamı döner.
+    Yanıt akmaya başladıktan sonraki hata faturalanmış olabilir: "akis_basladi" ile işaretlenir (unbilled)."""
     with client.messages.stream(**params) as stream:
-        return stream.get_final_message()
+        try:
+            return stream.get_final_message()
+        except Exception as e:
+            e.akis_basladi = True
+            raise
+
+
+def unbilled(e) -> bool:
+    """Faturalanmayan geçici API hatası mı (2026-12-15, Neon 23): bağlantı kurulamadı ya da zaman aşımı, 429 (hız sınırı),
+    5xx ve 529 (aşırı yük), hepsi yanıt akmaya başlamadan. 400 (istek hatası) ve öteki hatalar eskisi gibi hakkı kullanır."""
+    if getattr(e, "akis_basladi", False):
+        return False
+    status = getattr(e, "status_code", None)
+    if isinstance(status, int):
+        return status == 429 or status >= 500
+    names = {c.__name__ for c in type(e).__mro__}
+    return bool(names & {"APIConnectionError", "APITimeoutError", "ConnectionError", "TimeoutError"})
 
 
 def direct_cost(usage) -> float:
@@ -391,7 +582,7 @@ def guard(rec: dict, audit: dict, reader: dict, calls: int, halted: bool):
     if audit["by_id"].get(lid, 0) >= MAX_CORRECTIONS_PER_ID:
         return f"bu ilan {MAX_CORRECTIONS_PER_ID} kez düzeltildi: daha fazlası denenmez"
     if halted:
-        return "bu çalıştırmada bir çağrı hata verdi: başka çağrı yapılmadı"
+        return HALTED
     if calls >= MAX_CORRECTIONS_PER_RUN:
         return f"bir çalıştırmada en çok {MAX_CORRECTIONS_PER_RUN} düzeltme yapılır"
     if month_spent(audit) + RESERVE_USD > AUDIT_MONTHLY_LIMIT_USD:
@@ -415,10 +606,21 @@ def correct(client, rec: dict, flags: list, audit: dict, reader: dict, engine, f
     try:
         msg = call(client, params)
     except Exception as e:  # iletide anahtar asla yer almaz
+        text = okuyucu.KEY.sub("[ANAHTAR]", f"{type(e).__name__}: {e}")[:300]
+        print("  Düzeltme çağrısı hata verdi:", text)
+        retry = audit.setdefault("gecici", {}).get(key, {}).get("sayi", 0)
+        if unbilled(e) and retry < MAX_TRANSIENT_RETRIES:
+            # Faturalanmadı: hak geri verilir, okuma sonraki çalıştırmada yeniden denenir (run: "ertelendi").
+            audit["attempts"].pop(key, None)
+            audit["by_id"][lid] = audit["by_id"].get(lid, 1) - 1
+            if audit["by_id"][lid] <= 0:
+                audit["by_id"].pop(lid)
+            audit["gecici"][key] = {"sayi": retry + 1, "at": okuyucu.now_iso(), "hata": okuyucu.clean(text)[:200]}
+            save_audit_state(audit)
+            return None, TRANSIENT_ERROR
         audit["attempts"][key]["sonuc"] = "api_hatasi"
         save_audit_state(audit)
-        print("  Düzeltme çağrısı hata verdi:", okuyucu.KEY.sub("[ANAHTAR]", f"{type(e).__name__}: {e}")[:300])
-        return None, "API_HATASI"
+        return None, TRANSIENT_SPENT if unbilled(e) else API_ERROR
     usd = round(direct_cost(msg.usage), 4)
     m = okuyucu.month()
     audit["spent"][m] = round(audit["spent"].get(m, 0.0) + usd, 4)
@@ -448,7 +650,7 @@ def correct(client, rec: dict, flags: list, audit: dict, reader: dict, engine, f
         return refuse("kural denetiminden geçmedi: " + left[0]["text"][:200])
     with tempfile.TemporaryDirectory() as d:
         f = Path(d) / f"{lid}.json"
-        f.write_text(json.dumps(new, ensure_ascii=False), encoding="utf-8")
+        okuyucu.write_atomic(f, json.dumps(new, ensure_ascii=False))
         judged = engine([f])
     if judged is None:
         return refuse("motor denetimi çalıştırılamadı")
@@ -487,14 +689,14 @@ def portal_ids():
 
 def run(dry: bool = False, everything: bool = False, today=None, engine=run_engine, fetch=fetch_documents, client_factory=make_client, call=call_claude) -> dict:
     """Bir denetim turu. Deneme için motor, indirme ve Claude dışarıdan verilebilir. Özet sözlüğü döner."""
-    today = today or dt.date.today()
+    today = today or tr_today()
     audit = load_audit_state()
     reader = okuyucu.load_state()
     on_portal = portal_ids()
     all_recs = readings()
     by_id = {rec["id"]: rec for _, rec in all_recs}
     unresolved = load_report()
-    summary = {"new": 0, "flagged": 0, "calls": 0, "fixed": 0, "unresolved_new": [], "would_fix": []}
+    summary = {"new": 0, "flagged": 0, "calls": 0, "fixed": 0, "unresolved_new": [], "would_fix": [], "deferred": []}
 
     # Çözülemeyenler listesinden düşenler: okuması silinmiş ya da başvurusu bitmiş ilanlar.
     for lid in list(unresolved):
@@ -504,7 +706,11 @@ def run(dry: bool = False, everything: bool = False, today=None, engine=run_engi
     for lid in [x for x in audit["audited"] if x not in by_id]:
         audit["audited"].pop(lid)
 
-    new = [(f, rec) for f, rec in all_recs if everything or audit["audited"].get(rec["id"], {}).get("read_at") != rec.get("read_at")]
+    def due(rec: dict) -> bool:
+        done = audit["audited"].get(rec["id"], {})
+        return done.get("read_at") != rec.get("read_at") or done.get("sonuc") == DEFERRED
+
+    new = [(f, rec) for f, rec in all_recs if everything or due(rec)]
     todo = []
     for f, rec in new:
         r = rec["result"]
@@ -524,7 +730,11 @@ def run(dry: bool = False, everything: bool = False, today=None, engine=run_engi
             save_report(unresolved)
         return summary
 
-    client, client_tried, calls, halted = None, False, 0, False
+    client, client_tried, calls, halted, transient = None, False, 0, False, False
+    # Düzeltme okuyucunun modeli, talimatı ve şemasıyla gider. Okuyucu bu ayarı deneme isteğiyle (canary) henüz denemediyse
+    # (yeni sürüm yeni kurulmuş) çağrı yapılmaz, okuma ertelenir: 11 Aralık'ta 3f77ce94'ün hakkı, okuyucunun kendi şeması
+    # API'nin sınırını aştığı sırada yandı (2026-12-15).
+    untested = reader.get("config") != okuyucu.config_key()
     for f, rec in todo:
         lid = rec["id"]
         name = f"{lid} | {rec.get('institution', '')} | {rec.get('title', '')}"
@@ -549,6 +759,8 @@ def run(dry: bool = False, everything: bool = False, today=None, engine=run_engi
             print(f"    [{x['code']}{'' if x['level'] == ERROR else ', uyarı'}] {x['text']}")
         why = guard(rec, audit, reader, calls, halted)
         fixed = None
+        if why is None and untested:
+            why = UNTESTED
         if why is None and dry:
             calls += 1  # kuru çalıştırmada da çalıştırma sınırı sayılır: gerçekte ne olacağı görülsün
             summary["would_fix"].append(lid)
@@ -563,18 +775,31 @@ def run(dry: bool = False, everything: bool = False, today=None, engine=run_engi
                 calls += 1
                 summary["calls"] += 1
                 fixed, why = correct(client, rec, flags, audit, reader, engine, fetch, call)
-                if why == "API_HATASI":
+                if why == API_ERROR:
                     halted, why = True, "düzeltme çağrısı hata verdi (hak kullanıldı)"
+                elif why == TRANSIENT_SPENT:
+                    halted, transient = True, True
+                    why = f"düzeltme çağrısı {MAX_TRANSIENT_RETRIES + 1}. kez geçici API hatası verdi (hak kullanıldı)"
+                elif why == TRANSIENT_ERROR:
+                    halted, transient = True, True
         if dry:
             print(f"    → düzeltilmeyecekti: {why}")
             continue
         if fixed is not None:
-            f.write_text(json.dumps(fixed, ensure_ascii=False, indent=1), encoding="utf-8")
+            okuyucu.write_atomic(f, json.dumps(fixed, ensure_ascii=False, indent=1))
             # Yeni read_at denetlenmiş olarak kaydedilir: düzeltilmiş okuma bir daha denetime de düzeltmeye de girmez.
             audit["audited"][lid] = {"read_at": fixed["read_at"], "at": okuyucu.now_iso(), "sonuc": FIXED, "flags": mark["flags"]}
             unresolved.pop(lid, None)
             summary["fixed"] += 1
             print(f"    → {why}")
+        elif why == UNTESTED or (transient and why in (TRANSIENT_ERROR, HALTED)):
+            # Geçici API hatası (bu okumada ya da bu çalıştırmada) ya da denenmemiş okuma ayarı: hak yanmadı, sonraki
+            # çalıştırmada yeniden denetlenir. Çözülemeyenler listesine girmez (e-posta yok); denemeleri tükenirse eskisi gibi girer.
+            later = why if why == UNTESTED else "geçici API hatası, hak yanmadı"
+            mark.update({"sonuc": DEFERRED, "neden": f"{later}: sonraki çalıştırmada yeniden denenecek"})
+            audit["audited"][lid] = mark
+            summary["deferred"].append(lid)
+            print(f"    → ertelendi: {later}; sonraki çalıştırmada yeniden denenecek")
         else:
             mark.update({"sonuc": UNRESOLVED, "neden": why})
             audit["audited"][lid] = mark
@@ -595,9 +820,26 @@ def run(dry: bool = False, everything: bool = False, today=None, engine=run_engi
         okuyucu.save_state(reader)  # ai/liste.json yeni read_at'lerle yenilenir: telefonlar düzeltilmiş okumayı indirir
     save_report(unresolved)
     if summary["new"] or summary["calls"]:
-        print(f"Denetim: {summary['new']} yeni okuma, {summary['flagged']} işaretli, {summary['calls']} düzeltme çağrısı, {summary['fixed']} düzeltildi, "
+        later = f", {len(summary['deferred'])} ertelendi" if summary["deferred"] else ""
+        print(f"Denetim: {summary['new']} yeni okuma, {summary['flagged']} işaretli, {summary['calls']} düzeltme çağrısı, {summary['fixed']} düzeltildi{later}, "
               f"{len(unresolved)} çözülemeyen. Denetimin bu ayki harcaması: {month_spent(audit):.2f} $ / {AUDIT_MONTHLY_LIMIT_USD:.0f} $")
     return summary
+
+
+def stop_broken(e, live: bool) -> None:
+    """Okunamayan durum dosyası (2026-12-15). Denetimin kendi dosyasıysa (ai/denetim_durum.json) canlı çalıştırmada
+    okuyucununkiyle aynı yolla git'teki son sürümüyle onarılır (okuyucu.restore_state), ai/saglik.json'a "denetim" alanı
+    yazılır ve bu tur durur; sonraki tur geri konan dosyayla sürer ve alanı siler (main). Onarılamazsa denetim, dosya elle
+    düzeltilene kadar her turda açık bir hatayla durur. Okuyucunun dosyasıysa (ai/durum.json) onu okuyucu onarır ve
+    sağlığını kendisi yazar: burada hiçbir şeye dokunulmaz, yalnızca söylenir. Okuyucu dosyayı bu çalıştırmada geri koyduysa
+    denetim geri konan dosyayla çalışır (sarmalayıcı denetimi okuyucunun çıkış kodundan bağımsız başlatır)."""
+    msg = str(e)
+    own = e.path == state_path()
+    if live and own:
+        _, msg = okuyucu.restore_state(e)
+    print("Denetim durduruldu:", msg)
+    if live and own:
+        okuyucu.note_health("denetim", f"Denetim durdu: {msg}")
 
 
 def main() -> None:
@@ -607,6 +849,10 @@ def main() -> None:
     a = ap.parse_args()
     try:
         run(dry=a.kuru, everything=a.kuru and a.hepsi)
+        if not a.kuru:
+            okuyucu.note_health("denetim", "")  # denetim yeniden çalışıyor: eski "durdu" kaydı silinir
+    except okuyucu.BozukDurum as e:
+        stop_broken(e, live=not a.kuru)
     except Exception as e:  # denetimin hatası okuma işini (yapay_zeka.sh) durdurmaz; iletide anahtar yer almaz
         print("Denetim yarıda kaldı:", okuyucu.KEY.sub("[ANAHTAR]", f"{type(e).__name__}: {e}")[:300])
 

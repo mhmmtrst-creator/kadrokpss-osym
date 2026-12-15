@@ -17,22 +17,39 @@ def listing(lid: str, title: str = "5 MEMUR ALACAK") -> dict:
 class PortalStatus(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
-        self.old = (okuyucu.OUT, okuyucu.RESULTS)
+        self.old = (okuyucu.OUT, okuyucu.RESULTS, okuyucu.STATE, okuyucu.HEALTH)
         okuyucu.OUT = Path(self.dir.name) / "ai"
         okuyucu.RESULTS = okuyucu.OUT / "ilan"
+        okuyucu.STATE = okuyucu.OUT / "durum.json"
+        okuyucu.HEALTH = okuyucu.OUT / "saglik.json"
         okuyucu.RESULTS.mkdir(parents=True)
         self.state = {"attempts": {}, "listings": {}, "pending": [], "spent": {}}
 
     def tearDown(self):
-        okuyucu.OUT, okuyucu.RESULTS = self.old
+        okuyucu.OUT, okuyucu.RESULTS, okuyucu.STATE, okuyucu.HEALTH = self.old
         self.dir.cleanup()
 
+    def publish(self, lid: str) -> None:
+        (okuyucu.RESULTS / f"{lid}.json").write_text(json.dumps({"schema": 2, "id": lid, "read_at": "2026-12-14T16:13:49Z", "result": {"positions": []}}),
+                                                     encoding="utf-8")
+
     def test_a_published_reading_is_okundu(self):
-        (okuyucu.RESULTS / "a1.json").write_text("{}", encoding="utf-8")
+        self.publish("a1")
         self.assertEqual("okundu", okuyucu.ai_status(listing("a1"), self.state))
         # Akademik başlıklı ya da yanıtı kesilmiş olsa da: okuması varsa okunmuştur.
         self.state["listings"]["a1"] = {"kesildi": 1}
         self.assertEqual("okundu", okuyucu.ai_status(listing("a1", "4 ÖĞRETİM ELEMANI ALACAK"), self.state))
+
+    def test_a_file_that_is_not_a_reading_is_never_okundu(self):
+        # 2026-12-15 (Neon 21): yarım yazılmış ya da read_at'siz dosya ai/liste.json'a girmez; portal.json da onu "okundu"
+        # demez. Telefonlar uyandırılır ve ilanı kendileri okur (Mac onu yeniden okumaz).
+        (okuyucu.RESULTS / "yarim.json").write_text('{"schema": 2, "id": "yarim", "read_at": "2026-12-14T16:1', encoding="utf-8")
+        (okuyucu.RESULTS / "bos.json").write_text("{}", encoding="utf-8")
+        self.publish("tam")
+        self.assertEqual("okunmayacak", okuyucu.ai_status(listing("yarim"), self.state))
+        self.assertEqual("okunmayacak", okuyucu.ai_status(listing("bos"), self.state))
+        okuyucu.save_state(self.state)
+        self.assertEqual({"tam": "2026-12-14T16:13:49Z"}, json.loads((okuyucu.OUT / "liste.json").read_text(encoding="utf-8"))["ilanlar"])
 
     def test_queued_or_pending_is_okunuyor(self):
         self.assertEqual("okunuyor", okuyucu.ai_status(listing("yeni"), self.state))
@@ -43,7 +60,10 @@ class PortalStatus(unittest.TestCase):
 
     def test_what_the_mac_gives_up_is_okunmayacak(self):
         self.assertEqual("okunmayacak", okuyucu.ai_status(listing("akademik", "15 ÖĞRETİM ÜYESİ ALACAK"), self.state))
+        # Bir kez kesilen ilan kısa yanıtla bir kez daha okunur (2026-12-15); ikinci kesilmede Mac bırakır.
         self.state["listings"]["kesik"] = {"kesildi": 1}
+        self.assertEqual("okunuyor", okuyucu.ai_status(listing("kesik"), self.state))
+        self.state["listings"]["kesik"] = {"kesildi": okuyucu.MAX_CUTS}
         self.assertEqual("okunmayacak", okuyucu.ai_status(listing("kesik"), self.state))
         self.state["attempts"]["bozuk"] = okuyucu.MAX_ATTEMPTS
         self.assertEqual("okunmayacak", okuyucu.ai_status(listing("bozuk"), self.state))
@@ -67,7 +87,7 @@ class PortalStatus(unittest.TestCase):
         okuyucu.write_portal(list(reversed(rows)), self.state)
         self.assertEqual(stamp, path.stat().st_mtime_ns)
         # Bir okuma yayımlanınca yalnızca o satır değişir.
-        (okuyucu.RESULTS / "a1.json").write_text("{}", encoding="utf-8")
+        self.publish("a1")
         okuyucu.write_portal(rows, self.state)
         self.assertEqual("okundu", json.loads(path.read_text(encoding="utf-8"))["ilanlar"][0]["ai"])
         # Boş bir liste (hata sayfası) son iyi listenin yerine yazılmaz.

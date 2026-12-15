@@ -5,6 +5,8 @@ Okuyucu (yapay_zeka/okuyucu.py) durumunu ai/saglik.json'a yazar; bu betik:
 - push (ai/saglik.json değişti): okuma "bozuk"a yeni döndüyse hata verir, hatanın metniyle;
 - schedule (2 saatte bir): Mac'in nabzı 4 saatten eskiyse (Mac kapalı, internetsiz ya da GitHub'a ulaşamıyor) ilk fark
   edildiğinde bir kez hata verir; sorun sürerse her sabah (06-07 UTC, Türkiye'de 09-10) bir kez daha hatırlatır.
+Dosyadaki "uyarilar" (2026-12-15: asıl ilanı seçilemeyen süre uzatım ilanları) ve "denetim" (denetim durdu) her çalışmada
+uyarı olarak yazılır; e-posta göndermez, işi hata vermez.
 """
 import json
 import os
@@ -63,6 +65,8 @@ else:
                              f" ulaşamıyor olabilir. Son başarılı okuma: {cur.get('son_okuma') or '?'} UTC"))
     elif cur.get("durum") == "bozuk" and morning:
         problems.append(("Mac hâlâ ilanları okuyamıyor", error))
+for text in [*(cur.get("uyarilar") or []), *([cur["denetim"]] if cur.get("denetim") else [])]:
+    print(f"::warning title=Mac okumasında elle bakılacak durum::{text}")
 for title, text in problems:
     print(f"::error title={title}::{text}")
 if problems:

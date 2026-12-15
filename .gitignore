@@ -2,3 +2,7 @@ node_modules/
 *.log
 sa.json
 *-firebase-adminsdk-*.json
+# Mac okuyucusu (yapay_zeka/okuyucu.py, 2026-12-15): yarıda kalmış atomik yazımın geçici dosyası ve kenara alınmış bozuk
+# durum dosyaları (ai/durum.bozuk-….json) yayımlanmaz.
+.*.tmp
+*.bozuk-*.json

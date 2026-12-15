@@ -16,18 +16,28 @@ Yerel deneme: python yapay_zeka/okuyucu.py --kuru   (portalı okur, ne gönderil
 """
 import argparse
 import base64
+import copy
 import datetime as dt
 import hashlib
 import http.cookiejar
 import json
 import os
 import re
+import shutil
+import subprocess
 import sys
+import tempfile
 import time
 import urllib.error
 from html import unescape
 import urllib.request
 from pathlib import Path
+
+try:
+    from zoneinfo import ZoneInfo
+    TR = ZoneInfo("Europe/Istanbul")
+except Exception:  # saat dilimi verisi yoksa: Türkiye 2016'dan beri yıl boyu UTC+3
+    TR = dt.timezone(dt.timedelta(hours=3), "TRT")
 
 BASE = "https://kamuilan.sbb.gov.tr/"
 ROOT = Path(__file__).resolve().parent.parent
@@ -56,6 +66,9 @@ MONTHLY_LIMIT_USD = 100.0      # bu ay bu kadar harcandıysa yeni ilan gönderil
 MAX_PER_RUN = 60               # bir çalıştırmada gönderilecek en çok ilan
 MAX_PDF_BYTES = 25_000_000     # API sınırı 32 MB (base64 ile büyür)
 MAX_ATTEMPTS = 4               # indirilemeyen ya da okunamayan bir ilan en çok bu kadar denenir
+# Yanıtı sınırda (max_tokens) kesilen ilan bir kez daha, kısa yanıt istenerek gönderilir (request_params, cut); ikinci
+# kesilmede bırakılır ve telefon kendisi okur (2026-12-15, Neon 22; önceden tek kesilme yetiyordu).
+MAX_CUTS = 2
 KEEP_DAYS = 45                 # portaldan kalkmış ilanların sonuçları bu kadar gün sonra silinir
 # Akademik kadrolar (öğretim üyesi, araştırma görevlisi) uygulamada ayrı okunuyor; şimdilik maliyeti yarıya indirmek için atlanır.
 SKIP_ACADEMIC = True
@@ -81,14 +94,16 @@ Rules:
 10. departments: every bölüm / program / alan name the row accepts, one per item, copied as written. When the names stand in an annex table or list (Tablo-2, EK-1, "ekli listede yer alan programlar"), copy them from there: never write a reference such as "Tablo-2'deki programlar" instead of the names, however many there are. When a table marks with X (or ✓) which posts accept which program, give each post exactly the programs marked in its own column, from every page of the table and from every such table (lisans, ön lisans, ortaöğretim). Leave out level and length notes such as "(Lisans 4 Yıllık)" or "(Önlisans 2 Yıllık)" and write a program that is listed twice only once. any_department: true only when the row accepts any program of its level ("herhangi bir lisans programından mezun olmak"); departments is then empty.
 11. gender: ERKEK or KADIN only when the row is open to one gender only; else null.
 12. age_years and age_rule: the upper age limit that applies to the row and its exact wording ("30 yaşını bitirmemiş olmak", "35 yaşından gün almamış olmak"); else null.
+12a. age_ref_date: the day the age limits are counted on, as YYYY-MM-DD, only when the document names that day or words it so that it fixes one calendar day: "sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla" is 1 January of the exam year when the document gives the exam's date or year; "son başvuru tarihi itibarıyla" is the last application day; "sınav tarihi itibarıyla" is the exam day when the document writes it. On the result when it holds for every post, on a post when that post's own day differs; else an empty string. Never guess a year.
 13. license_classes: driving licence classes asked ("B", "C", "D", "E"); when two must be held together ("D ve C birlikte") write "D+C"; list alternatives separately.
 14. other_conditions: every other requirement of the row, each as one short Turkish sentence that states the requirement itself, so that the candidate never has to open the announcement: certificates, licences and documents the candidate must already hold, with their exact names, each starting with "Belge: " ("Belge: Elektrik Tesisatçılığı ustalık belgesi"), experience, military service, language, health, height and weight with their numbers. Never write a reference ("Tablo-5'e göre", "ilanda belirtilen", "ekteki listede yer alan") without its content: copy the content instead. When the row may also be applied to with a document instead of KPSS (belge ile başvuru), write that route too and name every accepted document. Application paperwork (dilekçe, özgeçmiş, fotoğraf, başvuru formu, SGK hizmet dökümü, adli sicil kaydı, diploma or kimlik fotokopisi, taahhütname) is not a condition of the post: leave it out. Never write this schema's field names (departments, other_conditions) in the text. No limit on the number of items.
 14a. Every condition the announcement sets for a post belongs to that post, in a field or in other_conditions: read the annexes (EK, Tablo, liste) a post refers to and bring their content into the post. Do not shorten or summarize lists to save space; the output limit is large.
-14b. experience: null unless the post asks, as a condition to apply, for a minimum time of paid work (iş deneyimi, mesleki tecrübe, "… işlerinde en az 140 gün çalışmış olmak", "en az 2 yıl sigortalı çalışmış olmak"). It is not: how long a driving licence or a certificate has been held, the hours of a course, a rule about service after the appointment, or experience that only earns a higher pay or is "tercih sebebi" without being required. The sentence itself still goes into other_conditions as before. Fields: min_days: the minimum in SGK premium days: the number as written when it is in days, 30 for each month, 360 for each year (140 gün is 140, 6 ay is 180, 1 yıl is 360, 3 yıl is 1080); when the minimum differs by route, the lowest one that lets a candidate apply. jobs: every kind of work that counts toward the minimum, one or more of temizlik, garson (garson, servis), asci (aşçı, mutfak), boya (boya, badana), insaat (duvar, sıva, kalıp, demir, inşaat işleri), fayans (fayans, seramik, mermer, karo), elektrik, tesisat (su tesisatı, doğalgaz, ısıtma, iklimlendirme), kaynak (kaynak, metal), marangoz (marangoz, doğrama, mobilya), sofor (şoför: yolcu, yük, servis), is_makinesi (iş makinesi operatörü), guvenlik (güvenlik, bekçi, koruma), bahce (bahçe, peyzaj, tarım, orman işleri), bakim (hasta, yaşlı, çocuk bakımı), buro (büro, sekreter, veri giriş), muhasebe (muhasebe, finans), satis (satış, kasa, mağaza), depo (depo, yükleme, lojistik), uretim (üretim, fabrika, makine operatörü), tekstil (tekstil, dikiş), bilisim (yazılım, ağ, sistem, bilgi işlem), saglik, egitim (eğitim, öğretmenlik), oto (oto tamir, bakım); herhangi alone when any insured work counts whatever the job; diger alone when the work asked fits none of these. When the announcement names several kinds ("badana, boya ve duvar işleri"), list each that fits (boya, insaat). job_text: the work itself as the announcement words it, a short Turkish noun phrase without the words tecrübe, deneyim or çalışmak ("temizlik işleri", "şoförlük", "aşçılık", "badana, boya ve duvar işleri", "yazılım geliştirme"). sgk_codes: the SGK meslek kodları the announcement lists for this work, every one, each exactly as written ("9112.06"); empty when it lists none. sector: KAMU when only work in public institutions counts, OZEL when only private-sector work counts, HEPSI when the announcement says both count; an empty string when it does not say. proof: the documents the announcement accepts as proof of the work, as a short Turkish phrase ("SGK hizmet dökümü ve işe giriş bildirgesi"); an empty string when it names none. cutoff_ref: the day by which the time must be complete: "ilan" for the announcement's publication day ("ilanın yayımlandığı tarihten önce", "ilan tarihi itibarıyla"), "ilk" for the first application day, "son" for the last application day ("son başvuru tarihi itibarıyla"); an empty string when it does not say. cutoff: that day as YYYY-MM-DD only when the announcement writes a calendar date for it; else an empty string. instead: when the announcement accepts something else in place of the experience (a certificate, a diploma, a degree: "… en az 6 ay tecrübe veya MEB onaylı … belgesine sahip olmak"), that alternative as a short Turkish phrase; else an empty string.
+14b. experience: null unless the post asks, as a condition to apply, for a minimum time of paid work (iş deneyimi, mesleki tecrübe, "… işlerinde en az 140 gün çalışmış olmak", "en az 2 yıl sigortalı çalışmış olmak"). It is not: how long a driving licence or a certificate has been held, the hours of a course, a rule about service after the appointment, or experience that only earns a higher pay or is "tercih sebebi" without being required. The sentence itself still goes into other_conditions as before. Fields: min_days: the minimum in SGK premium days: the number as written when it is in days, 30 for each month, 360 for each year (140 gün is 140, 6 ay is 180, 1 yıl is 360, 3 yıl is 1080); when the minimum differs by route, the lowest one that lets a candidate apply. jobs: every kind of work that counts toward the minimum, one or more of temizlik, garson (garson, servis), asci (aşçı, mutfak), boya (boya, badana), insaat (duvar, sıva, kalıp, demir, inşaat işleri), fayans (fayans, seramik, mermer, karo), elektrik, tesisat (su tesisatı, doğalgaz, ısıtma, iklimlendirme), kaynak (kaynak, metal), marangoz (marangoz, doğrama, mobilya), sofor (şoför: yolcu, yük, servis), is_makinesi (iş makinesi operatörü), guvenlik (güvenlik, bekçi, koruma), bahce (bahçe, peyzaj, tarım, orman işleri), bakim (hasta, yaşlı, çocuk bakımı), buro (büro, sekreter, veri giriş), muhasebe (muhasebe, finans), satis (satış, kasa, mağaza), depo (depo, yükleme, lojistik), uretim (üretim, fabrika, makine operatörü), tekstil (tekstil, dikiş), bilisim (yazılım, ağ, sistem, bilgi işlem), saglik, egitim (eğitim, öğretmenlik), oto (oto tamir, bakım); herhangi alone when any insured work counts whatever the job; diger alone when the work asked fits none of these. A narrow trade none of these names (CNC, freze or torna tezgâhı operatörlüğü) is diger with its job_text when the announcement lists no SGK codes for it, never a broad heading such as uretim or kaynak. When the announcement names several kinds ("badana, boya ve duvar işleri"), list each that fits (boya, insaat). job_text: the work itself as the announcement words it, a short Turkish noun phrase without the words tecrübe, deneyim or çalışmak ("temizlik işleri", "şoförlük", "aşçılık", "badana, boya ve duvar işleri", "yazılım geliştirme"). sgk_codes: the SGK meslek kodları the announcement lists for this work, every one, each exactly as written ("9112.06"); empty when it lists none. sector: KAMU when only work in public institutions counts, OZEL when only private-sector work counts, HEPSI when the announcement says both count; an empty string when it does not say. proof: the documents the announcement accepts as proof of the work, as a short Turkish phrase ("SGK hizmet dökümü ve işe giriş bildirgesi"); an empty string when it names none. cutoff_ref: the day by which the time must be complete: "ilan" for the announcement's publication day ("ilanın yayımlandığı tarihten önce", "ilan tarihi itibarıyla"), "ilk" for the first application day, "son" for the last application day ("son başvuru tarihi itibarıyla"); an empty string when it does not say. cutoff: that day as YYYY-MM-DD only when the announcement writes a calendar date for it; else an empty string. instead: when the announcement accepts something else in place of the experience (a certificate, a diploma, a degree: "… en az 6 ay tecrübe veya MEB onaylı … belgesine sahip olmak"), that alternative as a short Turkish phrase; else an empty string.
 15. declared_total: the total number of posts the announcement itself states ("181 sözleşmeli personel alınacaktır"); else null.
 16. academic: true when the posts are academic staff (öğretim üyesi, öğretim görevlisi, araştırma görevlisi).
-17. apply_start and apply_end: application dates as YYYY-MM-DD when stated; else null.
+17. apply_start and apply_end: application dates as YYYY-MM-DD when stated; else null. When applying has stages (ön başvuru, then nihai başvuru), they are the dates of the first stage every candidate must complete; write each later stage with its dates in notes.
 17a. general_conditions: every condition the announcement sets for ALL its posts in its general part ("Genel şartlar", "Başvuru şartları", the items of 657/48-A when they are written out, askerlik, güvenlik soruşturması / arşiv araştırması, the ban on being a student, residence, the KPSS year and the lowest score asked of everyone, the lower age limit …), each as one short Turkish sentence that states the requirement itself, as in other_conditions. Only what decides who may apply. Never the exam or selection procedure (the exam's date or place, how many candidates are called, the oral or written exam's pass mark, ranking and tie rules), how many places a candidate may choose, the identity documents to bring to the exam, or application paperwork; and never a condition that belongs to one post's own row. Empty when the announcement has no general part.
+17b. apply_end_hour: the closing hour of the last application day as HH:MM (Türkiye time) when the document gives one ("18 Aralık 2026 saat 16.00" → "16:00"); else an empty string.
 18. Never invent a value the document does not give. When the document holds no posts (a link to an outside guide, a cancellation), return no positions and say so in notes. Put any doubt, in short Turkish, in notes."""
 
 
@@ -123,9 +138,37 @@ EXPERIENCE = strict_object({
 EXPERIENCE_BLANKS = ("sector", "proof", "cutoff_ref", "cutoff", "instead")
 
 
+def hour(value):
+    """"16.00", "16:00", "9:00" → "16:00", "09:00"; başka her şey (boş dahil) None."""
+    m = re.fullmatch(r"\s*(\d{1,2})[.:](\d{2})\s*", value) if isinstance(value, str) else None
+    if not m or int(m[1]) > 23 or int(m[2]) > 59:
+        return None
+    return f"{int(m[1]):02d}:{m[2]}"
+
+
+def day(value):
+    """"2027-01-01" → "2027-01-01"; gerçek bir gün değilse (boş, "2027-02-30", "01.01.2027" dahil) None."""
+    if not isinstance(value, str) or not re.fullmatch(r"\s*\d{4}-\d{2}-\d{2}\s*", value):
+        return None
+    try:
+        return dt.date.fromisoformat(value.strip()).isoformat()
+    except ValueError:
+        return None
+
+
 def restore_nulls(result):
-    """The experience fields the schema asks as "" when absent (EXPERIENCE) are null in every reading that is written."""
+    """The experience fields the schema asks as "" when absent (EXPERIENCE) are null in every reading that is written.
+    apply_end_hour (2026-12-15) is asked as "" too and written as "HH:MM" or null. age_ref_date (2026-12-15) is asked as
+    "" on the result and on every post; it is written only when it is a real day, else the key is left out."""
     if isinstance(result, dict):
+        if "apply_end_hour" in result:
+            result["apply_end_hour"] = hour(result["apply_end_hour"])
+        for d in [result] + [p for p in result.get("positions") or [] if isinstance(p, dict)]:
+            if "age_ref_date" in d:
+                if day(d["age_ref_date"]):
+                    d["age_ref_date"] = day(d["age_ref_date"])
+                else:
+                    d.pop("age_ref_date")
         for p in result.get("positions") or []:
             e = p.get("experience") if isinstance(p, dict) else None
             if isinstance(e, dict):
@@ -149,6 +192,9 @@ POSITION = strict_object({
     "gender": nullable({"type": "string", "enum": ["ERKEK", "KADIN"]}),
     "age_years": nullable({"type": "integer"}),
     "age_rule": nullable({"type": "string"}),
+    # Yaşın sayıldığı gün (2026-12-15, kullanıcı onayı; talimatın 12a kuralı): "" ile istenir (16 birleşik tür sınırı, bkz.
+    # EXPERIENCE), restore_nulls gerçek bir günü yazar, gerisinde alanı hiç yazmaz. Satırınki, okumanın genelindekinden önce gelir.
+    "age_ref_date": {"type": "string"},
     "license_classes": {"type": "array", "items": {"type": "string"}},
     "other_conditions": {"type": "array", "items": {"type": "string"}},
     "experience": nullable(EXPERIENCE),
@@ -160,6 +206,11 @@ SCHEMA = strict_object({
     "kpss_year": nullable({"type": "integer"}),
     "apply_start": nullable({"type": "string"}),
     "apply_end": nullable({"type": "string"}),
+    # Son günün kapanış saati (2026-12-15, Neon 6): "" ile istenir (16 birleşik tür sınırı, bkz. EXPERIENCE), restore_nulls
+    # "HH:MM" ya da null yazar. Telefonlar bilmedikleri alanı yok sayar; motorun kullanması ayrı bir uygulama güncellemesidir.
+    "apply_end_hour": {"type": "string"},
+    # Bütün kadroların yaşının sayıldığı gün (2026-12-15): satırda yoksa telefon bunu kullanır (bkz. POSITION).
+    "age_ref_date": {"type": "string"},
     "positions": {"type": "array", "items": POSITION},
     "general_conditions": {"type": "array", "items": {"type": "string"}},
     "notes": {"type": "string"},
@@ -369,6 +420,16 @@ def fold(s: str) -> str:
     return re.sub(r"^t c ", "", re.sub(r"[^a-z0-9]+", " ", s).strip())
 
 
+# Süre uzatımı (2026-12-15): "SÜRE UZATIM İLANI", "başvuru süresi … uzatılmıştır", "süre uzatma". Olumsuzu ("başvuru süresi
+# uzatılmayacaktır", "uzatılmaz", "uzatılamaz") sayılmaz.
+EXTENDED = re.compile(r"\buzat\w*")
+NOT_EXTENDED = re.compile(r"uzatil(?:ma[yzm]|amaz|amay)")
+
+
+def names_extension(text: str) -> bool:
+    return any(not NOT_EXTENDED.match(w) for w in EXTENDED.findall(fold(text)))
+
+
 def kk_post(path: str, body: dict):
     req = urllib.request.Request(KK_API + path, data=json.dumps(body).encode("utf-8"), method="POST", headers={
         "Content-Type": "application/json", "Origin": "https://kariyerkapisi.gov.tr", "Referer": "https://kariyerkapisi.gov.tr/",
@@ -461,8 +522,9 @@ def kk_text(guid: str):
 # ---------------------------------------------------------------- Claude
 
 def request_params(pdf: bytes, institution: str, title: str, extra: list = (), cut: int = 0) -> dict:
-    """cut: bu ilanın yanıtı kaç kez sınırda kesildi. Büyük belgede ve kesilmiş ilanda düşünme payı azaltılır ki
-    yanıtın tamamı (yüzlerce bölüm adı) sınıra sığsın (Jandarma 9000, 2026-11-23: 100 bin tokenin 80 bini düşünmeye gitti)."""
+    """cut: bu ilanın yanıtı kaç kez sınırda kesildi. Kesilmiş ilanda yanıtın kendisi kısaltılır ki tamamı (yüzlerce
+    bölüm adı) sınıra sığsın: bütün kadroların genel şartları satır satır tekrarlanmaz, notlar kısa tutulur (2026-12-15).
+    Düşünme payı, model ve yanıt sınırı değişmez (aşağıya bakın); hiçbir kadro, yer ya da bölüm atlanmaz."""
     def doc(data) -> dict:
         if isinstance(data, str):  # Kariyer Kapısı'ndaki ilan sayfasının metni (kk_text)
             return {"type": "document", "source": {"type": "text", "media_type": "text/plain", "data": data}}
@@ -481,6 +543,10 @@ def request_params(pdf: bytes, institution: str, title: str, extra: list = (), c
     if any(isinstance(data, str) for _, data in extra):
         ask += (" Kariyer Kapısı sayfasında kadrolar metnin sonundaki alt ilanlardadır: her unvanın kontenjan yerleri,"
                 " nitelik ve özel şartları orada yazar.")
+    if cut:
+        ask += (" Bu ilanın önceki okuması yanıt sınırında kesildi. Yanıtı kısa tut: bütün kadrolar için geçen şartları yalnızca"
+                " bir kez, general_conditions içinde yaz, satırların other_conditions'ında tekrarlama; notes en çok iki kısa cümle"
+                " olsun. Hiçbir kadroyu, yeri ya da bölümü atlama.")
     content.append({"type": "text", "text": f"Kurum: {institution}\nİlan başlığı: {title}\n{ask}"})
     config = {"format": {"type": "json_schema", "schema": SCHEMA}}
     # Düşünme payı azaltılmaz: orta ayarda Jandarma 9000'in 45 kadrosu 10'a indi, İçişleri 1170'te hiç kadro yazılmadı
@@ -561,77 +627,338 @@ def result_error(r) -> tuple:
     return t, ""
 
 
-def health(state: dict, ok: bool, error: str = "") -> None:
-    """Okumanın sonucu: başarısızlıklar üst üste sayılır, bir başarı sıfırlar."""
+# Bu çalıştırmadaki başarısızlıklar (run başında sıfırlanır; health(ok=False) sayar).
+_run_failures = 0
+
+
+def health(state: dict, ok: bool, error: str = "", read: bool = True) -> None:
+    """Okumanın sonucu: başarısızlıklar üst üste sayılır, bir başarı sıfırlar. read=False: hiçbir şey okunmadı ama okuma
+    yolu sağlam (portal açıldı, bekleyen iş ve hata yok): son_okuma değişmez (run)."""
+    global _run_failures
     if os.environ.get("GITHUB_ACTIONS"):
         return
     h = state.setdefault("saglik", {})
     if ok:
-        h.update(hatali=0, hata="", ilk_hata="", son_okuma=now_iso())
+        h.update(hatali=0, hata="", ilk_hata="")
+        if read:
+            h["son_okuma"] = now_iso()
     else:
+        _run_failures += 1
         if not h.get("hatali"):
             h["ilk_hata"] = now_iso()
         h["hatali"] = h.get("hatali", 0) + 1
         h["hata"] = clean(error)
 
 
-def write_health(state: dict) -> None:
-    """ai/saglik.json yalnızca durum değişince ya da nabız eskiyince yazılır: her yazış GitHub'a bir yüklemedir."""
+def write_health(state: dict, warnings=None) -> None:
+    """ai/saglik.json yalnızca durum ya da uyarılar değişince veya nabız eskiyince yazılır: her yazış GitHub'a bir yüklemedir.
+    warnings: elle bakılması gereken ama okumayı durdurmayan durumlar (Türkçe, "uyarilar"); None: dosyadakiler kalır."""
     if os.environ.get("GITHUB_ACTIONS"):
         return
     h = state.get("saglik") or {}
     status = "bozuk" if h.get("hatali", 0) >= FAILS_TO_ALERT else "iyi"
     try:
         old = json.loads(HEALTH.read_text(encoding="utf-8"))
+        old = old if isinstance(old, dict) else {}
+    except (OSError, ValueError):
+        old = {}
+    try:
         at = dt.datetime.fromisoformat(old["nabiz"].replace("Z", "+00:00"))
         age = (dt.datetime.now(dt.timezone.utc) - at).total_seconds() / 3600
-    except (OSError, ValueError, KeyError, AttributeError, TypeError):
-        old, age = {}, 99.0
-    if old.get("durum") == status and age < PULSE_HOURS:
+    except (ValueError, KeyError, AttributeError, TypeError):
+        age = 99.0
+    warn = list(old.get("uyarilar") or []) if warnings is None else list(warnings)
+    if old.get("durum") == status and age < PULSE_HOURS and list(old.get("uyarilar") or []) == warn:
         return
     bad = status == "bozuk"
-    OUT.mkdir(parents=True, exist_ok=True)
-    HEALTH.write_text(json.dumps({
+    record = {
         "durum": status, "hata": h.get("hata", "") if bad else "", "hata_baslangici": h.get("ilk_hata", "") if bad else "",
         "son_okuma": h.get("son_okuma", ""), "nabiz": now_iso(),
-    }, ensure_ascii=False, indent=1), encoding="utf-8")
+    }
+    if warn:
+        record["uyarilar"] = warn
+    # Başka işlerin alanları (denetim, note_health) olduğu gibi kalır.
+    record.update({k: v for k, v in old.items() if k not in record and k != "uyarilar"})
+    write_atomic(HEALTH, json.dumps(record, ensure_ascii=False, indent=1))
 
 
-# ---------------------------------------------------------------- durum
+# ---------------------------------------------------------------- dosya yazımı ve durum
+
+def write_atomic(path, text) -> None:
+    """Dosyayı yarım bırakmadan yazar (2026-12-15): aynı klasörde geçici dosya, flush + fsync, sonra os.replace. Yazma
+    yarıda kesilirse (Mac uykusu, elektrik, launchd zaman aşımı) eski dosya olduğu gibi kalır; hiçbir okuyan yarım JSON
+    görmez. Okuyucunun ve denetimin yazdığı her JSON buradan geçer. Geçici dosyalar (.*.tmp) .gitignore'dadır.
+    text: metin (UTF-8 yazılır) ya da bayt (olduğu gibi: git'ten geri konan durum dosyası, restore_state)."""
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    data = text.encode("utf-8") if isinstance(text, str) else text
+    if not isinstance(data, bytes):
+        raise TypeError(f"write_atomic: metin ya da bayt bekleniyordu, {type(text).__name__} geldi")
+    fd, tmp = tempfile.mkstemp(prefix=f".{path.name}.", suffix=".tmp", dir=str(path.parent))
+    try:
+        with os.fdopen(fd, "wb") as f:
+            f.write(data)
+            f.flush()
+            os.fsync(f.fileno())
+        os.chmod(tmp, 0o644)
+        os.replace(tmp, path)
+    except BaseException:
+        try:
+            os.unlink(tmp)
+        except OSError:
+            pass
+        raise
+
+
+class BozukDurum(Exception):
+    """Bir durum dosyası (ai/durum.json, ai/denetim_durum.json) okunamıyor (2026-12-15). Yeni boş bir durumla devam
+    edilmez: aylık harcama, deneme hakları ve bekleyen toplu işler kaybolur, aynı ilanlar yeniden ücretli okunurdu. Canlı
+    çalıştırmada dosya git'teki son sürümüyle onarılır (restore_state; kullanıcı 2026-12-15: "kendini onarsın") ve o
+    çalıştırma durur; onarılamazsa iş, dosya elle düzeltilene kadar her çalıştırmada açık bir hatayla durur."""
+
+    def __init__(self, path, why: str, short: str = ""):
+        super().__init__(why)
+        self.path = Path(path)
+        self.short = short or why  # onarım iletisindeki kısa hali ("… yok, bozuk kopyası kenarda (…)")
+
+
+def set_aside_copies(path) -> list:
+    """Bir durum dosyasının kenara alınmış bozuk kopyaları, en yenisi sonda (ai/durum.bozuk-20261215T101500Z.json)."""
+    path = Path(path)
+    return sorted(path.parent.glob(f"{path.stem}.bozuk-*{path.suffix}"))
+
+
+def read_state_file(path, fresh: dict) -> dict:
+    """Bir durum dosyası. Yoksa [fresh] (ilk çalıştırma). Okunamıyorsa, ya da kendisi yokken kenarda bozuk kopyası
+    duruyorsa (önceki çalıştırma kenara aldı, kimse geri koymadı) BozukDurum."""
+    path = Path(path)
+    name = f"{path.parent.name}/{path.name}"
+    if not path.exists():
+        old = set_aside_copies(path)
+        if old:
+            short = f"{name} yok, bozuk kopyası kenarda ({old[-1].name})"
+            raise BozukDurum(path, f"{short}: dosyanın son iyi sürümü (git) elle geri konmadan bu iş çalışmaz", short)
+        return fresh
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:  # UnicodeDecodeError de ValueError'dır
+        raise BozukDurum(path, f"{name} okunamadı ({clean(f'{type(e).__name__}: {e}')[:160]})") from None
+    if not isinstance(data, dict):
+        raise BozukDurum(path, f"{name} bir JSON nesnesi değil")
+    return data
+
+
+def aside_path(path) -> Path:
+    """Bozuk kopyanın adı: aynı klasörde, zaman damgalı (ai/durum.bozuk-20261215T101500Z.json; .gitignore'dadır, yayımlanmaz)."""
+    path = Path(path)
+    return path.with_name(f"{path.stem}.bozuk-{dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%SZ')}{path.suffix}")
+
+
+def set_aside(path) -> Path:
+    """Bozuk durum dosyasını kenara alır (taşır): dosya yerinde kalmaz."""
+    target = aside_path(path)
+    os.replace(path, target)
+    return target
+
+
+def keep_aside(path, data: bytes) -> Path:
+    """Bozuk durum dosyasının bir kopyasını kenara yazar; dosyanın kendisi yerinde kalır (restore_state onun üzerine yazar)."""
+    target = aside_path(path)
+    write_atomic(target, data)
+    return target
+
+
+# ---------------------------------------------------------------- bozuk durum dosyasının onarımı (2026-12-15)
+# Mac'teki sarmalayıcı (yapay_zeka.sh, deponun dışında) her çalıştırmada önce "git pull --rebase" yapar, sonra okuyucu.py'yi
+# ve (okuyucunun çıkış kodu ne olursa olsun) denetim.py'yi çalıştırır, en sonda "git add ai" ile değişenleri, silinenler
+# dahil, kaydedip gönderir. Bozuk dosya yalnızca kenara alınsaydı bir sonraki gönderim ai/durum.json'u depodan SİLER, okuma da
+# biri dosyayı elle geri koyana kadar her çalıştırmada dururdu; kullanıcı uyarı e-postalarını izlemiyor. Bu yüzden canlı
+# çalıştırmada (restore_state):
+#  1. Bozuk dosya git'teki sürümünden farklıysa zaman damgalı adla kenara kopyalanır (yayımlanmaz).
+#  2. Git'teki son sürümü (HEAD) okunabilir bir JSON nesnesiyse dosyanın yerine yazılır: depoda hiçbir şey silinmez. Bu
+#     çalıştırma sağlığı "bozuk" yazıp 1 koduyla durur; sonraki çalıştırma geri konan dosyayla kendiliğinden sürer ve
+#     sağlık bilinen kuralla "iyi"ye döner.
+#  3. HEAD'deki sürüm de bozuksa dosya HEAD'deki haliyle bırakılır (ne silme ne değişiklik gönderilir) ve iş durur. HEAD'de
+#     hiç yoksa ya da git çalışmazsa eskisi gibi kenara alınır (HEAD'de olmayan dosyanın kaldırılması silme göndermez) ve iş
+#     durur. İkisinde de dosyayı bir kişinin düzeltmesi gerekir.
+# Neler kaybolur: HEAD'den sonra yazılanlar, yani sarmalayıcının kaydedemediği son çalıştırmanın değişiklikleri (sarmalayıcı
+# her çalıştırmanın sonunda kaydeder). Aylık harcama o kadar eksik sayılır, deneme hakları o kadar geri gelir. Tek pahalı kayıp
+# o çalıştırmada gönderilmiş bir toplu iştir: kaydı kaybolursa sonucu hiç toplanmaz ve aynı ilanlar bir kez daha gönderilir
+# (en kötü durumda bir toplu iş, en çok MAX_PER_RUN ilan, bir kez daha ödenir). Bunu önlemek için bozuk metinde bekleyen ama
+# HEAD'de olmayan toplu işler (kimliği ve ilanları okunabilenler) geri konan duruma eklenir (lost_batches): sonraki
+# çalıştırma onları toplar ve ilanlarını yeniden göndermez. Kimliği okunamayan toplu iş için yapılacak bir şey yoktur.
+GIT_TIMEOUT = 20
+BATCH_ID = re.compile(r'"batch"\s*:\s*"(msgbatch_[A-Za-z0-9_\-]{8,})"')
+LISTING_ID = re.compile(r'"([0-9a-f]{20})"')
+
+
+def head_copy(path) -> tuple:
+    """Dosyanın git'teki son sürümü: (baytlar, "") ya da (None, neden). Yalnızca yerel "git show HEAD:<dosya>": ağ yok,
+    kabuk yok, kısa süre sınırı. Yol dosyanın kendi klasörüne göredir: HEAD:./durum.json, deponun ai/durum.json'udur."""
+    path = Path(path)
+    git = shutil.which("git") or "/usr/bin/git"
+    try:
+        p = subprocess.run([git, "show", f"HEAD:./{path.name}"], cwd=str(path.parent), stdin=subprocess.DEVNULL,
+                           capture_output=True, timeout=GIT_TIMEOUT)
+    except (OSError, subprocess.SubprocessError) as e:
+        return None, clean(f"git çalışmadı: {type(e).__name__}")
+    if p.returncode != 0:
+        lines = p.stderr.decode("utf-8", "replace").strip().splitlines()
+        return None, clean(lines[-1] if lines else f"git çıkış kodu {p.returncode}")[:160]
+    return p.stdout, ""
+
+
+def object_of(data):
+    """Baytlar bir JSON nesnesiyse o nesne, değilse None."""
+    try:
+        obj = json.loads(data.decode("utf-8"))
+    except (AttributeError, ValueError):  # UnicodeDecodeError de ValueError'dır
+        return None
+    return obj if isinstance(obj, dict) else None
+
+
+def lost_batches(text: str, state: dict) -> list:
+    """Bozuk durum metninde bekleyen ("pending") ama geri konan durumda olmayan toplu işler, hoşgörülü düzenli ifadeyle:
+    kimliği tırnağıyla tam, ilanları (kesik listede o ana kadarkiler) okunabilenler. Kimliği ya da hiçbir ilanı
+    okunamayan toplu iş eklenmez (bkz. yukarıdaki açıklama: en kötü durumda bir kez daha ödenir)."""
+    start = text.find('"pending"')
+    if start < 0:
+        return []
+    known = {p.get("batch") for p in state.get("pending") or [] if isinstance(p, dict)}
+    hits = list(BATCH_ID.finditer(text, start))
+    out = []
+    for i, m in enumerate(hits):
+        if m[1] in known:
+            continue
+        part = text[m.end(): hits[i + 1].start() if i + 1 < len(hits) else len(text)]
+        ids = re.search(r'"ids"\s*:\s*\[([^\]]*)', part)
+        found = list(dict.fromkeys(LISTING_ID.findall(ids[1]))) if ids else []
+        if not found:
+            continue
+        sent = re.search(r'"sent"\s*:\s*"([0-9TZ:+\-]{10,30})"', part)
+        known.add(m[1])
+        out.append({"batch": m[1], "ids": found, "sent": sent[1] if sent else now_iso(), "kurtarildi": now_iso()})
+    return out
+
+
+def restore_state(e: BozukDurum, batches: bool = False) -> tuple:
+    """Canlı çalıştırmada okunamayan durum dosyasının onarımı (yukarıdaki açıklama). (True, ileti): git'teki son sürümü
+    geri kondu; bu çalıştırma yine durur, sonraki kendiliğinden sürer. (False, ileti): geri konamadı, iş durur.
+    batches: okuyucunun dosyası; bozuk metindeki kayıp toplu işler geri konan duruma eklenir (lost_batches)."""
+    path, folder = e.path, e.path.parent.name
+    head, why = head_copy(path)
+    if head is None:
+        if not path.exists():  # dosya yok, bozuk kopyası kenarda: ileti zaten "elle geri konmadan bu iş çalışmaz" der
+            return False, f"{e}; git'te de iyi bir sürümü yok (git: {why})"
+        try:
+            msg = f"{e}; kenara alındı: {set_aside(path).name}"
+        except OSError as err:
+            msg = f"{e}; kenara alınamadı ({type(err).__name__})"
+        return False, f"{msg}; git'te iyi bir sürümü de yok, elle geri konmadan bu iş çalışmaz (git: {why})"
+    try:
+        broken = path.read_bytes() if path.exists() else None
+    except OSError:
+        broken = None
+    aside = ""
+    if broken is not None and broken != head:
+        try:
+            aside = f"{folder}/{keep_aside(path, broken).name}"
+        except OSError as err:
+            aside = f"kenara alınamadı ({type(err).__name__})"
+    elif broken is None and set_aside_copies(path):
+        aside = f"{folder}/{set_aside_copies(path)[-1].name} (önceden)"
+    good = object_of(head)
+    if good is None:
+        if broken != head:
+            write_atomic(path, head)  # dosya git'teki haliyle kalır: "git add ai" ne silme ne değişiklik gönderir
+        return False, (f"{e}; git'teki son sürümü de bozuk, elle düzeltilmeden bu iş çalışmaz (dosya git'teki haliyle"
+                       f" bırakıldı" + (f"; bozuk kopya: {aside})" if aside else ")"))
+    lost = lost_batches(broken.decode("utf-8", "replace"), good) if batches and broken else []
+    if lost:
+        good["pending"] = list(good.get("pending") or []) + lost
+        write_atomic(path, json.dumps(good, ensure_ascii=False, indent=1, sort_keys=True))  # save_state ile aynı biçim
+    else:
+        write_atomic(path, head)
+    note = f" Kurtarılan bekleyen toplu iş: {', '.join(p['batch'] for p in lost)}." if lost else ""
+    return True, (f"{folder}/{path.name} bozuktu, son yayımlanan sürümü geri kondu; bozuk kopya: {aside or '-'}. Bu çalıştırma"
+                  f" durdu, sonraki geri konan dosyayla sürer.{note} (Hata: {e.short})")
+
+
+def broken_health(error: str) -> None:
+    """Durum dosyası okunamadığında sağlık kaydı: sayaçlar o dosyadaydı, beklemeden "bozuk" yazılır. Dosya git'ten geri
+    konduysa sonraki çalıştırma sağlığı bilinen kuralla "iyi"ye döndürür; konamadıysa dosya düzelene kadar "bozuk" kalır."""
+    try:
+        old = json.loads(HEALTH.read_text(encoding="utf-8"))
+        old = old if isinstance(old, dict) else {}
+    except (OSError, ValueError):
+        old = {}
+    first = old.get("hata_baslangici") if old.get("durum") == "bozuk" and old.get("hata_baslangici") else now_iso()
+    write_health({"saglik": {"hatali": FAILS_TO_ALERT, "hata": error, "ilk_hata": first, "son_okuma": old.get("son_okuma", "")}})
+
+
+def note_health(key: str, text: str) -> None:
+    """ai/saglik.json'a başka bir işin kendi alanını yazar (denetim: "denetim"), yalnızca değişince; boş metin alanı siler.
+    Okuyucunun alanlarına (durum, hata, nabız …) dokunmaz; write_health de bu alanları korur."""
+    if os.environ.get("GITHUB_ACTIONS"):
+        return
+    try:
+        old = json.loads(HEALTH.read_text(encoding="utf-8"))
+        old = old if isinstance(old, dict) else {}
+    except (OSError, ValueError):
+        old = {}
+    if (old.get(key) or "") == (text or ""):
+        return
+    new = dict(old)
+    if text:
+        new[key] = text
+    else:
+        new.pop(key, None)
+    write_atomic(HEALTH, json.dumps(new, ensure_ascii=False, indent=1))
+
 
 def load_state() -> dict:
-    if STATE.exists():
-        return json.loads(STATE.read_text(encoding="utf-8"))
-    return {"pending": [], "attempts": {}, "spent": {}, "listings": {}}
+    s = read_state_file(STATE, {"pending": [], "attempts": {}, "spent": {}, "listings": {}})
+    for k, empty in (("pending", []), ("attempts", {}), ("spent", {}), ("listings", {})):
+        s.setdefault(k, empty)
+    return s
+
+
+def published_at(rec):
+    """Yayımlanmış bir okumanın read_at'i; okuma bir nesne değilse ya da read_at'i yoksa None. ai/liste.json'a yalnızca
+    bunlar girer, portal.json'da da yalnızca bunlar "okundu"dur (ai_status): ikisi hiç çelişmez."""
+    at = rec.get("read_at") if isinstance(rec, dict) else None
+    return at if isinstance(at, str) and at else None
 
 
 def save_state(state: dict) -> None:
-    OUT.mkdir(parents=True, exist_ok=True)
-    STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    write_atomic(STATE, json.dumps(state, ensure_ascii=False, indent=1, sort_keys=True))
     # Uygulamaların her eşitlemede bir kez indirdiği küçük liste: hangi ilanın okuması var, ne zaman okundu.
     # Telefon yalnızca listede olan ve kendisinde daha yenisi olmayan ilanların dosyasını indirir.
     index = {}
     for f in sorted(RESULTS.glob("*.json")) if RESULTS.exists() else []:
-        try:
-            at = json.loads(f.read_text(encoding="utf-8")).get("read_at")
-            if isinstance(at, str) and at:
-                index[f.stem] = at
-        except ValueError:
-            continue
+        at = published_at(stored(f.stem))
+        if at:
+            index[f.stem] = at
     # The list's own format has not changed: it stays 1 (a file's format is in the file).
-    (OUT / "liste.json").write_text(json.dumps({"schema": 1, "ilanlar": index}, ensure_ascii=False, sort_keys=True), encoding="utf-8")
+    write_atomic(OUT / "liste.json", json.dumps({"schema": 1, "ilanlar": index}, ensure_ascii=False, sort_keys=True))
 
 
 def now_iso() -> str:
     return dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
 
 
+def tr_now() -> dt.datetime:
+    """Türkiye saati. Bütün "bugün"ler ondan (okuyucu, denetim, telefonlar ve ilan.js aynı günü sayar; 2026-12-15, Neon 28:
+    okuyucu UTC, denetim Mac'in yerel saatini kullanıyordu). Kayıt zamanları (now_iso) UTC kalır."""
+    return dt.datetime.now(TR)
+
+
 def today() -> str:
-    return dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+    return tr_now().strftime("%Y-%m-%d")
 
 
 def month() -> str:
-    return dt.datetime.now(dt.timezone.utc).strftime("%Y-%m")
+    return tr_now().strftime("%Y-%m")
 
 
 def previous(lid: str):
@@ -696,6 +1023,99 @@ def kk_due(l: dict, state: dict) -> bool:
     return not r["result"].get("positions") and not r["result"].get("academic")
 
 
+# ---------------------------------------------------------------- süre uzatım ilanı (2026-12-15)
+# İçişleri 1170'in uzatma ilanı (e5525407, 14 Aralık) kadrosuz okundu; telefonlar ilanı kadrosuz gösterdi ve okuma elle
+# yazıldı. Yeni okunan kadrosuz bir uzatma ilanı, aynı kurumun son EXTENSION_DAYS günde okunmuş ilanlarından konusu tutan
+# TEK bir ilan varsa onun kadroları ve şartlarıyla, kendi tarihleriyle yazılır ("korunsun", "asil_ilan"). Aday yoksa ya da
+# birden çoksa okuma olduğu gibi kalır ve ai/saglik.json'daki "uyarilar"a yazılır (extension_warnings).
+EXTENSION_DAYS = 120
+# Başlığın konusu sayılmayan kelimeler ("1170 SÖZLEŞMELİ PERSONEL ALACAK" → sözleşmeli, personel).
+TITLE_STOP = {"alacak", "alinacak", "alim", "alimi", "ilani", "ilan", "ve", "ile", "icin", "temin", "edilecek", "edilecektir",
+              "yapilacak", "yapilacaktir"}
+
+
+def is_extension(rec: dict) -> bool:
+    """Kadrosuz okunmuş süre uzatım ilanı: başlığı ya da okumanın notları süre uzatımı söylüyor."""
+    r = rec.get("result") if isinstance(rec, dict) else None
+    if not isinstance(r, dict) or r.get("positions") or r.get("academic"):
+        return False
+    return names_extension(f"{rec.get('title', '')} {r.get('notes') or ''}")
+
+
+def subject_words(title: str) -> list:
+    return [w for w in fold(title).split() if not w.isdigit() and w not in TITLE_STOP]
+
+
+def extension_original(rec: dict, now=None) -> tuple:
+    """Uzatma ilanının asıl ilanı: (asıl ilanın kaydı, "") ya da (None, neden). Aday: aynı kurum, son EXTENSION_DAYS günde
+    okunmuş, kadrolu, kendisi uzatma ilanı olmayan, başvuru bitişi uzatmanınkinden geç olmayan ve başlığının konusu
+    (sayı ve "alacak" gibi kelimeler dışındaki her kelime) uzatma ilanının başlığında ya da notlarında geçen okuma. Birden
+    çok aday kalırsa başlığındaki sayı uzatma metninde geçenler seçilir. Tek aday kalmazsa hiçbiri."""
+    r = rec.get("result") or {}
+    text = fold(f"{rec.get('title', '')} {r.get('notes') or ''} {' '.join(r.get('general_conditions') or [])}")
+    words = set(text.split())
+    end = r.get("apply_end")
+    if not end:
+        return None, "uzatma ilanının son başvuru günü okunmadı"
+    since = ((now or dt.datetime.now(dt.timezone.utc)) - dt.timedelta(days=EXTENSION_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    found = []
+    for f in sorted(RESULTS.glob("*.json")) if RESULTS.exists() else []:
+        if f.stem == rec.get("id"):
+            continue
+        o = stored(f.stem)
+        orr = o.get("result") if isinstance(o, dict) else None
+        if not isinstance(orr, dict) or not orr.get("positions") or o.get("asil_ilan") or names_extension(o.get("title", "")):
+            continue
+        if fold(o.get("institution", "")) != fold(rec.get("institution", "")) or (published_at(o) or "") < since:
+            continue
+        if orr.get("apply_end") and orr["apply_end"] > end:
+            continue
+        subject = subject_words(o.get("title", ""))
+        if subject and all(any(x.startswith(w[:5]) for x in words) if len(w) >= 5 else w in words for w in subject):
+            found.append(o)
+    if len(found) > 1:
+        numbered = [o for o in found if (re.match(r"\s*(\d+)", o.get("title", "")) or [None, None])[1] in words]
+        found = numbered if len(numbered) == 1 else found
+    if len(found) == 1:
+        return found[0], ""
+    if not found:
+        return None, "aynı kurumun son okumalarında konusu tutan ilan yok"
+    return None, "birden çok aday: " + ", ".join(o["id"] for o in found)
+
+
+def extended_record(rec: dict, orig: dict) -> dict:
+    """Uzatma ilanının okuması: asıl ilanın kadroları ve şartları, uzatma ilanının tarihleri."""
+    notice, res = rec["result"], copy.deepcopy(orig["result"])
+    res["apply_start"] = notice.get("apply_start") or res.get("apply_start")
+    res["apply_end"] = notice["apply_end"]
+    if "apply_end_hour" in notice or "apply_end_hour" in res:
+        res["apply_end_hour"] = notice.get("apply_end_hour")  # asıl ilanın saati değil, uzatmanınki
+    # Yaş "son başvuru tarihi itibarıyla" sayılıyorsa (age_ref_date asıl ilanın son günü) uzatmanın son gününe kayar.
+    old_end = day(str(orig["result"].get("apply_end") or "")[:10])
+    for d in [res] + [p for p in res.get("positions") or [] if isinstance(p, dict)]:
+        if old_end and d.get("age_ref_date") == old_end:
+            d["age_ref_date"] = notice["apply_end"][:10]
+    end = dt.date.fromisoformat(notice["apply_end"][:10]).strftime("%d.%m.%Y")
+    res["notes"] = (f"Süre uzatım ilanı: kadrolar ve şartlar asıl ilanın okumasından ({orig['id']}) alındı, son başvuru {end}."
+                    f" Uzatma ilanının notu: {notice.get('notes') or ''} Asıl ilanın notu: {res.get('notes') or ''}").strip()
+    out = dict(rec, result=res, korunsun=True, asil_ilan=orig["id"])
+    out["reading_note"] = (f"Otomatik ({today()}): süre uzatım ilanı; kadrolar ve şartlar asıl ilanın okumasından ({orig['id']}) alındı,"
+                           f" başvuru bitişi {end}.")
+    return out
+
+
+def extension_warnings(listings: list) -> list:
+    """Portaldaki, asıl ilanı bulunamamış (kadrosuz kalmış) uzatma ilanları: ai/saglik.json "uyarilar" (Türkçe)."""
+    out = []
+    for l in listings:
+        rec = stored(l["id"])
+        if not isinstance(rec, dict) or rec.get("korunsun") or not is_extension(rec):
+            continue
+        _, why = extension_original(rec)
+        out.append(f"Süre uzatım ilanı kadrosuz kaldı, asıl ilanı seçilemedi ({why}): {l['id']} | {l['institution']} | {l['title']}")
+    return out
+
+
 def stale(l: dict) -> bool:
     """Eski talimatla okunmuş ilan: yeni talimatla bir kez daha okunur (korunanlar hariç)."""
     r = stored(l["id"])
@@ -703,18 +1123,59 @@ def stale(l: dict) -> bool:
 
 
 def collect(client, state: dict, quiet: bool = False) -> None:
-    """Biten toplu işlerin sonuçlarını yazar; bitmeyenler bir sonraki çalıştırmaya kalır."""
-    still = []
-    for p in state["pending"]:
-        b = client.messages.batches.retrieve(p["batch"])
+    """Biten toplu işlerin sonuçlarını yazar; bitmeyenler bir sonraki çalıştırmaya kalır.
+    Biten her toplu iş toplanır toplanmaz bekleyenlerden çıkarılır ve durum kaydedilir. Toplama yarıda kalırsa (ağ hatası)
+    toplanan sonuçlar toplu işin kaydında durur (toplanan, cevaplanan, basarisiz) ve sonraki çalıştırma kaldığı yerden
+    sürer: harcama iki kez sayılmaz, okuma dosyaları yeni read_at ile yeniden yazılmaz (2026-12-15, Neon 25)."""
+    for p in list(state["pending"]):
+        try:
+            b = client.messages.batches.retrieve(p["batch"])
+        except Exception as e:  # noqa: BLE001 - yalnızca aşağıdaki tek durum yutulur, gerisi eskisi gibi yükselir
+            if p.get("kurtarildi") and getattr(e, "status_code", None) == 404:
+                # Bozuk durum dosyasından kurtarılmış (lost_batches) ama API'nin tanımadığı toplu iş okumayı kilitlemez.
+                print(f"Kurtarılan toplu iş API'de yok, bırakıldı: {p['batch']}")
+                state["pending"].remove(p)
+                save_state(state)
+                continue
+            raise
         if b.processing_status != "ended":
             if not quiet:
                 print(f"Toplu iş sürüyor: {len(p['ids'])} ilan, gönderildi {p['sent']}")
-            still.append(p)
             continue
-        got, answered, failed = 0, 0, []
+        try:
+            got, answered, failed = take_results(client, state, p)
+        finally:
+            save_state(state)  # yarıda kalsa da toplananlar kayıtlı (main ayrıca kaydeder)
+        print(f"Toplu iş bitti: {got} / {len(p['ids'])} ilan okundu")
+        err = None
+        if failed and not answered:
+            # Hiçbir ilan okunamadı: sorun ilanlarda mı, bizde ya da API'de mi? Deneme isteği söyler.
+            err = canary(client, state)
+            if err:
+                print(f"Deneme isteği de okunamadı; ilanların deneme hakkı yanmadı, sorun düzelince okunacaklar: {err}")
+        if not err:
+            for lid in failed:
+                state["attempts"][lid] = state["attempts"].get(lid, 0) + 1
+        if answered or (failed and not err):
+            health(state, True)
+        else:
+            health(state, False, err or "toplu işte hiçbir ilan okunamadı (geçici API hatası, iptal ya da süre doldu)")
+        state["pending"].remove(p)
+        save_state(state)
+
+
+def take_results(client, state: dict, p: dict) -> tuple:
+    """Bir toplu işin sonuçları; daha önce toplananlar atlanır. (bu turda yazılan okuma, cevaplanan, başarısızlar)."""
+    done = set(p.get("toplanan", []))
+    got, answered, failed = 0, p.get("cevaplanan", 0), list(p.get("basarisiz", []))
+    try:
         for r in client.messages.batches.results(p["batch"]):
             lid = r.custom_id
+            if lid in done:
+                continue
+            # Önce işaretlenir: bu sonucun işlenmesi hata verirse sonraki çalıştırma onu yeniden işlemez (sonsuz döngü yok).
+            done.add(lid)
+            p.setdefault("toplanan", []).append(lid)
             meta = state["listings"].get(lid, {})
             ok = r.result.type == "succeeded" and r.result.message.stop_reason not in ("refusal", "max_tokens")
             if r.result.type == "succeeded":
@@ -757,7 +1218,7 @@ def collect(client, state: dict, quiet: bool = False) -> None:
                 kept = stored(lid)
                 if kept and kept.get("reading", 1) < READING_VERSION:
                     kept["reading"] = READING_VERSION
-                    (RESULTS / f"{lid}.json").write_text(json.dumps(kept, ensure_ascii=False, indent=1), encoding="utf-8")
+                    write_atomic(RESULTS / f"{lid}.json", json.dumps(kept, ensure_ascii=False, indent=1))
                 continue
             record = {
                 "schema": SCHEMA_VERSION, "id": lid, "institution": meta.get("institution", ""), "title": meta.get("title", ""),
@@ -768,25 +1229,19 @@ def collect(client, state: dict, quiet: bool = False) -> None:
                 record["ekler"] = meta["ekler"]  # the guides and annexes read with it
             if meta.get("kk"):
                 record["kariyer_kapisi"] = KK_PAGE + meta["kk"]  # the posts came from the Kariyer Kapısı page
-            RESULTS.mkdir(parents=True, exist_ok=True)
-            (RESULTS / f"{lid}.json").write_text(json.dumps(record, ensure_ascii=False, indent=1), encoding="utf-8")
+            if is_extension(record):
+                orig, why = extension_original(record)
+                if orig:
+                    record = extended_record(record, orig)
+                    print(f"Süre uzatım ilanı: kadrolar ve şartlar asıl ilandan ({orig['id']}) alındı: {meta.get('institution', lid)}")
+                else:
+                    print(f"Süre uzatım ilanı kadrosuz kaldı ({why}): {meta.get('institution', lid)} - {meta.get('title', '')}")
+            write_atomic(RESULTS / f"{lid}.json", json.dumps(record, ensure_ascii=False, indent=1))
             state["attempts"].pop(lid, None)
             got += 1
-        print(f"Toplu iş bitti: {got} / {len(p['ids'])} ilan okundu")
-        err = None
-        if failed and not answered:
-            # Hiçbir ilan okunamadı: sorun ilanlarda mı, bizde ya da API'de mi? Deneme isteği söyler.
-            err = canary(client, state)
-            if err:
-                print(f"Deneme isteği de okunamadı; ilanların deneme hakkı yanmadı, sorun düzelince okunacaklar: {err}")
-        if not err:
-            for lid in failed:
-                state["attempts"][lid] = state["attempts"].get(lid, 0) + 1
-        if answered or (failed and not err):
-            health(state, True)
-        else:
-            health(state, False, err or "toplu işte hiçbir ilan okunamadı (geçici API hatası, iptal ya da süre doldu)")
-    state["pending"] = still
+    finally:
+        p["cevaplanan"], p["basarisiz"] = answered, failed
+    return got, answered, failed
 
 
 def submit(client, state: dict, listings: list, dry: bool) -> None:
@@ -796,7 +1251,7 @@ def submit(client, state: dict, listings: list, dry: bool) -> None:
         l for l in listings
         if (not (RESULTS / f"{l['id']}.json").exists() or postless(l, state) or stale(l) or kk_due(l, state)) and l["id"] not in pending
         and state["attempts"].get(l["id"], 0) < MAX_ATTEMPTS and not (SKIP_ACADEMIC and ACADEMIC.search(l["title"]))
-        and not state["listings"].get(l["id"], {}).get("kesildi")
+        and state["listings"].get(l["id"], {}).get("kesildi", 0) < MAX_CUTS
     ][:MAX_PER_RUN]
     if not todo:
         print("Okunacak yeni ilan yok")
@@ -889,7 +1344,7 @@ def submit(client, state: dict, listings: list, dry: bool) -> None:
 
 def prune(state: dict, on_portal: set) -> None:
     """Portaldan kalkalı KEEP_DAYS günü geçen ilanların sonuçları silinir."""
-    cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%d")
+    cutoff = (tr_now() - dt.timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%d")
     for lid, meta in list(state["listings"].items()):
         if lid in on_portal:
             meta["seen"] = today()
@@ -902,16 +1357,25 @@ def prune(state: dict, on_portal: set) -> None:
 
 def ai_status(l: dict, state: dict) -> str:
     """Bir ilanın okuma durumu, telefonlar için (2026-11-27, "Mac'in okuması öncelikli"): "okundu" (okuması yayımlandı),
-    "okunuyor" (sırada ya da toplu işte; telefon en çok bir saat bekler), "okunmayacak" (akademik, yanıtı kesilmiş, denemeleri
-    tükenmiş ya da ayın sınırı dolmuş: telefon beklemeden kendisi okur)."""
+    "okunuyor" (sırada ya da toplu işte; telefon en çok bir saat bekler), "okunmayacak" (akademik, yanıtı iki kez kesilmiş,
+    denemeleri tükenmiş, ayın sınırı dolmuş ya da okuma "bozuk": telefon beklemeden kendisi okur).
+    "okundu" yalnızca okuma dosyası çözülebiliyor ve ai/liste.json'a giriyorsa (published_at): dosyanın var olması yetmez
+    (2026-12-15; yarım yazılmış bir dosya için telefonlar uyandırılıyor, okumayı ise listede bulamıyordu). Çözülemeyen
+    dosya "okunmayacak"tır: Mac onu yeniden okumaz, telefon kendisi okur."""
     lid = l["id"]
-    if (RESULTS / f"{lid}.json").exists():
+    if published_at(stored(lid)):
         return "okundu"
+    if (RESULTS / f"{lid}.json").exists():
+        return "okunmayacak"
     if any(lid in p.get("ids", []) for p in state.get("pending", [])):
         return "okunuyor"
+    if (state.get("saglik") or {}).get("hatali", 0) >= FAILS_TO_ALERT:
+        # Okuma üst üste FAILS_TO_ALERT çalıştırmadır başarısız (deneme isteği geçmiyor, API yok): yeni ilanlar beklemez,
+        # telefonlar uyandırılır ve kendileri okur (macliste.js "okunuyor"u saymaz; 2026-12-15, Neon 25).
+        return "okunmayacak"
     if SKIP_ACADEMIC and ACADEMIC.search(l["title"]):
         return "okunmayacak"
-    if state.get("listings", {}).get(lid, {}).get("kesildi") or state.get("attempts", {}).get(lid, 0) >= MAX_ATTEMPTS:
+    if state.get("listings", {}).get(lid, {}).get("kesildi", 0) >= MAX_CUTS or state.get("attempts", {}).get(lid, 0) >= MAX_ATTEMPTS:
         return "okunmayacak"
     if state.get("spent", {}).get(month(), 0.0) >= MONTHLY_LIMIT_USD:
         return "okunmayacak"
@@ -930,7 +1394,20 @@ def write_portal(listings: list, state: dict) -> None:
     text = json.dumps({"schema": 1, "ilanlar": rows}, ensure_ascii=False, indent=0, sort_keys=True)
     path = OUT / "portal.json"
     if not path.exists() or path.read_text(encoding="utf-8") != text:
-        path.write_text(text, encoding="utf-8")
+        write_atomic(path, text)
+
+
+def stop_broken(e: BozukDurum, live: bool) -> None:
+    """Okunamayan durum dosyası (2026-12-15; önceden load_state() try bloğunun dışında çöküyor, sağlık bile yazılmıyor ve
+    okuma sessizce duruyordu). Canlı çalıştırmada dosya git'teki son sürümüyle onarılır (restore_state), sağlık bu
+    çalıştırma için "bozuk" yazılır ve iş 1 koduyla durur. --kuru ve --sayfa hiçbir dosyaya dokunmaz, yalnızca söyler."""
+    msg = str(e)
+    if live:
+        _, msg = restore_state(e, batches=True)
+    print(f"Okuma durduruldu: {msg}")
+    if live:
+        broken_health(msg)
+    sys.exit(1)
 
 
 def main() -> None:
@@ -939,6 +1416,14 @@ def main() -> None:
     ap.add_argument("--sayfa", help="portal yerine kaydedilmiş bir liste sayfası (deneme)")
     ap.add_argument("--bekle", type=int, default=0, metavar="DAKİKA", help="gönderilen toplu işi en çok bu kadar dakika bekleyip sonuçları aynı çalıştırmada topla")
     a = ap.parse_args()
+    try:
+        read_and_publish(a)
+    except BozukDurum as e:
+        stop_broken(e, live=not a.sayfa and not a.kuru)
+
+
+def read_and_publish(a) -> None:
+    """main'in işi: portal, durum, okuma, yayın."""
     try:
         html = Path(a.sayfa).read_text(encoding="utf-8") if a.sayfa else opener().open(BASE, timeout=60).read().decode("utf-8", "replace")
     except OSError as e:  # urllib.error.URLError / HTTPError, zaman aşımı
@@ -970,6 +1455,7 @@ def main() -> None:
         if not a.sayfa:
             health(state, False, "Claude API anahtarı bulunamadı (~/.kadrokpss/anthropic_api_key.txt)")
             save_state(state)
+            write_portal(listings, state)  # okuma "bozuk"sa okunmamış ilanlar "okunmayacak" olur (ai_status)
             write_health(state)
         return
     os.environ["ANTHROPIC_API_KEY"] = m.group(0)
@@ -988,6 +1474,8 @@ def main() -> None:
 
 
 def run(client, state: dict, listings: list, wait_minutes: int, portal: bool = True) -> None:
+    global _run_failures
+    _run_failures = 0
     collect(client, state)
     submit(client, state, listings, dry=False)
     # Günde iki kez çalışınca (Mac, 08:00 ve 14:00) sonuçlar aynı çalıştırmada toplanır; çoğu toplu iş birkaç dakikada biter.
@@ -997,11 +1485,15 @@ def run(client, state: dict, listings: list, wait_minutes: int, portal: bool = T
         collect(client, state, quiet=True)
     if state["pending"]:
         print("Toplu iş henüz bitmedi; sonuçlar bir sonraki çalıştırmada toplanacak")
+    elif portal and listings and not _run_failures and (state.get("saglik") or {}).get("hatali"):
+        # Portal açıldı, bekleyen toplu iş ve bu çalıştırmada hata yok: okuma yolu sağlam. Yeni ilan gelmese de sağlık
+        # "iyi"ye döner (2026-12-15, Neon 25: kısa bir portal kesintisinden sonra günlerce "bozuk" kalıyordu).
+        health(state, True, read=False)
     prune(state, {l["id"] for l in listings})
     save_state(state)
     if portal:
         write_portal(listings, state)
-        write_health(state)
+        write_health(state, extension_warnings(listings))
     print(f"Bu ay harcanan: {state['spent'].get(month(), 0.0):.2f} $")
 
 
