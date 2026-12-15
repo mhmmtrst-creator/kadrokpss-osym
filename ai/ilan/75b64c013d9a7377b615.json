@@ -1,0 +1,108 @@
+{
+ "schema": 2,
+ "id": "75b64c013d9a7377b615",
+ "institution": "MARDİN ARTUKLU ÜNİVERSİTESİ",
+ "title": "1 SÖZLEŞMELİ PERSONEL ALACAK",
+ "range": "15 Aralık - 29 Aralık",
+ "read_at": "2026-12-15T07:09:56Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": 2,
+  "academic": false,
+  "kpss_year": 2026,
+  "apply_start": "2026-12-15",
+  "apply_end": "2026-12-29",
+  "positions": [
+   {
+    "code": "TU",
+    "title": "Telkari Ustası",
+    "place": null,
+    "count": 1,
+    "places": [],
+    "education": [],
+    "kpss_types": [],
+    "department_kpss": [],
+    "min_score": null,
+    "departments": [],
+    "any_department": false,
+    "gender": null,
+    "age_years": null,
+    "age_rule": null,
+    "license_classes": [],
+    "other_conditions": [
+     "Altın-gümüş işlemeciliği konusunda en az 5 yıllık tecrübe sahibi olduğunu barkodlu SGK Hizmet Dökümü veya Çalışma Belgesi ile belgelemek.",
+     "KPSS puanı aranmaz (KPSS muaf); yalnızca mesleki uygulama sınavı sonucuna göre alınır.",
+     "İlgili alanda Yükseköğretim Kurumlarında eğitmenlik yaptığını belgelemek."
+    ],
+    "experience": {
+     "min_days": 1800,
+     "jobs": [
+      "diger"
+     ],
+     "job_text": "altın-gümüş işlemeciliği",
+     "sgk_codes": [],
+     "sector": null,
+     "proof": "Barkodlu SGK Hizmet Dökümü veya Çalışma Belgesi",
+     "cutoff_ref": null,
+     "cutoff": null,
+     "instead": null
+    }
+   },
+   {
+    "code": "DP-T",
+    "title": "Destek Personeli (Tespihçi)",
+    "place": null,
+    "count": 1,
+    "places": [],
+    "education": [
+     "ORTAOGRETIM"
+    ],
+    "kpss_types": [
+     "P94"
+    ],
+    "department_kpss": [],
+    "min_score": 60,
+    "departments": [],
+    "any_department": true,
+    "gender": null,
+    "age_years": null,
+    "age_rule": null,
+    "license_classes": [],
+    "other_conditions": [
+     "Belge: Tespihçilik Ustalık Yeterlilik Belgesine sahip olmak.",
+     "İlgili alanda Yükseköğretim Kurumlarında eğitmenlik yaptığını belgelemek.",
+     "Tespih imalatı ve işlenmesi alanında en az 3 yıl mesleki tecrübeye sahip olduğunu barkodlu SGK Hizmet Dökümü veya Çalışma Belgesi ile belgelemek."
+    ],
+    "experience": {
+     "min_days": 1080,
+     "jobs": [
+      "diger"
+     ],
+     "job_text": "tespih imalatı ve işlenmesi",
+     "sgk_codes": [],
+     "sector": null,
+     "proof": "Barkodlu SGK Hizmet Dökümü veya Çalışma Belgesi",
+     "cutoff_ref": null,
+     "cutoff": null,
+     "instead": null
+    }
+   }
+  ],
+  "general_conditions": [
+   "Türkiye Cumhuriyeti vatandaşı olmak.",
+   "Her kadro için belirlenmiş öğrenim şartlarını taşımak.",
+   "Kamu haklarından mahrum bulunmamak.",
+   "Türk Ceza Kanunu'nun 53. maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikap, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkum olmamak.",
+   "Erkek adaylar için askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak, askerlik çağına gelmişse muvazzaf askerlik hizmetini yapmış, ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+   "657 sayılı Kanun'un 53. maddesi hükümleri saklı kalmak kaydıyla görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+   "Sözleşme yapmaya hak kazanan adaylar hakkında güvenlik soruşturması/arşiv araştırması yapılacak olup sonuca göre işlem yürütülecektir.",
+   "KHK ile kamu görevinden çıkarılmamış olmak.",
+   "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+   "Yurtdışında eğitim görenlerin mezuniyet belgelerinin denkliği ilgili makamlarca onaylanmış olmalıdır.",
+   "Şartlarda belirtilen belge ve sertifikalara ilanın Resmi Gazete'de yayımlandığı tarihinden önce sahip olmak.",
+   "Sözleşme yapmaya hak kazanan adaylar sözleşmede belirtilen görev yerinde ikamet etmek zorundadır."
+  ],
+  "notes": "İlan başlığı 1 personel diyor, ancak tabloda iki pozisyon (Telkari Ustası 1, Destek Personeli (Tespihçi) 1) var; declared_total bu nedenle 2 olarak hesaplanmıştır, ilan metni toplam sayıyı açıkça belirtmemektedir. Telkari Ustası için eğitim düzeyi belirtilmemiştir. Telkari Ustası için 5 yıl 1800 SGK günü olarak, Tespihçi için 3 yıl 1080 gün olarak hesaplanmıştır. Ek olarak, ilan 14. maddesinde belge ve sertifikalara ilanın Resmi Gazete'de yayımlandığı tarihten önce sahip olunması gerektiğini belirtir. Tespihçi pozisyonunda KPSS puanlarına göre yazılı/sözlü sınav yapılmaksızın doğrudan KPSS sırasına göre yerleştirme yapılır. Başvuru ekranından alınan 'Aday Başvuru Bilgileri' belgesi 05/01/2027 17:00'ye kadar Rektörlük Genel Evrak Birimine şahsen teslim edilmelidir (başvuru işlemi)."
+ },
+ "reading": 3
+}
