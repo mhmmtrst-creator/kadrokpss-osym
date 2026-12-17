@@ -1,5 +1,10 @@
 {
  "attempts": {
+  "2afbd308eff18418e672|2026-12-17T13:17:31Z": {
+   "at": "2026-12-17T13:17:46Z",
+   "sonuc": "reddedildi",
+   "usd": 0.3655
+  },
   "39c7a74d5bf127b6b10e|2026-12-15T09:03:15Z": {
    "at": "2026-12-15T09:03:19Z",
    "sonuc": "reddedildi",
@@ -217,9 +222,16 @@
    "sonuc": "kapali"
   },
   "2afbd308eff18418e672": {
-   "at": "2026-12-17T13:01:50Z",
-   "read_at": "2026-12-17T13:01:50Z",
-   "sonuc": "atlandi"
+   "at": "2026-12-17T13:17:32Z",
+   "flags": [
+    "İlan 273 kişilik alım bildiriyor, okunan satırların toplamı 98.",
+    "\"BÜRO PERSONELİ\" kadrosu ön lisans ya da üstünü istiyor ama ne bölüm listesi ne de \"her bölüm\" (any_department) var: uygulama bölüm şartını değerlendiremez.",
+    "\"KORUMA VE GÜVENLİK GÖREVLİSİ\" kadrosu ön lisans ya da üstünü istiyor ama ne bölüm listesi ne de \"her bölüm\" (any_department) var: uygulama bölüm şartını değerlendiremez.",
+    "\"SAĞLIK TEKNİKERİ\" kadrosu ön lisans ya da üstünü istiyor ama ne bölüm listesi ne de \"her bölüm\" (any_department) var: uygulama bölüm şartını değerlendiremez."
+   ],
+   "neden": "düzeltme denendi (0.37 $), kabul edilmedi: kural denetiminden geçmedi: İlan 273 kişilik alım bildiriyor, okunan satırların toplamı 98.",
+   "read_at": "2026-12-17T13:17:31Z",
+   "sonuc": "cozulemedi"
   },
   "2b4327ea83bd717427bc": {
    "at": "2026-12-03T21:02:22Z",
@@ -745,6 +757,16 @@
    "read_at": "2026-12-10T06:32:26Z",
    "sonuc": "temiz"
   },
+  "b832300ed61816fbc634": {
+   "at": "2026-12-17T13:18:17Z",
+   "flags": [
+    "\"SAĞLIK TEKNİKERİ\" kadrosu ön lisans ya da üstünü istiyor ama ne bölüm listesi ne de \"her bölüm\" (any_department) var: uygulama bölüm şartını değerlendiremez.",
+    "\"HEMŞİRE\" kadrosu ön lisans ya da üstünü istiyor ama ne bölüm listesi ne de \"her bölüm\" (any_department) var: uygulama bölüm şartını değerlendiremez.",
+    "\"SAĞLIK FİZİKÇİSİ\" kadrosu ön lisans ya da üstünü istiyor ama ne bölüm listesi ne de \"her bölüm\" (any_department) var: uygulama bölüm şartını değerlendiremez."
+   ],
+   "read_at": "2026-12-17T13:17:31Z",
+   "sonuc": "uyari"
+  },
   "b9f32e146d303e03153c": {
    "at": "2026-12-03T09:16:17Z",
    "read_at": "2026-12-03T09:16:17Z",
@@ -1016,6 +1038,7 @@
   }
  },
  "by_id": {
+  "2afbd308eff18418e672": 1,
   "39c7a74d5bf127b6b10e": 1,
   "3f77ce9414069bcb0dec": 2,
   "85bf9ac883451ee2b8c2": 1,
@@ -1026,6 +1049,6 @@
  },
  "schema": 1,
  "spent": {
-  "2026-12": 1.9257
+  "2026-12": 2.2912
  }
 }
