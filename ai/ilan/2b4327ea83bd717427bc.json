@@ -4,7 +4,7 @@
  "institution": "SELÇUK ÜNİVERSİTESİ",
  "title": "18 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "4 Aralık - 21 Aralık",
- "read_at": "2026-12-03T21:02:21Z",
+ "read_at": "2026-12-16T23:43:42Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 18,
@@ -27,7 +27,14 @@
     ],
     "department_kpss": [],
     "min_score": 60,
-    "departments": [],
+    "departments": [
+     "Hemşirelik",
+     "Hemşirelik ve Sağlık Hizmetleri",
+     "Sağlık Memurluğu",
+     "Evde Bakım Hemşireliği",
+     "Uluslararası Hemşirelik",
+     "Yüksek Hemşirelik Okulu"
+    ],
     "any_department": false,
     "gender": null,
     "age_years": 35,
@@ -159,7 +166,9 @@
    "İlk başvuru tarihi itibarıyla yükseköğretim kurumlarında örgün eğitim öğrencisi (lisans üstü hariç) olarak kaydı bulunmamak.",
    "Arşiv araştırması sonucunun olumlu olması gerekir."
   ],
-  "notes": "Genel şartlarda 657 sayılı Kanun 48/A bentleri 4, 5, 6 ve 7 de aranır. Yaş sınırı genel şart olduğu için her kadroya yazıldı. Hemşire için bölüm adı belirtilmemiş (ilgili bölümler); departments boş bırakıldı."
+  "notes": "Genel şartlarda 657 sayılı Kanun 48/A bentleri 4, 5, 6 ve 7 de aranır. Yaş sınırı genel şart olduğu için her kadroya yazıldı. Hemşire için ilan lisans düzeyindeki ilgili bölümleri istiyor; bölümler ÖSYM'nin hemşire nitelik kodu 4605'teki lisans programları (Hemşirelik, Hemşirelik ve Sağlık Hizmetleri, Sağlık Memurluğu) ile öbür hemşirelik lisans programları (Evde Bakım Hemşireliği, Uluslararası Hemşirelik, Yüksek Hemşirelik Okulu) olarak yazıldı."
  },
- "reading": 3
+ "reading": 3,
+ "korunsun": true,
+ "reading_note": "Elle (2026-12-17): 1 kodlu Hemşire satırının boş bölüm listesi, ilanın 'Lisans düzeyinde eğitim veren ilgili bölümlerinden mezun olmak' şartına dayanarak ÖSYM 4605 nitelik kodundaki üç lisans programı ve uygulamanın program listesindeki öbür üç hemşirelik lisans programıyla (Evde Bakım Hemşireliği, Uluslararası Hemşirelik, Yüksek Hemşirelik Okulu) dolduruldu."
 }
