@@ -4,7 +4,7 @@
  "institution": "GELİR İDARESİ BAŞKANLIĞI",
  "title": "23 SÖZLEŞMELİ TEKNİKER ALACAK",
  "range": "2 Aralık - 9 Aralık",
- "read_at": "2026-12-18T04:45:11Z",
+ "read_at": "2026-12-18T05:00:09Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 23,
@@ -177,14 +177,7 @@
     ],
     "department_kpss": [],
     "min_score": 70,
-    "departments": [],
-    "any_department": false,
-    "gender": null,
-    "age_years": 35,
-    "age_rule": "01.01.2026 tarihi itibarıyla 35 (otuz beş) yaşını doldurmamış olmak (01.01.1991 tarih ve sonraki doğumlular başvurabilecektir.)",
-    "license_classes": [],
-    "other_conditions": [],
-    "departments_ilan": [
+    "departments": [
      "Doğalgaz",
      "Isıtma ve Sıhhi Tesisat Teknolojisi",
      "Sıhhi Tesisat",
@@ -193,8 +186,14 @@
      "Tesisat Teknolojisi",
      "Yapı Tesisat Teknolojisi"
     ],
+    "any_department": false,
+    "gender": null,
+    "age_years": 35,
+    "age_rule": "01.01.2026 tarihi itibarıyla 35 (otuz beş) yaşını doldurmamış olmak (01.01.1991 tarih ve sonraki doğumlular başvurabilecektir.)",
+    "license_classes": [],
+    "other_conditions": [],
     "sozluk": {
-     "geri": "bolum",
+     "yapilamadi": "kapali",
      "olu": [
       "Doğalgaz"
      ]
@@ -270,15 +269,16 @@
   "notes": "Toplam 23 kadro, sözleşmeli (657 sayılı Kanun 4/B). Her unvan için görev yerleri ve sayıları tablodan alındı (Elektrik 5, İnşaat 5, İklimlendirme 3, Tesisat 2, Bilgisayar 8). Üst yaş sınırı genel şart olarak tüm kadrolara uygulandı."
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-11-27T16:35:22Z",
  "sozluk": {
   "tarih": "2026-12-18",
   "cevrilen_satir": 1,
-  "geri_donulen": [
-   3
-  ],
+  "geri_donulen": [],
   "olu": [
    "Doğalgaz"
+  ],
+  "yapilamadi": [
+   3
   ]
- },
- "okuyucu_read_at": "2026-11-27T16:35:22Z"
+ }
 }

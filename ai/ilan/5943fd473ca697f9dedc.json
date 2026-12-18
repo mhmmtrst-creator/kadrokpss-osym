@@ -4,7 +4,7 @@
  "institution": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI",
  "title": "118 KİŞİLİK LİSANS MEZUNU PERSONEL ALICAK",
  "range": "15 Aralık - 21 Aralık",
- "read_at": "2026-12-18T04:45:11Z",
+ "read_at": "2026-12-18T05:00:09Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 118,
@@ -1275,7 +1275,12 @@
     ],
     "department_kpss": [],
     "min_score": null,
-    "departments": [],
+    "departments": [
+     "İşletme",
+     "İktisat",
+     "Ekonomi",
+     "Finans"
+    ],
     "any_department": false,
     "gender": null,
     "age_years": 35,
@@ -1285,14 +1290,8 @@
      "Belge: Son başvuru tarihi itibarıyla geriye dönük son beş yıl içinde alınmış olmak kaydıyla YDS/e-YDS İngilizce sınavından en az (B) düzeyinde puan almış veya ÖSYM tarafından denkliği kabul edilen uluslararası geçerliliğe sahip bir yabancı dil belgesine sahip olmak"
     ],
     "experience": null,
-    "departments_ilan": [
-     "İşletme",
-     "İktisat",
-     "Ekonomi",
-     "Finans"
-    ],
     "sozluk": {
-     "geri": "bolum",
+     "yapilamadi": "kapali",
      "olu": [
       "Finans"
      ]
@@ -1341,7 +1340,12 @@
     ],
     "department_kpss": [],
     "min_score": null,
-    "departments": [],
+    "departments": [
+     "İşletme",
+     "İktisat",
+     "Ekonomi",
+     "Finans"
+    ],
     "any_department": false,
     "gender": null,
     "age_years": 35,
@@ -1349,14 +1353,8 @@
     "license_classes": [],
     "other_conditions": [],
     "experience": null,
-    "departments_ilan": [
-     "İşletme",
-     "İktisat",
-     "Ekonomi",
-     "Finans"
-    ],
     "sozluk": {
-     "geri": "bolum",
+     "yapilamadi": "kapali",
      "olu": [
       "Finans"
      ]
@@ -1407,7 +1405,10 @@
     ],
     "department_kpss": [],
     "min_score": null,
-    "departments": [],
+    "departments": [
+     "Diyetetik",
+     "Beslenme ve Diyetetik"
+    ],
     "any_department": false,
     "gender": null,
     "age_years": 35,
@@ -1415,12 +1416,8 @@
     "license_classes": [],
     "other_conditions": [],
     "experience": null,
-    "departments_ilan": [
-     "Diyetetik",
-     "Beslenme ve Diyetetik"
-    ],
     "sozluk": {
-     "geri": "bolum",
+     "yapilamadi": "kapali",
      "olu": [
       "Diyetetik"
      ]
@@ -1437,18 +1434,19 @@
   "notes": "Her satır kendi kodu ve şartlarıyla ayrı kadro olarak yazıldı (toplam 118). Satır 5'te (100.4M) yaş sınırı hücresi boş olduğundan yaş null bırakıldı. 'Tercih sebebi' maddeleri (B sınıfı sürücü belgesi, Microsoft Office, 35 numaralı satırdaki 2 yıl avukatlık deneyimi vb.) zorunlu şart olmadığı için dahil edilmedi. Satır 35'teki avukatlık deneyimi tercih sebebi olduğundan experience null. Deneyim belgesi için ilan belirli bir belge adı vermiyor. Asgari KPSS puanı ve KPSS yılı ilanda belirtilmemiş."
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-15T12:32:23Z",
  "sozluk": {
   "tarih": "2026-12-18",
   "cevrilen_satir": 9,
-  "geri_donulen": [
-   39,
-   41,
-   43
-  ],
+  "geri_donulen": [],
   "olu": [
    "Finans",
    "Diyetetik"
+  ],
+  "yapilamadi": [
+   39,
+   41,
+   43
   ]
- },
- "okuyucu_read_at": "2026-12-15T12:32:23Z"
+ }
 }

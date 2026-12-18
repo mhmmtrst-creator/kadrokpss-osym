@@ -4,7 +4,7 @@
  "institution": "SİBER GÜVENLİK BAŞKANLIĞI",
  "title": "SÖZLEŞMELİ (4/B) PERSONEL ALIMI İLANI",
  "range": "14 Aralık - 25 Aralık",
- "read_at": "2026-12-18T04:45:11Z",
+ "read_at": "2026-12-18T05:00:09Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 255,
@@ -269,7 +269,15 @@
     ],
     "department_kpss": [],
     "min_score": 70,
-    "departments": [],
+    "departments": [
+     "Büro Yönetimi",
+     "Büro Yönetimi ve Sekreterlik",
+     "Büro Yönetimi ve Yönetici Asistanlığı",
+     "Sekreterlik",
+     "Ofis Teknolojileri ve Yönetimi",
+     "Büro Hizmetleri ve Yönetici Asistanlığı",
+     "Büro Hizmetleri ve Sekreterlik"
+    ],
     "any_department": false,
     "gender": null,
     "age_years": 35,
@@ -279,17 +287,8 @@
      "Bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden de mezun olunabilir"
     ],
     "experience": null,
-    "departments_ilan": [
-     "Büro Yönetimi",
-     "Büro Yönetimi ve Sekreterlik",
-     "Büro Yönetimi ve Yönetici Asistanlığı",
-     "Sekreterlik",
-     "Ofis Teknolojileri ve Yönetimi",
-     "Büro Hizmetleri ve Yönetici Asistanlığı",
-     "Büro Hizmetleri ve Sekreterlik"
-    ],
     "sozluk": {
-     "geri": "bolum",
+     "yapilamadi": "kapali",
      "olu": [
       "Büro Hizmetleri ve Sekreterlik"
      ]
@@ -536,13 +535,17 @@
       "count": 2
      }
     ],
-    "education": [],
+    "education": [
+     "ORTAOGRETIM"
+    ],
     "kpss_types": [
      "P94"
     ],
     "department_kpss": [],
     "min_score": 60,
-    "departments": [],
+    "departments": [
+     "Ahşap Teknolojisi Alanı ve Dallarının herhangi biri"
+    ],
     "any_department": false,
     "gender": null,
     "age_years": 35,
@@ -552,14 +555,8 @@
      "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak"
     ],
     "experience": null,
-    "departments_ilan": [
-     "Ahşap Teknolojisi Alanı ve Dallarının herhangi biri"
-    ],
-    "education_ilan": [
-     "ORTAOGRETIM"
-    ],
     "sozluk": {
-     "geri": "ogrenim",
+     "yapilamadi": "kapali",
      "olu": [
       "Ahşap Teknolojisi Alanı ve Dallarının herhangi biri"
      ]
@@ -1145,17 +1142,18 @@
   "notes": "Genel toplam 255 (merkez 251, İstanbul 4). Teknisyen ve koruma/destek personeli satırlarındaki alan/dal adları departments alanına ilanda yazıldığı gibi yazıldı. Aşçı pozisyonunda aşçılık bölümü mezuniyeti veya sertifika/ustalık belgesi şartı ayrı rota değil, tek koşul olarak yazıldı. Yaş sınırı genel şartta 35 olduğundan her satıra işlendi."
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-14T12:18:05Z",
  "sozluk": {
   "tarih": "2026-12-18",
   "cevrilen_satir": 3,
-  "geri_donulen": [
-   7,
-   14
-  ],
+  "geri_donulen": [],
   "olu": [
    "Büro Hizmetleri ve Sekreterlik",
    "Ahşap Teknolojisi Alanı ve Dallarının herhangi biri"
+  ],
+  "yapilamadi": [
+   7,
+   14
   ]
- },
- "okuyucu_read_at": "2026-12-14T12:18:05Z"
+ }
 }

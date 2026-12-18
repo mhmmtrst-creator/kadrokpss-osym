@@ -4,7 +4,7 @@
  "institution": "KÜLTÜR VE TURİZM BAKANLIĞI",
  "title": "6 SÖZLEŞMELİ RESTORATÖR ALACAK",
  "range": "16 Aralık - 30 Aralık",
- "read_at": "2026-12-18T04:45:11Z",
+ "read_at": "2026-12-18T05:00:09Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 6,
@@ -26,7 +26,15 @@
     "kpss_types": [],
     "department_kpss": [],
     "min_score": null,
-    "departments": [],
+    "departments": [
+     "Kültür Varlıklarını Koruma ve Onarım",
+     "Restorasyon ve Konservasyon",
+     "Taşınabilir Kültür Varlıklarını Koruma ve Onarım",
+     "Sanat Eserleri Konservasyonu ve Restorasyonu",
+     "Rölöve-Restorasyon",
+     "Eser Koruma",
+     "Mimari Restorasyon"
+    ],
     "any_department": false,
     "gender": null,
     "age_years": null,
@@ -53,17 +61,8 @@
      "cutoff": null,
      "instead": null
     },
-    "departments_ilan": [
-     "Kültür Varlıklarını Koruma ve Onarım",
-     "Restorasyon ve Konservasyon",
-     "Taşınabilir Kültür Varlıklarını Koruma ve Onarım",
-     "Sanat Eserleri Konservasyonu ve Restorasyonu",
-     "Rölöve-Restorasyon",
-     "Eser Koruma",
-     "Mimari Restorasyon"
-    ],
     "sozluk": {
-     "geri": "bolum",
+     "yapilamadi": "kapali",
      "olu": [
       "Rölöve-Restorasyon"
      ],
@@ -93,7 +92,14 @@
     "kpss_types": [],
     "department_kpss": [],
     "min_score": null,
-    "departments": [],
+    "departments": [
+     "Kültür Varlıklarını Koruma ve Onarım",
+     "Restorasyon ve Konservasyon",
+     "Taşınabilir Kültür Varlıklarını Koruma ve Onarım",
+     "Rölöve-Restorasyon",
+     "Eser Koruma",
+     "Mimari Restorasyon"
+    ],
     "any_department": false,
     "gender": null,
     "age_years": null,
@@ -111,16 +117,8 @@
      "Belge: İlanın istediği belge (adı uygulamanın listesinde yok), resmî ilandan kontrol edin"
     ],
     "experience": null,
-    "departments_ilan": [
-     "Kültür Varlıklarını Koruma ve Onarım",
-     "Restorasyon ve Konservasyon",
-     "Taşınabilir Kültür Varlıklarını Koruma ve Onarım",
-     "Rölöve-Restorasyon",
-     "Eser Koruma",
-     "Mimari Restorasyon"
-    ],
     "sozluk": {
-     "geri": "bolum",
+     "yapilamadi": "kapali",
      "olu": [
       "Rölöve-Restorasyon"
      ],
@@ -159,20 +157,21 @@
  },
  "reading": 3,
  "deneyim": 1,
+ "okuyucu_read_at": "2026-12-11T18:10:41Z",
  "sozluk": {
   "tarih": "2026-12-18",
   "cevrilen_satir": 0,
-  "geri_donulen": [
-   0,
-   1
-  ],
+  "geri_donulen": [],
   "olu": [
    "Rölöve-Restorasyon"
+  ],
+  "yapilamadi": [
+   0,
+   1
   ],
   "belge": [
    0,
    1
   ]
- },
- "okuyucu_read_at": "2026-12-11T18:10:41Z"
+ }
 }

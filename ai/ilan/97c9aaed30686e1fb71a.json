@@ -4,7 +4,7 @@
  "institution": "GAZİ ÜNİVERSİTESİ",
  "title": "20 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "14 Aralık - 29 Aralık",
- "read_at": "2026-12-18T04:45:11Z",
+ "read_at": "2026-12-18T05:00:09Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 20,
@@ -205,7 +205,14 @@
     ],
     "department_kpss": [],
     "min_score": 60,
-    "departments": [],
+    "departments": [
+     "Acil Bakım Teknikerliği",
+     "Acil Yardım Teknikerliği",
+     "Ambulans ve Acil Bakım Teknikerliği",
+     "Paramedik",
+     "Acil Yardım, Ambulans ve Acil Bakım",
+     "İlk ve Acil Yardım"
+    ],
     "any_department": false,
     "gender": null,
     "age_years": null,
@@ -215,16 +222,8 @@
      "Vardiyalı sistemde çalışmasına engel bir durumu bulunmamak."
     ],
     "experience": null,
-    "departments_ilan": [
-     "Acil Bakım Teknikerliği",
-     "Acil Yardım Teknikerliği",
-     "Ambulans ve Acil Bakım Teknikerliği",
-     "Paramedik",
-     "Acil Yardım, Ambulans ve Acil Bakım",
-     "İlk ve Acil Yardım"
-    ],
     "sozluk": {
-     "geri": "bolum",
+     "yapilamadi": "kapali",
      "olu": [
       "Acil Yardım, Ambulans ve Acil Bakım"
      ]
@@ -248,15 +247,16 @@
   "notes": "Genel şartlarda 'başvuru sırasında e-Devlet'ten alınan belgeler' dışarıda bırakıldı. Pozisyon 2 için 'Herhangi bir ortaöğretim kurumundan mezun olmak' olarak yazıldı; 1 ve 2 numaralı pozisyonlarda doğum tarihi şartı (01.01.1991 ve sonrası) yaş sınırı olarak ayrıca age_rule'a yazılmadı, other_conditions'a yazıldı. Görev yeri belirtilmemiştir."
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-14T12:18:05Z",
  "sozluk": {
   "tarih": "2026-12-18",
   "cevrilen_satir": 0,
-  "geri_donulen": [
-   6
-  ],
+  "geri_donulen": [],
   "olu": [
    "Acil Yardım, Ambulans ve Acil Bakım"
+  ],
+  "yapilamadi": [
+   6
   ]
- },
- "okuyucu_read_at": "2026-12-14T12:18:05Z"
+ }
 }

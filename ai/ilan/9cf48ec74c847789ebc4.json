@@ -4,7 +4,7 @@
  "institution": "TARIM VE ORMAN BAKANLIĞI",
  "title": "128 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "14 Aralık - 20 Aralık",
- "read_at": "2026-12-18T04:45:11Z",
+ "read_at": "2026-12-18T05:00:09Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 128,
@@ -1105,23 +1105,15 @@
       "count": 1
      }
     ],
-    "education": [],
+    "education": [
+     "ORTAOGRETIM"
+    ],
     "kpss_types": [
      "P94"
     ],
     "department_kpss": [],
     "min_score": 50,
-    "departments": [],
-    "any_department": false,
-    "gender": null,
-    "age_years": null,
-    "age_rule": null,
-    "license_classes": [],
-    "other_conditions": [
-     "Lise ve dengi okulların (ortaöğretim kurumlarının) sayılan alan ve dallarından mezun olmak.",
-     "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak."
-    ],
-    "departments_ilan": [
+    "departments": [
      "Aile ve Tüketici Hizmetleri Alanı ve Dalları",
      "Büro Yönetimi Alanı ve Dalları",
      "Büro Yönetimi ve Yönetici Asistanlığı Alanı ve Dalları",
@@ -1135,11 +1127,17 @@
      "Aile ve Tüketici Hizmetleri Alanı - Ev Ekonomisi Dalı",
      "Konaklama ve Seyahat Hizmetleri Alanı - Turizm / Otelcilik ve Turizm Dalı"
     ],
-    "education_ilan": [
-     "ORTAOGRETIM"
+    "any_department": false,
+    "gender": null,
+    "age_years": null,
+    "age_rule": null,
+    "license_classes": [],
+    "other_conditions": [
+     "Lise ve dengi okulların (ortaöğretim kurumlarının) sayılan alan ve dallarından mezun olmak.",
+     "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak."
     ],
     "sozluk": {
-     "geri": "ogrenim",
+     "yapilamadi": "kapali",
      "olu": [
       "Aile ve Tüketici Hizmetleri Alanı ve Dalları",
       "Büro Yönetimi Alanı ve Dalları",
@@ -1201,12 +1199,11 @@
  },
  "reading": 3,
  "kariyer_kapisi": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
+ "okuyucu_read_at": "2026-12-11T14:32:55Z",
  "sozluk": {
   "tarih": "2026-12-18",
   "cevrilen_satir": 2,
-  "geri_donulen": [
-   14
-  ],
+  "geri_donulen": [],
   "olu": [
    "Aile ve Tüketici Hizmetleri Alanı ve Dalları",
    "Büro Yönetimi Alanı ve Dalları",
@@ -1219,7 +1216,9 @@
    "Aile ve Tüketici Hizmetleri Alanı - Beslenme ve Ev Yönetimi Dalı",
    "Aile ve Tüketici Hizmetleri Alanı - Ev Ekonomisi Dalı",
    "Konaklama ve Seyahat Hizmetleri Alanı - Turizm / Otelcilik ve Turizm Dalı"
+  ],
+  "yapilamadi": [
+   14
   ]
- },
- "okuyucu_read_at": "2026-12-11T14:32:55Z"
+ }
 }

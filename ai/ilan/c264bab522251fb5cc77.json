@@ -4,7 +4,7 @@
  "institution": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ",
  "title": "23 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "8 Aralık - 22 Aralık",
- "read_at": "2026-12-18T04:45:11Z",
+ "read_at": "2026-12-18T05:00:09Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -147,7 +147,13 @@
     ],
     "department_kpss": [],
     "min_score": 60,
-    "departments": [],
+    "departments": [
+     "Tıbbi Laboratuvar Teknikleri",
+     "Sağlık Laboratuvarı",
+     "Tıbbi Laboratuvar",
+     "Tıbbi Laboratuvar Teknikerliği",
+     "Tıbbi Laboratuvar Teknolojisi"
+    ],
     "any_department": false,
     "gender": null,
     "age_years": 35,
@@ -157,15 +163,8 @@
      "Görevini devamlı yapmasına engel teşkil edecek sağlık problemi bulunmamak.",
      "Yükseköğretim kurumlarında örgün öğretim öğrencisi olarak kaydı bulunmamak (açık öğretim hariç)."
     ],
-    "departments_ilan": [
-     "Tıbbi Laboratuvar Teknikleri",
-     "Sağlık Laboratuvarı",
-     "Tıbbi Laboratuvar",
-     "Tıbbi Laboratuvar Teknikerliği",
-     "Tıbbi Laboratuvar Teknolojisi"
-    ],
     "sozluk": {
-     "geri": "bolum",
+     "yapilamadi": "kapali",
      "olu": [
       "Tıbbi Laboratuvar Teknikerliği",
       "Tıbbi Laboratuvar Teknolojisi"
@@ -316,19 +315,20 @@
   "notes": "İlan başlığı 23 kişi diyor ancak ilan metni toplam sayı belirtmiyor; satırların toplamı 22 (1+1+1+6+2+1+5+1+5). Başlıktaki 23 ile fark var, declared_total null bırakıldı. Başvuru tarihleri belgede 2026 olarak yazılı. KPSS puan yılı 2026. BR02 görev yeri Akseki Meslek Yüksekokulu olarak alındı. Psikolog satırında klinik psikolog tescili belge şartı olarak yazıldı."
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-07T21:06:25Z",
  "sozluk": {
   "tarih": "2026-12-18",
   "cevrilen_satir": 0,
-  "geri_donulen": [
-   4
-  ],
+  "geri_donulen": [],
   "olu": [
    "Tıbbi Laboratuvar Teknikerliği",
    "Tıbbi Laboratuvar Teknolojisi"
   ],
+  "yapilamadi": [
+   4
+  ],
   "belge": [
    0
   ]
- },
- "okuyucu_read_at": "2026-12-07T21:06:25Z"
+ }
 }

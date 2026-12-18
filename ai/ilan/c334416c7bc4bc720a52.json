@@ -4,7 +4,7 @@
  "institution": "T.C.DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
  "title": "47 ENGELLİ VE 20 ESKİ HÜKÜMLÜ/TMY İŞÇİ ALACAK",
  "range": "14 Aralık - 18 Aralık",
- "read_at": "2026-12-18T04:45:11Z",
+ "read_at": "2026-12-18T05:00:09Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 67,
@@ -168,25 +168,14 @@
       "count": 2
      }
     ],
-    "education": [],
+    "education": [
+     "ORTAOGRETIM",
+     "ONLISANS"
+    ],
     "kpss_types": [],
     "department_kpss": [],
     "min_score": null,
-    "departments": [],
-    "any_department": false,
-    "gender": null,
-    "age_years": 46,
-    "age_rule": "İlan tarihi itibarıyla 46 yaşından gün almamış olmak",
-    "license_classes": [],
-    "other_conditions": [
-     "Engelli olmak ve Belge: Geçerli Engelli Sağlık Kurulu Raporu (Sağlık Bakanlığı tarafından yetkilendirilmiş hastanelerden alınmış) bulunmak.",
-     "İlan tarihi itibarıyla belirtilen ortaöğretim (meslek lisesi) bölümlerinden veya meslek yüksekokulu (MYO) programlarından herhangi birinden mezun olmak.",
-     "Üst öğrenimi bitirenler de başvurabilir; işe başlama işlemlerinde ortaöğretim veya meslek yüksekokulu öğrenimi dikkate alınır.",
-     "İlan tarihinden önce başvurduğu işyerinin bulunduğu il sınırlarında ikamet ediyor olmak.",
-     "İşe başlatılacak adayın askerlikle ilişiğinin bulunmaması; terhis, tecil, bedelli askerlik veya muafiyet belgelerinden birini ibraz edebilmek."
-    ],
-    "experience": null,
-    "departments_ilan": [
+    "departments": [
      "Elektrik",
      "Elektronik",
      "Elektrik Elektronik",
@@ -217,12 +206,21 @@
      "Raylı Sistemler Teknolojisi",
      "Raylı Sistemler Makinistlik"
     ],
-    "education_ilan": [
-     "ORTAOGRETIM",
-     "ONLISANS"
+    "any_department": false,
+    "gender": null,
+    "age_years": 46,
+    "age_rule": "İlan tarihi itibarıyla 46 yaşından gün almamış olmak",
+    "license_classes": [],
+    "other_conditions": [
+     "Engelli olmak ve Belge: Geçerli Engelli Sağlık Kurulu Raporu (Sağlık Bakanlığı tarafından yetkilendirilmiş hastanelerden alınmış) bulunmak.",
+     "İlan tarihi itibarıyla belirtilen ortaöğretim (meslek lisesi) bölümlerinden veya meslek yüksekokulu (MYO) programlarından herhangi birinden mezun olmak.",
+     "Üst öğrenimi bitirenler de başvurabilir; işe başlama işlemlerinde ortaöğretim veya meslek yüksekokulu öğrenimi dikkate alınır.",
+     "İlan tarihinden önce başvurduğu işyerinin bulunduğu il sınırlarında ikamet ediyor olmak.",
+     "İşe başlatılacak adayın askerlikle ilişiğinin bulunmaması; terhis, tecil, bedelli askerlik veya muafiyet belgelerinden birini ibraz edebilmek."
     ],
+    "experience": null,
     "sozluk": {
-     "geri": "ogrenim",
+     "yapilamadi": "kapali",
      "olu": [
       "Makine Teknolojisi",
       "Raylı Sistemler Mekatronik",
@@ -398,18 +396,19 @@
   "notes": "Toplam 67 işçi: 47 engelli (Sanatsız İşçi) ve 20 eski hükümlü/TMY (Demiryolu Hattı Bakım Onarımcısı). Alım noter huzurunda kura ile yapılır. Başvuru tarihleri olarak İŞKUR'da iş gücü taleplerinin yayımlanacağı 14-18 Aralık 2026 tarihleri alındı. Engelli satırında lise ve MYO bölümleri tek listede birleştirildi, tekrar edenler bir kez yazıldı."
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-14T12:18:05Z",
  "sozluk": {
   "tarih": "2026-12-18",
   "cevrilen_satir": 1,
-  "geri_donulen": [
-   0
-  ],
+  "geri_donulen": [],
   "olu": [
    "Makine Teknolojisi",
    "Raylı Sistemler Mekatronik",
    "Metal Teknolojisi",
    "Raylı Sistemler İnşaat"
+  ],
+  "yapilamadi": [
+   0
   ]
- },
- "okuyucu_read_at": "2026-12-14T12:18:05Z"
+ }
 }

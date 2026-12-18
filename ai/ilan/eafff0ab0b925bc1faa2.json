@@ -4,7 +4,7 @@
  "institution": "İPEKYOLU KALKINMA AJANSI",
  "title": "2 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "6 Ocak - 20 Ocak",
- "read_at": "2026-12-18T04:45:11Z",
+ "read_at": "2026-12-18T05:00:09Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -37,35 +37,7 @@
      "P34",
      "P39"
     ],
-    "department_kpss": [],
-    "min_score": 80,
-    "departments": [],
-    "any_department": false,
-    "gender": null,
-    "age_years": null,
-    "age_rule": null,
-    "license_classes": [],
-    "other_conditions": [
-     "En az dört yıllık lisans eğitimi veren yükseköğretim kurumlarından veya denkliği YÖK tarafından kabul edilen yurt içi ya da yurt dışı yükseköğretim kurumlarından mezun olmak.",
-     "Belge: Son başvuru tarihinden önceki 5 yıl içinde İngilizce YDS/E-YDS sınavından en az (C) düzeyinde puan veya dil yeterliği bakımından denkliği kabul edilen, geçerlilik süresi dolmamış uluslararası geçerliliği bulunan başka bir sınavdan (C) düzeyine karşılık gelen puan belgesi (YÖKDİL kabul edilmez).",
-     "Tablo 2'de belirtilen puan türlerinden birinden mezun olunan öğrenim dalına göre en az 80 KPSS puanı almış olmak."
-    ],
-    "experience": null,
-    "departments_ilan": [
-     "Mühendislik Bölümleri",
-     "İşletme",
-     "İktisat",
-     "İstatistik",
-     "Ekonometri",
-     "Çalışma Ekonomisi ve Endüstri İlişkileri",
-     "Hukuk",
-     "Maliye",
-     "Kamu Yönetimi",
-     "Siyaset Bilimi ve Kamu Yönetimi",
-     "Uluslararası İlişkiler",
-     "Siyaset Bilimi ve Uluslararası İlişkiler"
-    ],
-    "department_kpss_ilan": [
+    "department_kpss": [
      {
       "department": "Mühendislik Bölümleri",
       "kpss_types": [
@@ -273,8 +245,34 @@
       ]
      }
     ],
+    "min_score": 80,
+    "departments": [
+     "Mühendislik Bölümleri",
+     "İşletme",
+     "İktisat",
+     "İstatistik",
+     "Ekonometri",
+     "Çalışma Ekonomisi ve Endüstri İlişkileri",
+     "Hukuk",
+     "Maliye",
+     "Kamu Yönetimi",
+     "Siyaset Bilimi ve Kamu Yönetimi",
+     "Uluslararası İlişkiler",
+     "Siyaset Bilimi ve Uluslararası İlişkiler"
+    ],
+    "any_department": false,
+    "gender": null,
+    "age_years": null,
+    "age_rule": null,
+    "license_classes": [],
+    "other_conditions": [
+     "En az dört yıllık lisans eğitimi veren yükseköğretim kurumlarından veya denkliği YÖK tarafından kabul edilen yurt içi ya da yurt dışı yükseköğretim kurumlarından mezun olmak.",
+     "Belge: Son başvuru tarihinden önceki 5 yıl içinde İngilizce YDS/E-YDS sınavından en az (C) düzeyinde puan veya dil yeterliği bakımından denkliği kabul edilen, geçerlilik süresi dolmamış uluslararası geçerliliği bulunan başka bir sınavdan (C) düzeyine karşılık gelen puan belgesi (YÖKDİL kabul edilmez).",
+     "Tablo 2'de belirtilen puan türlerinden birinden mezun olunan öğrenim dalına göre en az 80 KPSS puanı almış olmak."
+    ],
+    "experience": null,
     "sozluk": {
-     "geri": "bolum",
+     "yapilamadi": "kapali",
      "olu": [
       "Mühendislik Bölümleri"
      ]
@@ -341,15 +339,16 @@
   "notes": "KPSS yılı 2025 ve 2026 olarak iki yıl belirtildiği için kpss_year boş bırakıldı. Uzman Personel için Tablo-2'deki 'alınacak kişi sayısı 1' iki satıra yayılan hücredir; ilan girişinde toplam 1 uzman denmiştir, bu yüzden tek kadro yazıldı. Tercih sebepleri koşul değildir, dışarıda bırakıldı."
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-14T12:18:05Z",
  "sozluk": {
   "tarih": "2026-12-18",
   "cevrilen_satir": 0,
-  "geri_donulen": [
-   0
-  ],
+  "geri_donulen": [],
   "olu": [
    "Mühendislik Bölümleri"
+  ],
+  "yapilamadi": [
+   0
   ]
- },
- "okuyucu_read_at": "2026-12-14T12:18:05Z"
+ }
 }
