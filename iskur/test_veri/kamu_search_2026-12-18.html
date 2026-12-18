@@ -1,0 +1,2558 @@
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head><title>
+	Türkiye İş Kurumu - Açık İş İlanları
+</title><meta http-equiv="Content-Type" content="text/html;charset=utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /></head>
+<body>
+    <form method="post" action="./AcikIsIlanAra.aspx" onsubmit="javascript:return WebForm_OnSubmit();" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="kisaltildi-sayfa1" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZHLPux4K3ZFOoHq9iEU6HeTBvzpMC8BN9dWhEi-Ve-rG19hLHQ2&amp;t=639319675518729781" type="text/javascript"></script>
+
+
+<script type="text/javascript">
+//<![CDATA[
+
+            function YerChanged()
+            {
+                //alert('1');
+                //alert('ctl04_ctlCalismaYeri - ctl04_ctlUlke - ctl04_ctlIl - ctl04_ctlIlce');
+
+                var yer = document.getElementById('ctl04_ctlCalismaYeri') ;
+                //alert(yer);
+                var ulke = document.getElementById('ctl04_ctlUlke') ;
+                var sehir = document.getElementById('ctl04_ctlIl') ;
+                var ilce = document.getElementById('ctl04_ctlIlce') ;
+                var turkiye = 8 ;
+                
+                if(yer.value == '1')
+                {
+                    ulke.selectedIndex = 0;
+                    ulke.disabled = true;
+                    var ind=0;
+                    for ( ; ind<ulke.options.length; ind++ )
+                        if(ulke.options[ind].value == turkiye) //turkiye
+                        {  ulke.options[ind].selected = true; break; }
+                    sehir.disabled = false;
+                    sehir.selectedIndex = 0;
+                    ilce.disabled = false;
+                    ilce.selectedIndex = 0;
+                }
+                else if(yer.value == '0')
+                {
+                    ulke.disabled = false;
+                    ulke.selectedIndex = 0;
+                    sehir.disabled = true;
+                    sehir.selectedIndex = 0;
+                    ilce.disabled = true;
+                    ilce.selectedIndex = 0;
+                }
+                else
+                {
+                    ulke.selectedIndex = 0;
+                    ulke.disabled = true;
+                    sehir.selectedIndex = 0;
+                    sehir.disabled = true;
+                    ilce.disabled = true;
+                    ilce.selectedIndex = 0;
+                }
+            }
+            function UlkeChanged()
+            {
+                var yer = document.getElementById('ctl04_ctlCalismaYeri') ;
+                var ulke = document.getElementById('ctl04_ctlUlke') ;
+                var sehir = document.getElementById('ctl04_ctlIl') ;
+                var ilce = document.getElementById('ctl04_ctlIlce') ;
+                var turkiye = 8 ;
+                
+                if(yer.value == '1')
+                {
+                    ulke.selectedIndex = 0;
+                    ulke.disabled = true;
+                    var ind=0;
+                    for ( ; ind<ulke.options.length; ind++ )
+                        if(ulke.options[ind].value == turkiye) //turkiye
+                        {  ulke.options[ind].selected = true; break; }
+                }
+                else if(yer.value == '0')
+                {
+                    ulke.disabled = false;
+                    if(ulke.value == turkiye)
+                    {  alert('Türkiye seçilemez.'); ulke.selectedIndex = 0;   }
+                }
+                else
+                {
+                    ulke.selectedIndex = 0;
+                    ulke.disabled = true;
+                    sehir.selectedIndex = 0;
+                    sehir.disabled = true;
+                    ilce.disabled = true;
+                    ilce.selectedIndex = 0;
+                }
+            }
+            //]]>
+</script>
+
+<script type="text/javascript" src="/ajaxpro/prototype.ashx"></script>
+<script type="text/javascript" src="/ajaxpro/core.ashx"></script>
+<script type="text/javascript" src="/ajaxpro/converter.ashx"></script>
+<script type="text/javascript" src="/ajaxpro/Iskur.Shared.Web.Controls.General.ListBoxes.IskurAjaxParameterComboBox,Iskur.Shared.ashx"></script>
+
+<script src="/WebResource.axd?d=4Z8fsCksghgAVVYZWikO6QQSLX0U6AUAHC_SLC3szY5c-jk1XMe1Bye5Pvj-r3myt-nIsGvMmdjnQK3o_ACpTRRVYkW5wvDjTmGaargR5MXPAQr5qdQdu9G1pFto7lC3z1_hkw2&amp;t=639331381520000000" type="text/javascript"></script>
+<script src="/WebResource.axd?d=dRiBGPdejDvRSZACHjQpqAQQI20lDOB-ssxlk5KRHWf0QqCclrkyP6FmB3oUhZOFWce8WSR2llbUyecg36gr8hktKu_U2JMdSRQToXDhxoneorphKnt7gC-8WdjAyhsyutc2Yw2&amp;t=639331381520000000" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+
+
+var fname = "Türkiye İş Kurumu - Açık İş İlanları";
+
+var timeToExpire ;
+var intervalTime ;
+var shouldTimeOut ;
+var timeOut;
+var header = false;
+
+function getDestinationWindow()
+{
+    var destinationWindow;
+    if( window.parent)
+        destinationWindow = window.parent ;
+    else if( window.opener)
+        destinationWindow = window.opener ;
+    else if( window.top )
+        destinationWindow = window.top ;
+
+    return destinationWindow;
+}
+
+function getScriptingWindow()
+{
+    var scriptingWindow = window;
+    var destinationWindow = getDestinationWindow();
+    if(destinationWindow)
+    {
+        if(destinationWindow.callTimeOutMessage)
+        {
+            if(destinationWindow.getScriptingWindow)
+            {
+                scriptingWindow = destinationWindow.getScriptingWindow;
+            }
+        }
+    }
+    
+    return scriptingWindow;
+}
+
+function Uzat()
+{
+    var scriptingWindow = getDestinationWindow();
+
+    if(scriptingWindow && scriptingWindow.Uzat && window != scriptingWindow)
+        scriptingWindow.Uzat();
+    else if(header == true)
+    {
+        clearTimeout(timeOut);
+        timeToExpire = 0;
+        timeOut = setTimeout("callTimeOutMessage();",10000);
+    }
+}
+
+
+
+//]]>
+</script>
+
+<script src="/Misc/Js/MessageBoxAjaxExtesions.js" type="text/javascript"></script>
+<script src="/WebResource.axd?d=E1kycqiRljbjMUX9Ih7CexhbUUiwYtZRuack6RK2VYQO-lNLY6jXwIlM1J6oixhujUVK1bbxIaUVswsJOus-6ka5ytahUKKHE_WbvsW0DdgCQNIHUmwvbGtig-RIkZ9QpTYrup8jO-enHFgXGOR4e9atSBE1&amp;t=639331381520000000" type="text/javascript"></script>
+<script src="/Misc/Js/MessageBox.js" type="text/javascript"></script>
+<script src="/WebResource.axd?d=0Hq-3ai5RY-vv1wU1un-XoTbFuL9yjGTTZrERANEvXdw_wjIHf9ypuV4QamRN0bLgEbLXrYuCjYzWx6AgvvGA9YBDncouthH-axW5vi3OC6hJGAC17s5NOajBGuG156dIW6H9_udZhnubs9SOfqbAQViDCT890VUXBLhUmTbY-WUuuv20&amp;t=639331384040000000" type="text/javascript"></script>
+<script src="/WebResource.axd?d=uNFXZB0hwRoqcQyXUVObTY-6VNaMHkl21T5bQEVcaPA_vXPxtvpNidKeWkAByw1PpGulQ7Ci8EAHEV7GGMQDlPkdF8HF6VQAV5wGAWg5oyZzNzlYjadk-S6LxqxojmnsQGmkt2YbucQi12pZu9n10-Tz71jSQtKjkF9rw-Pu2NkN-GMG0&amp;t=639331381520000000" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=1HpV3OVB0CaEXoaafcqmhvHaonTamf33Mevpio93agSg7DcrBSIbEu4AW7ZZZZcFT-CyLWFDtOeM_igBgaVLAstKNfFM9Sc1lhXNGEA2shBInyJ93FtAZoqwBeuiHSEKf64w4w2&amp;t=3a94bf76" type="text/javascript"></script>
+<script src="/WebResource.axd?d=AGSrmhMchTqHskf9OTMJ2-CHIuPXYXkRQwpx2op-2S9uECGN2byIe4zGlj5IbmOoSTpKVMVs4UuMq26S-BDRCQ26rYtXSVyALTzx9mqA8KeWRR7PZc62owjpGcj8AYjseP0SpGFeTvJlxenCPyFgKNXNjAo1&amp;t=639331381520000000" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=uHIkleVeDJf4xS50Krz-yOtXKuhQAhHhU2IvAWkL9DX3bos6J-QrzOW0dThQKGCdnaqpBAB2CuVBgjivsA_Bl_NFrP_HNwpIcD221WBnqF4xWcTsUfegD95fV9DDIFJ6bssRHBW-NxxLjl67HyMCiaqc7lY1&amp;t=1aa034c7" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=Jw6tUGWnA15YEa3ai3FadEv3x6fcqNb7R3Cgtaa8J3-3WfrAtbWI5OrbdcIK7ctzuEdZ-fP-qSfdLWe1N_zqENihgZy8491tikUECFQBX_J4VvusPeRT3CaPjj4gcwBixS3xmFBBZCDDnxsG3_7v2QG2ipc1&amp;t=1aa034c7" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+function WebForm_OnSubmit() {
+if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() == false) return false;activateWaitDialog();
+return true;
+}
+//]]>
+</script>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="54868364" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="kisaltildi-sayfa1" />
+</div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl04$pageScriptManager', 'form1', ['tctl04$updatePanelGeneralContainer','','tctl04$ctlPageTop$ucUserLogin$upUserLogin',''], [], [], 90, '');
+//]]>
+</script>
+
+
+<div id="ctl04_updatePanelGeneralContainer">
+	
+        <div id="ctl04_ctlMessageBox_divContainer" class="messagebox" name="divContainer">
+    <div class="messagebox-inner">
+        <div class="messagebox-text">
+            <div id="ctl04_ctlMessageBox_divContainerInner" class="alert">
+                <button id="ctl04_ctlMessageBox_messageBoxCloseButton" type="button" class="close" style="display:none;" onClick="MessageBox_ctl04_ctlMessageBox_divContainer.StopTheTimer();">&times;</button>
+                
+                <span id="ctl04_ctlMessageBox_lblMessage" style="font-weight:bold;"></span>
+                <br />
+                <br />
+                <span id="ctl04_ctlMessageBox_btnClose" style="cursor: pointer;" class="btn btn-small" onClick="MessageBox_ctl04_ctlMessageBox_divContainer.StopTheTimer();">Tamam</span>
+            </div>
+        </div>
+    </div>
+    <div id="ctl04_ctlMessageBox_divMessageBoxContainerBack" class="messagebox-back"></div>
+</div>
+    
+</div>
+
+
+
+<link href="/Assets/css/iskur.portal.override.min.css?v=202602191725" rel="stylesheet" />
+<link href="/Assets/css/bootstrap.min.css" rel="stylesheet" />
+<link href="/Assets/css/bootstrap-responsive.min.css" rel="stylesheet" />
+<link href="/Assets/css/bootstrap.override.min.css?v=202602191725" rel="stylesheet" />
+<link href="/Assets/css/bootstrap-switch.min.css" rel="stylesheet" />
+<link href="/Assets/css/jquery-ui.min.css" rel="stylesheet" />
+<link href="/Assets/css/select2.min.css" rel="stylesheet" />
+<link href="/Assets/css/select2-bootstrap.min.css" rel="stylesheet" />
+<link href="/Assets/css/iskur.portal.shared.min.css?v=202602191725" rel="stylesheet" />
+<link href="/Assets/font-awesome/7.2.0/css/all.min.css" rel="stylesheet" />
+<link href="/Assets/css/fontawesome.override.css?v=202602191725" rel="stylesheet" />
+<link href="/Assets/css/toastr.min.css" rel="stylesheet" />
+<link href="/Assets/packages/chosen-multiselect/chosen.css" rel="stylesheet" />
+<link href="/Assets/css/iskur-icon-pack.css" rel="stylesheet" />
+<!--[if IE 7]>
+    <link rel="stylesheet" href="/Assets/css/iskur.portal.ie7.min.css?v=202602191725" type="text/css" media="screen" />
+    <link rel="stylesheet" href="/Assets/font-awesome/css/font-awesome-ie7.min.css?v=202602191725">
+    <![endif]-->
+<script src="/Assets/js/jquery-1.11.0.min.js" type="text/javascript"></script>
+<!--[if lt IE 9]><script src="/Assets/js/html5shiv.js" type="text/javascript"></script><![endif]-->
+<script src="/Assets/js/jquery-ui-1.10.4.custom.min.js" type="text/javascript"></script>
+<script src="/Assets/js/jquery.maskedinput.min.js" type="text/javascript"></script>
+<script src="/Assets/js/bootstrap.min.js" type="text/javascript"></script>
+<script src="/Assets/js/select2.js" type="text/javascript"></script>
+<script src="/Assets/js/select2_locale_tr.js" type="text/javascript"></script>
+<script src="/Assets/js/bootstrap-switch.min.js" type="text/javascript"></script>
+<script src="/Assets/js/iskur.portal.shared.js?v=202602191725" type="text/javascript"></script>
+<script src="/Assets/js/iskur-domainsetter.js" type="text/javascript"></script>
+<script src="/Assets/js/toastr.min.js" type="text/javascript"></script>
+<script src="/Assets/packages/chosen-multiselect/chosen.jquery.js" type="text/javascript"></script>
+
+
+<!-- Google Analytics [Start] - [Bu Kod sadece prodda olacak. Esitleme yapmayınız! 2016-10-03 Caglar D.] -->
+<script>(function (i, s, o, g, r, a, m) {i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {(i[r].q = i[r].q || []).push(arguments)}, i[r].l = 1 * new Date(); a = s.createElement(o),m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)})(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');ga('create', 'UA-127495131-1', 'auto');ga('send', 'pageview');</script>
+<!-- /Google Analytics [End] -->
+
+<!-- Yandex Metrica [Start] - [Bu Kod sadece prodda olacak. Esitleme yapmayınız! 2023-03-22 Caglar D.] -->
+<script type='text/javascript'>(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js', 'ym');ym(92907703, 'init', {clickmap:true,trackLinks:true,accurateTrackBounce:true});</script><noscript><div><img src='https://mc.yandex.ru/watch/92907703' style='position:absolute; left:-9999px;' alt='' /></div></noscript>
+<!-- /Yandex Metrica [End] -->
+
+
+
+<script type="text/javascript">
+    function setGenisEkran() { try { $("#div-container").attr("class", "container-fluid"); $("#div-row").attr("class", "row-fluid"); createCookie("iskurPortalEkran", "genis", 10); $("#div-ekran-ayari").text(" (Geniş)"); } catch (err) { alert(err.message); } return true; }
+    function setNormalEkran() { try { $("#div-container").attr("class", "container"); $("#div-row").attr("class", "row"); createCookie("iskurPortalEkran", "normal", 10); $("#div-ekran-ayari").text(" (Normal)"); } catch (err) { alert(err.message); } return true; }
+    function initEkran() { if (getCookie("iskurPortalEkran") == "genis") setGenisEkran(); else setNormalEkran(); }
+    $(function () { try { initEkran(); } catch (err) { } });
+</script>
+
+<div class="navbar navbar-fixed-top">
+    <div class="navbar-inner">
+        <div class="container">
+            <button type="button" class="btn btn-navbar" data-toggle="collapse" data-target=".nav-collapse">
+                <span class="fa-solid fa-bars"></span>
+            </button>
+            <a class="brand"><span id="ctl04_ctlPageTop_lblEsube">İŞKUR E-ŞUBE</span></a>
+           
+            <div class="nav-collapse collapse">
+                <div id="divAnasayfa">
+                    <ul class="nav">
+                        <li><a href="/" id="ctl04_ctlPageTop_hrefAnasayfa"><i class="fa-solid fa-house"></i>&nbsp;<span id="ctl04_ctlPageTop_lblAnasayfaLinkText">Anasayfa</span></a></li>
+                        
+                    </ul>
+                </div>
+                
+<link href="/Assets/css/iskur.menu.css?v=1.1.3" rel="stylesheet" />
+<script src="/Assets/js/iskur.menu.js?v=1.1.3" type="text/javascript"></script>
+
+<div id="ctl04_ctlPageTop_ctlMenu_divMenu_ctlMenu"></div>
+<input type="hidden" name="ctl04$ctlPageTop$ctlMenu$hdnMenuParameters" id="ctl04_ctlPageTop_ctlMenu_hdnMenuParameters" value="ShowHomePage=False&amp;UseDefaultImage=True&amp;AraBirimKodu=&amp;MenuHtmlText=&amp;DefaultIconCss=fa-solid+fa-folder-plus&amp;DefaultSubIconCss=fa-regular+fa-rectangle-list&amp;DefaultHomeURL=%7e%2f&amp;ApplicationCode=PORTAL&amp;MenuHashKey=27cf4881ce85bf8e828186079467a1e4f4a958740fb05055034b46d3fb6ef920" />
+
+<script type="text/javascript">
+    $(document).ready(function () {
+        var menuId = 'ctl04_ctlPageTop_ctlMenu_divMenu_ctlMenu';
+        hizliArama.baslat(menuId);
+
+        if ($('#ctl04_ctlPageTop_ctlMenu_hdnMenuParameters').val().length != 0) {
+            $('#ctl04_ctlPageTop_ctlMenu_divMenu_ctlMenu').html(initializeMenuLoading());
+            $('#ctl04_ctlPageTop_ctlMenu_divMenu_ctlMenu').load('/api/menuapi/createmenu/?ShowHomePage=False&UseDefaultImage=True&AraBirimKodu=&MenuHtmlText=&DefaultIconCss=fa-solid+fa-folder-plus&DefaultSubIconCss=fa-regular+fa-rectangle-list&DefaultHomeURL=%7e%2f&ApplicationCode=PORTAL&MenuHashKey=27cf4881ce85bf8e828186079467a1e4f4a958740fb05055034b46d3fb6ef920', function (response, status, xhr) {
+                if (status == "error") { alert("Menu oluşturulmadı! Lütfen sayfayı yenileyip tekrar deneyiniz."); }
+                else
+                {
+                    initializeMenu();
+                    hizliArama.yenile(menuId);
+                }
+            });
+        }
+
+    });
+</script>
+
+                <div id="ctl04_ctlPageTop_ctlTools_ctlPanel"><ul class="nav"><li class="dropdown"><a href="#" data-toggle="dropdown" class="dropdown-toggle"><i class="fa-solid fa-shuffle"></i> Kısayollar <b class="caret"></b></a><ul class="dropdown-menu"><li><a href="/UserSignUp.aspx" >Sistem/İş Arayan Üyeliği</a></li><li><a href="/Ortak/IsverenKayit.aspx" >İşveren Üyeliği</a></li><li><a href="/Ortak/BireyselIsverenKayit.aspx" >Ev, Çocuk, Hasta ve Yaşlı Bakım Hizmetleri için Eleman Arayanlar</a></li><li><a href="/Ortak/KullaniciIslemleri/IsverenSorgulama.aspx" >İşveren Olarak Kayıtlı mıyım?</a></li><li><a href="/Isgucu/Cizelgekisidetaydata.xls" target="_blank">İşgücü Çizelgesi Toplu Personel Bildirim Formu</a></li><li><a href="/Belediye.aspx" >Hizmet Noktası Yetkilisi</a></li><li><a href="/CallCenter.aspx" >Çağrı Merkezi Yetkilisi</a></li><li><a href="Javascript:openPopup('http://statik.iskur.gov.tr/yardim.htm');" ><b>Yardım</b></a></li></ul></li></ul></div>
+                <div class="iskur-top-ekranayari">
+                    <ul class="nav">
+                        <li class="dropdown"><a href="#" data-toggle="dropdown" class="dropdown-toggle"><i class="fa-solid fa-expand"></i>&nbsp;Ekran Ayarı<span id="div-ekran-ayari"></span>
+                            <b class="caret"></b></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#" onclick="return setNormalEkran();">Normal</a></li>
+                                <li><a href="#" onclick="return setGenisEkran();">Geniş</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                
+
+                <div id="divTopSearch">
+                    <ul class="nav">
+                        <li>
+                            <a href="#" id="lnkTopSearch"><i class="fa-solid fa-magnifying-glass"></i>&nbsp;Hızlı Arama</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<header class="jumbotron subhead" id="overview">
+    
+    <div id="ctl04_ctlPageTop_pnlBenimSayfamHeader">
+	
+        <div class="container">
+            <div class="row">
+                <div class="span3">
+                    <a href="/">
+                        <img alt="Türkiye İş Kurumu" src="/Assets/img/iskur-kurumsal-logo-bs-production.png" />
+                    </a>
+                </div>
+                <div class="span9 div-center text-right">
+                    <div class="div-center-content pull-right">
+                        <div class="div-center-inner">
+                            
+<script type="text/javascript">
+    function sectionPersonalLogin_onKeyPress(e) {
+        if (e.keyCode == 13) {
+            $('#ctl04_ctlPageTop_ucUserLogin_ctlPersonalLogin').trigger('click');
+            return false;
+        }
+    }
+    function sectionEmployerFirmaAra_onKeyPress(e) {
+        if (e.keyCode == 13) {
+            $('#ctl04_ctlPageTop_ucUserLogin_ctlEmployerFirmaAra').trigger('click');
+            return false;
+        }
+    }
+    function sectionEmployerLogin_onKeyPress(e) {
+        if (e.keyCode == 13) {
+            $('#ctl04_ctlPageTop_ucUserLogin_ctlEmployerLogin').trigger('click');
+            return false;
+        }
+    }
+
+    function secureCredentials() {
+
+    }
+</script>
+
+<div id="ctl04_ctlPageTop_ucUserLogin_divUserLogin">
+    <div id="ctl04_ctlPageTop_ucUserLogin_upUserLogin">
+		
+            
+                    <div class="row">
+                        <a id="ctl04_ctlPageTop_ucUserLogin_ctlPersonalSelector" class="btn btn-small" href="javascript:__doPostBack(&#39;ctl04$ctlPageTop$ucUserLogin$ctlPersonalSelector&#39;,&#39;&#39;)" style="display:inline-block;color:Black;width:170px;"><i class='fa-solid fa-user iskur-top-login-icon'></i> İş Arayan Girişi</a>
+                    </div>
+                    <div class="height-10"></div>
+                    <div class="row">
+                        <a id="ctl04_ctlPageTop_ucUserLogin_ctlEmployerSelector" class="btn btn-small" href="javascript:__doPostBack(&#39;ctl04$ctlPageTop$ucUserLogin$ctlEmployerSelector&#39;,&#39;&#39;)" style="display:inline-block;color:Black;width:170px;"><i class='fa-solid fa-briefcase iskur-top-login-icon'></i> İşveren Girişi   </a>
+                    </div>
+                
+        
+	</div>
+</div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+</div>
+</header>
+
+
+
+
+<!-- İÇERİK -->
+<div class="iskur-container">
+    <div class="pad-top-10">
+        <div class="container" id="div-container">
+            <div class="row" id="div-row">
+                <div class="span12">
+                    <div id="ctl04_ctlMainContentPanel" style="width:100%;">
+	
+                    <div id="ctl04_ctlContentPanel" class="SectionPanel" style="width:100%;">
+		
+            <link href="/Assets/csspages/istihdam-acikisilanara.css?v=20230320" rel="stylesheet" />
+            <link href="/Assets/csspages/istihdam-acikisilan-paylas.css" rel="stylesheet" />
+            
+
+            
+            <div id="ctl04_divAcikIsAramaForm" class="well well-small">
+                <br />
+                <div class="container">
+                    
+                    <div class="row">
+                        <div class="span11" style="width: 92%">
+                            <input name="ctl04$ctlArananMetin2" type="text" id="ctl04_ctlArananMetin2" class="search-query mac-style" placeholder="Aradığınız pozisyon, meslek, nitelik, beceri, firma adını yazınız…" style="height:30px;width:100%;" />
+                        </div>
+                    </div>
+                    <br />
+
+                    <div class="row">
+                        <div class="span12">
+                            <div class="form-horizontal">
+                                <div class="control-group">
+                                    <div class="control-label">İşyeri Türü</div>
+                                    <div class="controls">
+                                        <label class="containerRadio bold">Özel Sektör
+                                          <input id="ctl04_ozelSektorRadio" type="radio" name="ctl04$IsyeriTuruRadios" value="ozelSektorRadio" />
+                                          <span class="checkmarkRadio"></span>
+                                        </label>
+                                        <label class="containerRadio bold">Kamu
+                                          <input id="ctl04_kamuRadio" type="radio" name="ctl04$IsyeriTuruRadios" value="kamuRadio" checked="checked" />
+                                          <span class="checkmarkRadio"></span>
+                                        </label>
+                                    </div>
+                                </div>
+                        </div>
+                            </div>
+                        <div class="span6">
+                            <div class="form-horizontal">
+                                <div class="control-group">
+                                    <div class="control-label">İl</div>
+                                    <div class="controls">
+                                        <select name="ctl04$ctlIl" id="ctl04_ctlIl" class="input-xlarge select2 WCHhider" onchange="javascript:IskurAjaxParameterComboBox_FecthDetails(this, ctl04_ctlIlce, &#39;PRMILCE&#39;, &#39;ILKAYITNO&#39;, &#39;True&#39;, &#39;--Tüm İlçeler--&#39;, &#39;ACIKLAMA&#39;, &#39;&#39;, &#39;KAYITNO&#39;, &#39;Iskur.Shared.Web.Controls.General.ListBoxes.IskurAjaxParameterComboBox&#39;, &#39;FetchDetails&#39;);">
+			<option selected="selected" value="">--T&#252;m İller--</option>
+			<option value="1">ADANA</option>
+			<option value="2">ADIYAMAN</option>
+			<option value="3">AFYONKARAHİSAR</option>
+			<option value="4">AĞRI</option>
+			<option value="68">AKSARAY</option>
+			<option value="5">AMASYA</option>
+			<option value="6">ANKARA</option>
+			<option value="7">ANTALYA</option>
+			<option value="75">ARDAHAN</option>
+			<option value="8">ARTVİN</option>
+			<option value="9">AYDIN</option>
+			<option value="10">BALIKESİR</option>
+			<option value="74">BARTIN</option>
+			<option value="72">BATMAN</option>
+			<option value="69">BAYBURT</option>
+			<option value="11">BİLECİK</option>
+			<option value="12">BİNG&#214;L</option>
+			<option value="13">BİTLİS</option>
+			<option value="14">BOLU</option>
+			<option value="15">BURDUR</option>
+			<option value="16">BURSA</option>
+			<option value="17">&#199;ANAKKALE</option>
+			<option value="18">&#199;ANKIRI</option>
+			<option value="19">&#199;ORUM</option>
+			<option value="20">DENİZLİ</option>
+			<option value="21">DİYARBAKIR</option>
+			<option value="81">D&#220;ZCE</option>
+			<option value="22">EDİRNE</option>
+			<option value="23">ELAZIĞ</option>
+			<option value="24">ERZİNCAN</option>
+			<option value="25">ERZURUM</option>
+			<option value="26">ESKİŞEHİR</option>
+			<option value="27">GAZİANTEP</option>
+			<option value="28">GİRESUN</option>
+			<option value="29">G&#220;M&#220;ŞHANE</option>
+			<option value="30">HAKKARİ</option>
+			<option value="31">HATAY</option>
+			<option value="76">IĞDIR</option>
+			<option value="32">ISPARTA</option>
+			<option value="34">İSTANBUL</option>
+			<option value="35">İZMİR</option>
+			<option value="46">KAHRAMANMARAŞ</option>
+			<option value="78">KARAB&#220;K</option>
+			<option value="70">KARAMAN</option>
+			<option value="36">KARS</option>
+			<option value="37">KASTAMONU</option>
+			<option value="38">KAYSERİ</option>
+			<option value="71">KIRIKKALE</option>
+			<option value="39">KIRKLARELİ</option>
+			<option value="40">KIRŞEHİR</option>
+			<option value="79">KİLİS</option>
+			<option value="41">KOCAELİ</option>
+			<option value="42">KONYA</option>
+			<option value="43">K&#220;TAHYA</option>
+			<option value="44">MALATYA</option>
+			<option value="45">MANİSA</option>
+			<option value="47">MARDİN</option>
+			<option value="33">MERSİN</option>
+			<option value="48">MUĞLA</option>
+			<option value="49">MUŞ</option>
+			<option value="50">NEVŞEHİR</option>
+			<option value="51">NİĞDE</option>
+			<option value="52">ORDU</option>
+			<option value="80">OSMANİYE</option>
+			<option value="53">RİZE</option>
+			<option value="54">SAKARYA</option>
+			<option value="55">SAMSUN</option>
+			<option value="56">SİİRT</option>
+			<option value="57">SİNOP</option>
+			<option value="58">SİVAS</option>
+			<option value="63">ŞANLIURFA</option>
+			<option value="73">ŞIRNAK</option>
+			<option value="59">TEKİRDAĞ</option>
+			<option value="60">TOKAT</option>
+			<option value="61">TRABZON</option>
+			<option value="62">TUNCELİ</option>
+			<option value="64">UŞAK</option>
+			<option value="65">VAN</option>
+			<option value="77">YALOVA</option>
+			<option value="66">YOZGAT</option>
+			<option value="67">ZONGULDAK</option>
+
+		</select>
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="control-label">İlçe</div>
+                                    <div class="controls">
+                                        <select name="ctl04$ctlIlce" id="ctl04_ctlIlce" class="input-xlarge select2 WCHhider">
+			<option selected="selected" value="">--T&#252;m İl&#231;eler--</option>
+
+		</select>
+                                    </div>
+                                </div>
+                                <div id="ctl04_ulkeGeneliDiv" style="display:none;">
+                                    <div class="control-group">
+                                        <div class="control-label"></div>
+                                        <label class="controls contentBox">
+                                            <input id="ctl04_ulkeGeneliChk" type="checkbox" name="ctl04$ulkeGeneliChk" />
+                                            <span class="checkmark"></span>
+                                            <span style="font-size: 11px; font-weight: 600;">İkamet şartı gerektirmeyen ülke geneli ilanlar da listelensin.</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div id="ctl04_tercihEdilenIkametDiv" style="display: none;">
+                                    <div class="control-group">
+                                        <div class="control-label"></div>
+                                        <label class="controls contentBox">
+                                            <input id="ctl04_tercihEdilenIkametChk" type="checkbox" name="ctl04$tercihEdilenIkametChk" />
+                                            <span class="checkmark"></span>
+                                            <span style="font-size: 11px; font-weight: 600;">Arama sonucuna işverenin tercih ettiği ikamet illeri de eklensin.</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="span6">
+                            <div class="form-horizontal">
+                                <div class="control-group">
+                                    <div class="control-label">Meslek</div>
+                                    <div class="controls">
+                                        
+<script type="text/javascript">
+    jQuery(function ($) {
+        try {
+            if ($('script[src="/Assets/js/jquery-ui-1.10.4.custom.min.js"]').length == 0) {
+                var s = document.createElement("script");
+                s.type = "text/javascript";
+                s.src = "/Assets/js/jquery-ui-1.10.4.custom.min.js";
+                $("body").append(s);
+            }
+            if ($('link[href="/Assets/css/jquery-ui.min.css"]').length == 0) {
+                $("head").append('<link rel="stylesheet" href="/Assets/css/jquery-ui.min.css" type="text/css" />');
+            }
+        }
+        catch (err) {
+        }
+    });
+
+    function CallServer() {
+        __doPostBack('ctl04$ctlMeslek','')
+    }
+
+    function stripNonAlphaNumeric(string) {
+        var r = string.toLowerCase();
+        r = r.replace(new RegExp("[^A-z0-9şŞıİçÇöÖüÜĞğ,-/() ]", 'g'), "");
+        return r;
+    }
+
+    var initAutoComplete
+        = (function () {
+            $(function () {
+                $("#ctl04_ctlMeslek_ctlMeslek_TextBox").autocomplete({
+                    source: function (request, response) {
+
+                        var host = "";
+                        if (window.location.hostname == "localhost") {
+                            host = 'http://esube.iskur.gov.tr/';
+                            }
+                            else {
+                                host = window.location.protocol + "//" + window.location.host;
+                            }
+                        //var encodedterm = HtmlEncodeApi(request.term);
+                        $.ajax({
+                            url: host + "/api/meslekuzmanlikapi/meslekuzmanlik/" + stripNonAlphaNumeric(request.term),
+                            dataType: "json",
+                            success: function (data) {
+                                response($.map(data, function (item) {
+                                    return {
+                                        label: item.Meslek,
+                                        valueMeslek: item.PrmMeslekKayitNo,
+                                        valueMeslekUzmanlik: item.PrmMeslekUzmanlikKayitNo
+                                    }
+                                }));
+                            }
+                        });
+                    },
+                    autoFill: true,
+                    minLength: 3,
+                    delay: 500,
+                    select: function (event, ui) {
+                        $("#ctl04_ctlMeslek_ctlMeslek_TextBox").val("");
+                        $("#ctl04_ctlMeslek_ctlMeslek_MeslekKayitNo").val("");
+                        $("#ctl04_ctlMeslek_ctlMeslek_MeslekUzmanlikKayitNo").val("");
+                        if (ui.item) {
+                            if (ui.item.label) {
+                                $("#ctl04_ctlMeslek_ctlMeslek_TextBox").val(ui.item.label);
+                            }
+                            if (ui.item.valueMeslek) {
+                                $("#ctl04_ctlMeslek_ctlMeslek_MeslekKayitNo").val(ui.item.valueMeslek.toString());
+                            }
+                            if (ui.item.valueMeslekUzmanlik) {
+                                $("#ctl04_ctlMeslek_ctlMeslek_MeslekUzmanlikKayitNo").val(ui.item.valueMeslekUzmanlik.toString());
+                            }
+                        }
+
+                        CallServer();
+                        return false;
+                    },
+                    focus: function (event, ui) {
+                        $("#ctl04_ctlMeslek_ctlMeslek_TextBox").val(ui.item.label);
+                        return false;
+                    },
+                    change: function (event, ui) {
+                        $("#ctl04_ctlMeslek_ctlMeslek_HiddenField").val("");
+                        $("#ctl04_ctlMeslek_ctlMeslek_MeslekKayitNo").val("");
+                        $("#ctl04_ctlMeslek_ctlMeslek_MeslekUzmanlikKayitNo").val("");
+                        $("#ctl04_ctlMeslek_ctlMeslek_TextBox").val("");
+                        $("#ctl04_ctlMeslek_divMeslekUzmanlik").hide();
+                    },
+                    open: function () {
+                        $(this).removeClass("ui-corner-all").addClass("ui-corner-top");
+                    },
+                    close: function () {
+                        $(this).removeClass("ui-corner-top").addClass("ui-corner-all");
+                    },
+                    error: function (response) {
+                        alert(response.responseText);
+                    },
+                    failure: function (response) {
+                        alert(response.responseText);
+                    }
+                }).data("ui-autocomplete")._renderItem = function (ul, item) {
+                    var newText = String(item.label).replace(
+                        new RegExp(this.term, "gi"),
+                        "<span class='ui-state-highlight'>$&</span>");
+                    return $("<li></li>")
+                        .data("item.autocomplete", item)
+                        .append("<a>" + newText + "</a>")
+                        .appendTo(ul);
+                };
+            });
+        });
+        if (undefined === window.Sys) {
+            initAutoComplete();
+        }
+        else {
+            Sys.Application.add_load(function (s, e) {
+                initAutoComplete();
+            });
+        }
+</script>
+<input name="ctl04$ctlMeslek$ctlMeslek_TextBox" type="text" id="ctl04_ctlMeslek_ctlMeslek_TextBox" class="input-xxlarge select2" />
+
+<input type="hidden" name="ctl04$ctlMeslek$ctlMeslek_HiddenField" id="ctl04_ctlMeslek_ctlMeslek_HiddenField" />
+<input type="hidden" name="ctl04$ctlMeslek$ctlMeslek_MeslekKayitNo" id="ctl04_ctlMeslek_ctlMeslek_MeslekKayitNo" />
+<input type="hidden" name="ctl04$ctlMeslek$ctlMeslek_MeslekUzmanlikKayitNo" id="ctl04_ctlMeslek_ctlMeslek_MeslekUzmanlikKayitNo" />
+<span class="muted"><small>
+    <span id="ctl04_ctlMeslek_lbl">Üç Harf Giriniz.</span></small></span>
+
+
+                                    </div>
+                                    
+                                </div>
+                                <div id="divKamu" style="display: none">
+                                    <div class="control-group">
+                                        <div class="control-label">İlan Türü</div>
+                                        <div class="controls">
+                                            <select name="ctl04$ctlKisiselDurum" id="ctl04_ctlKisiselDurum" class="input-xlarge select2 WCHhider">
+			<option selected="selected" value="">T&#252;m&#252;</option>
+			<option value="10">Engelli</option>
+			<option value="13">Eski H&#252;k&#252;ml&#252;</option>
+			<option value="9">Genel</option>
+			<option value="15">TMY (Terorle M&#252;cadelede Yaralanan)</option>
+
+		</select>
+                                        </div>
+                                    </div>
+                                    <div class="control-group">
+                                        <div class="control-label">Çalışma Periyodu</div>
+                                        <div class="controls">
+                                            <select name="ctl04$ctlCalismaPeryodu" id="ctl04_ctlCalismaPeryodu" class="input-xlarge select2 WCHhider">
+			<option selected="selected" value="">T&#252;m&#252;</option>
+			<option value="2">Daimi</option>
+			<option value="1">Ge&#231;ici</option>
+
+		</select>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div id="divOzel" style="display: none">
+                                    <div class="control-group">
+                                        <div class="control-label">Engelli</div>
+                                        <label class="controls contentBox">
+                                            <input id="ctl04_ctlEngelli" type="checkbox" name="ctl04$ctlEngelli" />
+                                            <span class="checkmark"></span>
+                                        </label>
+                                    </div>
+                                    <div class="control-group">
+                                        <div class="control-label">Çalışma Şekli</div>
+                                        <div class="controls">
+                                            <select name="ctl04$ctlCalismaSekli" id="ctl04_ctlCalismaSekli" class="input-xlarge select2 WCHhider">
+			<option selected="selected" value="">T&#252;m&#252;</option>
+			<option value="2">Kısmi Zamanlı</option>
+			<option value="1">Tam Zamanlı</option>
+
+		</select>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" data-toggle="collapse" data-target="#detayliArama" class="pull-right" style="position: relative; right: 30px; font-weight:600; font-size:15px;">Detaylı Arama</a><br />
+                    <br />
+                    <div class="row collapse" id="detayliArama">
+                        <div class="span6">
+                            <div class="form-horizontal">
+                                <div class="control-group">
+                                    <div class="control-label">Çalışma Yeri</div>
+                                    <div class="controls">
+                                        <select name="ctl04$ctlCalismaYeri" id="ctl04_ctlCalismaYeri" class="input-xlarge select2 WCHhider" onchange="javascript:YerChanged();">
+			<option value=""></option>
+			<option selected="selected" value="1">Yurti&#231;i</option>
+			<option value="0">Yurtdışı</option>
+
+		</select>
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="control-label">Ülke</div>
+                                    <div class="controls">
+                                        <select name="ctl04$ctlUlke" id="ctl04_ctlUlke" disabled="disabled" class="aspNetDisabled input-xlarge select2 WCHhider" onchange="javascript:UlkeChanged();">
+			<option value=""></option>
+			<option value="68">AFGANİSTAN</option>
+			<option value="2">ALMANYA</option>
+			<option value="1">AMERİKA</option>
+			<option value="693">ANDORRA</option>
+			<option value="694">ANGOLA</option>
+			<option value="695">ANTİGUA VE BARBUDA</option>
+			<option value="696">ARJANTİN</option>
+			<option value="3">ARNAVUTLUK</option>
+			<option value="4">AVUSTRALYA</option>
+			<option value="5">AVUSTURYA</option>
+			<option value="6">AZERBAYCAN</option>
+			<option value="697">BAHAMALAR</option>
+			<option value="698">BAHREYN</option>
+			<option value="233">BANGLADEŞ</option>
+			<option value="699">BARBADOS</option>
+			<option value="132">BELARUS</option>
+			<option value="9">BEL&#199;İKA</option>
+			<option value="700">BELİZE</option>
+			<option value="701">BENİN</option>
+			<option value="0">BİLİNMİYOR</option>
+			<option value="7">BİRLEŞİK ARAP EMİRLİKLERİ</option>
+			<option value="702">BOLİVYA</option>
+			<option value="312">BOSNA HERSEK</option>
+			<option value="703">BOTSVANA</option>
+			<option value="704">BREZİLYA</option>
+			<option value="705">BRUNEİ  DARUSSELAM</option>
+			<option value="10">BULGARİSTAN</option>
+			<option value="706">BURKİNA FASO</option>
+			<option value="707">BURUNDİ</option>
+			<option value="708">BUTAN</option>
+			<option value="67">CEZAYİR</option>
+			<option value="113">CİBUTİ</option>
+			<option value="709">&#199;AD</option>
+			<option value="710">&#199;EK CUMHURİYETİ</option>
+			<option value="11">&#199;İN</option>
+			<option value="12">DANİMARKA</option>
+			<option value="806">DEMOKRATİK KONGO</option>
+			<option value="999">DİĞER &#220;LKELER</option>
+			<option value="711">DOĞU TİMOR</option>
+			<option value="712">DOMİNİK CUMHURİYETİ</option>
+			<option value="713">DOMİNİKA</option>
+			<option value="714">EKVATOR</option>
+			<option value="715">EKVATOR GİNESİ</option>
+			<option value="716">EL SALVADOR</option>
+			<option value="717">ENDONEZYA</option>
+			<option value="212">ERİTRE</option>
+			<option value="718">ERMENİSTAN</option>
+			<option value="719">ESTONYA</option>
+			<option value="152">ETİYOPYA</option>
+			<option value="70">FAS</option>
+			<option value="720">FİJİ</option>
+			<option value="721">FİLDİŞİ SAHİLİ</option>
+			<option value="722">FİLİPİNLER</option>
+			<option value="723">FİLİSTİN</option>
+			<option value="13">FİNLANDİYA</option>
+			<option value="14">FRANSA</option>
+			<option value="15">GABON</option>
+			<option value="724">GAMBİYA</option>
+			<option value="72">GANA</option>
+			<option value="292">GİNE</option>
+			<option value="725">GİNE-BİSSAU</option>
+			<option value="726">GRENADA</option>
+			<option value="792">GUATEMALA</option>
+			<option value="793">GUYANA</option>
+			<option value="16">G&#220;NEY AFRİKA</option>
+			<option value="794">G&#220;NEY KIBRIS</option>
+			<option value="807">G&#220;NEY KORE</option>
+			<option value="795">G&#220;NEY SUDAN</option>
+			<option value="61">G&#220;RCİSTAN</option>
+			<option value="796">HAİTİ</option>
+			<option value="69">HIRVATİSTAN</option>
+			<option value="172">HİNDİSTAN</option>
+			<option value="17">HOLLANDA</option>
+			<option value="797">HONDURAS</option>
+			<option value="18">HONGKONG</option>
+			<option value="19">IRAK</option>
+			<option value="20">İNGİLTERE</option>
+			<option value="21">İRAN</option>
+			<option value="60">İRLANDA</option>
+			<option value="22">İSPANYA</option>
+			<option value="23">İSRAİL</option>
+			<option value="24">İSVE&#199;</option>
+			<option value="25">İSVİ&#199;RE</option>
+			<option value="26">İTALYA</option>
+			<option value="799">İZLANDA</option>
+			<option value="800">JAMAİKA</option>
+			<option value="192">JAPONYA</option>
+			<option value="801">KAMBO&#199;YA</option>
+			<option value="232">KAMERUN</option>
+			<option value="28">KANADA</option>
+			<option value="352">KARADAĞ</option>
+			<option value="29">KATAR</option>
+			<option value="30">KAZAKİSTAN</option>
+			<option value="802">KENYA</option>
+			<option value="32">KIRGIZİSTAN</option>
+			<option value="803">KİRİBATİ</option>
+			<option value="804">KOLOMBİYA</option>
+			<option value="805">KOMOR</option>
+			<option value="33">KONGO</option>
+			<option value="332">KOSOVA</option>
+			<option value="809">KOSTA RİKA</option>
+			<option value="34">KUVEYT</option>
+			<option value="31">KUZEY KIBRIS</option>
+			<option value="808">KUZEY KORE</option>
+			<option value="810">K&#220;BA</option>
+			<option value="811">LAOS</option>
+			<option value="812">LESOTO</option>
+			<option value="813">LETONYA</option>
+			<option value="814">LİBERYA</option>
+			<option value="35">LİBYA</option>
+			<option value="815">LİHTENŞTAYN</option>
+			<option value="816">LİTVANYA</option>
+			<option value="36">L&#220;BNAN</option>
+			<option value="37">L&#220;KSEMBURG</option>
+			<option value="38">MACARİSTAN</option>
+			<option value="817">MADAGASKAR</option>
+			<option value="65">MAKEDONYA</option>
+			<option value="818">MALAVİ</option>
+			<option value="58">MALDİVLER</option>
+			<option value="39">MALEZYA</option>
+			<option value="73">MALİ</option>
+			<option value="40">MALTA</option>
+			<option value="819">MARŞAL ADALARI</option>
+			<option value="820">MAURİTİUS</option>
+			<option value="821">MEKSİKA</option>
+			<option value="66">MISIR</option>
+			<option value="822">MİKRONEZYA</option>
+			<option value="59">MOĞOLİSTAN</option>
+			<option value="372">MOLDOVA</option>
+			<option value="823">MONAKO</option>
+			<option value="252">MORİTANYA</option>
+			<option value="824">MOZAMBİK</option>
+			<option value="825">MYANMAR</option>
+			<option value="826">NAMİBYA</option>
+			<option value="827">NAURU</option>
+			<option value="56">NEPAL</option>
+			<option value="828">NİJER</option>
+			<option value="41">NİJERYA</option>
+			<option value="829">NİKARAGUA</option>
+			<option value="42">NORVE&#199;</option>
+			<option value="830">ORTA AFRİKA</option>
+			<option value="43">&#214;ZBEKİSTAN</option>
+			<option value="44">PAKİSTAN</option>
+			<option value="831">PALAU</option>
+			<option value="45">PANAMA</option>
+			<option value="832">PAPUA YENİ GİNE</option>
+			<option value="833">PARAGUAY</option>
+			<option value="834">PERU</option>
+			<option value="57">POLONYA</option>
+			<option value="835">PORTEKİZ</option>
+			<option value="46">ROMANYA</option>
+			<option value="836">RUANDA</option>
+			<option value="47">RUSYA</option>
+			<option value="840">SAINT VINCENT VE GRENADİNLER</option>
+			<option value="837">SAİNT KİTTS VE NEVİS</option>
+			<option value="839">SAİNT LUCİA</option>
+			<option value="841">SAMOA</option>
+			<option value="842">SAN MARİNO</option>
+			<option value="843">SAO TOME VE PRİNCİPE</option>
+			<option value="844">SENEGAL</option>
+			<option value="845">SEYŞELLER</option>
+			<option value="846">SIERRA LEONE</option>
+			<option value="193">SIRBİSTAN</option>
+			<option value="847">SİNGAPUR</option>
+			<option value="892">SLOVAKYA</option>
+			<option value="848">SLOVENYA</option>
+			<option value="849">SOLOMON ADALARI</option>
+			<option value="594">SOMALİ</option>
+			<option value="850">SRİ LANKA</option>
+			<option value="64">SUDAN</option>
+			<option value="851">SURİNAM</option>
+			<option value="92">SURİYE</option>
+			<option value="48">SUUDİ ARABİSTAN</option>
+			<option value="852">SVAZILAND</option>
+			<option value="853">ŞİLİ</option>
+			<option value="71">TACİKİSTAN</option>
+			<option value="992">TANZANYA BİRLEŞİK CUMHURİYETİ</option>
+			<option value="63">TATARİSTAN</option>
+			<option value="50">TAYLAND</option>
+			<option value="51">TAYVAN</option>
+			<option value="893">TOGO</option>
+			<option value="854">TONGA</option>
+			<option value="855">TRİNİDAD VE TOBAGO</option>
+			<option value="112">TUNUS</option>
+			<option value="856">TUVALU</option>
+			<option selected="selected" value="8">T&#220;RKİYE</option>
+			<option value="52">T&#220;RKMENİSTAN</option>
+			<option value="593">UGANDA</option>
+			<option value="53">UKRAYNA</option>
+			<option value="54">UMMAN</option>
+			<option value="857">URUGUAY</option>
+			<option value="55">&#220;RD&#220;N</option>
+			<option value="858">VANUATU</option>
+			<option value="859">VATİKAN</option>
+			<option value="272">VENEZUELA</option>
+			<option value="861">VİETNAM</option>
+			<option value="27">YEMEN</option>
+			<option value="62">YENİ ZELLANDA</option>
+			<option value="862">YEŞİL BURUN</option>
+			<option value="49">YUGOSLAVYA</option>
+			<option value="392">YUNANİSTAN</option>
+			<option value="863">ZAMBİYA</option>
+			<option value="864">ZİMBABVE</option>
+
+		</select>
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="control-label">İlan No</div>
+                                    <div class="controls">
+                                        <input name="ctl04$ctlIsgucuIstemiNo" type="text" maxlength="11" id="ctl04_ctlIsgucuIstemiNo" class="span3" onkeypress="NumericBox_NS_AddNumericItem(event, &#39;ctl04_ctlIsgucuIstemiNo&#39;, false, false, -1, &#39;,&#39;, -1);" onchange="NumericBox_NS_ctl04_ctlIsgucuIstemiNo(event)" onpaste="NumericBox_NS_PasteNumericItem(event)" style="font-size:Medium;" /><script language="javascript">
+var NumericBox_NS_ctl04_ctlIsgucuIstemiNo_OldVal = '';
+function NumericBox_NS_ctl04_ctlIsgucuIstemiNo(e) {
+	var re = /^[-]?\d{1}?$/;
+		NumericBox_NS_ctl04_ctlIsgucuIstemiNo_OldVal = e.target.value;
+}
+</script>
+<script language="javascript">
+var NumericBox_IE_ctl04_ctlIsgucuIstemiNo_OldVal = '';
+function NumericBox_IE_ctl04_ctlIsgucuIstemiNo(e) {
+	var re = /^[-]?\d{1}?$/;
+	if(re.test(e.target.value) || e.target.value.length == 0)
+		NumericBox_IE_ctl04_ctlIsgucuIstemiNo_OldVal = e.target.value;
+	else
+		e.target.value = NumericBox_IE_ctl04_ctlIsgucuIstemiNo_OldVal;
+}
+</script>
+
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="control-label">İlan Tarihi</div>
+                                    <div class="controls">
+                                        <select name="ctl04$ctlIlanTarihi" id="ctl04_ctlIlanTarihi" class="input-xlarge select2 WCHhider">
+			<option selected="selected" value="1">T&#252;m&#252;</option>
+			<option value="2">Son 24 Saat</option>
+			<option value="3">Son 1 Hafta</option>
+			<option value="4">Son 15 G&#252;n</option>
+
+		</select>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="span6">
+                            <div class="form-horizontal">
+                                <div class="control-group">
+                                    <div class="control-label">Vardiya</div>
+                                    <label class="controls contentBox">
+                                        <input id="ctl04_ctlVardiya" type="checkbox" name="ctl04$ctlVardiya" />
+                                        <span class="checkmark"></span>
+                                    </label>
+                                </div>
+                                <div class="control-group">
+                                    <div class="control-label">İşyeri Ünvanı</div>
+                                    <div class="controls" align="left">
+                                        <input name="ctl04$ctlIsyeriUnvan" type="text" maxlength="255" id="ctl04_ctlIsyeriUnvan" class="input-xlarge" />
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="control-label">Öğrenim Durumu</div>
+                                    <div class="controls">
+                                        <select name="ctl04$ctlOgrenimDurum" id="ctl04_ctlOgrenimDurum" class="input-xlarge select2 WCHhider">
+			<option selected="selected" value="">T&#252;m&#252;</option>
+			<option value="5">Okur Yazar Olmayan</option>
+			<option value="6">Okur Yazar</option>
+			<option value="8">İlkokul</option>
+			<option value="4">İlk&#246;ğretim</option>
+			<option value="3">Orta&#246;ğretim (Lise ve Dengi)</option>
+			<option value="7">&#214;nlisans</option>
+			<option value="1">Lisans</option>
+			<option value="2">Y&#252;ksek Lisans</option>
+			<option value="10">Doktora</option>
+
+		</select>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="ctl04_kamuRehberiDiv" style="display: inline-block;">
+                <label>Kamu ilanlarına başvuru rehberine ulaşmak için <strong><a href="https://statik.iskur.gov.tr/docs/kamu_isci_ilanlarina_basvuru_rehberi.pdf" target="_blank" id="kamuRehberAhref">tıklayınız.</a></strong></label>
+            </div>
+               <div class="btn-group pull-right" style="margin-left:6px;">
+                    
+    
+                    <ul class="dropdown-menu" style="position:absolute; z-index:999; min-width:300px; white-space:nowrap; ">
+                        <li style="width:100%;">
+                            <a id="ctl04_lnkAday" class="dropdown-item" href="javascript:__doPostBack(&#39;ctl04$lnkAday&#39;,&#39;&#39;)" style="display:block; width:92%; padding:6px 12px; font-size:13px; white-space:nowrap;">Benzer Adayların Baktığı İlanlar </a>
+                        </li>
+                        <li style="width:100%;">
+                            <a id="ctl04_lnkIlan" class="dropdown-item" href="javascript:__doPostBack(&#39;ctl04$lnkIlan&#39;,&#39;&#39;)" style="display:block; width:92%; padding:6px 12px; font-size:13px; white-space:nowrap;">Baktıklarınıza Benzer İlanlar</a>
+                        </li>
+                    </ul>
+                </div>
+            <div id="ctl04_divAcikIsAramaPageCommand" class="pull-right" style="margin-bottom: 15px;">
+                <span id="ctl04_ctlAcikIsPageCommand"><table cellspacing="0" cellpadding="0" GrupBilgisi="Açık İş İlanları" style="border-collapse:collapse;">
+			<tr valign="middle" style="height:25px;">
+				<td style="height:15px;"><table cellspacing="0" cellpadding="0" style="border-collapse:collapse;">
+					<tr>
+						<td><div id="ctl04_ctlAcikIsPageCommand_Search">
+							<a id="ctl04_ctlAcikIsPageCommand_CommandItem_Search" class="margin-left-5 btn btn-primary btn-small" href="javascript:__doPostBack(&#39;ctl04$ctlAcikIsPageCommand$CommandItem_Search&#39;,&#39;&#39;)"><span> Ara</span></a>
+						</div></td><td><div id="ctl04_ctlAcikIsPageCommand_ClearUI">
+							<a id="ctl04_ctlAcikIsPageCommand_CommandItem_ClearUI" class="margin-left-5 btn btn-info btn-small" href="javascript:__doPostBack(&#39;ctl04$ctlAcikIsPageCommand$CommandItem_ClearUI&#39;,&#39;&#39;)"><span> Temizle</span></a>
+						</div></td>
+					</tr>
+				</table></td>
+			</tr>
+		</table></span>
+            </div>
+            <div id="divAcikIsAramaGrid">
+                  <input type="hidden" name="ctl04$hdnAI" id="ctl04_hdnAI" />
+                <div>
+			<table class="Grid" cellspacing="0" cellpadding="4" id="ctl04_ctlGridAcikIslerListeDetail" style="color:#333333;width:100%;border-collapse:collapse;">
+				<tr style="color:White;background-color:#5D7B9D;font-weight:bold;">
+					<th align="left" scope="col">&nbsp;</th><th align="center" scope="col">&nbsp;</th><th align="right" scope="col">
+                                <div align="right">
+                                    Sırala :      
+                                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl01_ctlIlSortIcon"></span>
+                                    <a id="ctl04_ctlGridAcikIslerListeDetail_ctl01_ctlIlSort" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl01$ctlIlSort&#39;,&#39;&#39;)" style="color:White;">İl </a>
+                                    |
+                                                 <span id="ctl04_ctlGridAcikIslerListeDetail_ctl01_ctlTarihSortIcon"></span>
+                                    <a id="ctl04_ctlGridAcikIslerListeDetail_ctl01_ctlSonBasvTarihiSort" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl01$ctlSonBasvTarihiSort&#39;,&#39;&#39;)" style="color:White;">Son Başvuru Tarihi</a>
+                                </div>
+                            </th>
+				</tr><tr style="background-color:#F0F0F0;">
+					<td align="left" style="width:600px;">
+                                <div style="padding-top: 3px; padding-bottom: 3px;">
+                                    <a onclick="PopupJobDetails(&#39;/Istihdam/AcikIsIlanDetay.aspx?uiID=cMuJiiH4JwkVW3pTiC44%2bA%3d%3d&#39;,&#39;Kamu&#39;,&#39;0&#39;);return false;" id="ctl04_ctlGridAcikIslerListeDetail_ctl02_flag_00009941874" UseSubmitBehavior="False" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl02$flag_00009941874&#39;,&#39;&#39;)" style="font-weight:bold;"> Elektronik Haberleşme (Telekomünikasyon) Teknikeri</a>
+                                    &nbsp;
+                                    
+                                </div>
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl02_ctlIsverenDL" style="font-weight:bold;">YUNAK BELEDİYE BAŞKANLIĞI</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl02_ctlIsverenTurDL">Kamu</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl02_ctlCalismaPeriyotDL">Daimi</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl02_ctlCalismaSekliDL">Tam Zamanlı</span>
+                                <br />
+                                <strong>
+                                    <span id="ctl04_ctlGridAcikIslerListeDetail_ctl02_Label9">1</span></strong>
+                                Açık Pozisyon
+                            </td><td align="center">
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl02_ctlCalismaYeriDL" style="font-weight:bold;">İlçe Geneli Başvuru <br> (Çalışma Yeri: KONYA / YUNAK) </span>
+                            </td><td align="right">
+                                <a href="javascript:PopupJobDetails('/Istihdam/AcikIsIlanDetay.aspx?uiID=cMuJiiH4JwkVW3pTiC44%2bA%3d%3d','Kamu',0);">00009941874</a>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl02_ctlSonBasvuruTarihi" title="Son Başvuru Tarihi">22.12.2026</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl02_ctlSonBasvuruDL" title="İlan Bitimine Kalan Süre">4 Gün Kaldı</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl02_ctlFavoriIcon" class="fa-regular fa-star"></span>
+                                <a id="ctl04_ctlGridAcikIslerListeDetail_ctl02_ctlFavoriEkleDL" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl02$ctlFavoriEkleDL&#39;,&#39;&#39;)">Favorilere Ekle</a>
+                                <div>
+                                   <div class="dropdown" style="display:inline-block;">
+                                        <a href="javascript:void(0);"
+                                            class="dropdown-toggle share-toggle"
+                                            data-toggle="dropdown"
+                                            data-url='http://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=cMuJiiH4JwkVW3pTiC44%2bA%3d%3d'
+                                            data-ilanno='00009941874'
+                                            data-sontarih='22.12.2026'
+                                            data-il='İlçe Geneli Başvuru  (KONYA / YUNAK) '
+                                            data-acikissayi='1'
+                                            data-isverentur='Kamu'
+                                            data-calismasekli='Tam Zamanlı'
+                                            data-meslekler='Elektronik Haberleşme (Telekomünikasyon) Teknikeri'
+                                            >
+
+                                            <i class="fa-solid fa-share-from-square share-trigger" share-triggerstyle="font-weight:bold;"></i>
+                                        </a>
+                                       <ul class="dropdown-menu pull-right share-menu" style="width: max-content;">
+                                           <li>
+                                               <a href="#" class="share-mail" target="_blank">
+                                                   <i class="fa-solid fa-envelope"></i>
+                                                   <span>E-posta</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-wa" target="_blank">
+                                                   <i class="fa-brands fa-whatsapp"></i>
+                                                   <span>WhatsApp</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-li" target="_blank">
+                                                   <i class="fa-brands fa-linkedin"></i>
+                                                   <span>LinkedIn</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-fb" target="_blank">
+                                                   <i class="fa-brands fa-facebook"></i>
+                                                   <span>Facebook</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-btn share-x" target="_blank">
+                                                   <i class="fa-brands fa-x-twitter"></i>
+                                                   <span class="share-text">X</span>
+                                               </a>
+                                           </li>
+                                           <li class="divider"></li>
+                                           <li>
+                                               <a href="javascript:void(0);" class="share-copy">
+                                                   <i class="fa-solid fa-copy"></i>
+                                                   <span>Bağlantıyı Kopyala</span>
+                                               </a>
+                                           </li>
+                                       </ul>
+                                </div>
+                            </td>
+				</tr><tr style="color:#284775;background-color:White;">
+					<td align="left" style="width:600px;">
+                                <div style="padding-top: 3px; padding-bottom: 3px;">
+                                    <a onclick="PopupJobDetails(&#39;/Istihdam/AcikIsIlanDetay.aspx?uiID=GNv6PwZDFUR5ALNwjjyFKw%3d%3d&#39;,&#39;Kamu&#39;,&#39;0&#39;);return false;" id="ctl04_ctlGridAcikIslerListeDetail_ctl03_flag_00009940114" UseSubmitBehavior="False" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl03$flag_00009940114&#39;,&#39;&#39;)" style="font-weight:bold;"> Muhasebeci</a>
+                                    &nbsp;
+                                    
+                                </div>
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl03_ctlIsverenDL" style="font-weight:bold;">12 İNCİ MEK.PİY.TUG.ORDUEVİ MÜDÜRLÜĞĞÜ</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl03_ctlIsverenTurDL">Kamu</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl03_ctlCalismaPeriyotDL">Daimi</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl03_ctlCalismaSekliDL">Tam Zamanlı</span>
+                                <br />
+                                <strong>
+                                    <span id="ctl04_ctlGridAcikIslerListeDetail_ctl03_Label9">1</span></strong>
+                                Açık Pozisyon
+                            </td><td align="center">
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl03_ctlCalismaYeriDL" style="font-weight:bold;">İlçe Geneli Başvuru <br> (Çalışma Yeri: AĞRI / AĞRI MERKEZ) </span>
+                            </td><td align="right">
+                                <a href="javascript:PopupJobDetails('/Istihdam/AcikIsIlanDetay.aspx?uiID=GNv6PwZDFUR5ALNwjjyFKw%3d%3d','Kamu',0);">00009940114</a>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl03_ctlSonBasvuruTarihi" title="Son Başvuru Tarihi">21.12.2026</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl03_ctlSonBasvuruDL" title="İlan Bitimine Kalan Süre">3 Gün Kaldı</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl03_ctlFavoriIcon" class="fa-regular fa-star"></span>
+                                <a id="ctl04_ctlGridAcikIslerListeDetail_ctl03_ctlFavoriEkleDL" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl03$ctlFavoriEkleDL&#39;,&#39;&#39;)">Favorilere Ekle</a>
+                                <div>
+                                   <div class="dropdown" style="display:inline-block;">
+                                        <a href="javascript:void(0);"
+                                            class="dropdown-toggle share-toggle"
+                                            data-toggle="dropdown"
+                                            data-url='http://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=GNv6PwZDFUR5ALNwjjyFKw%3d%3d'
+                                            data-ilanno='00009940114'
+                                            data-sontarih='21.12.2026'
+                                            data-il='İlçe Geneli Başvuru  (AĞRI / AĞRI MERKEZ) '
+                                            data-acikissayi='1'
+                                            data-isverentur='Kamu'
+                                            data-calismasekli='Tam Zamanlı'
+                                            data-meslekler='Muhasebeci'
+                                            >
+
+                                            <i class="fa-solid fa-share-from-square share-trigger" share-triggerstyle="font-weight:bold;"></i>
+                                        </a>
+                                       <ul class="dropdown-menu pull-right share-menu" style="width: max-content;">
+                                           <li>
+                                               <a href="#" class="share-mail" target="_blank">
+                                                   <i class="fa-solid fa-envelope"></i>
+                                                   <span>E-posta</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-wa" target="_blank">
+                                                   <i class="fa-brands fa-whatsapp"></i>
+                                                   <span>WhatsApp</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-li" target="_blank">
+                                                   <i class="fa-brands fa-linkedin"></i>
+                                                   <span>LinkedIn</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-fb" target="_blank">
+                                                   <i class="fa-brands fa-facebook"></i>
+                                                   <span>Facebook</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-btn share-x" target="_blank">
+                                                   <i class="fa-brands fa-x-twitter"></i>
+                                                   <span class="share-text">X</span>
+                                               </a>
+                                           </li>
+                                           <li class="divider"></li>
+                                           <li>
+                                               <a href="javascript:void(0);" class="share-copy">
+                                                   <i class="fa-solid fa-copy"></i>
+                                                   <span>Bağlantıyı Kopyala</span>
+                                               </a>
+                                           </li>
+                                       </ul>
+                                </div>
+                            </td>
+				</tr><tr style="background-color:#F0F0F0;">
+					<td align="left" style="width:600px;">
+                                <div style="padding-top: 3px; padding-bottom: 3px;">
+                                    <a onclick="PopupJobDetails(&#39;/Istihdam/AcikIsIlanDetay.aspx?uiID=JccHy%2f25LRu1rmyCcPIRWA%3d%3d&#39;,&#39;Kamu&#39;,&#39;0&#39;);return false;" id="ctl04_ctlGridAcikIslerListeDetail_ctl04_flag_00009940144" UseSubmitBehavior="False" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl04$flag_00009940144&#39;,&#39;&#39;)" style="font-weight:bold;"> Sıhhi Tesisatçı</a>
+                                    &nbsp;
+                                    
+                                </div>
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl04_ctlIsverenDL" style="font-weight:bold;">12 İNCİ MEK.PİY.TUG.ORDUEVİ MÜDÜRLÜĞĞÜ</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl04_ctlIsverenTurDL">Kamu</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl04_ctlCalismaPeriyotDL">Daimi</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl04_ctlCalismaSekliDL">Tam Zamanlı</span>
+                                <br />
+                                <strong>
+                                    <span id="ctl04_ctlGridAcikIslerListeDetail_ctl04_Label9">1</span></strong>
+                                Açık Pozisyon
+                            </td><td align="center">
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl04_ctlCalismaYeriDL" style="font-weight:bold;">İlçe Geneli Başvuru <br> (Çalışma Yeri: AĞRI / AĞRI MERKEZ) </span>
+                            </td><td align="right">
+                                <a href="javascript:PopupJobDetails('/Istihdam/AcikIsIlanDetay.aspx?uiID=JccHy%2f25LRu1rmyCcPIRWA%3d%3d','Kamu',0);">00009940144</a>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl04_ctlSonBasvuruTarihi" title="Son Başvuru Tarihi">21.12.2026</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl04_ctlSonBasvuruDL" title="İlan Bitimine Kalan Süre">3 Gün Kaldı</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl04_ctlFavoriIcon" class="fa-regular fa-star"></span>
+                                <a id="ctl04_ctlGridAcikIslerListeDetail_ctl04_ctlFavoriEkleDL" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl04$ctlFavoriEkleDL&#39;,&#39;&#39;)">Favorilere Ekle</a>
+                                <div>
+                                   <div class="dropdown" style="display:inline-block;">
+                                        <a href="javascript:void(0);"
+                                            class="dropdown-toggle share-toggle"
+                                            data-toggle="dropdown"
+                                            data-url='http://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=JccHy%2f25LRu1rmyCcPIRWA%3d%3d'
+                                            data-ilanno='00009940144'
+                                            data-sontarih='21.12.2026'
+                                            data-il='İlçe Geneli Başvuru  (AĞRI / AĞRI MERKEZ) '
+                                            data-acikissayi='1'
+                                            data-isverentur='Kamu'
+                                            data-calismasekli='Tam Zamanlı'
+                                            data-meslekler='Sıhhi Tesisatçı'
+                                            >
+
+                                            <i class="fa-solid fa-share-from-square share-trigger" share-triggerstyle="font-weight:bold;"></i>
+                                        </a>
+                                       <ul class="dropdown-menu pull-right share-menu" style="width: max-content;">
+                                           <li>
+                                               <a href="#" class="share-mail" target="_blank">
+                                                   <i class="fa-solid fa-envelope"></i>
+                                                   <span>E-posta</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-wa" target="_blank">
+                                                   <i class="fa-brands fa-whatsapp"></i>
+                                                   <span>WhatsApp</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-li" target="_blank">
+                                                   <i class="fa-brands fa-linkedin"></i>
+                                                   <span>LinkedIn</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-fb" target="_blank">
+                                                   <i class="fa-brands fa-facebook"></i>
+                                                   <span>Facebook</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-btn share-x" target="_blank">
+                                                   <i class="fa-brands fa-x-twitter"></i>
+                                                   <span class="share-text">X</span>
+                                               </a>
+                                           </li>
+                                           <li class="divider"></li>
+                                           <li>
+                                               <a href="javascript:void(0);" class="share-copy">
+                                                   <i class="fa-solid fa-copy"></i>
+                                                   <span>Bağlantıyı Kopyala</span>
+                                               </a>
+                                           </li>
+                                       </ul>
+                                </div>
+                            </td>
+				</tr><tr style="color:#284775;background-color:White;">
+					<td align="left" style="width:600px;">
+                                <div style="padding-top: 3px; padding-bottom: 3px;">
+                                    <a onclick="PopupJobDetails(&#39;/Istihdam/AcikIsIlanDetay.aspx?uiID=ZkLUJneGPqJsAJfYjFCDqA%3d%3d&#39;,&#39;Kamu&#39;,&#39;0&#39;);return false;" id="ctl04_ctlGridAcikIslerListeDetail_ctl05_flag_00009940155" UseSubmitBehavior="False" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl05$flag_00009940155&#39;,&#39;&#39;)" style="font-weight:bold;"> Aşçı</a>
+                                    &nbsp;
+                                    
+                                </div>
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl05_ctlIsverenDL" style="font-weight:bold;">12 İNCİ MEK.PİY.TUG.ORDUEVİ MÜDÜRLÜĞĞÜ</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl05_ctlIsverenTurDL">Kamu</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl05_ctlCalismaPeriyotDL">Daimi</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl05_ctlCalismaSekliDL">Tam Zamanlı</span>
+                                <br />
+                                <strong>
+                                    <span id="ctl04_ctlGridAcikIslerListeDetail_ctl05_Label9">2</span></strong>
+                                Açık Pozisyon
+                            </td><td align="center">
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl05_ctlCalismaYeriDL" style="font-weight:bold;">İlçe Geneli Başvuru <br> (Çalışma Yeri: AĞRI / AĞRI MERKEZ) </span>
+                            </td><td align="right">
+                                <a href="javascript:PopupJobDetails('/Istihdam/AcikIsIlanDetay.aspx?uiID=ZkLUJneGPqJsAJfYjFCDqA%3d%3d','Kamu',0);">00009940155</a>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl05_ctlSonBasvuruTarihi" title="Son Başvuru Tarihi">21.12.2026</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl05_ctlSonBasvuruDL" title="İlan Bitimine Kalan Süre">3 Gün Kaldı</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl05_ctlFavoriIcon" class="fa-regular fa-star"></span>
+                                <a id="ctl04_ctlGridAcikIslerListeDetail_ctl05_ctlFavoriEkleDL" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl05$ctlFavoriEkleDL&#39;,&#39;&#39;)">Favorilere Ekle</a>
+                                <div>
+                                   <div class="dropdown" style="display:inline-block;">
+                                        <a href="javascript:void(0);"
+                                            class="dropdown-toggle share-toggle"
+                                            data-toggle="dropdown"
+                                            data-url='http://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ZkLUJneGPqJsAJfYjFCDqA%3d%3d'
+                                            data-ilanno='00009940155'
+                                            data-sontarih='21.12.2026'
+                                            data-il='İlçe Geneli Başvuru  (AĞRI / AĞRI MERKEZ) '
+                                            data-acikissayi='2'
+                                            data-isverentur='Kamu'
+                                            data-calismasekli='Tam Zamanlı'
+                                            data-meslekler='Aşçı'
+                                            >
+
+                                            <i class="fa-solid fa-share-from-square share-trigger" share-triggerstyle="font-weight:bold;"></i>
+                                        </a>
+                                       <ul class="dropdown-menu pull-right share-menu" style="width: max-content;">
+                                           <li>
+                                               <a href="#" class="share-mail" target="_blank">
+                                                   <i class="fa-solid fa-envelope"></i>
+                                                   <span>E-posta</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-wa" target="_blank">
+                                                   <i class="fa-brands fa-whatsapp"></i>
+                                                   <span>WhatsApp</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-li" target="_blank">
+                                                   <i class="fa-brands fa-linkedin"></i>
+                                                   <span>LinkedIn</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-fb" target="_blank">
+                                                   <i class="fa-brands fa-facebook"></i>
+                                                   <span>Facebook</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-btn share-x" target="_blank">
+                                                   <i class="fa-brands fa-x-twitter"></i>
+                                                   <span class="share-text">X</span>
+                                               </a>
+                                           </li>
+                                           <li class="divider"></li>
+                                           <li>
+                                               <a href="javascript:void(0);" class="share-copy">
+                                                   <i class="fa-solid fa-copy"></i>
+                                                   <span>Bağlantıyı Kopyala</span>
+                                               </a>
+                                           </li>
+                                       </ul>
+                                </div>
+                            </td>
+				</tr><tr style="background-color:#F0F0F0;">
+					<td align="left" style="width:600px;">
+                                <div style="padding-top: 3px; padding-bottom: 3px;">
+                                    <a onclick="PopupJobDetails(&#39;/Istihdam/AcikIsIlanDetay.aspx?uiID=myQkM96sjW1L%2bj2WaR6yeg%3d%3d&#39;,&#39;Kamu&#39;,&#39;0&#39;);return false;" id="ctl04_ctlGridAcikIslerListeDetail_ctl06_flag_00009933076" UseSubmitBehavior="False" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl06$flag_00009933076&#39;,&#39;&#39;)" style="font-weight:bold;"> Petrol ve Doğal Gaz Mühendisi</a>
+                                    &nbsp;
+                                    
+                                </div>
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl06_ctlIsverenDL" style="font-weight:bold;">TÜRKİYE PETROLLERİ AO.</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl06_ctlIsverenTurDL">Kamu</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl06_ctlCalismaPeriyotDL">Daimi</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl06_ctlCalismaSekliDL">Tam Zamanlı</span>
+                                <br />
+                                <strong>
+                                    <span id="ctl04_ctlGridAcikIslerListeDetail_ctl06_Label9">7</span></strong>
+                                Açık Pozisyon
+                            </td><td align="center">
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl06_ctlCalismaYeriDL" style="font-weight:bold;">Ülke Geneli Başvuru <br> (Çalışma Yeri: ANKARA / ANKARA MERKEZ) </span>
+                            </td><td align="right">
+                                <a href="javascript:PopupJobDetails('/Istihdam/AcikIsIlanDetay.aspx?uiID=myQkM96sjW1L%2bj2WaR6yeg%3d%3d','Kamu',0);">00009933076</a>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl06_ctlSonBasvuruTarihi" title="Son Başvuru Tarihi">21.12.2026</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl06_ctlSonBasvuruDL" title="İlan Bitimine Kalan Süre">3 Gün Kaldı</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl06_ctlFavoriIcon" class="fa-regular fa-star"></span>
+                                <a id="ctl04_ctlGridAcikIslerListeDetail_ctl06_ctlFavoriEkleDL" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl06$ctlFavoriEkleDL&#39;,&#39;&#39;)">Favorilere Ekle</a>
+                                <div>
+                                   <div class="dropdown" style="display:inline-block;">
+                                        <a href="javascript:void(0);"
+                                            class="dropdown-toggle share-toggle"
+                                            data-toggle="dropdown"
+                                            data-url='http://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=myQkM96sjW1L%2bj2WaR6yeg%3d%3d'
+                                            data-ilanno='00009933076'
+                                            data-sontarih='21.12.2026'
+                                            data-il='Ülke Geneli Başvuru  (ANKARA / ANKARA MERKEZ) '
+                                            data-acikissayi='7'
+                                            data-isverentur='Kamu'
+                                            data-calismasekli='Tam Zamanlı'
+                                            data-meslekler='Petrol ve Doğal Gaz Mühendisi'
+                                            >
+
+                                            <i class="fa-solid fa-share-from-square share-trigger" share-triggerstyle="font-weight:bold;"></i>
+                                        </a>
+                                       <ul class="dropdown-menu pull-right share-menu" style="width: max-content;">
+                                           <li>
+                                               <a href="#" class="share-mail" target="_blank">
+                                                   <i class="fa-solid fa-envelope"></i>
+                                                   <span>E-posta</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-wa" target="_blank">
+                                                   <i class="fa-brands fa-whatsapp"></i>
+                                                   <span>WhatsApp</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-li" target="_blank">
+                                                   <i class="fa-brands fa-linkedin"></i>
+                                                   <span>LinkedIn</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-fb" target="_blank">
+                                                   <i class="fa-brands fa-facebook"></i>
+                                                   <span>Facebook</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-btn share-x" target="_blank">
+                                                   <i class="fa-brands fa-x-twitter"></i>
+                                                   <span class="share-text">X</span>
+                                               </a>
+                                           </li>
+                                           <li class="divider"></li>
+                                           <li>
+                                               <a href="javascript:void(0);" class="share-copy">
+                                                   <i class="fa-solid fa-copy"></i>
+                                                   <span>Bağlantıyı Kopyala</span>
+                                               </a>
+                                           </li>
+                                       </ul>
+                                </div>
+                            </td>
+				</tr><tr style="color:#284775;background-color:White;">
+					<td align="left" style="width:600px;">
+                                <div style="padding-top: 3px; padding-bottom: 3px;">
+                                    <a onclick="PopupJobDetails(&#39;/Istihdam/AcikIsIlanDetay.aspx?uiID=tMPaeOP2YbXONl%2fEQNcNzg%3d%3d&#39;,&#39;Kamu&#39;,&#39;0&#39;);return false;" id="ctl04_ctlGridAcikIslerListeDetail_ctl07_flag_00009933086" UseSubmitBehavior="False" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl07$flag_00009933086&#39;,&#39;&#39;)" style="font-weight:bold;"> Petrol ve Doğal Gaz Mühendisi</a>
+                                    &nbsp;
+                                    
+                                </div>
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl07_ctlIsverenDL" style="font-weight:bold;">TÜRKİYE PETROLLERİ AO.</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl07_ctlIsverenTurDL">Kamu</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl07_ctlCalismaPeriyotDL">Daimi</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl07_ctlCalismaSekliDL">Tam Zamanlı</span>
+                                <br />
+                                <strong>
+                                    <span id="ctl04_ctlGridAcikIslerListeDetail_ctl07_Label9">1</span></strong>
+                                Açık Pozisyon
+                            </td><td align="center">
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl07_ctlCalismaYeriDL" style="font-weight:bold;">Ülke Geneli Başvuru <br> (Çalışma Yeri: ADIYAMAN / ADIYAMAN MERKEZ) </span>
+                            </td><td align="right">
+                                <a href="javascript:PopupJobDetails('/Istihdam/AcikIsIlanDetay.aspx?uiID=tMPaeOP2YbXONl%2fEQNcNzg%3d%3d','Kamu',0);">00009933086</a>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl07_ctlSonBasvuruTarihi" title="Son Başvuru Tarihi">21.12.2026</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl07_ctlSonBasvuruDL" title="İlan Bitimine Kalan Süre">3 Gün Kaldı</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl07_ctlFavoriIcon" class="fa-regular fa-star"></span>
+                                <a id="ctl04_ctlGridAcikIslerListeDetail_ctl07_ctlFavoriEkleDL" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl07$ctlFavoriEkleDL&#39;,&#39;&#39;)">Favorilere Ekle</a>
+                                <div>
+                                   <div class="dropdown" style="display:inline-block;">
+                                        <a href="javascript:void(0);"
+                                            class="dropdown-toggle share-toggle"
+                                            data-toggle="dropdown"
+                                            data-url='http://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=tMPaeOP2YbXONl%2fEQNcNzg%3d%3d'
+                                            data-ilanno='00009933086'
+                                            data-sontarih='21.12.2026'
+                                            data-il='Ülke Geneli Başvuru  (ADIYAMAN / ADIYAMAN MERKEZ) '
+                                            data-acikissayi='1'
+                                            data-isverentur='Kamu'
+                                            data-calismasekli='Tam Zamanlı'
+                                            data-meslekler='Petrol ve Doğal Gaz Mühendisi'
+                                            >
+
+                                            <i class="fa-solid fa-share-from-square share-trigger" share-triggerstyle="font-weight:bold;"></i>
+                                        </a>
+                                       <ul class="dropdown-menu pull-right share-menu" style="width: max-content;">
+                                           <li>
+                                               <a href="#" class="share-mail" target="_blank">
+                                                   <i class="fa-solid fa-envelope"></i>
+                                                   <span>E-posta</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-wa" target="_blank">
+                                                   <i class="fa-brands fa-whatsapp"></i>
+                                                   <span>WhatsApp</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-li" target="_blank">
+                                                   <i class="fa-brands fa-linkedin"></i>
+                                                   <span>LinkedIn</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-fb" target="_blank">
+                                                   <i class="fa-brands fa-facebook"></i>
+                                                   <span>Facebook</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-btn share-x" target="_blank">
+                                                   <i class="fa-brands fa-x-twitter"></i>
+                                                   <span class="share-text">X</span>
+                                               </a>
+                                           </li>
+                                           <li class="divider"></li>
+                                           <li>
+                                               <a href="javascript:void(0);" class="share-copy">
+                                                   <i class="fa-solid fa-copy"></i>
+                                                   <span>Bağlantıyı Kopyala</span>
+                                               </a>
+                                           </li>
+                                       </ul>
+                                </div>
+                            </td>
+				</tr><tr style="background-color:#F0F0F0;">
+					<td align="left" style="width:600px;">
+                                <div style="padding-top: 3px; padding-bottom: 3px;">
+                                    <a onclick="PopupJobDetails(&#39;/Istihdam/AcikIsIlanDetay.aspx?uiID=MINTotW1ZPTcJ60Ou83juA%3d%3d&#39;,&#39;Kamu&#39;,&#39;0&#39;);return false;" id="ctl04_ctlGridAcikIslerListeDetail_ctl08_flag_00009933088" UseSubmitBehavior="False" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl08$flag_00009933088&#39;,&#39;&#39;)" style="font-weight:bold;"> Petrol ve Doğal Gaz Mühendisi</a>
+                                    &nbsp;
+                                    
+                                </div>
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl08_ctlIsverenDL" style="font-weight:bold;">TÜRKİYE PETROLLERİ AO.</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl08_ctlIsverenTurDL">Kamu</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl08_ctlCalismaPeriyotDL">Daimi</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl08_ctlCalismaSekliDL">Tam Zamanlı</span>
+                                <br />
+                                <strong>
+                                    <span id="ctl04_ctlGridAcikIslerListeDetail_ctl08_Label9">26</span></strong>
+                                Açık Pozisyon
+                            </td><td align="center">
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl08_ctlCalismaYeriDL" style="font-weight:bold;">Ülke Geneli Başvuru <br> (Çalışma Yeri: ŞIRNAK / ŞIRNAK MERKEZ) </span>
+                            </td><td align="right">
+                                <a href="javascript:PopupJobDetails('/Istihdam/AcikIsIlanDetay.aspx?uiID=MINTotW1ZPTcJ60Ou83juA%3d%3d','Kamu',0);">00009933088</a>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl08_ctlSonBasvuruTarihi" title="Son Başvuru Tarihi">21.12.2026</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl08_ctlSonBasvuruDL" title="İlan Bitimine Kalan Süre">3 Gün Kaldı</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl08_ctlFavoriIcon" class="fa-regular fa-star"></span>
+                                <a id="ctl04_ctlGridAcikIslerListeDetail_ctl08_ctlFavoriEkleDL" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl08$ctlFavoriEkleDL&#39;,&#39;&#39;)">Favorilere Ekle</a>
+                                <div>
+                                   <div class="dropdown" style="display:inline-block;">
+                                        <a href="javascript:void(0);"
+                                            class="dropdown-toggle share-toggle"
+                                            data-toggle="dropdown"
+                                            data-url='http://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=MINTotW1ZPTcJ60Ou83juA%3d%3d'
+                                            data-ilanno='00009933088'
+                                            data-sontarih='21.12.2026'
+                                            data-il='Ülke Geneli Başvuru  (ŞIRNAK / ŞIRNAK MERKEZ) '
+                                            data-acikissayi='26'
+                                            data-isverentur='Kamu'
+                                            data-calismasekli='Tam Zamanlı'
+                                            data-meslekler='Petrol ve Doğal Gaz Mühendisi'
+                                            >
+
+                                            <i class="fa-solid fa-share-from-square share-trigger" share-triggerstyle="font-weight:bold;"></i>
+                                        </a>
+                                       <ul class="dropdown-menu pull-right share-menu" style="width: max-content;">
+                                           <li>
+                                               <a href="#" class="share-mail" target="_blank">
+                                                   <i class="fa-solid fa-envelope"></i>
+                                                   <span>E-posta</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-wa" target="_blank">
+                                                   <i class="fa-brands fa-whatsapp"></i>
+                                                   <span>WhatsApp</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-li" target="_blank">
+                                                   <i class="fa-brands fa-linkedin"></i>
+                                                   <span>LinkedIn</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-fb" target="_blank">
+                                                   <i class="fa-brands fa-facebook"></i>
+                                                   <span>Facebook</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-btn share-x" target="_blank">
+                                                   <i class="fa-brands fa-x-twitter"></i>
+                                                   <span class="share-text">X</span>
+                                               </a>
+                                           </li>
+                                           <li class="divider"></li>
+                                           <li>
+                                               <a href="javascript:void(0);" class="share-copy">
+                                                   <i class="fa-solid fa-copy"></i>
+                                                   <span>Bağlantıyı Kopyala</span>
+                                               </a>
+                                           </li>
+                                       </ul>
+                                </div>
+                            </td>
+				</tr><tr style="color:#284775;background-color:White;">
+					<td align="left" style="width:600px;">
+                                <div style="padding-top: 3px; padding-bottom: 3px;">
+                                    <a onclick="PopupJobDetails(&#39;/Istihdam/AcikIsIlanDetay.aspx?uiID=kCTZxvl3c2OqUSy0T46oFA%3d%3d&#39;,&#39;Kamu&#39;,&#39;0&#39;);return false;" id="ctl04_ctlGridAcikIslerListeDetail_ctl09_flag_00009933092" UseSubmitBehavior="False" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl09$flag_00009933092&#39;,&#39;&#39;)" style="font-weight:bold;"> Petrol ve Doğal Gaz Mühendisi</a>
+                                    &nbsp;
+                                    
+                                </div>
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl09_ctlIsverenDL" style="font-weight:bold;">TÜRKİYE PETROLLERİ AO.</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl09_ctlIsverenTurDL">Kamu</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl09_ctlCalismaPeriyotDL">Daimi</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl09_ctlCalismaSekliDL">Tam Zamanlı</span>
+                                <br />
+                                <strong>
+                                    <span id="ctl04_ctlGridAcikIslerListeDetail_ctl09_Label9">1</span></strong>
+                                Açık Pozisyon
+                            </td><td align="center">
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl09_ctlCalismaYeriDL" style="font-weight:bold;">Ülke Geneli Başvuru <br> (Çalışma Yeri: KIRKLARELİ / KIRKLARELİ MERKEZ) </span>
+                            </td><td align="right">
+                                <a href="javascript:PopupJobDetails('/Istihdam/AcikIsIlanDetay.aspx?uiID=kCTZxvl3c2OqUSy0T46oFA%3d%3d','Kamu',0);">00009933092</a>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl09_ctlSonBasvuruTarihi" title="Son Başvuru Tarihi">21.12.2026</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl09_ctlSonBasvuruDL" title="İlan Bitimine Kalan Süre">3 Gün Kaldı</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl09_ctlFavoriIcon" class="fa-regular fa-star"></span>
+                                <a id="ctl04_ctlGridAcikIslerListeDetail_ctl09_ctlFavoriEkleDL" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl09$ctlFavoriEkleDL&#39;,&#39;&#39;)">Favorilere Ekle</a>
+                                <div>
+                                   <div class="dropdown" style="display:inline-block;">
+                                        <a href="javascript:void(0);"
+                                            class="dropdown-toggle share-toggle"
+                                            data-toggle="dropdown"
+                                            data-url='http://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kCTZxvl3c2OqUSy0T46oFA%3d%3d'
+                                            data-ilanno='00009933092'
+                                            data-sontarih='21.12.2026'
+                                            data-il='Ülke Geneli Başvuru  (KIRKLARELİ / KIRKLARELİ MERKEZ) '
+                                            data-acikissayi='1'
+                                            data-isverentur='Kamu'
+                                            data-calismasekli='Tam Zamanlı'
+                                            data-meslekler='Petrol ve Doğal Gaz Mühendisi'
+                                            >
+
+                                            <i class="fa-solid fa-share-from-square share-trigger" share-triggerstyle="font-weight:bold;"></i>
+                                        </a>
+                                       <ul class="dropdown-menu pull-right share-menu" style="width: max-content;">
+                                           <li>
+                                               <a href="#" class="share-mail" target="_blank">
+                                                   <i class="fa-solid fa-envelope"></i>
+                                                   <span>E-posta</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-wa" target="_blank">
+                                                   <i class="fa-brands fa-whatsapp"></i>
+                                                   <span>WhatsApp</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-li" target="_blank">
+                                                   <i class="fa-brands fa-linkedin"></i>
+                                                   <span>LinkedIn</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-fb" target="_blank">
+                                                   <i class="fa-brands fa-facebook"></i>
+                                                   <span>Facebook</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-btn share-x" target="_blank">
+                                                   <i class="fa-brands fa-x-twitter"></i>
+                                                   <span class="share-text">X</span>
+                                               </a>
+                                           </li>
+                                           <li class="divider"></li>
+                                           <li>
+                                               <a href="javascript:void(0);" class="share-copy">
+                                                   <i class="fa-solid fa-copy"></i>
+                                                   <span>Bağlantıyı Kopyala</span>
+                                               </a>
+                                           </li>
+                                       </ul>
+                                </div>
+                            </td>
+				</tr><tr style="background-color:#F0F0F0;">
+					<td align="left" style="width:600px;">
+                                <div style="padding-top: 3px; padding-bottom: 3px;">
+                                    <a onclick="PopupJobDetails(&#39;/Istihdam/AcikIsIlanDetay.aspx?uiID=b4x%2fVbzd8C25pf0pdvbxTg%3d%3d&#39;,&#39;Kamu&#39;,&#39;0&#39;);return false;" id="ctl04_ctlGridAcikIslerListeDetail_ctl10_flag_00009933094" UseSubmitBehavior="False" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl10$flag_00009933094&#39;,&#39;&#39;)" style="font-weight:bold;"> Petrol ve Doğal Gaz Mühendisi</a>
+                                    &nbsp;
+                                    
+                                </div>
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl10_ctlIsverenDL" style="font-weight:bold;">TÜRKİYE PETROLLERİ AO.</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl10_ctlIsverenTurDL">Kamu</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl10_ctlCalismaPeriyotDL">Daimi</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl10_ctlCalismaSekliDL">Tam Zamanlı</span>
+                                <br />
+                                <strong>
+                                    <span id="ctl04_ctlGridAcikIslerListeDetail_ctl10_Label9">2</span></strong>
+                                Açık Pozisyon
+                            </td><td align="center">
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl10_ctlCalismaYeriDL" style="font-weight:bold;">Ülke Geneli Başvuru <br> (Çalışma Yeri: ŞIRNAK / ŞIRNAK MERKEZ) </span>
+                            </td><td align="right">
+                                <a href="javascript:PopupJobDetails('/Istihdam/AcikIsIlanDetay.aspx?uiID=b4x%2fVbzd8C25pf0pdvbxTg%3d%3d','Kamu',0);">00009933094</a>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl10_ctlSonBasvuruTarihi" title="Son Başvuru Tarihi">21.12.2026</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl10_ctlSonBasvuruDL" title="İlan Bitimine Kalan Süre">3 Gün Kaldı</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl10_ctlFavoriIcon" class="fa-regular fa-star"></span>
+                                <a id="ctl04_ctlGridAcikIslerListeDetail_ctl10_ctlFavoriEkleDL" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl10$ctlFavoriEkleDL&#39;,&#39;&#39;)">Favorilere Ekle</a>
+                                <div>
+                                   <div class="dropdown" style="display:inline-block;">
+                                        <a href="javascript:void(0);"
+                                            class="dropdown-toggle share-toggle"
+                                            data-toggle="dropdown"
+                                            data-url='http://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=b4x%2fVbzd8C25pf0pdvbxTg%3d%3d'
+                                            data-ilanno='00009933094'
+                                            data-sontarih='21.12.2026'
+                                            data-il='Ülke Geneli Başvuru  (ŞIRNAK / ŞIRNAK MERKEZ) '
+                                            data-acikissayi='2'
+                                            data-isverentur='Kamu'
+                                            data-calismasekli='Tam Zamanlı'
+                                            data-meslekler='Petrol ve Doğal Gaz Mühendisi'
+                                            >
+
+                                            <i class="fa-solid fa-share-from-square share-trigger" share-triggerstyle="font-weight:bold;"></i>
+                                        </a>
+                                       <ul class="dropdown-menu pull-right share-menu" style="width: max-content;">
+                                           <li>
+                                               <a href="#" class="share-mail" target="_blank">
+                                                   <i class="fa-solid fa-envelope"></i>
+                                                   <span>E-posta</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-wa" target="_blank">
+                                                   <i class="fa-brands fa-whatsapp"></i>
+                                                   <span>WhatsApp</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-li" target="_blank">
+                                                   <i class="fa-brands fa-linkedin"></i>
+                                                   <span>LinkedIn</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-fb" target="_blank">
+                                                   <i class="fa-brands fa-facebook"></i>
+                                                   <span>Facebook</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-btn share-x" target="_blank">
+                                                   <i class="fa-brands fa-x-twitter"></i>
+                                                   <span class="share-text">X</span>
+                                               </a>
+                                           </li>
+                                           <li class="divider"></li>
+                                           <li>
+                                               <a href="javascript:void(0);" class="share-copy">
+                                                   <i class="fa-solid fa-copy"></i>
+                                                   <span>Bağlantıyı Kopyala</span>
+                                               </a>
+                                           </li>
+                                       </ul>
+                                </div>
+                            </td>
+				</tr><tr style="color:#284775;background-color:White;">
+					<td align="left" style="width:600px;">
+                                <div style="padding-top: 3px; padding-bottom: 3px;">
+                                    <a onclick="PopupJobDetails(&#39;/Istihdam/AcikIsIlanDetay.aspx?uiID=n1weXBM3h8K%2bwi2kSGC9PQ%3d%3d&#39;,&#39;Kamu&#39;,&#39;0&#39;);return false;" id="ctl04_ctlGridAcikIslerListeDetail_ctl11_flag_00009933101" UseSubmitBehavior="False" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl11$flag_00009933101&#39;,&#39;&#39;)" style="font-weight:bold;"> Petrol ve Doğal Gaz Mühendisi</a>
+                                    &nbsp;
+                                    
+                                </div>
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl11_ctlIsverenDL" style="font-weight:bold;">TÜRKİYE PETROLLERİ AO.</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl11_ctlIsverenTurDL">Kamu</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl11_ctlCalismaPeriyotDL">Daimi</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl11_ctlCalismaSekliDL">Tam Zamanlı</span>
+                                <br />
+                                <strong>
+                                    <span id="ctl04_ctlGridAcikIslerListeDetail_ctl11_Label9">4</span></strong>
+                                Açık Pozisyon
+                            </td><td align="center">
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl11_ctlCalismaYeriDL" style="font-weight:bold;">Ülke Geneli Başvuru <br> (Çalışma Yeri: BATMAN / BATMAN MERKEZ) </span>
+                            </td><td align="right">
+                                <a href="javascript:PopupJobDetails('/Istihdam/AcikIsIlanDetay.aspx?uiID=n1weXBM3h8K%2bwi2kSGC9PQ%3d%3d','Kamu',0);">00009933101</a>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl11_ctlSonBasvuruTarihi" title="Son Başvuru Tarihi">21.12.2026</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl11_ctlSonBasvuruDL" title="İlan Bitimine Kalan Süre">3 Gün Kaldı</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl11_ctlFavoriIcon" class="fa-regular fa-star"></span>
+                                <a id="ctl04_ctlGridAcikIslerListeDetail_ctl11_ctlFavoriEkleDL" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl11$ctlFavoriEkleDL&#39;,&#39;&#39;)">Favorilere Ekle</a>
+                                <div>
+                                   <div class="dropdown" style="display:inline-block;">
+                                        <a href="javascript:void(0);"
+                                            class="dropdown-toggle share-toggle"
+                                            data-toggle="dropdown"
+                                            data-url='http://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=n1weXBM3h8K%2bwi2kSGC9PQ%3d%3d'
+                                            data-ilanno='00009933101'
+                                            data-sontarih='21.12.2026'
+                                            data-il='Ülke Geneli Başvuru  (BATMAN / BATMAN MERKEZ) '
+                                            data-acikissayi='4'
+                                            data-isverentur='Kamu'
+                                            data-calismasekli='Tam Zamanlı'
+                                            data-meslekler='Petrol ve Doğal Gaz Mühendisi'
+                                            >
+
+                                            <i class="fa-solid fa-share-from-square share-trigger" share-triggerstyle="font-weight:bold;"></i>
+                                        </a>
+                                       <ul class="dropdown-menu pull-right share-menu" style="width: max-content;">
+                                           <li>
+                                               <a href="#" class="share-mail" target="_blank">
+                                                   <i class="fa-solid fa-envelope"></i>
+                                                   <span>E-posta</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-wa" target="_blank">
+                                                   <i class="fa-brands fa-whatsapp"></i>
+                                                   <span>WhatsApp</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-li" target="_blank">
+                                                   <i class="fa-brands fa-linkedin"></i>
+                                                   <span>LinkedIn</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-fb" target="_blank">
+                                                   <i class="fa-brands fa-facebook"></i>
+                                                   <span>Facebook</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-btn share-x" target="_blank">
+                                                   <i class="fa-brands fa-x-twitter"></i>
+                                                   <span class="share-text">X</span>
+                                               </a>
+                                           </li>
+                                           <li class="divider"></li>
+                                           <li>
+                                               <a href="javascript:void(0);" class="share-copy">
+                                                   <i class="fa-solid fa-copy"></i>
+                                                   <span>Bağlantıyı Kopyala</span>
+                                               </a>
+                                           </li>
+                                       </ul>
+                                </div>
+                            </td>
+				</tr><tr style="background-color:#F0F0F0;">
+					<td align="left" style="width:600px;">
+                                <div style="padding-top: 3px; padding-bottom: 3px;">
+                                    <a onclick="PopupJobDetails(&#39;/Istihdam/AcikIsIlanDetay.aspx?uiID=AqVif0v6fNHvapKV8lDYpA%3d%3d&#39;,&#39;Kamu&#39;,&#39;0&#39;);return false;" id="ctl04_ctlGridAcikIslerListeDetail_ctl12_flag_00009933106" UseSubmitBehavior="False" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl12$flag_00009933106&#39;,&#39;&#39;)" style="font-weight:bold;"> Makine Mühendisi</a>
+                                    &nbsp;
+                                    
+                                </div>
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl12_ctlIsverenDL" style="font-weight:bold;">TÜRKİYE PETROLLERİ AO.</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl12_ctlIsverenTurDL">Kamu</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl12_ctlCalismaPeriyotDL">Daimi</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl12_ctlCalismaSekliDL">Tam Zamanlı</span>
+                                <br />
+                                <strong>
+                                    <span id="ctl04_ctlGridAcikIslerListeDetail_ctl12_Label9">2</span></strong>
+                                Açık Pozisyon
+                            </td><td align="center">
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl12_ctlCalismaYeriDL" style="font-weight:bold;">Ülke Geneli Başvuru <br> (Çalışma Yeri: ANKARA / ANKARA MERKEZ) </span>
+                            </td><td align="right">
+                                <a href="javascript:PopupJobDetails('/Istihdam/AcikIsIlanDetay.aspx?uiID=AqVif0v6fNHvapKV8lDYpA%3d%3d','Kamu',0);">00009933106</a>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl12_ctlSonBasvuruTarihi" title="Son Başvuru Tarihi">21.12.2026</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl12_ctlSonBasvuruDL" title="İlan Bitimine Kalan Süre">3 Gün Kaldı</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl12_ctlFavoriIcon" class="fa-regular fa-star"></span>
+                                <a id="ctl04_ctlGridAcikIslerListeDetail_ctl12_ctlFavoriEkleDL" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl12$ctlFavoriEkleDL&#39;,&#39;&#39;)">Favorilere Ekle</a>
+                                <div>
+                                   <div class="dropdown" style="display:inline-block;">
+                                        <a href="javascript:void(0);"
+                                            class="dropdown-toggle share-toggle"
+                                            data-toggle="dropdown"
+                                            data-url='http://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=AqVif0v6fNHvapKV8lDYpA%3d%3d'
+                                            data-ilanno='00009933106'
+                                            data-sontarih='21.12.2026'
+                                            data-il='Ülke Geneli Başvuru  (ANKARA / ANKARA MERKEZ) '
+                                            data-acikissayi='2'
+                                            data-isverentur='Kamu'
+                                            data-calismasekli='Tam Zamanlı'
+                                            data-meslekler='Makine Mühendisi'
+                                            >
+
+                                            <i class="fa-solid fa-share-from-square share-trigger" share-triggerstyle="font-weight:bold;"></i>
+                                        </a>
+                                       <ul class="dropdown-menu pull-right share-menu" style="width: max-content;">
+                                           <li>
+                                               <a href="#" class="share-mail" target="_blank">
+                                                   <i class="fa-solid fa-envelope"></i>
+                                                   <span>E-posta</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-wa" target="_blank">
+                                                   <i class="fa-brands fa-whatsapp"></i>
+                                                   <span>WhatsApp</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-li" target="_blank">
+                                                   <i class="fa-brands fa-linkedin"></i>
+                                                   <span>LinkedIn</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-fb" target="_blank">
+                                                   <i class="fa-brands fa-facebook"></i>
+                                                   <span>Facebook</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-btn share-x" target="_blank">
+                                                   <i class="fa-brands fa-x-twitter"></i>
+                                                   <span class="share-text">X</span>
+                                               </a>
+                                           </li>
+                                           <li class="divider"></li>
+                                           <li>
+                                               <a href="javascript:void(0);" class="share-copy">
+                                                   <i class="fa-solid fa-copy"></i>
+                                                   <span>Bağlantıyı Kopyala</span>
+                                               </a>
+                                           </li>
+                                       </ul>
+                                </div>
+                            </td>
+				</tr><tr style="color:#284775;background-color:White;">
+					<td align="left" style="width:600px;">
+                                <div style="padding-top: 3px; padding-bottom: 3px;">
+                                    <a onclick="PopupJobDetails(&#39;/Istihdam/AcikIsIlanDetay.aspx?uiID=wbKJNvqwrEFdUVL3VtLa6w%3d%3d&#39;,&#39;Kamu&#39;,&#39;0&#39;);return false;" id="ctl04_ctlGridAcikIslerListeDetail_ctl13_flag_00009933154" UseSubmitBehavior="False" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl13$flag_00009933154&#39;,&#39;&#39;)" style="font-weight:bold;"> Avukat</a>
+                                    &nbsp;
+                                    
+                                </div>
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl13_ctlIsverenDL" style="font-weight:bold;">TÜRKİYE PETROLLERİ AO.</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl13_ctlIsverenTurDL">Kamu</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl13_ctlCalismaPeriyotDL">Daimi</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl13_ctlCalismaSekliDL">Tam Zamanlı</span>
+                                <br />
+                                <strong>
+                                    <span id="ctl04_ctlGridAcikIslerListeDetail_ctl13_Label9">1</span></strong>
+                                Açık Pozisyon
+                            </td><td align="center">
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl13_ctlCalismaYeriDL" style="font-weight:bold;">Ülke Geneli Başvuru <br> (Çalışma Yeri: KIRKLARELİ / LÜLEBURGAZ) </span>
+                            </td><td align="right">
+                                <a href="javascript:PopupJobDetails('/Istihdam/AcikIsIlanDetay.aspx?uiID=wbKJNvqwrEFdUVL3VtLa6w%3d%3d','Kamu',0);">00009933154</a>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl13_ctlSonBasvuruTarihi" title="Son Başvuru Tarihi">21.12.2026</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl13_ctlSonBasvuruDL" title="İlan Bitimine Kalan Süre">3 Gün Kaldı</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl13_ctlFavoriIcon" class="fa-regular fa-star"></span>
+                                <a id="ctl04_ctlGridAcikIslerListeDetail_ctl13_ctlFavoriEkleDL" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl13$ctlFavoriEkleDL&#39;,&#39;&#39;)">Favorilere Ekle</a>
+                                <div>
+                                   <div class="dropdown" style="display:inline-block;">
+                                        <a href="javascript:void(0);"
+                                            class="dropdown-toggle share-toggle"
+                                            data-toggle="dropdown"
+                                            data-url='http://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wbKJNvqwrEFdUVL3VtLa6w%3d%3d'
+                                            data-ilanno='00009933154'
+                                            data-sontarih='21.12.2026'
+                                            data-il='Ülke Geneli Başvuru  (KIRKLARELİ / LÜLEBURGAZ) '
+                                            data-acikissayi='1'
+                                            data-isverentur='Kamu'
+                                            data-calismasekli='Tam Zamanlı'
+                                            data-meslekler='Avukat'
+                                            >
+
+                                            <i class="fa-solid fa-share-from-square share-trigger" share-triggerstyle="font-weight:bold;"></i>
+                                        </a>
+                                       <ul class="dropdown-menu pull-right share-menu" style="width: max-content;">
+                                           <li>
+                                               <a href="#" class="share-mail" target="_blank">
+                                                   <i class="fa-solid fa-envelope"></i>
+                                                   <span>E-posta</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-wa" target="_blank">
+                                                   <i class="fa-brands fa-whatsapp"></i>
+                                                   <span>WhatsApp</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-li" target="_blank">
+                                                   <i class="fa-brands fa-linkedin"></i>
+                                                   <span>LinkedIn</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-fb" target="_blank">
+                                                   <i class="fa-brands fa-facebook"></i>
+                                                   <span>Facebook</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-btn share-x" target="_blank">
+                                                   <i class="fa-brands fa-x-twitter"></i>
+                                                   <span class="share-text">X</span>
+                                               </a>
+                                           </li>
+                                           <li class="divider"></li>
+                                           <li>
+                                               <a href="javascript:void(0);" class="share-copy">
+                                                   <i class="fa-solid fa-copy"></i>
+                                                   <span>Bağlantıyı Kopyala</span>
+                                               </a>
+                                           </li>
+                                       </ul>
+                                </div>
+                            </td>
+				</tr><tr style="background-color:#F0F0F0;">
+					<td align="left" style="width:600px;">
+                                <div style="padding-top: 3px; padding-bottom: 3px;">
+                                    <a onclick="PopupJobDetails(&#39;/Istihdam/AcikIsIlanDetay.aspx?uiID=0ERNYrUSr9hlFkU3ozR0xg%3d%3d&#39;,&#39;Kamu&#39;,&#39;0&#39;);return false;" id="ctl04_ctlGridAcikIslerListeDetail_ctl14_flag_00009933159" UseSubmitBehavior="False" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl14$flag_00009933159&#39;,&#39;&#39;)" style="font-weight:bold;"> Avukat</a>
+                                    &nbsp;
+                                    
+                                </div>
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl14_ctlIsverenDL" style="font-weight:bold;">TÜRKİYE PETROLLERİ AO.</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl14_ctlIsverenTurDL">Kamu</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl14_ctlCalismaPeriyotDL">Daimi</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl14_ctlCalismaSekliDL">Tam Zamanlı</span>
+                                <br />
+                                <strong>
+                                    <span id="ctl04_ctlGridAcikIslerListeDetail_ctl14_Label9">1</span></strong>
+                                Açık Pozisyon
+                            </td><td align="center">
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl14_ctlCalismaYeriDL" style="font-weight:bold;">Ülke Geneli Başvuru <br> (Çalışma Yeri: ŞIRNAK / ŞIRNAK MERKEZ) </span>
+                            </td><td align="right">
+                                <a href="javascript:PopupJobDetails('/Istihdam/AcikIsIlanDetay.aspx?uiID=0ERNYrUSr9hlFkU3ozR0xg%3d%3d','Kamu',0);">00009933159</a>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl14_ctlSonBasvuruTarihi" title="Son Başvuru Tarihi">21.12.2026</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl14_ctlSonBasvuruDL" title="İlan Bitimine Kalan Süre">3 Gün Kaldı</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl14_ctlFavoriIcon" class="fa-regular fa-star"></span>
+                                <a id="ctl04_ctlGridAcikIslerListeDetail_ctl14_ctlFavoriEkleDL" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl14$ctlFavoriEkleDL&#39;,&#39;&#39;)">Favorilere Ekle</a>
+                                <div>
+                                   <div class="dropdown" style="display:inline-block;">
+                                        <a href="javascript:void(0);"
+                                            class="dropdown-toggle share-toggle"
+                                            data-toggle="dropdown"
+                                            data-url='http://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=0ERNYrUSr9hlFkU3ozR0xg%3d%3d'
+                                            data-ilanno='00009933159'
+                                            data-sontarih='21.12.2026'
+                                            data-il='Ülke Geneli Başvuru  (ŞIRNAK / ŞIRNAK MERKEZ) '
+                                            data-acikissayi='1'
+                                            data-isverentur='Kamu'
+                                            data-calismasekli='Tam Zamanlı'
+                                            data-meslekler='Avukat'
+                                            >
+
+                                            <i class="fa-solid fa-share-from-square share-trigger" share-triggerstyle="font-weight:bold;"></i>
+                                        </a>
+                                       <ul class="dropdown-menu pull-right share-menu" style="width: max-content;">
+                                           <li>
+                                               <a href="#" class="share-mail" target="_blank">
+                                                   <i class="fa-solid fa-envelope"></i>
+                                                   <span>E-posta</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-wa" target="_blank">
+                                                   <i class="fa-brands fa-whatsapp"></i>
+                                                   <span>WhatsApp</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-li" target="_blank">
+                                                   <i class="fa-brands fa-linkedin"></i>
+                                                   <span>LinkedIn</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-fb" target="_blank">
+                                                   <i class="fa-brands fa-facebook"></i>
+                                                   <span>Facebook</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-btn share-x" target="_blank">
+                                                   <i class="fa-brands fa-x-twitter"></i>
+                                                   <span class="share-text">X</span>
+                                               </a>
+                                           </li>
+                                           <li class="divider"></li>
+                                           <li>
+                                               <a href="javascript:void(0);" class="share-copy">
+                                                   <i class="fa-solid fa-copy"></i>
+                                                   <span>Bağlantıyı Kopyala</span>
+                                               </a>
+                                           </li>
+                                       </ul>
+                                </div>
+                            </td>
+				</tr><tr style="color:#284775;background-color:White;">
+					<td align="left" style="width:600px;">
+                                <div style="padding-top: 3px; padding-bottom: 3px;">
+                                    <a onclick="PopupJobDetails(&#39;/Istihdam/AcikIsIlanDetay.aspx?uiID=FZu4KEHII3sVo2tJTzIWzg%3d%3d&#39;,&#39;Kamu&#39;,&#39;0&#39;);return false;" id="ctl04_ctlGridAcikIslerListeDetail_ctl15_flag_00009933163" UseSubmitBehavior="False" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl15$flag_00009933163&#39;,&#39;&#39;)" style="font-weight:bold;"> Uzman Yardımcısı </a>
+                                    &nbsp;
+                                    
+                                </div>
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl15_ctlIsverenDL" style="font-weight:bold;">TÜRKİYE PETROLLERİ AO.</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl15_ctlIsverenTurDL">Kamu</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl15_ctlCalismaPeriyotDL">Daimi</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl15_ctlCalismaSekliDL">Tam Zamanlı</span>
+                                <br />
+                                <strong>
+                                    <span id="ctl04_ctlGridAcikIslerListeDetail_ctl15_Label9">4</span></strong>
+                                Açık Pozisyon
+                            </td><td align="center">
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl15_ctlCalismaYeriDL" style="font-weight:bold;">Ülke Geneli Başvuru <br> (Çalışma Yeri: ANKARA / ÇANKAYA) </span>
+                            </td><td align="right">
+                                <a href="javascript:PopupJobDetails('/Istihdam/AcikIsIlanDetay.aspx?uiID=FZu4KEHII3sVo2tJTzIWzg%3d%3d','Kamu',0);">00009933163</a>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl15_ctlSonBasvuruTarihi" title="Son Başvuru Tarihi">21.12.2026</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl15_ctlSonBasvuruDL" title="İlan Bitimine Kalan Süre">3 Gün Kaldı</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl15_ctlFavoriIcon" class="fa-regular fa-star"></span>
+                                <a id="ctl04_ctlGridAcikIslerListeDetail_ctl15_ctlFavoriEkleDL" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl15$ctlFavoriEkleDL&#39;,&#39;&#39;)">Favorilere Ekle</a>
+                                <div>
+                                   <div class="dropdown" style="display:inline-block;">
+                                        <a href="javascript:void(0);"
+                                            class="dropdown-toggle share-toggle"
+                                            data-toggle="dropdown"
+                                            data-url='http://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=FZu4KEHII3sVo2tJTzIWzg%3d%3d'
+                                            data-ilanno='00009933163'
+                                            data-sontarih='21.12.2026'
+                                            data-il='Ülke Geneli Başvuru  (ANKARA / ÇANKAYA) '
+                                            data-acikissayi='4'
+                                            data-isverentur='Kamu'
+                                            data-calismasekli='Tam Zamanlı'
+                                            data-meslekler='Uzman Yardımcısı '
+                                            >
+
+                                            <i class="fa-solid fa-share-from-square share-trigger" share-triggerstyle="font-weight:bold;"></i>
+                                        </a>
+                                       <ul class="dropdown-menu pull-right share-menu" style="width: max-content;">
+                                           <li>
+                                               <a href="#" class="share-mail" target="_blank">
+                                                   <i class="fa-solid fa-envelope"></i>
+                                                   <span>E-posta</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-wa" target="_blank">
+                                                   <i class="fa-brands fa-whatsapp"></i>
+                                                   <span>WhatsApp</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-li" target="_blank">
+                                                   <i class="fa-brands fa-linkedin"></i>
+                                                   <span>LinkedIn</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-fb" target="_blank">
+                                                   <i class="fa-brands fa-facebook"></i>
+                                                   <span>Facebook</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-btn share-x" target="_blank">
+                                                   <i class="fa-brands fa-x-twitter"></i>
+                                                   <span class="share-text">X</span>
+                                               </a>
+                                           </li>
+                                           <li class="divider"></li>
+                                           <li>
+                                               <a href="javascript:void(0);" class="share-copy">
+                                                   <i class="fa-solid fa-copy"></i>
+                                                   <span>Bağlantıyı Kopyala</span>
+                                               </a>
+                                           </li>
+                                       </ul>
+                                </div>
+                            </td>
+				</tr><tr style="background-color:#F0F0F0;">
+					<td align="left" style="width:600px;">
+                                <div style="padding-top: 3px; padding-bottom: 3px;">
+                                    <a onclick="PopupJobDetails(&#39;/Istihdam/AcikIsIlanDetay.aspx?uiID=hZOfMtE2l7hShauW2g%2bmDQ%3d%3d&#39;,&#39;Kamu&#39;,&#39;0&#39;);return false;" id="ctl04_ctlGridAcikIslerListeDetail_ctl16_flag_00009933164" UseSubmitBehavior="False" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl16$flag_00009933164&#39;,&#39;&#39;)" style="font-weight:bold;"> Bilgisayar Mühendisi</a>
+                                    &nbsp;
+                                    
+                                </div>
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl16_ctlIsverenDL" style="font-weight:bold;">TÜRKİYE PETROLLERİ AO.</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl16_ctlIsverenTurDL">Kamu</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl16_ctlCalismaPeriyotDL">Daimi</span> / <span id="ctl04_ctlGridAcikIslerListeDetail_ctl16_ctlCalismaSekliDL">Tam Zamanlı</span>
+                                <br />
+                                <strong>
+                                    <span id="ctl04_ctlGridAcikIslerListeDetail_ctl16_Label9">1</span></strong>
+                                Açık Pozisyon
+                            </td><td align="center">
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl16_ctlCalismaYeriDL" style="font-weight:bold;">Ülke Geneli Başvuru <br> (Çalışma Yeri: ANKARA / ANKARA MERKEZ) </span>
+                            </td><td align="right">
+                                <a href="javascript:PopupJobDetails('/Istihdam/AcikIsIlanDetay.aspx?uiID=hZOfMtE2l7hShauW2g%2bmDQ%3d%3d','Kamu',0);">00009933164</a>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl16_ctlSonBasvuruTarihi" title="Son Başvuru Tarihi">21.12.2026</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl16_ctlSonBasvuruDL" title="İlan Bitimine Kalan Süre">3 Gün Kaldı</span>
+                                <br />
+                                <span id="ctl04_ctlGridAcikIslerListeDetail_ctl16_ctlFavoriIcon" class="fa-regular fa-star"></span>
+                                <a id="ctl04_ctlGridAcikIslerListeDetail_ctl16_ctlFavoriEkleDL" href="javascript:__doPostBack(&#39;ctl04$ctlGridAcikIslerListeDetail$ctl16$ctlFavoriEkleDL&#39;,&#39;&#39;)">Favorilere Ekle</a>
+                                <div>
+                                   <div class="dropdown" style="display:inline-block;">
+                                        <a href="javascript:void(0);"
+                                            class="dropdown-toggle share-toggle"
+                                            data-toggle="dropdown"
+                                            data-url='http://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hZOfMtE2l7hShauW2g%2bmDQ%3d%3d'
+                                            data-ilanno='00009933164'
+                                            data-sontarih='21.12.2026'
+                                            data-il='Ülke Geneli Başvuru  (ANKARA / ANKARA MERKEZ) '
+                                            data-acikissayi='1'
+                                            data-isverentur='Kamu'
+                                            data-calismasekli='Tam Zamanlı'
+                                            data-meslekler='Bilgisayar Mühendisi'
+                                            >
+
+                                            <i class="fa-solid fa-share-from-square share-trigger" share-triggerstyle="font-weight:bold;"></i>
+                                        </a>
+                                       <ul class="dropdown-menu pull-right share-menu" style="width: max-content;">
+                                           <li>
+                                               <a href="#" class="share-mail" target="_blank">
+                                                   <i class="fa-solid fa-envelope"></i>
+                                                   <span>E-posta</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-wa" target="_blank">
+                                                   <i class="fa-brands fa-whatsapp"></i>
+                                                   <span>WhatsApp</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-li" target="_blank">
+                                                   <i class="fa-brands fa-linkedin"></i>
+                                                   <span>LinkedIn</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-fb" target="_blank">
+                                                   <i class="fa-brands fa-facebook"></i>
+                                                   <span>Facebook</span>
+                                               </a>
+                                           </li>
+                                           <li>
+                                               <a href="#" class="share-btn share-x" target="_blank">
+                                                   <i class="fa-brands fa-x-twitter"></i>
+                                                   <span class="share-text">X</span>
+                                               </a>
+                                           </li>
+                                           <li class="divider"></li>
+                                           <li>
+                                               <a href="javascript:void(0);" class="share-copy">
+                                                   <i class="fa-solid fa-copy"></i>
+                                                   <span>Bağlantıyı Kopyala</span>
+                                               </a>
+                                           </li>
+                                       </ul>
+                                </div>
+                            </td>
+				</tr>
+			</table>
+		</div>
+                <div class="text-center" style="margin-top: 10px;">
+                    <span id="ctl04_ctlDataPagerDetay"></span><span class="DataPagerInformation"><a id="ctl04_ctlDataPagerDetay_btnFirst" class="aspNetDisabled btn btn-primary btn-mini disabled"><< İlk Sayfa</a> <a id="ctl04_ctlDataPagerDetay_btnPrev" class="aspNetDisabled btn btn-primary btn-mini disabled">< Önceki Sayfa</a> <a id="ctl04_ctlDataPagerDetay_btnNext" class="btn btn-primary btn-mini" href="javascript:__doPostBack(&#39;ctl04$ctlDataPagerDetay$btnNext&#39;,&#39;&#39;)">Sonraki Sayfa ></a> <a id="ctl04_ctlDataPagerDetay_btnLast" class="btn btn-primary btn-mini" href="javascript:__doPostBack(&#39;ctl04$ctlDataPagerDetay$btnLast&#39;,&#39;&#39;)">Son Sayfa >></a></span><br/>
+		<span class="DataPagerInformation"><input name="ctl04$ctlDataPagerDetay$txtCurrentPage" type="text" value="1" id="ctl04_ctlDataPagerDetay_txtCurrentPage" style="width:40px;border:#CCC 1px solid;margin-top:10px;" /> / 10 <a id="ctl04_ctlDataPagerDetay_btnChangeCurrentPage" class="btn btn-primary btn-mini" href="javascript:__doPostBack(&#39;ctl04$ctlDataPagerDetay$btnChangeCurrentPage&#39;,&#39;&#39;)"> Sayfaya Git </a> - Toplam Kayıt: 142</span>
+                </div>
+            </div>
+            <div id="modalAcikIsArama" class="modal hide"    aria-hidden="true">
+                <div class="modal-header" align="center" style="background-color: #033251; color: #FFFFFF;">
+                    <button type="button" class="close" data-dismiss="modal" aria-hidden="true" style="color: #FFFFFF">×</button>
+                    <h5>Arama Kaydet</h5>
+                </div>
+                <div class="modal-body" align="center">
+                    <p>
+                        Yaptığınız arama kriterlerini kaydederek kayıtlı aramalarım listesinden istediğiniz zaman arama yapabilirsiniz.                       
+                    </p>
+                    <br />
+                    <p>
+                        <input name="ctl04$ctlAramaKayitAdi2" type="text" maxlength="20" id="ctl04_ctlAramaKayitAdi2" class="TXT" placeholder="Arama Adını Giriniz" /><span class="REQUIRED">*</span>
+                        <br />
+                        <span id="ctl04_RegularExpressionValidator1" style="color:Red;display:none;">Arama Kayıt adı en az 3 en fazla 20 karakter olmalıdır.</span>
+                        <br />
+                        <span id="ctl04_RequiredFieldValidator1" style="color:Red;display:none;">Kayıt adı giriniz.</span>
+                    </p>
+                </div>
+                <div class="modal-footer" align="center" style="background-color: #033251; color: #FFFFFF;">
+                    <input type="submit" name="ctl04$ctlAramaKaydet" value="Kaydet" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl04$ctlAramaKaydet&quot;, &quot;&quot;, true, &quot;aramaKayit&quot;, &quot;&quot;, false, false))" id="ctl04_ctlAramaKaydet" class="btn" class="btn btn-warning" />
+                    <button type="button" class="btn btn-default" data-dismiss="modal">İptal</button>
+
+                </div>
+            </div>
+            <div id="modalAcikIsDetay" class="modal hide" aria-hidden="true" style="height: auto">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="color: #FFFFFF"><span aria-hidden="true">X</span></button>
+
+                    <h5 class="modal-title" id="myModalLabel" style="text-align: center"><span class="fa-solid fa-briefcase fa-1x" data-toggle="tooltip"></span>&nbsp;&nbsp;İş İlan Detayı</h5>
+                </div>
+                <div class="modal-body" align="center">
+                    <div id="fountainG" style="display: none;">
+                        <img src="../Assets/img/loading2.gif" />
+                    </div>
+                    <div id="detayText" style="display: none;"></div>
+                    <hr />
+                    <div id="popGenelSartlar" style="display: none;"></div>
+                </div>
+            </div>
+
+
+            <div id="mobileShareSheet" class="mobile-share-sheet">
+                <div class="sheet-content">
+
+                    <div class="sheet-header">
+                        Paylaş
+                    <span class="sheet-close">X</span>
+                    </div>
+
+                    <div class="sheet-grid">
+                        <a class="sheet-item share-copy"><i class="fa-solid fa-copy fa-2xl"></i><span class="sheet-text">Bağlantı Kopyala</span></a>
+                        <a class="sheet-item share-mail"><i class="fa-solid fa-envelope fa-2xl"></i><span class="sheet-text">E-posta</span></a>
+                        <a class="sheet-item share-sms"><i class="fa-solid fa-comment-dots fa-2xl"></i><span class="sheet-text">Mesaj</span></a>
+                        <a class="sheet-item share-wa"><i class="fa-brands fa-whatsapp fa-2xl"></i><span class="sheet-text">WhatsApp</span></a>
+                        <a class="sheet-item share-li"><i class="fa-brands fa-linkedin fa-2xl"></i><span class="sheet-text">LinkedIn</span></a>
+                        <a class="sheet-item share-x"><i class="fa-brands fa-x-twitter fa-2xl"></i><span class="sheet-text">X</span></a>
+                        <a class="sheet-item share-fb"><i class="fa-brands fa-facebook fa-2xl"></i><span class="sheet-text">Facebook</span></a>
+                    </div>
+
+                </div>
+            </div>
+
+            <script src="/Assets/jspages/istihdam-acikisilanara.js?v=20260808" type="text/javascript"></script>
+
+        
+	</div>
+</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- İÇERİK SON-->
+
+
+<br />
+<br />
+<div id="modalIP" class="modal hide fade" tabindex="-1" role="dialog" aria-labelledby="modalIPLabel" aria-hidden="true">
+    <div class="modal-body">
+        <ul><li>[<b>2</b>] 17256</li><li>[<b>U</b>] 0.0.0.0</li><li>[<b>V</b>] 2026.12.17.2101</li><li>[<b>VK</b>] a25bb657</li></ul>
+    </div>
+    <div class="modal-footer">
+        <button class="btn" data-dismiss="modal" aria-hidden="true">Kapat</button>
+    </div>
+</div>
+<div class="iskur-fixed-footer jumbotron">
+    <div class="container">
+        <div class="row">
+            <div class="iskur-footer-left">
+                <div class="span6">
+                    <div class="muted">
+                        Türkiye İş Kurumu <a href="#modalIP" role="button" data-toggle="modal">©</a>
+                        <span class="iskur-footer-ip" id="divIP" style="display: none;">&nbsp;&nbsp;
+                        </span> 2026
+                    </div>
+                </div>
+            </div>
+            <div class="iskur-footer-right">
+                <div class="span6">
+                    <div id="ctl04_ctlPageFooter_ctlGeneralInformation_ctlTbl">
+    <div id="ctl04_ctlPageFooter_ctlGeneralInformation_ctlPanel">
+	
+    <a class='birim-degistir' href="/UserSignUp.aspx"></a>&nbsp;&nbsp;İşveren ya da iş arayan olarak <a href="/">kayıt olun</a> / <a href="/">giriş yapın</a><br />
+</div>
+</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+        
+    
+<script type="text/javascript">
+//<![CDATA[
+var Page_Validators =  new Array(document.getElementById("ctl04_RegularExpressionValidator1"), document.getElementById("ctl04_RequiredFieldValidator1"));
+//]]>
+</script>
+
+<script type="text/javascript">
+//<![CDATA[
+var ctl04_RegularExpressionValidator1 = document.all ? document.all["ctl04_RegularExpressionValidator1"] : document.getElementById("ctl04_RegularExpressionValidator1");
+ctl04_RegularExpressionValidator1.controltovalidate = "ctl04_ctlAramaKayitAdi2";
+ctl04_RegularExpressionValidator1.errormessage = "Arama Kayıt adı en az 3 en fazla 20 karakter olmalıdır.";
+ctl04_RegularExpressionValidator1.display = "Dynamic";
+ctl04_RegularExpressionValidator1.validationGroup = "aramaKayit";
+ctl04_RegularExpressionValidator1.evaluationfunction = "RegularExpressionValidatorEvaluateIsValid";
+ctl04_RegularExpressionValidator1.validationexpression = "^[\\s\\S]{3,20}$";
+var ctl04_RequiredFieldValidator1 = document.all ? document.all["ctl04_RequiredFieldValidator1"] : document.getElementById("ctl04_RequiredFieldValidator1");
+ctl04_RequiredFieldValidator1.controltovalidate = "ctl04_ctlAramaKayitAdi2";
+ctl04_RequiredFieldValidator1.errormessage = "Kayıt adı giriniz.";
+ctl04_RequiredFieldValidator1.display = "Dynamic";
+ctl04_RequiredFieldValidator1.validationGroup = "aramaKayit";
+ctl04_RequiredFieldValidator1.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+ctl04_RequiredFieldValidator1.initialvalue = "";
+//]]>
+</script>
+
+
+<script type="text/javascript">
+//<![CDATA[
+document.head.innerHTML += "<meta name='viewport' content='width=device-width, initial-scale=1.0'/>";var MessageBox_ctl04_ctlMessageBox_divContainer = new JsMessageBox('ctl04_ctlMessageBox_divContainer'); var MessageBox_ctl04_ctlMessageBox_divContainer_Ext = new JsMessageBoxExtensions(MessageBox_ctl04_ctlMessageBox_divContainer);
+var Page_ValidationActive = false;
+if (typeof(ValidatorOnLoad) == "function") {
+    ValidatorOnLoad();
+}
+
+function ValidatorOnSubmit() {
+    if (Page_ValidationActive) {
+        return ValidatorCommonOnSubmit();
+    }
+    else {
+        return true;
+    }
+}
+        
+document.getElementById('ctl04_RegularExpressionValidator1').dispose = function() {
+    Array.remove(Page_Validators, document.getElementById('ctl04_RegularExpressionValidator1'));
+}
+
+document.getElementById('ctl04_RequiredFieldValidator1').dispose = function() {
+    Array.remove(Page_Validators, document.getElementById('ctl04_RequiredFieldValidator1'));
+}
+//]]>
+</script>
+</form>
+    <script src="../Assets/js/modernizr.js"></script>
+</body>
+</html>
+<div id="waitDialog" style="z-index:2000;position:absolute;top:0px;left:0px;width:0px;height:0px;background-color:transparent;background-color:#000000;display:block;opacity:.7;filter:alpha(opacity=70);-moz-opacity:0.70;">
+
+</div><div id="waitDialogContainer" style="position:absolute;z-index:2001;top:0px;left:0px;width:300px;height:200px;display:none;padding:0px;">
+	<div id="waitDialogInner" style="width:100%;height:100%;">
+		<div align="center"><img src="../assets/img/wait-white-black.gif"></img></div></div>
+	</div>
+</div>
