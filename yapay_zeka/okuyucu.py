@@ -33,6 +33,8 @@ from html import unescape
 import urllib.request
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # python -I betiğin klasörünü yola eklemez (sozluk.py)
+
 try:
     from zoneinfo import ZoneInfo
     TR = ZoneInfo("Europe/Istanbul")

@@ -977,5 +977,21 @@ class OsymRound(Fake):
         self.assertEqual("iyi", self.health()["durum"])
 
 
+class YalitilmisCalisma(unittest.TestCase):
+    """Mac'te betikler `python -I` ile çalışır: -I betiğin klasörünü yola eklemez. okuyucu.py kardeş modülü (sozluk)
+    yine de bulabilmeli (2026-12-18: ilk canlı çalışmada "No module named 'sozluk'")."""
+
+    def test_python_I_ile_sozluk_bulunur(self):
+        here = Path(__file__).resolve().parent
+        code = ("import importlib.util, sys; "
+                f"spec = importlib.util.spec_from_file_location('okuyucu', r'{here / 'okuyucu.py'}'); "
+                "m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); "
+                "import sozluk; print('tamam')")
+        with tempfile.TemporaryDirectory() as tmp:
+            r = subprocess.run([sys.executable, "-I", "-c", code], cwd=tmp, capture_output=True, text=True, timeout=60)
+        self.assertEqual(r.returncode, 0, r.stderr[-400:])
+        self.assertIn("tamam", r.stdout)
+
+
 if __name__ == "__main__":
     unittest.main()
