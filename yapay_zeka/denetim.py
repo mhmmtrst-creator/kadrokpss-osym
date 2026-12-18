@@ -400,6 +400,7 @@ def rule_flags(rec: dict) -> list:
                 text = f"{what} boşaltıldı, uygulama \"Kısmen – kontrol edin\" der."
             else:
                 why = "tek kadrolu okuma: telefon ilanın genel cümlelerinden bölüm okur" if stuck == "tek-kadro" else \
+                    "geri dönüş kapalı (sozluk.GERI_DONUS)" if stuck == "kapali" else \
                     "okumada düzeyi kalan başka kadro yok: telefon ilanın genel cümlelerinden düzey okur"
                 text = (f"güvenli geri dönüş yok ({why}), okuma olduğu gibi bırakıldı: adı listede tutmayan bölümün mezunu \"Uygun Değil\""
                         " görebilir. Elle düzeltin ya da")

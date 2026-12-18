@@ -13,6 +13,9 @@ import denetim  # noqa: E402
 import okuyucu  # noqa: E402
 import sozluk  # noqa: E402
 
+# Aşağıdaki testler geri dönüşü AÇIK haliyle sınar (kural öyle yazıldı); canlıdaki kapalı hali GeriDonusKapali'da.
+sozluk.GERI_DONUS = True
+
 VOCAB = {
     "bolumler": {
         "ONLISANS": ["Adalet", "Bilgisayar Programcılığı", "Büro Yönetimi ve Yönetici Asistanlığı", "Finans, Bankacılık ve Sigortacılık",
@@ -582,6 +585,46 @@ class AuditRun(Rig):
         self.put(self.fallen())
         self.run_audit(dry=True, everything=True)
         self.assertFalse(denetim.report_path().exists())
+
+
+class GeriDonusKapali(unittest.TestCase):
+    """2026-12-18: geri dönüş kapalıyken çevrilemeyen satır ilanda yazdığı gibi kalır; çözülen satır yine çevrilir."""
+
+    def setUp(self):
+        self.addCleanup(setattr, sozluk, "GERI_DONUS", sozluk.GERI_DONUS)
+        sozluk.GERI_DONUS = False
+        self.v = sozluk.Vocab(VOCAB)
+        self.d = sozluk.Dictionary({"girdiler": [entry("LISANS", "Hukuk Fakültesi", karsilik=["Hukuk"])]}, self.v)
+
+    def test_olu_adli_satir_oldugu_gibi_kalir(self):
+        rec = reading([post("A", departments=["Hemşirelik", "Bilinmeyen Bölüm"]), post("B", departments=["Ebelik"])])
+        new = sozluk.translate(rec, self.d, now="2026-12-18T05:00:00Z", day="2026-12-18")
+        p = new["result"]["positions"][0]
+        self.assertEqual(["Hemşirelik", "Bilinmeyen Bölüm"], p["departments"])
+        self.assertEqual(["LISANS"], p["education"])
+        self.assertNotIn("departments_ilan", p)
+        self.assertEqual({"yapilamadi": "kapali", "olu": ["Bilinmeyen Bölüm"]}, p["sozluk"])
+        self.assertEqual([], new["sozluk"]["geri_donulen"])
+
+    def test_cozulen_satir_yine_cevrilir(self):
+        rec = reading([post("A", departments=["Hukuk Fakültesi"]), post("B", departments=["Bilinmeyen Bölüm"])])
+        new = sozluk.translate(rec, self.d, now="2026-12-18T05:00:00Z", day="2026-12-18")
+        a, b = new["result"]["positions"]
+        self.assertEqual(["Hukuk"], a["departments"])
+        self.assertEqual(["Hukuk Fakültesi"], a["departments_ilan"])
+        self.assertEqual(["Bilinmeyen Bölüm"], b["departments"])
+
+    def test_dusmus_okuma_ilandaki_haline_doner(self):
+        rec = reading([post("A", departments=["Hemşirelik", "Bilinmeyen Bölüm"]), post("B", departments=["Ebelik"])])
+        sozluk.GERI_DONUS = True
+        fallen = sozluk.translate(rec, self.d, now="2026-12-18T04:45:00Z", day="2026-12-18")
+        self.assertEqual([], fallen["result"]["positions"][0]["departments"])
+        sozluk.GERI_DONUS = False
+        back = sozluk.translate(fallen, self.d, now="2026-12-18T05:00:00Z", day="2026-12-18")
+        p = back["result"]["positions"][0]
+        self.assertEqual(["Hemşirelik", "Bilinmeyen Bölüm"], p["departments"])
+        self.assertNotIn("departments_ilan", p)
+        self.assertEqual("2026-12-18T05:00:00Z", back["read_at"])
 
 
 if __name__ == "__main__":

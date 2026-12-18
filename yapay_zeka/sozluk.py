@@ -33,6 +33,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import okuyucu  # noqa: E402
 
 SOZLUK = True
+# Çevrilemeyen satırı "Kısmen – kontrol edin" biçimine düşürme (fallen_post). 2026-12-18'de, kurulumdan bir saat sonra
+# KAPATILDI: cihazda görüldü ki (1) boşalan ön lisans/lise satırı, düzeyi daha yüksek olan herkese bölümü ne olursa olsun
+# "%90 Kısmen – üst öğrenimle başvuru" diyor (petrol mühendisine "Sağlık Teknikeri"), (2) düşen 83 satırın 75'inde telefonun
+# tanıdığı adlar da vardı: o bölümlerin mezunları kesin eşleşmeyi kaybedip "Kısmen"e iniyordu. Kapalıyken çevrilemeyen satır
+# ilanda yazdığı gibi kalır ve işaretlenir ("yapilamadi": "kapali"); bütün adları çözülen satırlar çevrilmeye devam eder.
+GERI_DONUS = False
 DIR = Path(__file__).resolve().parent / "sozluk"
 VOCAB_FILE = DIR / "telefon-sozlugu.json"
 DICT_FILE = DIR / "es-anlam.json"
@@ -364,6 +370,8 @@ def translate(rec: dict, d: Dictionary, now: str = None, day: str = None):
         seen, dead = plans[i]
         if not dead:
             out = translated_post(q, seen)
+        elif not GERI_DONUS:
+            out = dict(copy.deepcopy(q), sozluk={"yapilamadi": "kapali", "olu": dead})
         elif "ORTAOGRETIM" in (q.get("education") or []):
             safe = any(levels_of(o) for j, o in enumerate(base) if j != i and j not in falls_b and isinstance(o, dict))
             out = fallen_post(q, dead) if safe else dict(copy.deepcopy(q), sozluk={"yapilamadi": "duzeysiz", "olu": dead})
