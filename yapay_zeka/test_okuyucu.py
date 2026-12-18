@@ -1,6 +1,7 @@
 """Mac okuyucusunun dosya ve durum işleri (okuyucu.py, 2026-12-15): atomik yazım, bozuk durum dosyası, sağlık kaydı.
 Claude'a ve portala gitmez; toplu iş istemcisi sahtedir:
 ~/.kadrokpss/venv/bin/python -I -m unittest discover -s yapay_zeka -p 'test_*.py'"""
+import copy
 import inspect
 import io
 import json
@@ -23,15 +24,16 @@ class Dirs(unittest.TestCase):
 
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
-        self.old = (okuyucu.OUT, okuyucu.RESULTS, okuyucu.STATE, okuyucu.HEALTH)
+        self.old = (okuyucu.OUT, okuyucu.RESULTS, okuyucu.STATE, okuyucu.HEALTH, okuyucu.ROUND_FILE)
         okuyucu.OUT = Path(self.dir.name) / "ai"
         okuyucu.RESULTS = okuyucu.OUT / "ilan"
         okuyucu.STATE = okuyucu.OUT / "durum.json"
         okuyucu.HEALTH = okuyucu.OUT / "saglik.json"
+        okuyucu.ROUND_FILE = Path(self.dir.name) / "osym_tercih.json"  # yok: deponun gerçek tur dosyası testlere karışmaz
         okuyucu.RESULTS.mkdir(parents=True)
 
     def tearDown(self):
-        okuyucu.OUT, okuyucu.RESULTS, okuyucu.STATE, okuyucu.HEALTH = self.old
+        okuyucu.OUT, okuyucu.RESULTS, okuyucu.STATE, okuyucu.HEALTH, okuyucu.ROUND_FILE = self.old
         self.dir.cleanup()
 
     def leftovers(self):
@@ -726,6 +728,253 @@ class SelfRestore(Fake):
             state["pending"] = [{"batch": "msgbatch_kendi0000000000000000", "ids": LOST_IDS, "sent": "2026-12-15T10:00:00Z"}]
             with self.assertRaises(NotFound):
                 okuyucu.collect(self.client, state)
+
+
+# ---------------------------------------------------------------- 10. ÖSYM tercih dönemi duyurusu (2026-12-17)
+# test_veri/osym_tur: KPSS-2026/2 tur dosyasının beş kurumluk dar hali; Ege ve Pamukkale'nin düzeltme öncesi canlı okumaları
+# (0f56e11, ege-canli / pam-canli); elle düzeltmenin yayımlanan halleri (ege-elle: B seçeneği, pam-elle); iki gerçek okuma.
+
+DATA = Path(__file__).resolve().parent / "test_veri" / "osym_tur"
+EGE, PAM = "2afbd308eff18418e672", "b832300ed61816fbc634"
+D17 = okuyucu.dt.date(2026, 12, 17)
+
+
+def data(name: str) -> dict:
+    return json.loads((DATA / name).read_text(encoding="utf-8"))
+
+
+def marked(rec: dict, name: str = "KPSS-2026/2") -> dict:
+    """Elle düzeltmenin yayımlanan hali + dönemin işareti ("osym_round", korunsun'un hemen arkasında; 2026-12-17)."""
+    out = {}
+    for k, v in rec.items():
+        out[k] = v
+        if k == "korunsun":
+            out["osym_round"] = name
+    return out
+
+
+class OsymRound(Fake):
+    def setUp(self):
+        super().setUp()
+        shutil.copyfile(DATA / "osym_tercih.json", okuyucu.ROUND_FILE)
+        self.rnd = okuyucu.load_round()
+        self.today = mock.patch.object(okuyucu, "today", lambda: "2026-12-17")
+        self.today.start()
+
+    def tearDown(self):
+        self.today.stop()
+        super().tearDown()
+
+    def copy(self, rec, now=D17):
+        return okuyucu.round_copy(rec, self.rnd, now)
+
+    def why(self, rec, now=D17):
+        rows, why = okuyucu.round_match(rec, self.rnd, now)
+        self.assertIsNone(rows, why)
+        return why
+
+    def test_ege_and_pamukkale_come_out_as_the_hand_fix(self):
+        for live, hand in (("ege-canli.json", "ege-elle.json"), ("pam-canli.json", "pam-elle.json")):
+            new, want = self.copy(data(live)), data(hand)
+            self.assertIsNotNone(new, live)
+            self.assertTrue(new["reading_note"].startswith("Otomatik (2026-12-17): KPSS-2026/2 tercih kılavuzundaki"), new["reading_note"])
+            self.assertNotEqual(data(live)["read_at"], new["read_at"])
+            # read_at ve reading_note dışında elle düzeltmenin yayımlanan dosyasıyla bayt bayt aynı (anahtar sırası dahil);
+            # tek ek, korunsun'un arkasındaki dönem işareti (osym_round).
+            self.assertEqual((DATA / hand).read_text(encoding="utf-8"), json.dumps(want, ensure_ascii=False, indent=1), hand)
+            same = dict(new, read_at=want["read_at"], reading_note=want["reading_note"])
+            self.assertEqual(json.dumps(marked(want), ensure_ascii=False, indent=1), json.dumps(same, ensure_ascii=False, indent=1), live)
+        ege = self.copy(data("ege-canli.json"))
+        self.assertEqual((19, 273, True, True), (len(ege["result"]["positions"]), ege["result"]["declared_total"], ege["korunsun"], ege["denetim_tamam"]))
+        self.assertEqual("102010752", ege["result"]["positions"][0]["code"])  # "herhangi bir alan" (2001) önde
+        self.assertEqual([[]] * 6, [p["education"] for p in ege["result"]["positions"][:6]])  # lise satırlarında düzey yok
+        self.assertNotIn("denetim_tamam", self.copy(data("pam-canli.json")))  # lise satırı yok: motor denetler
+
+    def test_the_round_mark(self):
+        # 2026-12-17: uygulamalar bu ilanları sıradan ilanlar arasında göstermez (kadrolar ÖSYM Merkezi Atama bölümünde).
+        # İşaret okumanın en üst düzeyinde, kopyalanan tur dosyasının adıyla; satırlar yine turdan yazılır.
+        ege, pam = self.copy(data("ege-canli.json")), self.copy(data("pam-canli.json"))
+        self.assertEqual(("KPSS-2026/2", "KPSS-2026/2"), (ege["osym_round"], pam["osym_round"]))
+        self.assertEqual(["korunsun", "osym_round", "denetim_tamam", "reading_note"], list(ege)[-4:])
+        self.assertEqual(["korunsun", "osym_round", "reading_note"], list(pam)[-3:])
+        self.assertNotIn("osym_round", ege["result"])
+        self.assertIn("osym_round", ege["reading_note"])
+        self.assertEqual(19, len(ege["result"]["positions"]))
+        # Ad sabit yazılmaz, tur dosyasından gelir.
+        other = dict(self.rnd, round="KPSS-2027/1")
+        self.assertEqual("KPSS-2027/1", okuyucu.round_copy(data("ege-canli.json"), other, D17)["osym_round"])
+        # Kural çalışmazsa işaret de yok.
+        self.assertIsNone(self.copy(data("ataturk-kendi-alimi.json")))
+        self.assertIsNone(self.copy(data("ege-canli.json"), okuyucu.dt.date(2026, 12, 25)))
+        with mock.patch.object(okuyucu, "ROUND_COPY", False):
+            self.assertIsNone(self.copy(data("ege-canli.json")))
+
+    def test_the_reading_path_writes_the_copy_and_leaves_the_rest(self):
+        ege, pam = data("ege-canli.json"), data("pam-canli.json")
+        for rec in (ege, pam):
+            self.state["listings"][rec["id"]] = {k: rec[k] for k in ("institution", "title", "range")}
+        self.state["listings"]["baska"] = {"institution": "BİR KURUM", "title": "5 MEMUR ALACAK", "range": "17 Aralık - 24 Aralık"}
+        self.state["pending"] = [{"batch": "b1", "ids": [EGE, PAM, "baska"], "sent": "2026-12-17T12:00:00Z"}]
+        self.batches.answers["b1"] = [answer(EGE, result=ege["result"]), answer(PAM, result=pam["result"]), answer("baska")]
+        okuyucu.collect(self.client, self.state)
+        for lid, hand in ((EGE, "ege-elle.json"), (PAM, "pam-elle.json")):
+            got, want = okuyucu.stored(lid), data(hand)
+            self.assertEqual(want["result"], got["result"])
+            self.assertEqual((True, want.get("denetim_tamam")), (got["korunsun"], got.get("denetim_tamam")))
+            self.assertEqual("KPSS-2026/2", got["osym_round"])
+        self.assertNotIn("korunsun", okuyucu.stored("baska"))
+        self.assertNotIn("osym_round", okuyucu.stored("baska"))
+        self.assertEqual(5, okuyucu.stored("baska")["result"]["positions"][0]["count"])
+        # Korunan okuma bir daha okunmaz.
+        self.assertFalse(okuyucu.stale(listing(EGE)) or okuyucu.postless(listing(EGE), self.state))
+
+    def test_the_sweep_catches_a_reading_made_before_the_round_file(self):
+        ege = data("ege-canli.json")
+        okuyucu.write_atomic(okuyucu.RESULTS / f"{EGE}.json", json.dumps(ege, ensure_ascii=False, indent=1))
+        okuyucu.write_atomic(okuyucu.RESULTS / "baska.json", json.dumps(data("ataturk-kendi-alimi.json"), ensure_ascii=False, indent=1))
+        rows = [listing(EGE, ege["title"], ege["institution"], ege["range"]), listing("baska", "5 SÖZLEŞMELİ PERSONEL ALACAK", "ATATÜRK ÜNİVERSİTESİ")]
+        before = (okuyucu.RESULTS / "baska.json").read_bytes()
+        self.assertEqual([EGE], okuyucu.round_sweep(rows, now=D17))
+        self.assertEqual(data("ege-elle.json")["result"], okuyucu.stored(EGE)["result"])
+        self.assertEqual(before, (okuyucu.RESULTS / "baska.json").read_bytes())
+        self.assertNotIn("osym_round", okuyucu.stored("baska"))
+        self.assertEqual("KPSS-2026/2", okuyucu.stored(EGE)["osym_round"])
+        first = (okuyucu.RESULTS / f"{EGE}.json").read_bytes()
+        self.assertEqual([], okuyucu.round_sweep(rows, now=D17))  # korunuyor: bir daha yazılmaz, işaret de kalır
+        self.assertEqual(first, (okuyucu.RESULTS / f"{EGE}.json").read_bytes())
+        # run() da süpürür; liste.json yeni read_at'i taşır.
+        (okuyucu.RESULTS / f"{EGE}.json").write_text(json.dumps(ege, ensure_ascii=False), encoding="utf-8")
+        okuyucu.run(self.client, self.state, rows, 0)
+        self.assertEqual([], self.batches.sent)  # Claude'a hiçbir şey gitmedi
+        self.assertTrue(okuyucu.stored(EGE)["korunsun"])
+        self.assertEqual("KPSS-2026/2", okuyucu.stored(EGE)["osym_round"])
+        self.assertEqual(okuyucu.stored(EGE)["read_at"], json.loads((okuyucu.OUT / "liste.json").read_text(encoding="utf-8"))["ilanlar"][EGE])
+        # Sonraki çalıştırma kopyayı yeniden yazmaz: işaret ve read_at aynı kalır.
+        second = (okuyucu.RESULTS / f"{EGE}.json").read_bytes()
+        okuyucu.run(self.client, self.state, rows, 0)
+        self.assertEqual(([], second), (self.batches.sent, (okuyucu.RESULTS / f"{EGE}.json").read_bytes()))
+
+    def test_a_universitys_own_hiring_in_the_tercih_window_is_left_alone(self):
+        # Atatürk Üniversitesi (21726aea): kurum turda (110 kişi), kendi 5 kişilik alımı 14-28 Aralık, kendi kodları ve şartları.
+        self.assertIn("toplamı (5)", self.why(data("ataturk-kendi-alimi.json")))
+
+    def test_a_coincidental_total_is_not_enough(self):
+        # Kültür ve Turizm (cd76545f): kurum turda ve turdaki toplamı da 6, kendi restoratör alımı 6 kişi, tercih döneminde açık.
+        rec = data("kultur-restorator.json")
+        self.assertIn("tarihleri", self.why(rec))  # 30 Aralık'ta bitiyor
+        # Tarihleri tercih döneminin içinde olsaydı bile: okuma turu anmıyor, unvanları turdaki unvanlar değil.
+        inside = copy.deepcopy(rec)
+        inside["range"], inside["result"]["apply_start"], inside["result"]["apply_end"] = "17 Aralık - 24 Aralık", "2026-12-17", "2026-12-24"
+        self.assertIn("anmıyor", self.why(inside))
+        inside["result"]["notes"] += " KPSS-2026/2 tercih kılavuzu."
+        self.assertIn("unvan", self.why(inside))
+
+    def test_a_listing_of_a_round_kurum_with_another_total(self):
+        rec = data("ege-canli.json")
+        rec["result"]["declared_total"] = 98
+        self.assertIn("toplamı 98", self.why(rec))
+        rec["result"]["declared_total"], rec["title"] = None, "SÖZLEŞMELİ PERSONEL ALACAK"
+        self.assertIn("bütün kodları değil", self.why(rec))  # toplam yok: 14 kod kurumun 19 kodu değil
+
+    def test_protected_readings_are_never_touched(self):
+        self.assertIn("korunan", self.why(data("ege-elle.json")))
+        self.assertIn("korunan", self.why(dict(data("ege-canli.json"), korunsun=True)))
+        self.assertIn("korunan", self.why(dict(data("ege-canli.json"), asil_ilan="x")))
+        okuyucu.write_atomic(okuyucu.RESULTS / f"{EGE}.json", json.dumps(dict(data("ege-canli.json"), korunsun=True), ensure_ascii=False))
+        before = (okuyucu.RESULTS / f"{EGE}.json").read_bytes()
+        self.assertEqual([], okuyucu.round_sweep([listing(EGE)], now=D17))
+        self.assertEqual(before, (okuyucu.RESULTS / f"{EGE}.json").read_bytes())
+        # Elle düzeltilmiş (korunan, işaretsiz) okumaya işaret de eklenmez: o elle yazılır.
+        hand = (DATA / "ege-elle.json").read_bytes()
+        (okuyucu.RESULTS / f"{EGE}.json").write_bytes(hand)
+        self.assertEqual([], okuyucu.round_sweep([listing(EGE)], now=D17))
+        self.assertEqual(hand, (okuyucu.RESULTS / f"{EGE}.json").read_bytes())
+        self.assertNotIn("osym_round", okuyucu.stored(EGE))
+
+    def test_the_readers_rewrite_keeps_the_mark(self):
+        # Okuyucunun var olan bir okumayı yeniden yazdığı tek yol: yeni okuma eskisinden eksikse eskisi kalır, yalnız talimat
+        # sürümü yazılır (take_results). Korunan kopyaya hiç gelmez; korunmayan işaretli bir okumada da işaret kalmalı.
+        old = dict(data("ege-canli.json"), reading=1, osym_round="KPSS-2026/2")
+        okuyucu.write_atomic(okuyucu.RESULTS / f"{EGE}.json", json.dumps(old, ensure_ascii=False, indent=1))
+        self.state["listings"][EGE] = {k: old[k] for k in ("institution", "title", "range")}
+        self.state["pending"] = [{"batch": "b1", "ids": [EGE], "sent": "2026-12-17T12:00:00Z"}]
+        self.batches.answers["b1"] = [answer(EGE)]  # 1 satır, 14 satırın yerine: eksik
+        with mock.patch.object(okuyucu, "ROUND_COPY", False):
+            okuyucu.collect(self.client, self.state)
+        got = okuyucu.stored(EGE)
+        self.assertEqual((okuyucu.READING_VERSION, old["read_at"], "KPSS-2026/2"), (got["reading"], got["read_at"], got["osym_round"]))
+        self.assertEqual(old["result"], got["result"])
+
+    def test_only_inside_the_tercih_window(self):
+        rec = data("ege-canli.json")
+        self.assertIn("dönemi dışında", self.why(rec, okuyucu.dt.date(2026, 12, 25)))  # tercih bitti (sonuç, atama duyuruları)
+        self.assertIn("dönemi dışında", self.why(rec, okuyucu.dt.date(2026, 12, 2)))  # 15 gün önce
+        self.assertIsNotNone(self.copy(rec, okuyucu.dt.date(2026, 12, 3)))  # kılavuz tercihten 14 gün önce çıkmış olabilir
+        late = dict(rec, range="17 Aralık - 26 Aralık")
+        self.assertIn("tarihleri", self.why(late))
+        read_late = copy.deepcopy(rec)
+        read_late["result"]["apply_end"] = "2027-01-08"
+        self.assertIn("tarihleri", self.why(read_late))
+
+    def test_no_or_a_broken_round_file_does_nothing(self):
+        okuyucu.ROUND_FILE.unlink()
+        self.assertIsNone(okuyucu.load_round())
+        self.assertIsNone(okuyucu.round_copy(data("ege-canli.json"), now=D17))
+        self.assertEqual([], okuyucu.round_sweep([listing(EGE)], now=D17))
+        for text in ('{"round": "KPSS-2026/2"', '{"round": "KPSS-2026/2", "tercih": {"start": "2026-12-17", "end": "2026-12-24"}, "rows": []}', "[]"):
+            okuyucu.ROUND_FILE.write_text(text, encoding="utf-8")
+            self.assertIsNone(okuyucu.load_round(), text)
+
+    def test_mixed_or_foreign_codes(self):
+        rec = data("ege-canli.json")
+        rec["result"]["positions"].append(one_post("KENDİ KADROSU", 2))
+        self.assertIn("bir kısmı turda", self.why(rec))
+        pam_as_ege = dict(data("pam-canli.json"), institution="EGE ÜNİVERSİTESİ")
+        self.assertIn("başka kurumun", self.why(pam_as_ege))
+
+    def test_without_codes_every_condition_is_needed(self):
+        rec = data("ege-canli.json")
+        for p in rec["result"]["positions"]:
+            p["code"] = None
+        new = self.copy(rec)  # turu anıyor ("KPSS-2026/2 tercih"), toplam 273, unvanlar turun, 17-24 Aralık
+        self.assertEqual(data("ege-elle.json")["result"], new["result"])
+        self.assertIn("kod okunmadı", new["reading_note"])
+        early = copy.deepcopy(rec)
+        early["result"]["apply_start"] = "2026-12-16"
+        self.assertIn("tam içinde", self.why(early))
+        empty = copy.deepcopy(rec)
+        empty["result"]["positions"] = []
+        self.assertIsNotNone(self.copy(empty))  # kadro okunmamış duyuru: satırlar turdan
+        empty["result"]["notes"] = "Kadrolar ekteki tablolarda."
+        self.assertIn("anmıyor", self.why(empty))
+
+    def test_the_rows_and_their_wording(self):
+        yok = okuyucu.round_post([x for x in self.rnd["rows"] if x["kod"] == "302016968"][0], self.rnd)
+        self.assertEqual(("ANKARA", ["LISANS"], ["P3"], None), (yok["place"], yok["education"], yok["kpss_types"], yok["gender"]))
+        ege = self.copy(data("ege-canli.json"))["result"]["positions"]
+        self.assertEqual({"ERKEK": 3, "KADIN": 3, None: 13}, {g: sum(1 for p in ege if p["gender"] == g) for g in ("ERKEK", "KADIN", None)})
+        self.assertTrue(all(p["title"].endswith(" (ÖSYM MERKEZİ ATAMA)") for p in ege))
+        # Kodlar dönemin adıyla aynı maddede değil (uygulama "kpss" geçen maddedeki her yılı KPSS yılı sayar).
+        self.assertTrue(all("KPSS" not in p["other_conditions"][1] for p in ege))
+        with mock.patch.object(okuyucu, "ROUND_COPY", False):
+            self.assertIsNone(self.copy(data("ege-canli.json")))
+            self.assertEqual([], okuyucu.round_sweep([listing(EGE)], self.rnd, D17))
+
+    def test_a_failing_rule_never_stops_the_reader(self):
+        ege = data("ege-canli.json")
+        self.state["listings"][EGE] = {k: ege[k] for k in ("institution", "title", "range")}
+        self.state["pending"] = [{"batch": "b1", "ids": [EGE, "baska"], "sent": "2026-12-17T12:00:00Z"}]
+        self.batches.answers["b1"] = [answer(EGE, result=ege["result"]), answer("baska")]
+        with mock.patch.object(okuyucu, "round_match", side_effect=RuntimeError("kural bozuk")):
+            okuyucu.collect(self.client, self.state)
+            # Okuma olduğu gibi yazıldı, sonraki sonuç da; toplu iş bitti.
+            self.assertEqual(ege["result"]["positions"], okuyucu.stored(EGE)["result"]["positions"])
+            self.assertTrue(okuyucu.stored("baska"))
+            self.assertEqual([], self.state["pending"])
+            # Süpürme de: run() sonuna kadar gider, portal ve sağlık yazılır.
+            okuyucu.run(self.client, self.state, [listing(EGE, ege["title"], ege["institution"], ege["range"]), listing("baska")], 0)
+        self.assertTrue((okuyucu.OUT / "portal.json").exists())
+        self.assertEqual("iyi", self.health()["durum"])
 
 
 if __name__ == "__main__":

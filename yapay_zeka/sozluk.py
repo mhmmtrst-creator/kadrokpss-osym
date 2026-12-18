@@ -1,0 +1,451 @@
+"""Sözlük kuralı (2026-12-17): okumanın bölüm ve lise alanı adları telefonun bildiği kelimelere çevrilir.
+
+Okuma ilanın kendi yazımını taşır ("Petrol ve Doğal Gaz Mühendisliği", "Adalet ön lisans programı"); telefonun motoru bir
+listedeki adı yalnızca kendi bölüm seçicisindeki programla birebir eşler (Matcher.deptFit, listed). Tutmayan ad "ölü"dür: o
+satırda adı tutmayan bölümün mezunu "Uygun Değil" görür. Bu kural, okuma yayımlanmadan önce her ilan adını şuna bakarak çevirir:
+
+1. Telefonun sözlüğü (sozluk/telefon-sozlugu.json): motorun kendisinden üretilir (kmp core SozlukDiagTest), elle yazılmaz.
+   Ad, düzeyinin sözlüğünde motorun kuralıyla (listed_name) aynen varsa yazıldığı gibi kalır.
+2. Eş anlamlar (sozluk/es-anlam.json, elle düzenlenir): ilan yazımı → telefon kelimeleri ("karsilik"), "oldugu_gibi" (motor bu
+   yazımı kendi kuralıyla anlıyor: fakülte adı, lise alanı …), "karsilik_yazim" (yalnızca fakülte olabilen ad → motorun fakülte
+   yoluyla kabul ettiği yazım; telefon sözlüğünün parmak izine bağlı) ya da "belirsiz" (bilerek çevrilmedi). Her girdinin kaynağı
+   ve elle yazılanın gerekçesi ("not") var.
+3. Hiçbiri tutmuyorsa ad çevrilemez: o SATIR telefonun "Kısmen – … kontrol edin" dediği biçime düşer, hiçbir ad uydurulmaz ve
+   satırın bir kısmı bırakılmaz (yarım liste uygun kişiyi "Uygun Değil" yapar):
+   - lise kabul etmeyen satır: bölüm listesi ve bölüme göre puan türü boşalır, düzey kalır → "Bölüm şartı okunamadı" (%85);
+   - lise kabul eden satır: öğrenim düzeyi de boşalır (yalnız bölümü boşaltmak lise mezununa "Tam Uygun" derdi) →
+     "Öğrenim şartı okunamadı" (%85).
+   İlanın kendi yazımı "*_ilan" alanlarında kalır (eski uygulamalar bilmediği alanı okumaz); denetim ilanı bir kez e-postayla
+   bildirir (denetim.rule_flags "sozluk"). Sözlüğe girdi eklenince bir sonraki turda okuma ilan yazımından yeniden çevrilir.
+
+Çeviri her zaman ilanın kendi yazımından (varsa "*_ilan", yoksa okumanın kendisi) başlar: aynı sözlükle ikinci tur hiçbir şey
+değiştirmez. Korunan (korunsun), elle onaylanmış (denetim_tamam) ve akademik okumalara dokunulmaz. Değişen okuma yeni read_at
+alır (telefonlar yeniden indirir); ai/liste.json'u çağıran yazar (okuyucu.save_state). Kapatmak için SOZLUK = False.
+"""
+import argparse
+import copy
+import json
+import re
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import okuyucu  # noqa: E402
+
+SOZLUK = True
+DIR = Path(__file__).resolve().parent / "sozluk"
+VOCAB_FILE = DIR / "telefon-sozlugu.json"
+DICT_FILE = DIR / "es-anlam.json"
+
+# Okumanın öğrenim düzeyi → telefon sözlüğünün bölümü (yüksek lisans ve doktora lisans programlarıyla seçilir).
+GROUP = {"ORTAOGRETIM": "LISE", "ONLISANS": "ONLISANS", "LISANS": "LISANS", "YUKSEK_LISANS": "LISANS", "DOKTORA": "LISANS"}
+GROUPS = ("LISE", "ONLISANS", "LISANS")
+# Lise alanı/dalı kalemi (EligibilityAnalyzer.liseAlan): lise kabul eden satırda telefon onu yalnızca lise mezununa uygular.
+LISE_ITEM = re.compile(r"ALANI|DALI|DAL YOK")
+# Yayındaki motorun lise satırı okuması (EligibilityAnalyzer.forPosition highSchoolLines, HighSchools.lines): birden çok kalemli
+# listede ayraçlı ya da ALANI/DALI/DAL YOK yazılı kalem varsa lise şartı YALNIZCA onlardır (öbür kalemler liseye sayılmaz); tek
+# kalemli satırda kalem, satır yalnızca lise ise ya da adında lise sözcüğü geçiyorsa lise şartıdır; "herhangi bir alan" sayılmaz.
+LISE_LIKE = re.compile(r"ALANI|DALI|DAL YOK|\(")
+LISE_MARKER = re.compile(r"(?<![a-z])lise|ortaogretim|mesleki ve teknik|cok programli|mesleki egitim merkez|meslek egitim merkez|"
+                         r"ciraklik egitim merkez|(?<![a-z])mesem(?![a-z])")
+ANY_FIELD = re.compile(r"herhangi bir|tum (alan|bolum|dal)|alan (sarti )?aranmaz|bolum (sarti )?aranmaz")
+# Telefonun tanımadığı ve uyarı da vermediği belge cümlesinin yerine eklenen cümle: yayındaki motor onu "uygulamanın bilmediği
+# belge" sayar (ExtractionAudit.unknownDocumentPhrase) ve satırı "Bu kadro belge istiyor" (Kısmen) diye işaretler.
+BELGE_GERI = "Belge: İlanın istediği belge (adı uygulamanın listesinde yok), resmî ilandan kontrol edin"
+# Telefon tek kalemli bölüm şartını virgülden, "veya"dan böler (DocumentRequirementParser.departmentItems).
+SPLITS = re.compile(r",|;|\s+veya\s+|\s+ya\s+da\s+", re.I)
+_FOLD = str.maketrans("çğıöşüâîû", "cgiosuaiu")
+_BRACKET = re.compile(r"\([^)]*\)")
+_NONWORD = re.compile(r"[^a-z0-9]+")
+
+
+def fold(s: str) -> str:
+    """TrText.fold: Türkçe küçük harf, sonra çğıöşüâîû → cgiosuaiu."""
+    return (s or "").replace("İ", "i").replace("I", "ı").lower().translate(_FOLD)
+
+
+def lise_lines(items, levels) -> set:
+    """Satırın lise şartı sayılan kalemleri (yayındaki motorun kuralıyla; bkz. LISE_LIKE)."""
+    items = [x for x in items or [] if isinstance(x, str) and x.strip()]
+    if "ORTAOGRETIM" not in (levels or []) or not items:
+        return set()
+    if len(items) >= 2:
+        cand = [x for x in items if LISE_LIKE.search(x)] or items
+        return {x for x in cand if not ANY_FIELD.search(fold(x))}
+    x = items[0]
+    only = all(lv == "ORTAOGRETIM" for lv in levels)
+    return {x} if not ANY_FIELD.search(fold(x)) and (only or LISE_MARKER.search(fold(x))) else set()
+
+
+def listed_name(s: str) -> str:
+    """Matcher.listedName: katlanır, ayraç içi ve noktalama düşer, "ve" sayılmaz."""
+    return " ".join(w for w in _NONWORD.split(fold(_BRACKET.sub(" ", s or ""))) if w and w != "ve")
+
+
+def key(s: str) -> str:
+    """Eş anlam sözlüğünün anahtarı: katlanmış sözcükler (ayraç içi ve "ve" kalır: lise dalı ayraçta yazılır)."""
+    return " ".join(w for w in _NONWORD.split(fold(s)) if w)
+
+
+class Vocab:
+    """Telefonun kelimeleri: düzey başına bölüm seçicisinin programları, lise alanları ve dalları."""
+
+    def __init__(self, data: dict):
+        self.fingerprint = data.get("parmak_izi") or None
+        self.names = {g: set() for g in GROUPS}
+        self.index = {g: {} for g in GROUPS}
+        progs = data.get("bolumler") or {}
+        for g in ("ONLISANS", "LISANS"):
+            for p in progs.get(g) or []:
+                self.names[g].add(p)
+                # Profildeki "İşletme / İşletmecilik" iki addır (deptFit " / "den böler): ikisi de aynı programı karşılar.
+                for alt in (a.strip() for a in p.split(" / ")):
+                    if listed_name(alt):
+                        self.index[g].setdefault(listed_name(alt), set()).add(p)
+        lise = list(data.get("lise_alanlari") or []) + [d for ds in (data.get("lise_dallari") or {}).values() for d in ds]
+        for n in lise:
+            self.names["LISE"].add(n)
+            if listed_name(n):
+                self.index["LISE"].setdefault(listed_name(n), set()).add(n)
+
+    def exact(self, name: str, group: str) -> bool:
+        return bool(listed_name(name)) and listed_name(name) in self.index[group]
+
+
+class Dictionary:
+    """es-anlam.json: girdiler listesi. Telefonun sözlüğünde olmayan karşılığı olan girdi hiç kullanılmaz (problems).
+
+    karsilik_yazim (2. tur): hedef bir telefon kelimesi değil, motorun kendi kuralıyla (fakülte yolu) kabul ettiği bir YAZIMDIR
+    ("İktisadi ve İdari Bilimler" → "İktisadi ve İdari Bilimler Fakültesi"). Motorun kabulü SozlukDiagTest'le o telefon sözlüğünde
+    sınandığı için girdi o sözlüğün parmak izini taşır; parmak izi tutmazsa (uygulama kataloğu değişti) ya da hedef yazım aynı
+    düzeyde "olduğu gibi" girdisi ya da telefon kelimesi değilse girdi kullanılmaz: satır yeniden sınanana dek geri düşer."""
+
+    def __init__(self, data: dict, vocab: Vocab):
+        self.vocab = vocab
+        self.entries = {}
+        self.documents = set()
+        self.problems = []
+        wordings = []
+        for e in (data or {}).get("girdiler") or []:
+            g, ilan = e.get("grup"), e.get("ilan")
+            if g == "BELGE" and isinstance(ilan, str) and key(ilan):
+                if e.get("geri"):
+                    self.documents.add(key(ilan))
+                continue
+            if g not in GROUPS or not isinstance(ilan, str) or not key(ilan):
+                self.problems.append(f"grup ya da ilan yazımı yok: {str(e)[:120]}")
+                continue
+            if e.get("belirsiz"):
+                kind, names = "belirsiz", []
+            elif e.get("oldugu_gibi"):
+                kind, names = "oldugu_gibi", []
+            elif e.get("karsilik_yazim"):
+                wordings.append(e)  # hedefleri bütün girdiler okununca sınanır
+                continue
+            else:
+                names = [n for n in e.get("karsilik") or [] if isinstance(n, str)]
+                unknown = [n for n in names if n not in vocab.names[g]]
+                if not names or unknown:
+                    self.problems.append(f"{g} \"{ilan}\": karşılık telefonun sözlüğünde yok: {', '.join(unknown) or '(boş)'}")
+                    continue
+                kind = "karsilik"
+            self.entries[(g, key(ilan))] = (kind, names)
+        for e in wordings:
+            g, ilan = e["grup"], e["ilan"]
+            names = [n for n in e.get("karsilik_yazim") or [] if isinstance(n, str) and n.strip()]
+            if not vocab.fingerprint or e.get("parmak_izi") != vocab.fingerprint:
+                self.problems.append(f"{g} \"{ilan}\": yazım karşılığı başka bir telefon sözlüğünde sınanmış (parmak izi "
+                                     f"{str(e.get('parmak_izi'))[:12]}, telefonun {str(vocab.fingerprint)[:12]}): yeniden sınayın")
+                continue
+            unproven = [n for n in names if self.entries.get((g, key(n)), (None,))[0] != "oldugu_gibi" and not vocab.exact(n, g)]
+            if not names or unproven:
+                self.problems.append(f"{g} \"{ilan}\": yazım karşılığını motorun kabul ettiği görülmedi: {', '.join(unproven) or '(boş)'}")
+                continue
+            self.entries[(g, key(ilan))] = ("karsilik_yazim", names)
+
+    def document(self, sentence: str) -> bool:
+        """Belge cümlesi sözlükte "geri" diye işaretli mi (telefon tanımıyor, uyarı da vermiyor)."""
+        return key(sentence) in self.documents
+
+    def resolve(self, name: str, levels, lise_line: bool = None) -> tuple:
+        """("yazildigi_gibi", []), ("cevir", telefon adları) ya da ("olu", []). Satırın her düzeyine bakılır; düzeylerden
+        birinin sözlüğünde karşılanan ad karşılanmıştır, çevirisi olan düzeylerin çevirileri birleşir. lise_line: ad satırda
+        lise şartı sayılıyor mu (lise_lines; None: bilinmiyor, sayılır). ALANI/DALI/DAL YOK yazılı kalemi telefon ön lisans ve
+        üstü mezununa uygulamaz: o ad yalnızca lise sözlüğünde aranır."""
+        groups = list(dict.fromkeys(GROUP[lv] for lv in levels if lv in GROUP))
+        if LISE_ITEM.search(name):
+            groups = [g for g in groups if g == "LISE"]
+        as_is, out = False, []
+        for g in groups:
+            kind, names = self.entries.get((g, key(name)), (None, []))
+            if kind in ("karsilik", "karsilik_yazim"):
+                out += [n for n in names if n not in out]  # çıktının satırda tuttuğuna resolve_post ayrıca bakar
+            elif g == "LISE" and lise_line is False:
+                continue  # satırda lise şartı sayılmayan ad olduğu gibi kalırsa liseye hiçbir şey demez
+            elif kind == "oldugu_gibi" or (kind is None and self.vocab.exact(name, g)):
+                as_is = True
+        if out:
+            # Bir düzeyde olduğu gibi tutan ad kalır, öteki düzeyin karşılıkları yanına yazılır.
+            return "cevir", ([name] if as_is and name not in out else []) + out
+        return ("yazildigi_gibi", []) if as_is else ("olu", [])
+
+
+def load():
+    """(Dictionary, None) ya da (None, neden): dosyalardan biri yoksa ya da okunamıyorsa kural hiçbir şey yapmaz."""
+    try:
+        vocab = Vocab(json.loads(VOCAB_FILE.read_text(encoding="utf-8")))
+        data = json.loads(DICT_FILE.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        return None, f"sözlük dosyası okunamadı: {type(e).__name__}: {e}"[:200]
+    return Dictionary(data, vocab), None
+
+
+def phone_names(name: str) -> list:
+    """Bir telefon adının listeye yazılacak halleri: "İşletme / İşletmecilik" iki ayrı kalemdir (bütünü motorda tutmaz)."""
+    return [a.strip() for a in name.split(" / ") if a.strip()] or [name]
+
+
+def _merge(xs: list, ys: list) -> list:
+    out = list(xs)
+    for y in ys:
+        if y not in out:
+            out.append(y)
+    return out
+
+
+def restore(p: dict) -> dict:
+    """Satırın ilandaki hali: önceki çevirinin izleri silinir (çeviri her zaman ilan yazımından başlar). Girdi değişmez."""
+    q = copy.deepcopy(p)
+    for f in ("departments", "department_kpss", "education", "kpss_types", "other_conditions"):
+        if f + "_ilan" in q:
+            q[f] = q.pop(f + "_ilan")
+    q.pop("sozluk", None)
+    return q
+
+
+def restored(rec: dict) -> dict:
+    """Okumanın okuyucunun yazdığı hali: bütün satırlar ilandaki yazımıyla, sözlük izleri olmadan (denetimin motoru için)."""
+    out = copy.deepcopy(rec)
+    out.pop("sozluk", None)
+    r = out.get("result")
+    if isinstance(r, dict) and isinstance(r.get("positions"), list):
+        r["positions"] = [restore(p) if isinstance(p, dict) else p for p in r["positions"]]
+    return out
+
+
+def names_of(q: dict) -> list:
+    return list(dict.fromkeys([x for x in q.get("departments") or [] if isinstance(x, str)] +
+                              [e.get("department") for e in q.get("department_kpss") or [] if isinstance(e, dict) and isinstance(e.get("department"), str)]))
+
+
+def resolve_post(q: dict, d: Dictionary) -> tuple:
+    """(çözümler {ad: (tür, telefon adları)}, ölü adlar). "Her bölüm" satırının adlarına bakılmaz."""
+    if q.get("any_department"):
+        return {}, []
+    levels = q.get("education") or []
+    lines = lise_lines(q.get("departments") or [], levels)
+    seen = {n: d.resolve(n, levels, n in lines) for n in names_of(q)}
+    dead = [n for n, (kind, _) in seen.items() if kind == "olu"]
+    if not dead and any(kind == "cevir" for kind, _ in seen.values()):
+        # Çevrilmiş liste kendi başına da tutmalı: bir çeviri (ör. ayraçlı lise dalı) öbür kalemlerin lise şartı sayılmasını
+        # değiştirebilir. Çıktısında hiçbir kalemi tutmayan ad ölü sayılır.
+        out = translated_post(q, seen)
+        new_lines = lise_lines(out.get("departments") or [], levels)
+        for n, (kind, phone) in seen.items():
+            outs = [x for t in phone for x in (phone_names(t) if t != n else [t])] if kind == "cevir" else [n]
+            if not any(d.resolve(x, levels, x in new_lines)[0] == "yazildigi_gibi" for x in outs):
+                dead.append(n)
+    return seen, dead
+
+
+def translated_post(q: dict, seen: dict) -> dict:
+    """Bütün adları çözülmüş satırın telefon kelimeleriyle yazılmış hali (q ilandaki haliyle)."""
+    done = [{"ilan": n, "telefon": phone} for n, (kind, phone) in seen.items() if kind == "cevir"]
+    if not done:
+        return q
+    q = copy.deepcopy(q)
+    orig_deps, orig_dk = list(q.get("departments") or []), copy.deepcopy(q.get("department_kpss") or [])
+
+    def out(n):
+        kind, phone = seen[n]
+        return [x for t in phone for x in (phone_names(t) if t != n else [t])] if kind == "cevir" else [n]
+
+    deps = []
+    for n in orig_deps:
+        deps = _merge(deps, out(n) if isinstance(n, str) else [n])
+    if len(deps) == 1 and SPLITS.search(deps[0]) and deps != orig_deps:
+        deps = deps * 2  # tek kalem virgülden bölünmesin: iki kalemli liste bölünmez
+    dk = []
+    for e in orig_dk:
+        if isinstance(e, dict) and isinstance(e.get("department"), str):
+            for n in out(e["department"]):
+                item = dict(e, department=n)
+                if item not in dk:
+                    dk.append(item)
+        else:
+            dk.append(e)
+    if deps != orig_deps:
+        q["departments"], q["departments_ilan"] = deps, orig_deps
+    if dk != orig_dk:
+        q["department_kpss"], q["department_kpss_ilan"] = dk, orig_dk
+    q["sozluk"] = {"cevrildi": done}
+    return q
+
+
+def fallen_post(q: dict, dead: list) -> dict:
+    """Çevrilemeyen satırın telefonun "Kısmen – … kontrol edin" dediği biçimi (q ilandaki haliyle; güvenli olduğu translate'te
+    bakılmıştır). Lise kabul etmeyen: bölüm listesi boşalır. Lise kabul eden: öğrenim düzeyi de boşalır."""
+    q = copy.deepcopy(q)
+    orig_deps, orig_dk = list(q.get("departments") or []), copy.deepcopy(q.get("department_kpss") or [])
+    orig_edu, orig_types = list(q.get("education") or []), list(q.get("kpss_types") or [])
+    lise = "ORTAOGRETIM" in orig_edu
+    q["departments"], q["department_kpss"], q["any_department"] = [], [], False
+    q["departments_ilan"] = orig_deps
+    if orig_dk:
+        q["department_kpss_ilan"] = orig_dk
+        # Bölüme göre puan türleri satırın türlerine katılır: boşalan liste bir türü yasaklamasın (en çok "Kısmen").
+        types = _merge(orig_types, [t for e in orig_dk if isinstance(e, dict) for t in (e.get("kpss_types") or [])])
+        if types != orig_types:
+            q["kpss_types"], q["kpss_types_ilan"] = types, orig_types
+    if lise:
+        q["education"], q["education_ilan"] = [], orig_edu
+    q["sozluk"] = {"geri": "ogrenim" if lise else "bolum", "olu": dead}
+    return q
+
+
+def with_documents(q: dict, d: Dictionary) -> dict:
+    """Sözlükte "geri" diye işaretlenmiş belge cümlesi (telefon tanımıyor ve uyarı da vermiyor) olan satıra telefonun "Bu kadro
+    belge istiyor" dediği cümle eklenir; ilandaki cümleler other_conditions_ilan'da kalır."""
+    orig = list(q.get("other_conditions") or [])
+    hit = [c for c in orig if isinstance(c, str) and d.document(c)]
+    if not hit:
+        return q
+    q = copy.deepcopy(q)
+    q["other_conditions"], q["other_conditions_ilan"] = orig + [BELGE_GERI], orig
+    q["sozluk"] = dict(q.get("sozluk") or {}, belge=hit)
+    return q
+
+
+def skipped(rec) -> bool:
+    r = rec.get("result") if isinstance(rec, dict) else None
+    return (not SOZLUK or not isinstance(r, dict) or r.get("academic") or rec.get("korunsun") or rec.get("denetim_tamam")
+            or not isinstance(r.get("positions"), list))
+
+
+def post_key(i: int, p: dict) -> tuple:
+    """Telefonun bir kadroyu tanıdığı anahtar (EligibilityAnalyzer.forPosition: kod ve başlık; kodsuz satır sırasıyla)."""
+    title = " ".join(str(p.get("title") or "").split()).split(" – ")[0]
+    return (str(p.get("code") or "").strip() or f"#{i}", title.upper())
+
+
+def levels_of(p: dict) -> list:
+    return [e for e in p.get("education") or [] if e in GROUP]
+
+
+def translate(rec: dict, d: Dictionary, now: str = None, day: str = None):
+    """Okumanın çevrilmiş hali; değişecek bir şey yoksa ya da okumaya dokunulmayacaksa None.
+
+    Geri dönüş yalnızca telefonun kesinlikle "Kısmen" dediği yerde yapılır (EligibilityAnalyzer.forPosition, yayındaki motorla
+    ölçüldü): bölüm listesi boşalan satır, okumada başka bir kadro varken "Bölüm şartı okunamadı" der (tek kadrolu okumada
+    telefon ilanın genel cümlelerinden bölüm okur); öğrenim düzeyi boşalan satır, başka bir kadronun düzeyi varken "Öğrenim
+    şartı okunamadı" der (yoksa telefon ilanın genel cümlelerinden düzey okur). Bu koşullar tutmuyorsa satır OLDUĞU GİBİ kalır,
+    işaretlenir ("yapilamadi") ve denetim ilanı bildirir."""
+    if skipped(rec):
+        return None
+    new = copy.deepcopy(rec)
+    posts = new["result"]["positions"]
+    base = [restore(p) if isinstance(p, dict) else p for p in posts]
+    plans = [resolve_post(q, d) if isinstance(q, dict) else ({}, []) for q in base]
+    keys = {post_key(i, q) for i, q in enumerate(base) if isinstance(q, dict) and str(q.get("title") or "").strip()}
+    falls_b = {i for i, q in enumerate(base) if isinstance(q, dict) and plans[i][1] and "ORTAOGRETIM" in (q.get("education") or [])}
+    for i, q in enumerate(base):
+        if not isinstance(q, dict):
+            continue
+        seen, dead = plans[i]
+        if not dead:
+            out = translated_post(q, seen)
+        elif "ORTAOGRETIM" in (q.get("education") or []):
+            safe = any(levels_of(o) for j, o in enumerate(base) if j != i and j not in falls_b and isinstance(o, dict))
+            out = fallen_post(q, dead) if safe else dict(copy.deepcopy(q), sozluk={"yapilamadi": "duzeysiz", "olu": dead})
+        else:
+            out = fallen_post(q, dead) if len(keys) >= 2 else dict(copy.deepcopy(q), sozluk={"yapilamadi": "tek-kadro", "olu": dead})
+        posts[i] = with_documents(out, d)
+    marked = [p.get("sozluk") for p in posts if isinstance(p, dict) and p.get("sozluk")]
+    new.pop("sozluk", None)
+    if marked:
+        dead = []
+        for m in marked:
+            dead = _merge(dead, m.get("olu") or [])
+        new["sozluk"] = {"tarih": (rec.get("sozluk") or {}).get("tarih") or day or okuyucu.today(),
+                         "cevrilen_satir": sum(1 for m in marked if "cevrildi" in m),
+                         "geri_donulen": [i for i, p in enumerate(posts) if isinstance(p, dict) and (p.get("sozluk") or {}).get("geri")],
+                         "olu": dead}
+        waiting = [i for i, p in enumerate(posts) if isinstance(p, dict) and (p.get("sozluk") or {}).get("yapilamadi")]
+        if waiting:
+            new["sozluk"]["yapilamadi"] = waiting
+        papers = [i for i, p in enumerate(posts) if isinstance(p, dict) and (p.get("sozluk") or {}).get("belge")]
+        if papers:
+            new["sozluk"]["belge"] = papers
+    same = new["result"]["positions"] == rec["result"]["positions"] and \
+        {k: v for k, v in (new.get("sozluk") or {}).items() if k != "tarih"} == {k: v for k, v in (rec.get("sozluk") or {}).items() if k != "tarih"}
+    if same:
+        return None
+    if new.get("sozluk"):
+        new["sozluk"]["tarih"] = day or okuyucu.today()
+    # Okuyucunun (ya da düzeltmenin) verdiği read_at saklanır: denetimin düzeltme hakkı onunla sayılır, çeviri hakkı yenilemez.
+    new["okuyucu_read_at"] = rec.get("okuyucu_read_at") or rec.get("read_at")
+    new["read_at"] = now or okuyucu.now_iso()
+    return new
+
+
+def fallback_rows(rec) -> list:
+    """Geri dönülen ya da geri dönülemeyen (yapilamadi) satırlar: (sıra, satır) listesi."""
+    r = rec.get("result") if isinstance(rec, dict) else None
+    if not isinstance(r, dict):
+        return []
+    return [(i, p) for i, p in enumerate(r.get("positions") or []) if isinstance(p, dict) and ((p.get("sozluk") or {}).get("geri") or (p.get("sozluk") or {}).get("yapilamadi"))]
+
+
+def sweep(dry: bool = False) -> list:
+    """ai/ilan'daki bütün okumalar: değişenler yazılır (dry: yazılmaz), kimlikleri döner. Hatalar okumayı durdurmaz."""
+    d, why = load()
+    if d is None:
+        print(f"Sözlük kuralı çalışmadı: {why}")
+        return []
+    for p in d.problems[:5]:
+        print(f"Sözlük girdisi kullanılmadı: {p}")
+    changed, failed = [], []
+    for f in sorted(okuyucu.RESULTS.glob("*.json")) if okuyucu.RESULTS.exists() else []:
+        try:
+            rec = json.loads(f.read_text(encoding="utf-8"))
+            new = translate(rec, d) if isinstance(rec, dict) else None
+            if new is None:
+                continue
+            changed.append(f.stem)
+            if not dry:
+                okuyucu.write_atomic(f, json.dumps(new, ensure_ascii=False, indent=1))
+            m = new.get("sozluk") or {}
+            back, stuck = len(m.get("geri_donulen") or []), len(m.get("yapilamadi") or [])
+            if back or stuck:
+                what = "; ".join(x for x in (f"{back} satır \"Kısmen – kontrol edin\" biçimine düştü" if back else "",
+                                             f"{stuck} satır güvenli geri dönüş olmadığı için olduğu gibi kaldı" if stuck else "") if x)
+                print(f"Sözlük: {f.stem} | {new.get('institution', '')} | {what} (çevrilemeyen: {', '.join(m.get('olu', [])[:4])})")
+        except Exception as e:  # noqa: BLE001 - bir okumanın hatası ötekileri ve yüklemeyi durdurmaz
+            failed.append(f"{f.stem}: {type(e).__name__}: {e}"[:160])
+    if failed:
+        print(f"Sözlük kuralı {len(failed)} okumada çalışmadı: {failed[0]}")
+    return changed
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description="Okumaların bölüm adlarını telefonun sözlüğüne çevirir (ai/ilan).")
+    ap.add_argument("--kuru", action="store_true", help="yazmadan, neyin değişeceğini söyler")
+    a = ap.parse_args()
+    changed = sweep(dry=a.kuru)
+    if changed and not a.kuru:
+        okuyucu.save_state(okuyucu.load_state())  # ai/liste.json yeni read_at'lerle
+    print(f"Sözlük: {len(changed)} okuma {'değişecekti' if a.kuru else 'değişti'}")
+
+
+if __name__ == "__main__":
+    main()

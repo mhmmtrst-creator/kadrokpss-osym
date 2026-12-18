@@ -719,6 +719,239 @@ class SelfRestore(Rig):
         self.assertEqual("", self.git("status", "--porcelain", "ai/durum.json", "ai/denetim_durum.json"))
 
 
+# ---------------------------------------------------------------- ince okuma (2026-12-17)
+
+DATA = Path(__file__).resolve().parent / "test_veri" / "osym_tur"
+
+
+def data(name: str) -> dict:
+    return json.loads((DATA / name).read_text(encoding="utf-8"))
+
+
+def round_copies() -> list:
+    """Kural A'nın (okuyucu.round_copy) Ege ve Pamukkale'nin canlı okumalarından yazdığı kopyalar: dönem işaretli (osym_round)."""
+    rnd = okuyucu.load_round(DATA / "osym_tercih.json")
+    return [okuyucu.round_copy(data(n), rnd, dt.date(2026, 12, 17)) for n in ("ege-canli.json", "pam-canli.json")]
+
+
+def school(title="DESTEK PERSONELİ", count=5, **kw) -> dict:
+    """Yalnızca öğrenim düzeyi okunmuş lise satırı (Ege'nin canlı okumasındaki gibi)."""
+    p = post(title, count, education=["ORTAOGRETIM"], kpss_types=[], min_score=None, any_department=False, experience=None)
+    p.update(kw)
+    return p
+
+
+class ThinRules(unittest.TestCase):
+    def test_eges_live_reading_is_thin(self):
+        rec = data("ege-canli.json")
+        self.assertEqual([0, 1, 2, 3, 4, 5], denetim.thin_rows(rec))
+        self.assertIn("ince", codes(rec))
+        self.assertIn("6 lise kadrosunda", [f["text"] for f in denetim.rule_flags(rec) if f["code"] == "ince"][0])
+        # Pamukkale'nin canlı okumasında her satırda bir "diğer şart" var ve lise satırı yok: ince değil.
+        self.assertEqual([], denetim.thin_rows(data("pam-canli.json")))
+
+    def test_any_condition_makes_a_row_not_thin(self):
+        self.assertEqual(["ince"], codes(reading(posts=[school()])))
+        self.assertEqual(["ince"], codes(reading(posts=[school(kpss_types=["P94"], min_score=60)])))  # lise + P94 yine "Tam Uygun"
+        self.assertEqual(["ince"], codes(reading(posts=[school(education=["ORTAOGRETIM", "ONLISANS", "LISANS"])])))
+        for kw in ({"departments": ["Elektrik-Elektronik Teknolojisi"]}, {"any_department": True}, {"other_conditions": ["Askerliğini yapmış olmak."]},
+                   {"gender": "ERKEK"}, {"age_years": 30}, {"age_rule": "30 yaşını bitirmemiş olmak"}, {"age_ref_date": "2026-12-24"},
+                   {"license_classes": ["B"]}, {"department_kpss": [{"department": "Lise", "kpss_types": ["P94"]}]},
+                   {"experience": {"min_days": 180, "jobs": ["temizlik"]}}):
+            self.assertEqual([], [c for c in codes(reading(posts=[school(**kw)])) if c == "ince"], kw)
+        # Genel şartı olan okuma ince değil (görevde verilen örnek).
+        general = reading(posts=[school()], result={"general_conditions": ["657 sayılı Kanunun 48. maddesindeki genel şartları taşımak."]})
+        self.assertEqual([], codes(general))
+        # Ön lisans / lisans ince satırı "Bölüm şartı okunamadı" alır (no_departments), dokunulmaz.
+        lisans = post("HEMŞİRE", 3, any_department=False, kpss_types=[])
+        self.assertEqual([], codes(reading(posts=[lisans])))
+        self.assertEqual(["bolum"], codes(reading(posts=[lisans]), denetim.WARNING))
+        # Öğrenim düzeyi hiç okunmamış satır zaten "egitim" uyarısı alır; akademik okuma denetlenmez.
+        self.assertEqual([], codes(reading(posts=[school(education=[])])))
+        self.assertEqual([], denetim.thin_rows(reading(posts=[school()], result={"academic": True})))
+
+    def test_the_round_copy_is_not_thin(self):
+        for name in ("ege-elle.json", "pam-elle.json"):
+            self.assertEqual([], denetim.thin_rows(data(name)), name)
+            self.assertNotIn("ince", codes(data(name)), name)
+
+    def test_switched_off(self):
+        with mock.patch.object(denetim, "THIN_GUARD", False):
+            self.assertEqual([], codes(reading(posts=[school()])))
+
+
+class ThinGuard(Rig):
+    def thin_reading(self, lid="t1", **kw):
+        return reading(lid, [school("DESTEK PERSONELİ", 5), post("MEMUR", 2)], **kw)
+
+    def test_a_correction_that_stays_thin_is_kept_and_the_rows_are_guarded(self):
+        self.put(self.thin_reading())
+        self.answer = message(self.thin_reading()["result"])  # Claude aynı ince okumayı döndürüyor: ilan şart yazmıyor
+        s = self.run_audit()
+        self.assertEqual((1, 1, ["t1"]), (s["calls"], s["fixed"], s["guarded"]))
+        self.assertIn("[ince]", self.calls[0]["messages"][0]["content"][-1]["text"])
+        new = self.get("t1")
+        self.assertEqual([[], ["LISANS"]], [p["education"] for p in new["result"]["positions"]])
+        self.assertEqual([{"satir": 0, "code": None, "title": "DESTEK PERSONELİ", "education": ["ORTAOGRETIM"]}], new["ince_korundu"])
+        self.assertIn("öğrenim düzeyleri boşaltıldı", new["result"]["notes"])
+        self.assertNotEqual("2026-12-01T08:00:00Z", new["read_at"])
+        # Telefonların listesi yeni read_at'i taşır; çözülemeyenlerde açıkça yazar (bir kez e-posta).
+        self.assertEqual(new["read_at"], json.loads((okuyucu.OUT / "liste.json").read_text(encoding="utf-8"))["ilanlar"]["t1"])
+        self.assertEqual(["t1"], s["unresolved_new"])
+        self.assertIn("düzeltildi", self.report()[0]["why"])
+        self.assertIn("ince okuma: 1 lise kadrosunun öğrenim düzeyi boşaltıldı", self.report()[0]["why"])
+        self.assertEqual((new["read_at"], "cozulemedi"), (self.state()["audited"]["t1"]["read_at"], self.state()["audited"]["t1"]["sonuc"]))
+        # Bir daha denetlenmez, değişmez.
+        self.run_audit()
+        self.assertEqual(1, len(self.calls))
+        self.assertEqual(new, self.get("t1"))
+
+    def test_a_good_correction_needs_no_guard(self):
+        self.put(self.thin_reading())
+        fixed = self.thin_reading()["result"]
+        fixed["general_conditions"] = ["Askerlik ile ilişiği olmamak."]
+        self.answer = message(fixed)
+        s = self.run_audit()
+        self.assertEqual((1, []), (s["fixed"], s["guarded"]))
+        self.assertEqual(["ORTAOGRETIM"], self.get("t1")["result"]["positions"][0]["education"])
+        self.assertNotIn("ince_korundu", self.get("t1"))
+
+    def test_a_correction_that_fixes_the_rest_is_kept_and_its_thin_rows_guarded(self):
+        rec = self.thin_reading()
+        rec["result"]["declared_total"] = 9  # toplam da tutmuyor
+        self.put(rec)
+        answer = self.thin_reading()["result"]
+        answer["positions"].append(school("TEKNİSYEN", 2))  # eksik satır bulundu (toplam 9), şart yine yok
+        answer["declared_total"] = 9
+        self.answer = message(answer)
+        s = self.run_audit()
+        self.assertEqual((1, ["t1"]), (s["fixed"], s["guarded"]))
+        new = self.get("t1")
+        self.assertTrue(new["denetlendi"])
+        self.assertEqual([[], ["LISANS"], []], [p["education"] for p in new["result"]["positions"]])
+        self.assertIn("düzeltildi", self.report()[0]["why"])
+        self.assertEqual(new["read_at"], self.state()["audited"]["t1"]["read_at"])
+        self.run_audit()
+        self.assertEqual(1, len(self.calls))
+
+    def test_without_a_call_the_rows_are_guarded_at_once(self):
+        self.put(self.thin_reading())
+        denetim.run(today=TODAY, engine=self.engine, fetch=lambda rec: (b"%PDF", []), client_factory=lambda: None, call=self.call)
+        self.assertEqual([], self.calls)
+        self.assertEqual([], self.get("t1")["result"]["positions"][0]["education"])
+        self.assertIn("anahtarı yok", self.report()[0]["why"])
+
+    def test_a_deferred_correction_does_not_wait(self):
+        okuyucu.save_state({"pending": [], "attempts": {}, "spent": {}, "listings": {}, "config": "000000000000"})  # okuyucu yeni ayarı denemedi
+        self.put(self.thin_reading())
+        s = self.run_audit()
+        self.assertEqual(([], ["t1"]), (s["deferred"], s["guarded"]))
+        self.assertEqual([], self.get("t1")["result"]["positions"][0]["education"])
+        self.assertEqual("cozulemedi", self.state()["audited"]["t1"]["sonuc"])
+
+    def test_protected_or_checked_readings_are_not_changed(self):
+        self.put(self.thin_reading("k1", korunsun=True))
+        self.put(self.thin_reading("k2", denetim_tamam=True))
+        before = {lid: (okuyucu.RESULTS / f"{lid}.json").read_bytes() for lid in ("k1", "k2")}
+        s = self.run_audit()
+        self.assertEqual(([], []), (self.calls, s["guarded"]))
+        self.assertEqual(before, {lid: (okuyucu.RESULTS / f"{lid}.json").read_bytes() for lid in ("k1", "k2")})
+        self.assertEqual(["k1"], [u["id"] for u in self.report()])  # korunan ince okuma yazılır, elle onaylanan yazılmaz
+
+    def test_the_round_copies_pass(self):
+        for name in ("ege-elle.json", "pam-elle.json"):
+            self.put(data(name))
+        s = self.run_audit()
+        self.assertEqual((0, [], []), (s["flagged"], s["guarded"], self.report()))
+
+    def test_the_marked_round_copies_are_left_as_they_are(self):
+        # Kural A'nın yazdığı dönem işaretli (osym_round) kopyalar: denetim işaretlemez, yeniden yazmaz; işaret kalır.
+        files = {}
+        for rec in round_copies():
+            self.assertEqual("KPSS-2026/2", rec["osym_round"])
+            f = okuyucu.RESULTS / f"{rec['id']}.json"
+            okuyucu.write_atomic(f, json.dumps(rec, ensure_ascii=False, indent=1))
+            files[f] = f.read_bytes()
+        for everything in (False, True):
+            s = self.run_audit(everything=everything)
+            self.assertEqual((0, [], []), (s["flagged"], s["guarded"], self.report()))
+            self.assertEqual(files, {f: f.read_bytes() for f in files})
+
+    def test_the_audits_rewrites_keep_the_mark(self):
+        # Denetimin bir okumayı yeniden yazdığı iki yol (düzeltme, ince okuma koruması) kaydın kopyasını değiştirir: bilmediği
+        # üst düzey alanlar (osym_round) kalır. Korunan kopyaya ikisi de hiç gelmez.
+        self.put(self.thin_reading(osym_round="KPSS-2026/2"))
+        self.answer = message(self.thin_reading()["result"])
+        s = self.run_audit()
+        self.assertEqual((1, ["t1"]), (s["fixed"], s["guarded"]))
+        new = self.get("t1")
+        self.assertEqual(("KPSS-2026/2", True, 1), (new["osym_round"], new["denetlendi"], len(new["ince_korundu"])))
+        self.put(self.thin_reading("t2", osym_round="KPSS-2026/2"))
+        denetim.run(today=TODAY, engine=self.engine, fetch=lambda rec: (b"%PDF", []), client_factory=lambda: None, call=self.call)
+        self.assertEqual(("KPSS-2026/2", 1), (self.get("t2")["osym_round"], len(self.get("t2")["ince_korundu"])))
+
+    def test_dry_run_only_says_it(self):
+        self.put(self.thin_reading())
+        before = (okuyucu.RESULTS / "t1.json").read_bytes()
+        denetim.run(dry=True, today=TODAY, engine=self.engine, client_factory=lambda: None, call=self.call)
+        self.assertEqual(before, (okuyucu.RESULTS / "t1.json").read_bytes())
+        self.assertFalse(denetim.report_path().exists())
+
+    def test_without_the_engine_thin_rows_are_still_guarded(self):
+        self.put(self.thin_reading())
+        self.put(reading("a2"))
+        s = denetim.run(today=TODAY, engine=lambda files: None, client_factory=lambda: self.fail("çağrı olmamalı"), call=self.call)
+        self.assertEqual(["t1"], s["guarded"])
+        self.assertEqual([], self.get("t1")["result"]["positions"][0]["education"])
+        self.assertEqual({}, self.state()["audited"])  # denetlenmiş sayılmaz: motor gelince korunmuş hali denetlenir
+        self.assertEqual(self.get("t1")["read_at"], json.loads((okuyucu.OUT / "liste.json").read_text(encoding="utf-8"))["ilanlar"]["t1"])
+        self.run_audit()
+        self.assertEqual({"t1", "a2"}, set(self.state()["audited"]))
+
+    def test_a_failing_guard_never_stops_the_audit(self):
+        self.put(self.thin_reading())
+        self.put(self.bad(korunsun=True))  # işaretli kalır (çözülemeyen)
+        self.put(reading("a2"))
+        self.answer = message(self.thin_reading()["result"])
+        with mock.patch.object(denetim, "guard_thin", side_effect=RuntimeError("koruma bozuk")):
+            s = self.run_audit()
+        self.assertEqual([], s["guarded"])
+        self.assertEqual({"t1", "b1", "a2"}, set(self.state()["audited"]))
+        self.assertEqual({"b1"}, {u["id"] for u in self.report()})  # koruma çalışmadı: t1 eskisi gibi (kural yokmuş gibi) kalır
+        with mock.patch.object(denetim, "thin_rows", side_effect=RuntimeError("kural bozuk")):
+            self.assertEqual([], [f for f in denetim.rule_flags(self.thin_reading()) if f["code"] == "ince"])
+
+
+@unittest.skipUnless(denetim.jar_path(), "denetim.jar yok")
+class RealEngineRoundCopies(unittest.TestCase):
+    def test_the_jar_and_the_rules_with_the_live_and_the_copied_readings(self):
+        files = [DATA / n for n in ("ege-canli.json", "pam-canli.json", "ege-elle.json", "pam-elle.json")]
+        judged = denetim.run_engine(files)
+        # Canlı Ege okumasını motor şüpheli bulmuyordu (lise satırları "Tam Uygun"): ince okuma kuralı yakalar.
+        self.assertFalse(judged["ege-canli"]["suspicious"])
+        self.assertIn("ince", codes(data("ege-canli.json")))
+        # Turdan yazılmış Ege: öğrenim düzeyi boş lise satırlarını motor lisans adayıyla dener ve şüpheli bulur; denetim_tamam
+        # bunun için (elle düzeltmedeki gibi). Pamukkale'yi şüpheli bulmaz.
+        self.assertTrue(judged["ege-elle"]["suspicious"])
+        self.assertTrue(data("ege-elle.json")["denetim_tamam"])
+        self.assertEqual([], denetim.engine_flags(judged["pam-elle"]))
+        self.assertEqual([], codes(data("pam-elle.json")))
+
+    def test_the_jar_takes_the_marked_copies_as_the_hand_fix(self):
+        # Kural A'nın dönem işaretli (osym_round) kopyalarını motor okur ve elle düzeltmeyle aynı değerlendirir.
+        with tempfile.TemporaryDirectory() as d:
+            files = []
+            for rec, name in zip(round_copies(), ("ege-kopya", "pam-kopya")):
+                self.assertEqual("KPSS-2026/2", rec["osym_round"])
+                files.append(Path(d) / f"{name}.json")
+                files[-1].write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
+            judged = denetim.run_engine(files + [DATA / "ege-elle.json", DATA / "pam-elle.json"])
+        for copy_, hand in (("ege-kopya", "ege-elle"), ("pam-kopya", "pam-elle")):
+            self.assertEqual((judged[hand]["suspicious"], judged[hand].get("rows")), (judged[copy_]["suspicious"], judged[copy_].get("rows")), copy_)
+        self.assertTrue(judged["ege-kopya"]["suspicious"])
+        self.assertEqual([], denetim.engine_flags(judged["pam-kopya"]))
+
+
 @unittest.skipUnless(denetim.jar_path() and (Path(__file__).resolve().parent.parent / "ai" / "ilan" / "a400a053973cf0d6608e.json").exists(), "denetim.jar ya da HSK okuması yok")
 class RealEngine(unittest.TestCase):
     def test_the_fixed_hsk_reading_passes_both_checks(self):

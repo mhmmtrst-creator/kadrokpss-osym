@@ -1116,6 +1116,280 @@ def extension_warnings(listings: list) -> list:
     return out
 
 
+# ---------------------------------------------------------------- ÖSYM merkezi yerleştirme duyurusu (2026-12-17)
+# Ege (2afbd308) ve Pamukkale (b832300e) KPSS-2026/2 kılavuzundaki kendi kadrolarını portala sıradan ilan gibi koydu. Ekli ÖSYM
+# tablolarında şartlar yalnızca nitelik kodu olarak yazıyor: okuma satırlara öğrenim düzeyinden başka bir şey yazamadı ve
+# telefonlar her lise mezununa "%100 Tam Uygun" dedi. İkisi elle düzeltildi (inceleme/osym-2026-2/ilan-duzeltme, B seçeneği).
+# Bundan sonra okunan bir ilan yayındaki tercih döneminin (osym_tercih.json) bir kurumunun duyurusundan ibaretse okuması,
+# Claude'a yeniden gitmeden, elle düzeltmedeki gibi turun kendi satırlarından yazılır ("korunsun"). Tanıma sıkıdır
+# (round_match): ya okunan bütün kadro kodları turda o kuruma ait kodlardır ve ilanın toplamı kurumun turdaki toplamıdır, ya da
+# hiç kod okunmamışsa kurum turda, toplam aynı, ilanın tarihleri tercih döneminin içinde ve okuma turu anıyor. Tercih dönemi
+# dışında, korunan okumada ve tur dosyası yokken hiçbir şey yapılmaz. Okuma sonrası (take_results) ve her çalıştırmada portaldaki
+# okunmuş ilanlar için (round_sweep: tur dosyası okumadan sonra yayımlanmış olabilir) denenir. Kural hata verirse okuma
+# olduğu gibi kalır. Kapatmak için ROUND_COPY = False. Kopya en üst düzeyde "osym_round": "<turun adı>" taşır: uygulamalar
+# o ilanı sıradan ilanlar arasında göstermez (2026-12-17). Elle düzeltilmiş (korunan) okumalara kural bu işareti eklemez.
+ROUND_COPY = True
+ROUND_FILE = ROOT / "osym_tercih.json"
+# Kılavuz tercihten önce yayımlanır, kurum ilanı o gün koyabilir: ilan (ve bu kural) en erken tercihin ilk gününden bu kadar
+# gün önce başlar. Son gün her zaman tercihin son günüdür.
+ROUND_LEAD_DAYS = 14
+ROUND_LEVEL = {"O": "ORTAOGRETIM", "N": "ONLISANS", "L": "LISANS"}
+# "Herhangi bir alan / program" kodları (kılavuz: 2001 ortaöğretim, 3001 ön lisans, 4001 lisans).
+ROUND_ANY = {"2001", "3001", "4001"}
+ROUND_TITLE = " (ÖSYM MERKEZİ ATAMA)"
+ROUND_CODE = re.compile(r"(?<!\d)\d{9}(?!\d)")
+
+
+def load_round(path=None):
+    """Yayındaki tercih dönemi (osym_tercih.json); yoksa, okunamıyorsa ya da gerekli alanları eksikse None."""
+    try:
+        o = json.loads(Path(path or ROUND_FILE).read_text(encoding="utf-8"))
+        start, end = dt.date.fromisoformat(o["tercih"]["start"][:10]), dt.date.fromisoformat(o["tercih"]["end"][:10])
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+    ok = isinstance(o.get("round"), str) and o["round"].strip() and isinstance(o.get("rows"), list) and o["rows"] \
+        and isinstance(o.get("scoreTypes"), dict) and start <= end
+    return o if ok else None
+
+
+def round_window(rnd: dict) -> tuple:
+    return dt.date.fromisoformat(rnd["tercih"]["start"][:10]), dt.date.fromisoformat(rnd["tercih"]["end"][:10])
+
+
+def round_days(rng: str, near: dt.date):
+    """Portalın tarih aralığı ("17 Aralık - 24 Aralık", yılsız) gün olarak: her gün [near]'a en yakın yıla konur. Okunamazsa None."""
+    days = range_days(rng)
+    if not days:
+        return None
+    out = []
+    for m, d in days:
+        found = []
+        for y in (near.year - 1, near.year, near.year + 1):
+            try:
+                found.append(dt.date(y, m, d))
+            except ValueError:
+                pass
+        if not found:
+            return None
+        out.append(min(found, key=lambda x: abs((x - near).days)))
+    return tuple(out) if out[0] <= out[1] else None
+
+
+def round_code(p: dict) -> str:
+    """Satırın kadro kodu: içinde tek bir 9 haneli sayı varsa o, yoksa yazıldığı gibi (boşluksuz)."""
+    c = str(p.get("code") or "").strip()
+    found = ROUND_CODE.findall(c)
+    return found[0] if len(found) == 1 else c
+
+
+def announced_total(rec: dict):
+    """İlanın açıkladığı kişi sayısı: okumanın declared_total'ı, yoksa başlığın başındaki sayı ("273 SÖZLEŞMELİ …"); yoksa None."""
+    t = (rec.get("result") or {}).get("declared_total")
+    if isinstance(t, int) and not isinstance(t, bool):
+        return t
+    m = re.match(r"\s*(\d+)(?!\d)", rec.get("title") or "")
+    return int(m[1]) if m else None
+
+
+def names_round(rec: dict, rnd: dict) -> bool:
+    """Okuma (başlık, notlar, şartlar) bu tercih dönemini anıyor mu: dönemin adı ("KPSS-2026/2", "KPSS 2026-2") ya da
+    "tercih" ile birlikte ÖSYM / merkezi yerleştirme."""
+    r = rec.get("result") or {}
+    text = " ".join([rec.get("title") or "", r.get("notes") or ""] + [str(x) for x in r.get("general_conditions") or []]
+                    + [str(c) for p in r.get("positions") or [] if isinstance(p, dict) for c in p.get("other_conditions") or []])
+    t = f" {fold(text)} "
+    return f" {fold(rnd['round'])} " in t or (" tercih" in t and (" osym " in t or " merkezi yerlestirme" in t or " merkezi atama" in t))
+
+
+def inside(day, lo: dt.date, hi: dt.date) -> bool:
+    return day is not None and lo <= day <= hi
+
+
+def round_match(rec: dict, rnd, today: dt.date) -> tuple:
+    """Okuma, yayındaki tercih döneminin bir kurumunun duyurusu mu: (kurumun tur satırları, nasıl tanındı) ya da (None, neden).
+    Hepsi gerekir:
+      - tur dosyası var; bugün tercih döneminde (ilk günden ROUND_LEAD_DAYS önce ile son gün arası);
+      - okuma korunmuyor (korunsun, uzatma kopyası), akademik değil; kurumun (fold edilmiş adı aynı) turda satırı var;
+      - ilanın tarihleri: portal aralığı ve okunmuşsa apply_start / apply_end tercih döneminin içinde (ilk gün en çok
+        ROUND_LEAD_DAYS önce olabilir; kodsuz yolda hiç olamaz), en az biri okunabilmiş;
+      - kod yolu: her satırın kodu turda bu kuruma ait bir kadro kodu; ilanın toplamı kurumun turdaki toplamı (toplam
+        okunmamışsa okunan kodlar kurumun bütün kodları);
+      - kodsuz yol (hiçbir satırda tur kodu yok): toplam okunmuş ve kurumun turdaki toplamı; ilanın tarihleri tercih
+        döneminin tam içinde; okuma dönemi anıyor (names_round); okunan her satırın unvanı kurumun bir tur unvanı.
+    Kodların bir kısmı turdaysa (karışık okuma) hiçbiri değildir: kurumun kendi kadroları silinmesin."""
+    if not rnd:
+        return None, "tur dosyası yok"
+    r = rec.get("result") if isinstance(rec, dict) else None
+    if not isinstance(r, dict):
+        return None, "okuma yok"
+    if rec.get("korunsun") or rec.get("asil_ilan"):
+        return None, "korunan okuma"
+    if r.get("academic"):
+        return None, "akademik"
+    start, end = round_window(rnd)
+    lead = start - dt.timedelta(days=ROUND_LEAD_DAYS)
+    if not inside(today, lead, end):
+        return None, "tercih dönemi dışında"
+    kurum = fold(rec.get("institution") or "")
+    rows = [x for x in rnd["rows"] if isinstance(x, dict) and kurum and fold(x.get("kurum") or "") == kurum]
+    if not rows:
+        return None, "kurum turda yok"
+    if any(x.get("level") not in ROUND_LEVEL or x.get("level") not in rnd["scoreTypes"] or not x.get("kod")
+           or not isinstance(x.get("adet"), int) or isinstance(x.get("adet"), bool) for x in rows):
+        return None, "kurumun tur satırlarından biri eksik"
+    total = sum(x["adet"] for x in rows)
+    announced = announced_total(rec)
+    raw = r.get("positions") or []
+    posts = [p for p in raw if isinstance(p, dict)]
+    if len(posts) != len(raw):
+        return None, "bozuk satır"
+    by_code = {str(x.get("kod")): x for x in rnd["rows"] if isinstance(x, dict)}
+    codes = [round_code(p) for p in posts]
+    portal = round_days(rec.get("range") or "", start)
+    read = [day(str(r.get(k) or "")[:10]) for k in ("apply_start", "apply_end")]
+    read = [dt.date.fromisoformat(d) if d else None for d in read]
+    if posts and all(c in by_code for c in codes):
+        if any(fold(by_code[c].get("kurum") or "") != kurum for c in codes):
+            return None, "kodlardan biri başka kurumun"
+        if announced is not None and announced != total:
+            return None, f"ilanın toplamı {announced}, kurumun turdaki toplamı {total}"
+        if announced is None and set(codes) != {str(x["kod"]) for x in rows}:
+            return None, "toplam okunmadı ve okunan kodlar kurumun bütün kodları değil"
+        first = [d for d in (portal[0] if portal else None, read[0]) if d]
+        last = [d for d in (portal[1] if portal else None, read[1]) if d]
+        if not (first or last) or not all(inside(d, lead, end) for d in first) or not all(inside(d, start, end) for d in last):
+            return None, "ilanın tarihleri tercih döneminin dışında"
+        return rows, f"okunan {len(set(codes))} kadro kodu turda bu kurumun, ilanın toplamı ({total}) kurumun turdaki toplamı"
+    if any(c in by_code for c in codes):
+        return None, "kodların bir kısmı turda, bir kısmı değil"
+    if announced != total:
+        return None, f"kod yok ve ilanın toplamı ({announced}) kurumun turdaki toplamı ({total}) değil"
+    if not portal or not all(inside(d, start, end) for d in list(portal) + [d for d in read if d]):
+        return None, "kod yok ve ilanın tarihleri tercih döneminin tam içinde değil"
+    if not names_round(rec, rnd):
+        return None, "kod yok ve okuma tercih dönemini anmıyor"
+    unvans = {fold(x.get("unvan") or "") for x in rows}
+    if any(fold(p.get("title") or "") not in unvans for p in posts):
+        return None, "kod yok ve okunan bir unvan kurumun tur unvanlarında yok"
+    return rows, (f"kod okunmadı; kurum turda, ilanın toplamı ({total}) kurumun turdaki toplamı, tarihleri tercih döneminin"
+                  " içinde ve okuma dönemi anıyor")
+
+
+def round_rows(rows: list) -> list:
+    """Satır sırası elle düzeltmedeki gibi: düzeyler kılavuz sırasıyla (ortaöğretim, ön lisans, lisans); her düzeyde önce
+    "herhangi bir alan / program" isteyenler (ek kodu az olan önce), sonra kişi sayısı büyükten küçüğe, eşitse kılavuz sırası.
+    Puanlar eşitken telefon kartta o düzeyin ilk satırını gösterir (Posts.cardLine): en çok kişinin seçebileceği satır olsun."""
+    def key(x):
+        any_ = bool(ROUND_ANY & set(x.get("codes") or []))
+        return "ONL".index(x["level"]), not any_, len(x.get("codes") or []) if any_ else 0, -x["adet"]
+    return sorted(rows, key=key)
+
+
+def round_post(x: dict, rnd: dict) -> dict:
+    """Turun bir satırı okuma satırı olarak. Lise satırının öğrenim düzeyi boştur: nitelik kodları (alan) okunmadığı için
+    telefon "Kısmen – Öğrenim şartı okunamadı" der, "Tam Uygun" demez (elle düzeltmenin B seçeneği). Puan türü düzeyden,
+    cinsiyet yalnız 1101 / 1103 kodundan; başka hiçbir kod bir alana çevrilmez."""
+    codes = [str(c) for c in x.get("codes") or []]
+    gender = "ERKEK" if "1101" in codes else "KADIN" if "1103" in codes else None
+    other = [f"{rnd['round']} merkezi yerleştirme kadrosudur: başvuru ÖSYM tercihiyle yapılır, uygunluğunuzu ÖSYM Merkezi Atama"
+             " bölümünden görün."]
+    # Ayrı madde: uygulama "kpss" geçen bir maddedeki her yılı KPSS yılı sayar (AiReading.severalKpssYears), kodlar
+    # (2023, 2027 …) dönemin adıyla aynı maddede durmasın.
+    if codes:
+        other.append("Şartları ÖSYM nitelik kodlarıyla belirlenir: " + ", ".join(codes) + ".")
+    ilce = (x.get("ilce") or "").strip()
+    return {
+        "code": str(x["kod"]), "title": f"{x.get('unvan') or ''}{ROUND_TITLE}", "place": f"{x.get('il') or ''} / {ilce}" if ilce else (x.get("il") or None),
+        "count": x["adet"], "places": [], "education": [] if x["level"] == "O" else [ROUND_LEVEL[x["level"]]],
+        "kpss_types": [rnd["scoreTypes"][x["level"]]], "department_kpss": [], "min_score": None, "departments": [],
+        "any_department": False, "gender": gender, "age_years": None, "age_rule": None, "license_classes": [],
+        "other_conditions": other, "experience": None,
+    }
+
+
+def round_record(rec: dict, rnd: dict, rows: list, how: str) -> dict:
+    """Turdan yazılmış okuma: kadrolar, toplam, puan yılı, tarihler turdan; okumanın kendisinden yalnızca son günün saati
+    (okunan son gün tercihin son günüyse). Genel şartlar boş, notlar turun özeti. korunsun: bir daha okunmaz, üzerine yazılmaz."""
+    out = copy.deepcopy(rec)
+    res = out["result"]
+    rows = round_rows(rows)
+    start, end = rnd["tercih"]["start"][:10], rnd["tercih"]["end"][:10]
+    name = rnd["round"]
+    years = sorted({y for ys in (rnd.get("scoreYears") or {}).values() for y in ys or []})
+    hour_ok = str(res.get("apply_end") or "")[:10] == end
+    res["declared_total"] = sum(x["adet"] for x in rows)
+    res["kpss_year"] = years[0] if len(years) == 1 else None
+    res["apply_start"], res["apply_end"] = start, end
+    res["apply_end_hour"] = hour(res.get("apply_end_hour")) if hour_ok else None
+    res.pop("age_ref_date", None)  # yaş günü belgeden okunmuş olabilir; turun kendi kuralı var, telefon tahmin etmesin
+    res["positions"] = [round_post(x, rnd) for x in rows]
+    res["general_conditions"] = []
+    levels = {"O": "ortaöğretim", "N": "ön lisans", "L": "lisans"}
+    by = {}
+    for x in rows:
+        by.setdefault(x["level"], []).append(x["adet"])
+    parts = ", ".join(f"{levels[k]} {len(v)} kadro / {sum(v)} kişi" for k, v in by.items())
+    res["notes"] = (f"{name} merkezi yerleştirme (ÖSYM tercih kılavuzu) kadroları: {parts}. Başvuru ÖSYM tercihiyle yapılır "
+                    f"({start} - {end}). Şartlar ÖSYM nitelik kodlarıyla belirlenir; her kadronun kodları kendi satırında yazıyor.")
+    out["read_at"] = now_iso()
+    out["korunsun"] = True
+    # Dönem işareti (2026-12-17, kullanıcının kararı): uygulamalar bu okumanın ilanını sıradan ilanlar arasında göstermez,
+    # kişi kadroları "ÖSYM Merkezi Atama" bölümünde görür. Değeri kopyalanan tur dosyasının adı.
+    # Bilmeyen (eski) uygulamalar alanı okumaz; satırlar onlar için yine turdan yazılır.
+    out["osym_round"] = name
+    school = "O" in by
+    if school:
+        # Öğrenim düzeyi boş satırları uygulamanın motoru (denetim.jar) lisans adayıyla dener ve şüpheli bulur (elle
+        # düzeltmede ölçüldü): satırlar belgeden değil turdan yazıldı, denetim onları sorun saymaz.
+        out["denetim_tamam"] = True
+    types = "/".join(dict.fromkeys(rnd["scoreTypes"][k] for k in by))
+    out["reading_note"] = (
+        f"Otomatik ({today()}): {name} tercih kılavuzundaki {len(rows)} satır ({res['declared_total']} kişi) osym_tercih.json'dan"
+        f" yazıldı; ilan bu dönemin ÖSYM merkezi yerleştirme duyurusu ({how}). Unvanlara \"{ROUND_TITLE.strip()}\" eklendi;"
+        f" puan türü düzeyden ({types}), cinsiyet 1101/1103 kodundan; nitelik kodları bölüme çevrilmedi"
+        + ("; ortaöğretim satırlarının öğrenim düzeyi boş (telefon \"Tam Uygun\" demesin); denetim_tamam: motor öğrenim düzeyi"
+           " boş satırları değerlendiremez." if school else ".")
+        + f" osym_round ({name}): uygulama ilanı sıradan ilanlar arasında göstermez, kadrolar ÖSYM Merkezi Atama bölümünde.")
+    return out
+
+
+def round_copy(rec: dict, rnd=None, now: dt.date = None):
+    """Okuma tercih döneminin bir duyurusuysa turdan yazılmış hali, değilse None (bkz. round_match). rnd verilmezse dosyadan."""
+    if not ROUND_COPY:
+        return None
+    rnd = load_round() if rnd is None else rnd
+    rows, how = round_match(rec, rnd, now or dt.date.fromisoformat(today()))
+    return round_record(rec, rnd, rows, how) if rows else None
+
+
+def round_sweep(listings: list, rnd=None, now: dt.date = None) -> list:
+    """Portaldaki okunmuş (korunmayan) ilanlardan tercih döneminin duyurusu olanlar turdan yazılır: tur dosyası okumadan sonra
+    gelmiş olabilir. Bir ilanın hatası ötekileri durdurmaz. Yazılanların kimlikleri."""
+    if not ROUND_COPY:
+        return []
+    rnd = load_round() if rnd is None else rnd
+    if not rnd:
+        return []
+    done, failed, error = [], [], ""
+    for l in listings:
+        try:
+            rec = stored(l["id"])
+            if not isinstance(rec, dict) or rec.get("korunsun"):
+                continue
+            new = round_copy(rec, rnd, now)
+            if new:
+                write_atomic(RESULTS / f"{l['id']}.json", json.dumps(new, ensure_ascii=False, indent=1))
+                done.append(l["id"])
+                print(f"ÖSYM tercih dönemi duyurusu, okuma turdan yazıldı: {l['id']} | {l.get('institution', '')} | {l.get('title', '')}")
+        except Exception as e:  # noqa: BLE001 - kuralın hatası okumayı ve yüklemeyi durdurmaz
+            failed.append(str(l.get("id")))
+            error = clean(f"{type(e).__name__}: {e}")[:160]
+    if failed:
+        # Tek satır: bozuk kural her çalıştırmada her ilan için kayda yazmasın.
+        print(f"ÖSYM tur kuralı {len(failed)} ilanda çalışmadı ({error}): {', '.join(failed[:5])}{' …' if len(failed) > 5 else ''}")
+    return done
+
+
 def stale(l: dict) -> bool:
     """Eski talimatla okunmuş ilan: yeni talimatla bir kez daha okunur (korunanlar hariç)."""
     r = stored(l["id"])
@@ -1236,6 +1510,14 @@ def take_results(client, state: dict, p: dict) -> tuple:
                     print(f"Süre uzatım ilanı: kadrolar ve şartlar asıl ilandan ({orig['id']}) alındı: {meta.get('institution', lid)}")
                 else:
                     print(f"Süre uzatım ilanı kadrosuz kaldı ({why}): {meta.get('institution', lid)} - {meta.get('title', '')}")
+            try:
+                copied = round_copy(record)
+            except Exception as e:  # noqa: BLE001 - kural hata verirse okuma olduğu gibi yazılır, öteki sonuçlar sürer
+                copied = None
+                print(f"ÖSYM tur kuralı çalışmadı ({clean(f'{type(e).__name__}: {e}')[:160]}): {meta.get('institution', lid)}")
+            if copied:
+                record = copied
+                print(f"ÖSYM tercih dönemi duyurusu, okuma turdan yazıldı: {meta.get('institution', lid)} - {meta.get('title', '')}")
             write_atomic(RESULTS / f"{lid}.json", json.dumps(record, ensure_ascii=False, indent=1))
             state["attempts"].pop(lid, None)
             got += 1
@@ -1463,6 +1745,7 @@ def read_and_publish(a) -> None:
     client = anthropic.Anthropic(api_key=m.group(0), max_retries=6)
     try:
         run(client, state, listings, a.bekle, portal=not a.sayfa)
+        dictionary_pass(state)
     except Exception as e:  # the message never carries the key
         print("Okuma yarıda kaldı:", KEY.sub("[ANAHTAR]", f"{type(e).__name__}: {e}")[:300])
         health(state, False, f"okuma yarıda kaldı: {type(e).__name__}: {e}")
@@ -1471,6 +1754,21 @@ def read_and_publish(a) -> None:
             write_portal(listings, state)
             write_health(state)
         sys.exit(1)
+
+
+def dictionary_pass(state: dict) -> list:
+    """Sözlük kuralı (sozluk.py, 2026-12-17): okumaların bölüm adları telefonun sözlüğüne çevrilir; değişen okuma yeni
+    read_at alır, ai/liste.json yeniden yazılır. Kuralın hatası okumayı ve yüklemeyi durdurmaz. Değişenlerin kimlikleri."""
+    try:
+        import sozluk
+        changed = sozluk.sweep()
+    except Exception as e:  # noqa: BLE001
+        print(f"Sözlük kuralı çalışmadı: {clean(f'{type(e).__name__}: {e}')[:160]}")
+        return []
+    if changed:
+        save_state(state)
+        print(f"Sözlük: {len(changed)} okuma telefonun kelimelerine çevrildi")
+    return changed
 
 
 def run(client, state: dict, listings: list, wait_minutes: int, portal: bool = True) -> None:
@@ -1483,6 +1781,11 @@ def run(client, state: dict, listings: list, wait_minutes: int, portal: bool = T
     while state["pending"] and time.time() < deadline:
         time.sleep(30)
         collect(client, state, quiet=True)
+    if portal:
+        try:
+            round_sweep(listings)  # tur dosyası okumadan sonra gelmiş olabilir (bkz. ROUND_COPY)
+        except Exception as e:  # noqa: BLE001 - kuralın hatası okumayı ve yüklemeyi durdurmaz
+            print(f"ÖSYM tur kuralı çalışmadı: {clean(f'{type(e).__name__}: {e}')[:160]}")
     if state["pending"]:
         print("Toplu iş henüz bitmedi; sonuçlar bir sonraki çalıştırmada toplanacak")
     elif portal and listings and not _run_failures and (state.get("saglik") or {}).get("hatali"):

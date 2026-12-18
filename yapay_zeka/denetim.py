@@ -12,6 +12,8 @@ Her (ilan, read_at) EN ÇOK BİR KEZ denetlenir (ai/denetim_durum.json):
      başvuru (notlarda uzatma yoksa; iki aşamalı başvuru), "ve"/"birlikte" ile istenen ama ayrı yazılmış ehliyet sınıfları
      (hata); dar meslek geniş başlıkla, okunmamış kapanış saati, öğrenim düzeyi ya da bölümü olmayan kadro, portaldan erken
      son başvuru, gerçek bir gün olmayan ya da başvurudan iki yıldan uzak yaş hesabı günü (age_ref_date) (yalnızca uyarı).
+     2026-12-17'den beri: "ince" okuma (lise kabul eden, öğrenim düzeyinden başka hiçbir şey okunmamış satır, genel şart da
+     yok; hata). Düzeltilemezse o satırların öğrenim düzeyi boşaltılır (guard_thin, bkz. THIN_GUARD).
      Yeni kurallar yalnızca YENİ okumalara (yeni read_at) uygulanır.
   2. Motor denetimi: uygulamanın kendi motoru (kmp core, denetim.jar) her satıra uyan bir aday kurar; aday reddediliyorsa
      okuma kendi içinde çelişiyordur.
@@ -230,6 +232,66 @@ def no_departments(p: dict) -> bool:
     return bool(edu) and "ORTAOGRETIM" not in edu and not p.get("departments") and not p.get("any_department") and not p.get("department_kpss")
 
 
+# İnce okuma (2026-12-17; Ege 2afbd308: ÖSYM tablosundan yalnızca öğrenim düzeyi okunmuş lise satırları, telefonlar her lise
+# mezununa "%100 Tam Uygun" dedi, motor denetimi de aynısını söylediği için işaretlemedi). Lise kabul eden bir satırda öğrenim
+# düzeyinden başka hiçbir şey yok ve okumanın genel şartı da yoksa yayındaki uygulamalar onu "Tam Uygun"a çevirir. Önce
+# düzeltme denenir (hata "ince"); düzeltilemezse o satırların öğrenim düzeyi boşaltılır (guard_thin): telefon "Kısmen –
+# Öğrenim şartı okunamadı" der. Uygulama güncellemesi gerekmeyen tek yol budur (elle düzeltmenin B seçeneği). Puan türü ve
+# en düşük puan şart sayılmaz (lise + P94 yine "Tam Uygun"dur). Ön lisans ya da üstünü isteyen ince satır zaten "Bölüm şartı
+# okunamadı" alır (no_departments), ona dokunulmaz: düzeyini silmek lise mezununa lisans kadrosunu "Kısmen" gösterirdi.
+# Kapatmak için THIN_GUARD = False.
+THIN_GUARD = True
+
+
+def thin(p: dict, general) -> bool:
+    """Satırda öğrenim düzeyinden başka hiçbir şart okunmamış: bölüm / her bölüm, bölüme göre puan türü, diğer şartlar,
+    cinsiyet, yaş, ehliyet, iş deneyimi yok; okumanın genel şartı da yok."""
+    if not p.get("education") or general:
+        return False
+    return not any(p.get(k) for k in ("departments", "any_department", "department_kpss", "other_conditions", "gender", "age_years",
+                                      "age_rule", "age_ref_date", "license_classes", "experience"))
+
+
+def thin_rows(rec: dict) -> list:
+    """Lise kabul eden ince satırların sırası (okumanın positions listesinde); korunan ya da elle onaylanmış okumada boş."""
+    r = rec.get("result") if isinstance(rec, dict) else None
+    if not THIN_GUARD or not isinstance(r, dict) or r.get("academic"):
+        return []
+    general = [g for g in r.get("general_conditions") or [] if isinstance(g, str) and g.strip()]
+    return [i for i, p in enumerate(r.get("positions") or [])
+            if isinstance(p, dict) and thin(p, general) and "ORTAOGRETIM" in (p.get("education") or [])]
+
+
+def row_name(p: dict) -> str:
+    return " ".join(x for x in (str(p.get("code") or "").strip(), str(p.get("title") or "").strip()) if x)
+
+
+def guard_thin(f, rec: dict):
+    """Düzeltilemeyen ince okuma: lise kabul eden ince satırların öğrenim düzeyi boşaltılır, notlara ve "ince_korundu"ya
+    (eski düzeyleriyle, geri alınabilsin diye) yazılır, yeni read_at ile kaydedilir (telefonlar yeniden indirir). Korunan
+    (korunsun) ve elle onaylanmış (denetim_tamam) okumaya dokunulmaz. Yazılan kayıt ya da None."""
+    rows = thin_rows(rec)
+    if not rows or rec.get("korunsun") or rec.get("denetim_tamam"):
+        return None
+    new = copy.deepcopy(rec)
+    res = new["result"]
+    kept = []
+    for i in rows:
+        p = res["positions"][i]
+        kept.append({"satir": i, "code": p.get("code"), "title": p.get("title"), "education": list(p.get("education") or [])})
+        p["education"] = []
+    names = ", ".join(row_name(res["positions"][i]) for i in rows[:6]) + (f" ve {len(rows) - 6} satır daha" if len(rows) > 6 else "")
+    note = (f"Denetim ({okuyucu.today()}): {len(rows)} lise kadrosunda ilandan yalnızca öğrenim düzeyi okunabildi (bölüm, şart ve"
+            f" genel şart yok); öğrenim düzeyleri boşaltıldı, uygulama \"Tam Uygun\" demesin: {names}.")
+    res["notes"] = f"{res.get('notes') or ''} {note}".strip()
+    new["read_at"] = okuyucu.now_iso()
+    new["ince_korundu"] = kept
+    okuyucu.write_atomic(f, json.dumps(new, ensure_ascii=False, indent=1))
+    return new
+
+
+
+
 # Yaşın sayıldığı gün (age_ref_date) başvuru tarihlerinden bu kadar günden uzaksa uyarı (iki yıl).
 AGE_DAY_SPAN = 731
 
@@ -326,11 +388,40 @@ def rule_flags(rec: dict) -> list:
     # i) Okuma boşlukları (2026-12-15), yalnızca uyarı: ilan öyle yazıyor olabilir (bölümleri yönetmeliğe gönderen bilişim
     #    ilanları, öğrenim şartı yazmayan pilot ilanı), düzeltme çağrısı yapılmaz.
     for p in posts:
-        if no_level(p):
+        mark = p.get("sozluk") if isinstance(p.get("sozluk"), dict) else {}
+        back, stuck = mark.get("geri"), mark.get("yapilamadi")
+        if back or stuck:
+            # Sözlük kuralı (sozluk.py, 2026-12-17): ilan adı telefonun sözlüğüne çevrilemedi. Satır ya bilerek boşaltıldı
+            # (telefon "Kısmen – kontrol edin" der) ya da boşaltmak güvenli olmadığı için olduğu gibi kaldı.
+            dead = [str(x) for x in mark.get("olu") or []]
+            names = f"({'; '.join(d[:80] for d in dead[:5])}{' …' if len(dead) > 5 else ''})"
+            if back:
+                what = "öğrenim düzeyi ve bölüm listesi" if back == "ogrenim" else "bölüm listesi"
+                text = f"{what} boşaltıldı, uygulama \"Kısmen – kontrol edin\" der."
+            else:
+                why = "tek kadrolu okuma: telefon ilanın genel cümlelerinden bölüm okur" if stuck == "tek-kadro" else \
+                    "okumada düzeyi kalan başka kadro yok: telefon ilanın genel cümlelerinden düzey okur"
+                text = (f"güvenli geri dönüş yok ({why}), okuma olduğu gibi bırakıldı: adı listede tutmayan bölümün mezunu \"Uygun Değil\""
+                        " görebilir. Elle düzeltin ya da")
+            out.append(flag("sozluk", WARNING, f"\"{p.get('title')}\" kadrosunda ilandaki {len(dead)} ad telefonun sözlüğünde yok {names}: {text}"
+                                               " yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin."[:600]))
+        if back:
+            pass
+        elif no_level(p):
             out.append(flag("egitim", WARNING, f"\"{p.get('title')}\" kadrosunda öğrenim düzeyi yok: uygulama öğrenim şartını değerlendiremez."))
         elif no_departments(p):
             out.append(flag("bolum", WARNING, f"\"{p.get('title')}\" kadrosu ön lisans ya da üstünü istiyor ama ne bölüm listesi ne de"
                                               " \"her bölüm\" (any_department) var: uygulama bölüm şartını değerlendiremez."))
+    # k) İnce okuma (2026-12-17, bkz. THIN_GUARD): hata, önce düzeltme denenir; düzeltilemezse run() guard_thin'i uygular.
+    try:
+        rows = thin_rows(rec)
+        names = ", ".join(row_name(r["positions"][i]) for i in rows[:6])
+    except Exception as e:  # noqa: BLE001 - yeni kuralın hatası denetimin geri kalanını durdurmaz
+        print(f"İnce okuma kuralı çalışmadı: {type(e).__name__}: {e}"[:200])
+        rows = []
+    if rows:
+        out.append(flag("ince", ERROR, f"{len(rows)} lise kadrosunda öğrenim düzeyinden başka hiçbir şey okunmadı (bölüm, şart ve genel"
+                                       f" şart yok): uygulama her lise mezununa \"Tam Uygun\" der: {names}."[:600]))
     if ends_early(rec):
         out.append(flag("erken", WARNING, f"Son başvuru portaldan erken: okumada {last:%d.%m.%Y}, portalda son gün {portal_end:%d.%m.%Y}."))
     # g) Kapanış saati okunmamış: son gün bir saatle yazılmış ama apply_end_hour boş. Yalnızca uyarı (telefon saati henüz
@@ -360,6 +451,10 @@ def rule_flags(rec: dict) -> list:
         out.append(flag("yas", WARNING, text if where else text[0].upper() + text[1:]))
     # Aynı kadro birkaç satırda yazılıysa aynı işaret bir kez.
     return list({x["text"]: x for x in out}.values())
+
+
+SOZLUK_WHY = ("sözlük: ilandaki bölüm ya da alan adı telefonun sözlüğünde yok, satır \"Kısmen – kontrol edin\" biçiminde yayımlandı;"
+              " yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin (karşılık, olduğu gibi ya da belirsiz)")
 
 
 # ---------------------------------------------------------------- 2. motor denetimi
@@ -392,6 +487,39 @@ def run_engine(files: list):
             print(f"Motor denetimi çalışmadı: {type(e).__name__}: {e}"[:300])
             return None
     return out
+
+
+def marked(rec: dict) -> bool:
+    """Sözlük kuralının çevirdiği ya da geri döndürdüğü okuma."""
+    return bool(rec.get("sozluk")) or any(isinstance(p, dict) and p.get("sozluk") for p in (rec.get("result") or {}).get("positions") or [])
+
+
+def as_read(rec: dict) -> dict:
+    if not marked(rec):
+        return rec
+    import sozluk
+    return sozluk.restored(rec)
+
+
+def judge_as_read(engine, todo: list):
+    """Motor denetimi okuyucunun OKUDUĞUNU denetler (2026-12-17): sözlük kuralının çevirdiği ya da geri döndürdüğü okuma
+    motora ilandaki yazımıyla (sozluk.restored) gider. Geri dönüşle boşalan satır motorun adayını şaşırtıp (düzeysiz satıra
+    "Lisans" adayı) yersiz düzeltme çağrısı açtırmaz; sözlüğün kendi uyarısı rule_flags'tedir. Dosya adı (kimlik) aynı kalır."""
+    tmp = None
+    files = []
+    try:
+        for f, rec in todo:
+            if marked(rec):
+                tmp = tmp or Path(tempfile.mkdtemp(prefix="denetim-ilan-"))
+                g = tmp / Path(f).name
+                g.write_text(json.dumps(as_read(rec), ensure_ascii=False), encoding="utf-8")
+                files.append(g)
+            else:
+                files.append(f)
+        return engine(files)
+    finally:
+        if tmp:
+            shutil.rmtree(tmp, ignore_errors=True)
 
 
 def engine_flags(item) -> list:
@@ -468,6 +596,7 @@ HINTS = {
     "tarih": "apply_start and apply_end are the dates of the first stage every candidate must complete (the ön başvuru when there is one); write each later stage (nihai başvuru, geç başvuru) with its dates in notes. Only an extension of the application period (süre uzatımı) moves apply_end past the portal's dates; then say so in notes.",
     "ehliyet": "When the document asks for several licence classes together (\"E ve G sınıfı\", \"birlikte\"), write them as one item joined with + (\"E+G\"), as rule 13 says; list classes separately only when any one of them is enough (\"veya\").",
     "motor": "For each flagged post check its education levels, KPSS types, score, departments, gender, age and licence fields against the document: a candidate who meets what the row itself says must not be refused by those same fields (for example an ön lisans post must carry P93, not P3; a post must carry its own education level).",
+    "ince": "These posts carry nothing but an education level, and the reading has no general conditions. Read the document and its annexes again for every condition of these posts (the alan or bölüm asked, gender, age, licences, certificates, experience, KPSS type) and for the announcement's general conditions, and write them in their fields. Never invent a condition; when the document states none, keep the posts as they are and say so in notes.",
 }
 
 
@@ -570,9 +699,15 @@ def month_spent(d: dict) -> float:
     return float(d.get("spent", {}).get(okuyucu.month(), 0.0))
 
 
+def attempt_key(rec: dict) -> str:
+    """Düzeltme hakkının anahtarı: (ilan, okuyucunun read_at'i). Sözlük kuralının çevirisi yeni read_at yazar ama okuma aynı
+    okumadır (okuyucu_read_at, sozluk.translate): hak yenilenmez."""
+    return f"{rec['id']}|{rec.get('okuyucu_read_at') or rec.get('read_at', '')}"
+
+
 def guard(rec: dict, audit: dict, reader: dict, calls: int, halted: bool):
     """Düzeltmeyi durduran ilk koruma (metni), yoksa None. Hiçbiri Claude'a gitmez."""
-    lid, key = rec["id"], f"{rec['id']}|{rec.get('read_at', '')}"
+    lid, key = rec["id"], attempt_key(rec)
     if rec.get("korunsun"):
         return "korunan okuma (korunsun): kendiliğinden düzeltilmez, elle bakılmalı"
     if rec.get("denetlendi"):
@@ -594,7 +729,7 @@ def guard(rec: dict, audit: dict, reader: dict, calls: int, halted: bool):
 
 def correct(client, rec: dict, flags: list, audit: dict, reader: dict, engine, fetch, call):
     """Bir düzeltme denemesi. (yeni kayıt ya da None, neden). Hak çağrıdan önce yazılır; harcama iki sayaca da eklenir."""
-    lid, key = rec["id"], f"{rec['id']}|{rec.get('read_at', '')}"
+    lid, key = rec["id"], attempt_key(rec)
     pdf, extra = fetch(rec)
     if pdf is None:
         return None, f"düzeltme yapılamadı: {extra}"
@@ -642,10 +777,12 @@ def correct(client, rec: dict, flags: list, audit: dict, reader: dict, engine, f
     except (StopIteration, ValueError) as e:
         return refuse(f"yanıt bozuk ({e})")
     new = copy.deepcopy(rec)
+    new.pop("okuyucu_read_at", None)  # düzeltme yeni bir okumadır
     new.update({"result": result, "read_at": okuyucu.now_iso(), "model": msg.model, "reading": okuyucu.READING_VERSION,
                 "schema": okuyucu.SCHEMA_VERSION, "denetlendi": True, "duzeltilen": [f["text"] for f in flags if f["level"] == ERROR]})
-    # Yeni okuma da aynı iki denetimden geçmeli; geçemezse bir daha düzeltilmez, eskisi kalır.
-    left = [f for f in rule_flags(new) if f["level"] == ERROR]
+    # Yeni okuma da aynı iki denetimden geçmeli; geçemezse bir daha düzeltilmez, eskisi kalır. İnce satırlar (2026-12-17)
+    # kabulü engellemez: ilan şart yazmıyorsa düzeltme de yazamaz; kabul edilen okumanın ince satırlarını run() korur.
+    left = [f for f in rule_flags(new) if f["level"] == ERROR and f["code"] != "ince"]
     if left:
         return refuse("kural denetiminden geçmedi: " + left[0]["text"][:200])
     with tempfile.TemporaryDirectory() as d:
@@ -696,7 +833,15 @@ def run(dry: bool = False, everything: bool = False, today=None, engine=run_engi
     all_recs = readings()
     by_id = {rec["id"]: rec for _, rec in all_recs}
     unresolved = load_report()
-    summary = {"new": 0, "flagged": 0, "calls": 0, "fixed": 0, "unresolved_new": [], "would_fix": [], "deferred": []}
+    summary = {"new": 0, "flagged": 0, "calls": 0, "fixed": 0, "unresolved_new": [], "would_fix": [], "deferred": [], "guarded": []}
+
+    def protect(f, rec: dict):
+        """İnce okumanın korunması (guard_thin); hatası denetimi durdurmaz. Yazılan kayıt ya da None."""
+        try:
+            return guard_thin(f, rec)
+        except Exception as e:  # noqa: BLE001 - yeni kuralın hatası öteki okumaları ve yüklemeyi durdurmaz
+            print(f"    → ince okuma koruması yapılamadı: {type(e).__name__}: {e}"[:300])
+            return None
 
     # Çözülemeyenler listesinden düşenler: okuması silinmiş ya da başvurusu bitmiş ilanlar.
     for lid in list(unresolved):
@@ -722,11 +867,20 @@ def run(dry: bool = False, everything: bool = False, today=None, engine=run_engi
         else:
             todo.append((f, rec))
     summary["new"] = len(todo)
-    judged = engine([f for f, _ in todo]) if todo else {}
+    judged = judge_as_read(engine, todo) if todo else {}
     if judged is None:
         # Motor yoksa yarım denetim yapılmaz ve hiçbir okuma "denetlendi" sayılmaz: jar gelince denetlenir. Masrafı yoktur.
         print("Motor denetimi çalıştırılamadı (denetim.jar ya da java yok): bu tur denetim yapılmadı")
         if not dry:
+            # İnce okuma motor olmadan da telefona olduğu gibi gitmez (kural denetimi Claude'suz ve motorsuzdur). Okuma
+            # "denetlendi" sayılmaz: motor gelince korunmuş hali denetlenir.
+            for f, rec in todo:
+                guarded = protect(f, rec)
+                if guarded:
+                    summary["guarded"].append(rec["id"])
+                    print(f"İnce okuma korundu (motor yok): {rec['id']} | {rec.get('institution', '')} | {rec.get('title', '')}")
+            if summary["guarded"]:
+                okuyucu.save_state(reader)  # ai/liste.json yeni read_at'lerle
             save_report(unresolved)
         return summary
 
@@ -747,7 +901,17 @@ def run(dry: bool = False, everything: bool = False, today=None, engine=run_engi
         if not errors:
             mark["sonuc"] = WARNED if flags else CLEAN
             audit["audited"][lid] = mark
-            unresolved.pop(lid, None)  # sonraki iyi okuma listeden düşürür
+            if any(x["code"] == "sozluk" for x in flags):
+                # Sözlükte karşılığı olmayan ad: düzeltme çağrısı yapılmaz (Claude ilanın yazımını değiştiremez), ilan
+                # çözülemeyenler listesine girer (bir kez e-posta); sözlük büyüyüp okuma çevrilince sonraki tur düşürür.
+                if lid not in unresolved:
+                    summary["unresolved_new"].append(lid)
+                unresolved[lid] = {
+                    "id": lid, "institution": rec.get("institution", ""), "title": rec.get("title", ""), "flags": [x["text"] for x in flags],
+                    "first_seen": unresolved.get(lid, {}).get("first_seen") or okuyucu.now_iso(), "why": SOZLUK_WHY,
+                }
+            else:
+                unresolved.pop(lid, None)  # sonraki iyi okuma listeden düşürür
             if flags:
                 print(f"Uyarı: {name}")
                 for x in flags:
@@ -774,7 +938,8 @@ def run(dry: bool = False, everything: bool = False, today=None, engine=run_engi
             else:
                 calls += 1
                 summary["calls"] += 1
-                fixed, why = correct(client, rec, flags, audit, reader, engine, fetch, call)
+                # Düzeltme de okuyucunun okuduğundan başlar (sözlük izleri olmadan); sonraki sözlük turu düzeltilmişi yeniden çevirir.
+                fixed, why = correct(client, as_read(rec), flags, audit, reader, engine, fetch, call)
                 if why == API_ERROR:
                     halted, why = True, "düzeltme çağrısı hata verdi (hak kullanıldı)"
                 elif why == TRANSIENT_SPENT:
@@ -784,6 +949,8 @@ def run(dry: bool = False, everything: bool = False, today=None, engine=run_engi
                     halted, transient = True, True
         if dry:
             print(f"    → düzeltilmeyecekti: {why}")
+            if not rec.get("korunsun") and thin_rows(rec):
+                print(f"    → {len(thin_rows(rec))} ince lise satırının öğrenim düzeyi boşaltılacaktı (kuru çalıştırma: yazılmadı)")
             continue
         if fixed is not None:
             okuyucu.write_atomic(f, json.dumps(fixed, ensure_ascii=False, indent=1))
@@ -810,13 +977,33 @@ def run(dry: bool = False, everything: bool = False, today=None, engine=run_engi
                 "first_seen": unresolved.get(lid, {}).get("first_seen") or okuyucu.now_iso(), "why": why,
             }
             print(f"    → çözülemedi: {why}")
+        # Düzeltmeden sonra da (çözülemedi, ertelendi ya da düzeltilmiş ama hâlâ ince) ince okuma telefona olduğu gibi
+        # gitmez: lise satırlarının öğrenim düzeyi boşaltılır (guard_thin). Korunmuş hal denetlenmiş sayılır (yeni read_at),
+        # çözülemeyenler listesine girer (bir kez e-posta); ertelenmiş düzeltme bu okuma için bir daha denenmez (hakkı da
+        # yanmamıştır).
+        guarded = protect(f, fixed if fixed is not None else rec)
+        if guarded:
+            text = (f"ince okuma: {len(guarded['ince_korundu'])} lise kadrosunun öğrenim düzeyi boşaltıldı (yalnızca öğrenim düzeyi"
+                    " okunmuştu); telefon \"Kısmen – Öğrenim şartı okunamadı\" der")
+            reason = f"{why}; {text}" if why else text
+            audit["audited"][lid] = {"read_at": guarded["read_at"], "at": okuyucu.now_iso(), "sonuc": UNRESOLVED, "flags": mark["flags"], "neden": reason}
+            if lid in summary["deferred"]:
+                summary["deferred"].remove(lid)
+            if lid not in unresolved and lid not in summary["unresolved_new"]:
+                summary["unresolved_new"].append(lid)
+            unresolved[lid] = {
+                "id": lid, "institution": rec.get("institution", ""), "title": rec.get("title", ""), "flags": mark["flags"],
+                "first_seen": unresolved.get(lid, {}).get("first_seen") or okuyucu.now_iso(), "why": reason,
+            }
+            summary["guarded"].append(lid)
+            print(f"    → {text}")
         save_audit_state(audit)
 
     if dry:
         print(f"Kuru çalıştırma: {summary['new']} okuma denetlendi, {summary['flagged']} işaretli, {len(summary['would_fix'])} düzeltme çağrısı yapılacaktı. Hiçbir dosya yazılmadı.")
         return summary
     save_audit_state(audit)
-    if summary["fixed"]:
+    if summary["fixed"] or summary["guarded"]:
         okuyucu.save_state(reader)  # ai/liste.json yeni read_at'lerle yenilenir: telefonlar düzeltilmiş okumayı indirir
     save_report(unresolved)
     if summary["new"] or summary["calls"]:
@@ -824,6 +1011,23 @@ def run(dry: bool = False, everything: bool = False, today=None, engine=run_engi
         print(f"Denetim: {summary['new']} yeni okuma, {summary['flagged']} işaretli, {summary['calls']} düzeltme çağrısı, {summary['fixed']} düzeltildi{later}, "
               f"{len(unresolved)} çözülemeyen. Denetimin bu ayki harcaması: {month_spent(audit):.2f} $ / {AUDIT_MONTHLY_LIMIT_USD:.0f} $")
     return summary
+
+
+def dictionary_pass(dry: bool) -> list:
+    """Sözlük kuralının turu (bkz. okuyucu.dictionary_pass); kuru çalıştırmada yalnızca söyler. Hatası denetimi durdurmaz."""
+    try:
+        import sozluk
+        changed = sozluk.sweep(dry=dry)
+        if changed and not dry:
+            okuyucu.save_state(okuyucu.load_state())  # ai/liste.json yeni read_at'lerle
+        if changed:
+            print(f"Sözlük: {len(changed)} okuma {'çevrilecekti (kuru çalıştırma)' if dry else 'telefonun kelimelerine çevrildi'}")
+        return changed
+    except okuyucu.BozukDurum:
+        raise
+    except Exception as e:  # noqa: BLE001
+        print(f"Sözlük kuralı çalışmadı: {type(e).__name__}: {e}"[:200])
+        return []
 
 
 def stop_broken(e, live: bool) -> None:
@@ -848,8 +1052,11 @@ def main() -> None:
     ap.add_argument("--hepsi", action="store_true", help="yalnızca --kuru ile: durumu yok sayıp bütün okumaları denetler")
     a = ap.parse_args()
     try:
+        # Sözlük kuralı (sozluk.py): okumalar denetimden önce ve düzeltmelerden sonra telefonun kelimelerine çevrilir.
+        dictionary_pass(a.kuru)
         run(dry=a.kuru, everything=a.kuru and a.hepsi)
         if not a.kuru:
+            dictionary_pass(False)
             okuyucu.note_health("denetim", "")  # denetim yeniden çalışıyor: eski "durdu" kaydı silinir
     except okuyucu.BozukDurum as e:
         stop_broken(e, live=not a.kuru)
