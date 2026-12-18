@@ -298,6 +298,23 @@ def translated_post(q: dict, seen: dict) -> dict:
     return q
 
 
+def partial_post(q: dict, seen: dict, d: Dictionary) -> dict:
+    """Ölü adı da olan satırın, çözülen adları çevrilmiş hali (ölüler yazıldığı gibi kalır). Çeviri kendi başına tutmuyorsa
+    (çevrilen bir ad yeni listede telefon kelimesi sayılmıyorsa: lise şartı kalemleri değişmiş olabilir) satıra dokunulmaz."""
+    if not any(kind == "cevir" for kind, _ in seen.values()):
+        return copy.deepcopy(q)
+    out = translated_post(q, seen)
+    levels = q.get("education") or []
+    new_lines = lise_lines(out.get("departments") or [], levels)
+    for n, (kind, phone) in seen.items():
+        if kind != "cevir":
+            continue
+        outs = [x for t in phone for x in (phone_names(t) if t != n else [t])]
+        if not any(d.resolve(x, levels, x in new_lines)[0] == "yazildigi_gibi" for x in outs):
+            return copy.deepcopy(q)
+    return out
+
+
 def fallen_post(q: dict, dead: list) -> dict:
     """Çevrilemeyen satırın telefonun "Kısmen – … kontrol edin" dediği biçimi (q ilandaki haliyle; güvenli olduğu translate'te
     bakılmıştır). Lise kabul etmeyen: bölüm listesi boşalır. Lise kabul eden: öğrenim düzeyi de boşalır."""
@@ -371,7 +388,10 @@ def translate(rec: dict, d: Dictionary, now: str = None, day: str = None):
         if not dead:
             out = translated_post(q, seen)
         elif not GERI_DONUS:
-            out = dict(copy.deepcopy(q), sozluk={"yapilamadi": "kapali", "olu": dead})
+            # Çözülen adlar yine çevrilir, ölü adlar yazıldığı gibi kalır (2026-12-18): ölü ad zaten kimseyle eşleşmiyor,
+            # yanındaki adın çevrilmesi yalnızca o programın mezununa doğru kararı verir ("diğer mühendislik bölümleri").
+            part = partial_post(q, seen, d)
+            out = dict(part, sozluk=dict(part.get("sozluk") or {}, yapilamadi="kapali", olu=dead))
         elif "ORTAOGRETIM" in (q.get("education") or []):
             safe = any(levels_of(o) for j, o in enumerate(base) if j != i and j not in falls_b and isinstance(o, dict))
             out = fallen_post(q, dead) if safe else dict(copy.deepcopy(q), sozluk={"yapilamadi": "duzeysiz", "olu": dead})

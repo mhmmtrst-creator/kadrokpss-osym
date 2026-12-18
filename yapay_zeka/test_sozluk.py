@@ -626,6 +626,33 @@ class GeriDonusKapali(unittest.TestCase):
         self.assertNotIn("departments_ilan", p)
         self.assertEqual("2026-12-18T05:00:00Z", back["read_at"])
 
+    def test_olu_adin_yanindaki_ad_yine_cevrilir(self):
+        """2026-12-18: ölü adı olan satırda çözülen ad çevrilir, ölü ad yazıldığı gibi kalır (o ad zaten kimseyle eşleşmiyor)."""
+        rec = reading([post("A", departments=["Hukuk Fakültesi", "Bilinmeyen Bölüm", "Hemşirelik"]), post("B", departments=["Ebelik"])])
+        new = sozluk.translate(rec, self.d, now="2026-12-18T19:00:00Z", day="2026-12-18")
+        p = new["result"]["positions"][0]
+        self.assertEqual(["Hukuk", "Bilinmeyen Bölüm", "Hemşirelik"], p["departments"])
+        self.assertEqual(["Hukuk Fakültesi", "Bilinmeyen Bölüm", "Hemşirelik"], p["departments_ilan"])
+        self.assertEqual("kapali", p["sozluk"]["yapilamadi"])
+        self.assertEqual(["Bilinmeyen Bölüm"], p["sozluk"]["olu"])
+        self.assertEqual([{"ilan": "Hukuk Fakültesi", "telefon": ["Hukuk"]}], p["sozluk"]["cevrildi"])
+        self.assertEqual([0], new["sozluk"]["yapilamadi"])
+        # İkinci çalıştırma hiçbir şeyi değiştirmez; ilandaki hal geri kurulabilir.
+        self.assertIsNone(sozluk.translate(new, self.d, now="2026-12-18T19:15:00Z", day="2026-12-18"))
+        self.assertEqual(["Hukuk Fakültesi", "Bilinmeyen Bölüm", "Hemşirelik"], sozluk.restore(p)["departments"])
+
+    def test_lise_sartini_bozan_kismi_ceviri_yapilmaz(self):
+        """Çevrilen ad yeni listede lise şartı sayılmayacaksa (listede ayraçlı kalem var: telefon yalnızca onu lise şartı sayar)
+        satıra dokunulmaz (Tarım ve Orman 9cf48ec7, 14. satır)."""
+        d = sozluk.Dictionary({"girdiler": [entry("LISE", "Muhasebe ve Finansman Alanı ve Dalları", karsilik=["Muhasebe ve Finansman"])]}, self.v)
+        deps = ["Muhasebe ve Finansman Alanı ve Dalları", "Elektrik-Elektronik Teknolojisi (Bobinaj)", "Bilinmeyen Alanı - Bilinmeyen Dalı"]
+        rec = reading([post("A", education=["ORTAOGRETIM"], departments=list(deps)), post("B", departments=["Ebelik"])])
+        new = sozluk.translate(rec, d, now="2026-12-18T19:00:00Z", day="2026-12-18")
+        p = new["result"]["positions"][0]
+        self.assertEqual(deps, p["departments"])
+        self.assertNotIn("departments_ilan", p)
+        self.assertEqual({"yapilamadi": "kapali", "olu": ["Bilinmeyen Alanı - Bilinmeyen Dalı"]}, p["sozluk"])
+
 
 if __name__ == "__main__":
     unittest.main()
