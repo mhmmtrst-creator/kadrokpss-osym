@@ -4,7 +4,7 @@
  "institution": "ADLİ TIP KURUMU BAŞKANLIĞI",
  "title": "181 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "30 Kasım - 6 Aralık",
- "read_at": "2026-11-27T16:35:22Z",
+ "read_at": "2026-12-18T04:45:11Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 181,
@@ -458,7 +458,14 @@
     ],
     "department_kpss": [],
     "min_score": 70,
-    "departments": [
+    "departments": [],
+    "any_department": false,
+    "gender": null,
+    "age_years": null,
+    "age_rule": null,
+    "license_classes": [],
+    "other_conditions": [],
+    "departments_ilan": [
      "Yapı",
      "Yapı Donatım Teknolojisi",
      "Sıhhi Tesisat",
@@ -480,12 +487,12 @@
      "Gaz ve Tesisatı Teknolojisi",
      "Doğalgaz ve Tesisatı Teknolojisi"
     ],
-    "any_department": false,
-    "gender": null,
-    "age_years": null,
-    "age_rule": null,
-    "license_classes": [],
-    "other_conditions": []
+    "sozluk": {
+     "geri": "bolum",
+     "olu": [
+      "Doğalgaz"
+     ]
+    }
    },
    {
     "code": null,
@@ -1052,5 +1059,16 @@
   ],
   "notes": "Toplam 181 pozisyon, tablodaki satırların toplamıyla uyuşuyor. Biolog bölüm adları metinde virgüllerle ayrıldığı için bölüm sınırları (ör. 'Moleküler Biyoloji, Genetik ve Biyomühendislik') ve Büro Personeli'ndeki 'İktisat, Ekonomi ve İdari Bilimler' ile Tekniker (Sıhhi Tesisat)'daki 'Doğalgaz, Isıtma ve Sıhhi Tesisat Teknolojisi' ayrımı yazıldığı biçimiyle yorumlandı. Genel şart olarak Adalet Bakanlığı Yönetmeliği'nin 5 ve 6. maddelerinin içeriği ilanda yazılı değil. Sözlü sınav ilanda yer alıyor; her pozisyon için 3 katı aday çağrılır."
  },
- "reading": 3
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-18",
+  "cevrilen_satir": 0,
+  "geri_donulen": [
+   8
+  ],
+  "olu": [
+   "Doğalgaz"
+  ]
+ },
+ "okuyucu_read_at": "2026-11-27T16:35:22Z"
 }

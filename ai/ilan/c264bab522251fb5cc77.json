@@ -4,7 +4,7 @@
  "institution": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ",
  "title": "23 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "8 Aralık - 22 Aralık",
- "read_at": "2026-12-07T21:06:25Z",
+ "read_at": "2026-12-18T04:45:11Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -37,8 +37,18 @@
     "license_classes": [],
     "other_conditions": [
      "Belge: Belgelendirmek şartıyla Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescilli olmak",
+     "Sağlık Kültür ve Spor Daire Başkanlığında görevlendirilecektir.",
+     "Belge: İlanın istediği belge (adı uygulamanın listesinde yok), resmî ilandan kontrol edin"
+    ],
+    "other_conditions_ilan": [
+     "Belge: Belgelendirmek şartıyla Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescilli olmak",
      "Sağlık Kültür ve Spor Daire Başkanlığında görevlendirilecektir."
-    ]
+    ],
+    "sozluk": {
+     "belge": [
+      "Belge: Belgelendirmek şartıyla Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescilli olmak"
+     ]
+    }
    },
    {
     "code": "MÜH01",
@@ -137,13 +147,7 @@
     ],
     "department_kpss": [],
     "min_score": 60,
-    "departments": [
-     "Tıbbi Laboratuvar Teknikleri",
-     "Sağlık Laboratuvarı",
-     "Tıbbi Laboratuvar",
-     "Tıbbi Laboratuvar Teknikerliği",
-     "Tıbbi Laboratuvar Teknolojisi"
-    ],
+    "departments": [],
     "any_department": false,
     "gender": null,
     "age_years": 35,
@@ -152,7 +156,21 @@
     "other_conditions": [
      "Görevini devamlı yapmasına engel teşkil edecek sağlık problemi bulunmamak.",
      "Yükseköğretim kurumlarında örgün öğretim öğrencisi olarak kaydı bulunmamak (açık öğretim hariç)."
-    ]
+    ],
+    "departments_ilan": [
+     "Tıbbi Laboratuvar Teknikleri",
+     "Sağlık Laboratuvarı",
+     "Tıbbi Laboratuvar",
+     "Tıbbi Laboratuvar Teknikerliği",
+     "Tıbbi Laboratuvar Teknolojisi"
+    ],
+    "sozluk": {
+     "geri": "bolum",
+     "olu": [
+      "Tıbbi Laboratuvar Teknikerliği",
+      "Tıbbi Laboratuvar Teknolojisi"
+     ]
+    }
    },
    {
     "code": "ST03",
@@ -297,5 +315,20 @@
   ],
   "notes": "İlan başlığı 23 kişi diyor ancak ilan metni toplam sayı belirtmiyor; satırların toplamı 22 (1+1+1+6+2+1+5+1+5). Başlıktaki 23 ile fark var, declared_total null bırakıldı. Başvuru tarihleri belgede 2026 olarak yazılı. KPSS puan yılı 2026. BR02 görev yeri Akseki Meslek Yüksekokulu olarak alındı. Psikolog satırında klinik psikolog tescili belge şartı olarak yazıldı."
  },
- "reading": 3
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-18",
+  "cevrilen_satir": 0,
+  "geri_donulen": [
+   4
+  ],
+  "olu": [
+   "Tıbbi Laboratuvar Teknikerliği",
+   "Tıbbi Laboratuvar Teknolojisi"
+  ],
+  "belge": [
+   0
+  ]
+ },
+ "okuyucu_read_at": "2026-12-07T21:06:25Z"
 }

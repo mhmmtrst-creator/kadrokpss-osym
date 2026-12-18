@@ -4,7 +4,7 @@
  "institution": "SAĞLIK BAKANLIĞI",
  "title": "9 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK",
  "range": "17 Aralık - 4 Ocak",
- "read_at": "2026-12-16T21:04:15Z",
+ "read_at": "2026-12-18T04:45:11Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 9,
@@ -290,20 +290,7 @@
     ],
     "department_kpss": [],
     "min_score": null,
-    "departments": [
-     "Bilgisayar Mühendisliği",
-     "Yazılım Mühendisliği",
-     "Elektrik Mühendisliği",
-     "Elektronik Mühendisliği",
-     "Elektrik ve Elektronik Mühendisliği",
-     "Endüstri Mühendisliği",
-     "Dört yıllık eğitim veren fakültelerin diğer mühendislik bölümleri",
-     "Fen-edebiyat fakültelerinin bilgisayar ve teknoloji üzerine eğitim veren bölümleri",
-     "Eğitim ve eğitim bilimleri fakültelerinin bilgisayar ve teknoloji üzerine eğitim veren bölümleri",
-     "İstatistik",
-     "Matematik",
-     "Fizik"
-    ],
+    "departments": [],
     "any_department": false,
     "gender": null,
     "age_years": null,
@@ -344,6 +331,28 @@
      "cutoff_ref": null,
      "cutoff": null,
      "instead": null
+    },
+    "departments_ilan": [
+     "Bilgisayar Mühendisliği",
+     "Yazılım Mühendisliği",
+     "Elektrik Mühendisliği",
+     "Elektronik Mühendisliği",
+     "Elektrik ve Elektronik Mühendisliği",
+     "Endüstri Mühendisliği",
+     "Dört yıllık eğitim veren fakültelerin diğer mühendislik bölümleri",
+     "Fen-edebiyat fakültelerinin bilgisayar ve teknoloji üzerine eğitim veren bölümleri",
+     "Eğitim ve eğitim bilimleri fakültelerinin bilgisayar ve teknoloji üzerine eğitim veren bölümleri",
+     "İstatistik",
+     "Matematik",
+     "Fizik"
+    ],
+    "sozluk": {
+     "geri": "bolum",
+     "olu": [
+      "Dört yıllık eğitim veren fakültelerin diğer mühendislik bölümleri",
+      "Fen-edebiyat fakültelerinin bilgisayar ve teknoloji üzerine eğitim veren bölümleri",
+      "Eğitim ve eğitim bilimleri fakültelerinin bilgisayar ve teknoloji üzerine eğitim veren bölümleri"
+     ]
     }
    }
   ],
@@ -365,5 +374,18 @@
   ],
   "notes": "KPSS yılı iki yıl (2025 veya 2026) olduğundan kpss_year null bırakıldı. KPSSP3 zorunlu değil: puanı olmayan adaya 70 puan verilir, alt sınır yok; YDS (İngilizce) isteğe bağlıdır, yoksa 0 sayılır. Bölüm kapsamı: B.1-B.4 yalnızca genel şartlar (b) bendindeki bölümler; B.5 (b) ve (c) bendindeki bölümler. B.5'te Linux için ayrıca 3 yıl tecrübe isteniyor ancak genel 5 yıl tecrübe daha uzun olduğundan min_days 1800 alındı. B.3'te siber güvenlikte ayrıca 5 yıl çalışma isteniyor. Başvuru Kariyer Kapısı üzerinden; itirazlar 06/01/2027'ye kadar; mülakat 20-29/01/2027."
  },
- "reading": 3
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-18",
+  "cevrilen_satir": 0,
+  "geri_donulen": [
+   4
+  ],
+  "olu": [
+   "Dört yıllık eğitim veren fakültelerin diğer mühendislik bölümleri",
+   "Fen-edebiyat fakültelerinin bilgisayar ve teknoloji üzerine eğitim veren bölümleri",
+   "Eğitim ve eğitim bilimleri fakültelerinin bilgisayar ve teknoloji üzerine eğitim veren bölümleri"
+  ]
+ },
+ "okuyucu_read_at": "2026-12-16T21:04:15Z"
 }

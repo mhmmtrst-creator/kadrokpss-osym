@@ -4,7 +4,7 @@
  "institution": "TARIM VE ORMAN BAKANLIĞI",
  "title": "128 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "14 Aralık - 20 Aralık",
- "read_at": "2026-12-11T14:32:55Z",
+ "read_at": "2026-12-18T04:45:11Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 128,
@@ -104,7 +104,8 @@
      "Ziraat Mühendisliği",
      "Hayvansal Üretim",
      "Hayvansal Üretim ve Teknolojileri",
-     "Zootekni/Zooteknik",
+     "Zootekni",
+     "Zooteknik",
      "Süt Teknolojisi",
      "Bitkisel Üretim",
      "Bahçe Bitkileri",
@@ -136,7 +137,46 @@
     "other_conditions": [
      "Lisans düzeyinde eğitim veren Ziraat fakültelerinin sayılan bölümlerinden (veya denkliği YÖK'çe kabul edilen yurt dışı okullardan) mezun olmak.",
      "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak."
-    ]
+    ],
+    "departments_ilan": [
+     "Ziraat Mühendisliği",
+     "Hayvansal Üretim",
+     "Hayvansal Üretim ve Teknolojileri",
+     "Zootekni/Zooteknik",
+     "Süt Teknolojisi",
+     "Bitkisel Üretim",
+     "Bahçe Bitkileri",
+     "Bahçe Bitkileri Üretimi ve Pazarlaması",
+     "Bahçe ve Tarla Bitkileri",
+     "Tarla Bitkileri",
+     "Bitki Koruma",
+     "Toprak",
+     "Toprak Bilimi ve Bitki Besleme",
+     "Toprak Bilimi ve Tarım Kimyası",
+     "Bitkisel Üretim ve Teknolojileri",
+     "Bahçe Koruma",
+     "Biyosistem Mühendisliği",
+     "Tarımsal Genetik Mühendisliği",
+     "Tarım Teknolojisi",
+     "Tarım Makineleri",
+     "Tarım Makineleri ve Teknolojileri Mühendisliği",
+     "Tarımsal Mekanizasyon",
+     "Tarımsal Yapılar ve Sulama",
+     "Kültür teknik",
+     "Tarımsal Biyoteknoloji",
+     "Tarım Ekonomisi"
+    ],
+    "sozluk": {
+     "cevrildi": [
+      {
+       "ilan": "Zootekni/Zooteknik",
+       "telefon": [
+        "Zootekni",
+        "Zootekni / Zooteknik"
+       ]
+      }
+     ]
+    }
    },
    {
     "code": null,
@@ -818,7 +858,7 @@
     "departments": [
      "Muhasebe",
      "Bilgisayar Destekli Muhasebe",
-     "Bilgisayarlı Muhasebe ve Vergi Uygulamaları",
+     "Bilgisayarlı Muhasebe ve Vergi Uygulama",
      "Muhasebe ve Vergi Uygulamaları",
      "İşletme-Muhasebe",
      "Büro Yönetimi",
@@ -863,7 +903,58 @@
     "license_classes": [],
     "other_conditions": [
      "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak."
-    ]
+    ],
+    "departments_ilan": [
+     "Muhasebe",
+     "Bilgisayar Destekli Muhasebe",
+     "Bilgisayarlı Muhasebe ve Vergi Uygulamaları",
+     "Muhasebe ve Vergi Uygulamaları",
+     "İşletme-Muhasebe",
+     "Büro Yönetimi",
+     "Büro Yönetimi ve Sekreterlik",
+     "Büro Yönetimi ve Yönetici Asistanlığı",
+     "Sekreterlik",
+     "Ofis Teknolojileri ve Yönetimi",
+     "Büro Hizmetleri ve Yönetici Asistanlığı",
+     "Maliye",
+     "İnsan Kaynakları",
+     "Personel Yönetimi",
+     "İnsan Kaynakları Yönetimi",
+     "Bilgisayar ve Enformasyon Sistemleri",
+     "Bilişim Sistemleri ve Teknolojileri",
+     "Bilgisayar Teknolojileri ve Yönetimi",
+     "Bilgisayar Teknolojisi",
+     "Bilgisayar Donanımı",
+     "Bilgisayar Teknolojileri ve Bilişim Sistemleri",
+     "Muhabere ve Elektronik Bilgi Sistemleri",
+     "Bulut Bilişim Operatörlüğü",
+     "Bilgisayar Programcılığı",
+     "Bilgisayar Programcılığı (İnternet)",
+     "Bilgisayar Programlama",
+     "Bilgisayar Teknolojisi ve Programlama",
+     "Web Teknolojileri ve Programlama",
+     "Bilgisayar Bilimleri",
+     "Arka-Yüz Yazılım Geliştirme",
+     "Ön-Yüz Yazılım Geliştirme",
+     "Bilgi Yönetimi",
+     "Bilgi Yönetimi (İnternet)",
+     "Bilişim-Yönetim",
+     "Halkla İlişkiler",
+     "Halkla İlişkiler ve Reklamcılık",
+     "Halkla İlişkiler ve Tanıtım",
+     "İletişim ve Halkla İlişkiler",
+     "Personel"
+    ],
+    "sozluk": {
+     "cevrildi": [
+      {
+       "ilan": "Bilgisayarlı Muhasebe ve Vergi Uygulamaları",
+       "telefon": [
+        "Bilgisayarlı Muhasebe ve Vergi Uygulama"
+       ]
+      }
+     ]
+    }
    },
    {
     "code": null,
@@ -1014,15 +1105,23 @@
       "count": 1
      }
     ],
-    "education": [
-     "ORTAOGRETIM"
-    ],
+    "education": [],
     "kpss_types": [
      "P94"
     ],
     "department_kpss": [],
     "min_score": 50,
-    "departments": [
+    "departments": [],
+    "any_department": false,
+    "gender": null,
+    "age_years": null,
+    "age_rule": null,
+    "license_classes": [],
+    "other_conditions": [
+     "Lise ve dengi okulların (ortaöğretim kurumlarının) sayılan alan ve dallarından mezun olmak.",
+     "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak."
+    ],
+    "departments_ilan": [
      "Aile ve Tüketici Hizmetleri Alanı ve Dalları",
      "Büro Yönetimi Alanı ve Dalları",
      "Büro Yönetimi ve Yönetici Asistanlığı Alanı ve Dalları",
@@ -1036,15 +1135,25 @@
      "Aile ve Tüketici Hizmetleri Alanı - Ev Ekonomisi Dalı",
      "Konaklama ve Seyahat Hizmetleri Alanı - Turizm / Otelcilik ve Turizm Dalı"
     ],
-    "any_department": false,
-    "gender": null,
-    "age_years": null,
-    "age_rule": null,
-    "license_classes": [],
-    "other_conditions": [
-     "Lise ve dengi okulların (ortaöğretim kurumlarının) sayılan alan ve dallarından mezun olmak.",
-     "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak."
-    ]
+    "education_ilan": [
+     "ORTAOGRETIM"
+    ],
+    "sozluk": {
+     "geri": "ogrenim",
+     "olu": [
+      "Aile ve Tüketici Hizmetleri Alanı ve Dalları",
+      "Büro Yönetimi Alanı ve Dalları",
+      "Büro Yönetimi ve Yönetici Asistanlığı Alanı ve Dalları",
+      "Halkla İlişkiler Alanı ve Dalları",
+      "Halkla İlişkiler ve Organizasyon Hizmetleri Alanı ve Dalları",
+      "Konaklama ve Seyahat Hizmetleri Alanı ve Dalları",
+      "Yiyecek İçecek Hizmetleri Alanı - Turizm Endüstrisi Servis Hizmetleri Dalı",
+      "Yiyecek İçecek Hizmetleri Alanı ve Dalları",
+      "Aile ve Tüketici Hizmetleri Alanı - Beslenme ve Ev Yönetimi Dalı",
+      "Aile ve Tüketici Hizmetleri Alanı - Ev Ekonomisi Dalı",
+      "Konaklama ve Seyahat Hizmetleri Alanı - Turizm / Otelcilik ve Turizm Dalı"
+     ]
+    }
    },
    {
     "code": null,
@@ -1091,5 +1200,26 @@
   "notes": "Kadrolar Kariyer Kapısı alt ilanlarından alındı; yer sayıları toplamı 128 olup ilanın toplamıyla uyuşuyor. İlandaki 657/48-A (4)-(7) bentlerinin içeriği ilanda yazılı değil, genel şartlarda atıfla bırakıldı. 'Özel Nitelikler' ve 'Kontenjan' PDF bağlantıları belgelerde verilmediği için kullanılmadı. Kimyager kadrosu iki alt ilanda (Kastamonu ve Ankara Ulusal Gıda Referans) ayrı verildiğinden iki ayrı kayıt yapıldı; dil şartı ilanda Ulusal Gıda Referans Laboratuvar Müdürlüğünü tercih edenler için yazılıdır. Mühendis (Balıkçılık Teknolojisi) alt ilanında unvan 'MÜHENDİS' olarak geçiyor."
  },
  "reading": 3,
- "kariyer_kapisi": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d"
+ "kariyer_kapisi": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
+ "sozluk": {
+  "tarih": "2026-12-18",
+  "cevrilen_satir": 2,
+  "geri_donulen": [
+   14
+  ],
+  "olu": [
+   "Aile ve Tüketici Hizmetleri Alanı ve Dalları",
+   "Büro Yönetimi Alanı ve Dalları",
+   "Büro Yönetimi ve Yönetici Asistanlığı Alanı ve Dalları",
+   "Halkla İlişkiler Alanı ve Dalları",
+   "Halkla İlişkiler ve Organizasyon Hizmetleri Alanı ve Dalları",
+   "Konaklama ve Seyahat Hizmetleri Alanı ve Dalları",
+   "Yiyecek İçecek Hizmetleri Alanı - Turizm Endüstrisi Servis Hizmetleri Dalı",
+   "Yiyecek İçecek Hizmetleri Alanı ve Dalları",
+   "Aile ve Tüketici Hizmetleri Alanı - Beslenme ve Ev Yönetimi Dalı",
+   "Aile ve Tüketici Hizmetleri Alanı - Ev Ekonomisi Dalı",
+   "Konaklama ve Seyahat Hizmetleri Alanı - Turizm / Otelcilik ve Turizm Dalı"
+  ]
+ },
+ "okuyucu_read_at": "2026-12-11T14:32:55Z"
 }

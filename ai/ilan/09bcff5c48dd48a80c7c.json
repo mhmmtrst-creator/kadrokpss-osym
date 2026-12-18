@@ -4,7 +4,7 @@
  "institution": "SİBER GÜVENLİK BAŞKANLIĞI",
  "title": "SÖZLEŞMELİ (4/B) PERSONEL ALIMI İLANI",
  "range": "14 Aralık - 25 Aralık",
- "read_at": "2026-12-14T12:18:05Z",
+ "read_at": "2026-12-18T04:45:11Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 255,
@@ -269,15 +269,7 @@
     ],
     "department_kpss": [],
     "min_score": 70,
-    "departments": [
-     "Büro Yönetimi",
-     "Büro Yönetimi ve Sekreterlik",
-     "Büro Yönetimi ve Yönetici Asistanlığı",
-     "Sekreterlik",
-     "Ofis Teknolojileri ve Yönetimi",
-     "Büro Hizmetleri ve Yönetici Asistanlığı",
-     "Büro Hizmetleri ve Sekreterlik"
-    ],
+    "departments": [],
     "any_department": false,
     "gender": null,
     "age_years": 35,
@@ -286,7 +278,22 @@
     "other_conditions": [
      "Bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden de mezun olunabilir"
     ],
-    "experience": null
+    "experience": null,
+    "departments_ilan": [
+     "Büro Yönetimi",
+     "Büro Yönetimi ve Sekreterlik",
+     "Büro Yönetimi ve Yönetici Asistanlığı",
+     "Sekreterlik",
+     "Ofis Teknolojileri ve Yönetimi",
+     "Büro Hizmetleri ve Yönetici Asistanlığı",
+     "Büro Hizmetleri ve Sekreterlik"
+    ],
+    "sozluk": {
+     "geri": "bolum",
+     "olu": [
+      "Büro Hizmetleri ve Sekreterlik"
+     ]
+    }
    },
    {
     "code": null,
@@ -310,7 +317,7 @@
     "departments": [
      "Muhasebe",
      "Bilgisayar Destekli Muhasebe",
-     "Bilgisayarlı Muhasebe ve Vergi Uygulamaları",
+     "Bilgisayarlı Muhasebe ve Vergi Uygulama",
      "Muhasebe ve Vergi Uygulamaları",
      "İşletme-Muhasebe"
     ],
@@ -322,7 +329,24 @@
     "other_conditions": [
      "Bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden de mezun olunabilir"
     ],
-    "experience": null
+    "experience": null,
+    "departments_ilan": [
+     "Muhasebe",
+     "Bilgisayar Destekli Muhasebe",
+     "Bilgisayarlı Muhasebe ve Vergi Uygulamaları",
+     "Muhasebe ve Vergi Uygulamaları",
+     "İşletme-Muhasebe"
+    ],
+    "sozluk": {
+     "cevrildi": [
+      {
+       "ilan": "Bilgisayarlı Muhasebe ve Vergi Uygulamaları",
+       "telefon": [
+        "Bilgisayarlı Muhasebe ve Vergi Uygulama"
+       ]
+      }
+     ]
+    }
    },
    {
     "code": null,
@@ -443,7 +467,7 @@
     "department_kpss": [],
     "min_score": 60,
     "departments": [
-     "Ortaöğretim kurumlarının Tesisat Teknolojisi ve İklimlendirme Alanı ve Dallarının herhangi biri"
+     "Tesisat Teknolojisi ve İklimlendirme"
     ],
     "any_department": false,
     "gender": null,
@@ -453,7 +477,20 @@
     "other_conditions": [
      "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak"
     ],
-    "experience": null
+    "experience": null,
+    "departments_ilan": [
+     "Ortaöğretim kurumlarının Tesisat Teknolojisi ve İklimlendirme Alanı ve Dallarının herhangi biri"
+    ],
+    "sozluk": {
+     "cevrildi": [
+      {
+       "ilan": "Ortaöğretim kurumlarının Tesisat Teknolojisi ve İklimlendirme Alanı ve Dallarının herhangi biri",
+       "telefon": [
+        "Tesisat Teknolojisi ve İklimlendirme"
+       ]
+      }
+     ]
+    }
    },
    {
     "code": null,
@@ -499,17 +536,13 @@
       "count": 2
      }
     ],
-    "education": [
-     "ORTAOGRETIM"
-    ],
+    "education": [],
     "kpss_types": [
      "P94"
     ],
     "department_kpss": [],
     "min_score": 60,
-    "departments": [
-     "Ahşap Teknolojisi Alanı ve Dallarının herhangi biri"
-    ],
+    "departments": [],
     "any_department": false,
     "gender": null,
     "age_years": 35,
@@ -518,7 +551,19 @@
     "other_conditions": [
      "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak"
     ],
-    "experience": null
+    "experience": null,
+    "departments_ilan": [
+     "Ahşap Teknolojisi Alanı ve Dallarının herhangi biri"
+    ],
+    "education_ilan": [
+     "ORTAOGRETIM"
+    ],
+    "sozluk": {
+     "geri": "ogrenim",
+     "olu": [
+      "Ahşap Teknolojisi Alanı ve Dallarının herhangi biri"
+     ]
+    }
    },
    {
     "code": null,
@@ -791,7 +836,7 @@
     "department_kpss": [],
     "min_score": 60,
     "departments": [
-     "Bilişim Teknolojileri Alanı ve bu alanın dallarının herhangi biri"
+     "Bilişim Teknolojileri"
     ],
     "any_department": false,
     "gender": null,
@@ -801,7 +846,20 @@
     "other_conditions": [
      "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak"
     ],
-    "experience": null
+    "experience": null,
+    "departments_ilan": [
+     "Bilişim Teknolojileri Alanı ve bu alanın dallarının herhangi biri"
+    ],
+    "sozluk": {
+     "cevrildi": [
+      {
+       "ilan": "Bilişim Teknolojileri Alanı ve bu alanın dallarının herhangi biri",
+       "telefon": [
+        "Bilişim Teknolojileri"
+       ]
+      }
+     ]
+    }
    },
    {
     "code": null,
@@ -1086,5 +1144,18 @@
   ],
   "notes": "Genel toplam 255 (merkez 251, İstanbul 4). Teknisyen ve koruma/destek personeli satırlarındaki alan/dal adları departments alanına ilanda yazıldığı gibi yazıldı. Aşçı pozisyonunda aşçılık bölümü mezuniyeti veya sertifika/ustalık belgesi şartı ayrı rota değil, tek koşul olarak yazıldı. Yaş sınırı genel şartta 35 olduğundan her satıra işlendi."
  },
- "reading": 3
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-18",
+  "cevrilen_satir": 3,
+  "geri_donulen": [
+   7,
+   14
+  ],
+  "olu": [
+   "Büro Hizmetleri ve Sekreterlik",
+   "Ahşap Teknolojisi Alanı ve Dallarının herhangi biri"
+  ]
+ },
+ "okuyucu_read_at": "2026-12-14T12:18:05Z"
 }

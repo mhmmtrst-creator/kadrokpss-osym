@@ -4,7 +4,7 @@
  "institution": "İSTANBUL SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ",
  "title": "5 MÜFETTİŞ YARDIMCISI ALACAK",
  "range": "21 Aralık - 28 Aralık",
- "read_at": "2026-11-30T05:31:48Z",
+ "read_at": "2026-12-18T04:45:11Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -28,7 +28,7 @@
     "department_kpss": [],
     "min_score": 70,
     "departments": [
-     "Hukuk Fakültesi",
+     "Hukuk",
      "Siyasal Bilgiler Fakültesi",
      "İktisat Fakültesi",
      "İşletme Fakültesi",
@@ -44,7 +44,24 @@
      "Müfettişlik karakter ve vasıflarına haiz bulunmak.",
      "Bu sınava en fazla iki defa katılmış olmak.",
      "Genel İdare Hizmetleri sınıfında 6. derecede kadro."
-    ]
+    ],
+    "departments_ilan": [
+     "Hukuk Fakültesi",
+     "Siyasal Bilgiler Fakültesi",
+     "İktisat Fakültesi",
+     "İşletme Fakültesi",
+     "İktisadi ve İdari Bilimler Fakültesi"
+    ],
+    "sozluk": {
+     "cevrildi": [
+      {
+       "ilan": "Hukuk Fakültesi",
+       "telefon": [
+        "Hukuk"
+       ]
+      }
+     ]
+    }
    }
   ],
   "general_conditions": [
@@ -58,5 +75,12 @@
   ],
   "notes": "Tek kadro unvanı var (5 Müfettiş Yardımcısı, 6. derece, 657 sayılı Kanun). KPSS yılı 2025 ve 2026 olarak belirtilmiş; kpss_year alanına 2025 yazıldı. Başvuru e-Devlet üzerinden yapılır."
  },
- "reading": 3
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-18",
+  "cevrilen_satir": 1,
+  "geri_donulen": [],
+  "olu": []
+ },
+ "okuyucu_read_at": "2026-11-30T05:31:48Z"
 }

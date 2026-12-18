@@ -4,7 +4,7 @@
  "institution": "ZAFER KALKINMA AJANSI",
  "title": "2 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "25 Kasım - 14 Aralık",
- "read_at": "2026-11-27T16:35:22Z",
+ "read_at": "2026-12-18T04:45:11Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -27,7 +27,23 @@
      "P2",
      "P3"
     ],
-    "department_kpss": [
+    "department_kpss": [],
+    "min_score": 80,
+    "departments": [],
+    "any_department": false,
+    "gender": null,
+    "age_years": null,
+    "age_rule": null,
+    "license_classes": [],
+    "other_conditions": [
+     "YDS veya e-YDS İngilizce dilinden son başvuru tarihi itibarıyla son 5 yıl içinde en az 70 puan almış olmak veya buna denk kabul edilen, geçerlilik süresi dolmamış uluslararası geçerliliği bulunan belgeye sahip olmak (YÖKDİL kabul edilmez).",
+     "Bölümleri aynı olup adı farklı olan veya yurt dışındaki denk bölümlerden mezun olanlar denklik belgesi sunmalıdır; yurt dışı mezuniyette YÖK denkliği gerekir."
+    ],
+    "departments_ilan": [
+     "Mühendislik Bölümleri",
+     "Şehir ve Bölge Planlama"
+    ],
+    "department_kpss_ilan": [
      {
       "department": "Mühendislik Bölümleri",
       "kpss_types": [
@@ -45,20 +61,12 @@
       ]
      }
     ],
-    "min_score": 80,
-    "departments": [
-     "Mühendislik Bölümleri",
-     "Şehir ve Bölge Planlama"
-    ],
-    "any_department": false,
-    "gender": null,
-    "age_years": null,
-    "age_rule": null,
-    "license_classes": [],
-    "other_conditions": [
-     "YDS veya e-YDS İngilizce dilinden son başvuru tarihi itibarıyla son 5 yıl içinde en az 70 puan almış olmak veya buna denk kabul edilen, geçerlilik süresi dolmamış uluslararası geçerliliği bulunan belgeye sahip olmak (YÖKDİL kabul edilmez).",
-     "Bölümleri aynı olup adı farklı olan veya yurt dışındaki denk bölümlerden mezun olanlar denklik belgesi sunmalıdır; yurt dışı mezuniyette YÖK denkliği gerekir."
-    ]
+    "sozluk": {
+     "geri": "bolum",
+     "olu": [
+      "Mühendislik Bölümleri"
+     ]
+    }
    },
    {
     "code": null,
@@ -177,5 +185,16 @@
   ],
   "notes": "Görev yeri Afyonkarahisar, Kütahya, Manisa ve Uşak illerinden Genel Sekreterliğin uygun göreceği biri olup ilanda belirli bir yer verilmediği için place boş bırakıldı. Tercih nedenleri (yüksek lisans, doktora vb.) şart olmadığından eklenmedi. KPSS yılı belirtilmemiş; puanın son başvuru tarihi itibarıyla geçerli olması isteniyor. Tablo 1'e göre her grup için 1 kontenjan vardır ve yalnızca birine başvurulabilir."
  },
- "reading": 3
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-18",
+  "cevrilen_satir": 0,
+  "geri_donulen": [
+   0
+  ],
+  "olu": [
+   "Mühendislik Bölümleri"
+  ]
+ },
+ "okuyucu_read_at": "2026-11-27T16:35:22Z"
 }

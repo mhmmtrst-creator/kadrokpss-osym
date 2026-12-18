@@ -4,7 +4,7 @@
  "institution": "TÜRKİYE BİLİMLER AKADEMİSİ (TÜBA)",
  "title": "5 SüREKLİ İŞÇİ ALACAK",
  "range": "4 Aralık - 14 Aralık",
- "read_at": "2026-12-11T18:09:21Z",
+ "read_at": "2026-12-18T04:45:11Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -26,9 +26,7 @@
     "kpss_types": [],
     "department_kpss": [],
     "min_score": null,
-    "departments": [
-     "Sosyal ve beşerî bilimler ile ilgili alanlar"
-    ],
+    "departments": [],
     "any_department": false,
     "gender": null,
     "age_years": 40,
@@ -52,6 +50,15 @@
      "cutoff_ref": "son",
      "cutoff": "2026-12-14",
      "instead": "Doktora derecesi"
+    },
+    "departments_ilan": [
+     "Sosyal ve beşerî bilimler ile ilgili alanlar"
+    ],
+    "sozluk": {
+     "geri": "bolum",
+     "olu": [
+      "Sosyal ve beşerî bilimler ile ilgili alanlar"
+     ]
     }
    },
    {
@@ -67,27 +74,7 @@
     "kpss_types": [],
     "department_kpss": [],
     "min_score": null,
-    "departments": [
-     "İktisat",
-     "İşletme",
-     "Maliye",
-     "Kamu maliyesi",
-     "Finans",
-     "Bankacılık ve finans",
-     "Muhasebe ve finansal yönetim",
-     "Muhasebe ve denetim",
-     "Ekonometri",
-     "Aktüerya bilimleri",
-     "Sigortacılık",
-     "Uluslararası ticaret ve finansman",
-     "Çalışma ekonomisi ve endüstri ilişkileri",
-     "Mali hukuk/vergi hukuku",
-     "Kamu yönetimi (maliye ağırlıklı)",
-     "İşletme mühendisliği",
-     "Endüstri mühendisliği (finans/yöneylem ağırlıklı)",
-     "Yönetim bilişim sistemleri",
-     "Bu alanlarla doğrudan ilgili diğer iktisadi ve idarî bilimler alanları"
-    ],
+    "departments": [],
     "any_department": false,
     "gender": null,
     "age_years": 40,
@@ -112,6 +99,36 @@
      "cutoff_ref": "son",
      "cutoff": "2026-12-14",
      "instead": "Doktora derecesi"
+    },
+    "departments_ilan": [
+     "İktisat",
+     "İşletme",
+     "Maliye",
+     "Kamu maliyesi",
+     "Finans",
+     "Bankacılık ve finans",
+     "Muhasebe ve finansal yönetim",
+     "Muhasebe ve denetim",
+     "Ekonometri",
+     "Aktüerya bilimleri",
+     "Sigortacılık",
+     "Uluslararası ticaret ve finansman",
+     "Çalışma ekonomisi ve endüstri ilişkileri",
+     "Mali hukuk/vergi hukuku",
+     "Kamu yönetimi (maliye ağırlıklı)",
+     "İşletme mühendisliği",
+     "Endüstri mühendisliği (finans/yöneylem ağırlıklı)",
+     "Yönetim bilişim sistemleri",
+     "Bu alanlarla doğrudan ilgili diğer iktisadi ve idarî bilimler alanları"
+    ],
+    "sozluk": {
+     "geri": "bolum",
+     "olu": [
+      "Kamu maliyesi",
+      "Finans",
+      "Mali hukuk/vergi hukuku",
+      "Bu alanlarla doğrudan ilgili diğer iktisadi ve idarî bilimler alanları"
+     ]
     }
    },
    {
@@ -127,11 +144,7 @@
     "kpss_types": [],
     "department_kpss": [],
     "min_score": null,
-    "departments": [
-     "Sosyal ve beşerî bilimler ile ilgili alanlar",
-     "Fen ve mühendislik bilimleri ile ilgili alanlar",
-     "Sağlık ve yaşam bilimleri ile ilgili alanlar"
-    ],
+    "departments": [],
     "any_department": false,
     "gender": null,
     "age_years": 40,
@@ -156,6 +169,19 @@
      "cutoff_ref": "son",
      "cutoff": "2026-12-14",
      "instead": "Doktora derecesi"
+    },
+    "departments_ilan": [
+     "Sosyal ve beşerî bilimler ile ilgili alanlar",
+     "Fen ve mühendislik bilimleri ile ilgili alanlar",
+     "Sağlık ve yaşam bilimleri ile ilgili alanlar"
+    ],
+    "sozluk": {
+     "geri": "bolum",
+     "olu": [
+      "Sosyal ve beşerî bilimler ile ilgili alanlar",
+      "Fen ve mühendislik bilimleri ile ilgili alanlar",
+      "Sağlık ve yaşam bilimleri ile ilgili alanlar"
+     ]
     }
    }
   ],
@@ -167,5 +193,24 @@
   "notes": "İlan başlığında '5 sürekli işçi' yazsa da ilan metni 5 TÜBA Uzmanı pozisyonu (TU1A: 2, TU2A: 1, TU3A: 2) içindir; KPSS şartı yoktur. TU2A için SMMM, YMM, Kamu İç Denetçi, CIA, CPA, CFA gibi mesleki belgeler ile ek dil belgeleri yalnızca başvuruyu güçlendirmek için sunulabilir, zorunlu şart değildir. TU1A'da 'sosyal ve beşerî bilimler ile ilgili alanlar' ve TU3A'daki alan grupları tek tek bölüm adı olarak sayılmamıştır, ilandaki gibi yazılmıştır."
  },
  "reading": 3,
- "deneyim": 1
+ "deneyim": 1,
+ "sozluk": {
+  "tarih": "2026-12-18",
+  "cevrilen_satir": 0,
+  "geri_donulen": [
+   0,
+   1,
+   2
+  ],
+  "olu": [
+   "Sosyal ve beşerî bilimler ile ilgili alanlar",
+   "Kamu maliyesi",
+   "Finans",
+   "Mali hukuk/vergi hukuku",
+   "Bu alanlarla doğrudan ilgili diğer iktisadi ve idarî bilimler alanları",
+   "Fen ve mühendislik bilimleri ile ilgili alanlar",
+   "Sağlık ve yaşam bilimleri ile ilgili alanlar"
+  ]
+ },
+ "okuyucu_read_at": "2026-12-11T18:09:21Z"
 }
