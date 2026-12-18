@@ -4,7 +4,7 @@
  "institution": "HAKİMLER VE SAVCILAR KURULU",
  "title": "8 MEMUR ALACAK",
  "range": "14 Aralık - 18 Aralık",
- "read_at": "2026-12-01T10:05:12Z",
+ "read_at": "2026-12-18T18:45:10Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 8,
@@ -77,7 +77,7 @@
       ]
      },
      {
-      "department": "Adalet ön lisans programı",
+      "department": "Adalet",
       "kpss_types": [
        "P93"
       ]
@@ -106,7 +106,7 @@
      "Fakülte/yüksekokulların bilgisayar bölümü",
      "Adalet yüksekokulu",
      "Meslek yüksekokullarının adalet bölümü",
-     "Adalet ön lisans programı",
+     "Adalet",
      "Adalet meslek lisesi",
      "Lise ve dengi okulların ticaret bölümü",
      "Lise ve dengi okulların bilgisayar bölümü"
@@ -120,7 +120,71 @@
      "Lisans mezunları KPSSP3, ön lisans mezunları KPSSP93, lise mezunları KPSSP94 puan türünden en az 70 puan almış olmak.",
      "Uygulama sınavında 3 dakikada yanlışsız en az 90 kelime yazmak (klavye sınavı)",
      "9'uncu dereceli kadro."
-    ]
+    ],
+    "departments_ilan": [
+     "Fakülte/yüksekokulların bilgisayar bölümü",
+     "Adalet yüksekokulu",
+     "Meslek yüksekokullarının adalet bölümü",
+     "Adalet ön lisans programı",
+     "Adalet meslek lisesi",
+     "Lise ve dengi okulların ticaret bölümü",
+     "Lise ve dengi okulların bilgisayar bölümü"
+    ],
+    "department_kpss_ilan": [
+     {
+      "department": "Fakülte/yüksekokulların bilgisayar bölümü",
+      "kpss_types": [
+       "P3"
+      ]
+     },
+     {
+      "department": "Adalet yüksekokulu",
+      "kpss_types": [
+       "P3",
+       "P93"
+      ]
+     },
+     {
+      "department": "Meslek yüksekokullarının adalet bölümü",
+      "kpss_types": [
+       "P93"
+      ]
+     },
+     {
+      "department": "Adalet ön lisans programı",
+      "kpss_types": [
+       "P93"
+      ]
+     },
+     {
+      "department": "Adalet meslek lisesi",
+      "kpss_types": [
+       "P94"
+      ]
+     },
+     {
+      "department": "Lise ve dengi okulların ticaret bölümü",
+      "kpss_types": [
+       "P94"
+      ]
+     },
+     {
+      "department": "Lise ve dengi okulların bilgisayar bölümü",
+      "kpss_types": [
+       "P94"
+      ]
+     }
+    ],
+    "sozluk": {
+     "cevrildi": [
+      {
+       "ilan": "Adalet ön lisans programı",
+       "telefon": [
+        "Adalet"
+       ]
+      }
+     ]
+    }
    },
    {
     "code": null,
@@ -173,5 +237,12 @@
   "notes": "Hakimler ve Savcılar Kurulu Genel Sekreterliği 657 sayılı Kanun 4/A kapsamında kadrolu personel. Veri Hazırlama ve Kontrol İşletmeni kadrosunda eğitim düzeyine göre KPSS türü değişir: lisans P3, ön lisans P93, lise P94. Bölüm-KPSS eşleşmesi (department_kpss) ilan metninden yorumlanmıştır: ilanda her bölümün hangi düzeye ait olduğu açıkça tablo halinde verilmemiştir. İstatistikçi için 'ilgili bölüm' ilanda tek tek sayılmamıştır. Veri Hazırlama ve Kontrol İşletmeni iki yolla başvurulur: sayılan bölümlerden mezun olmak veya en az lise mezunu olup daktilo ya da bilgisayar sertifikasına sahip olmak (2026-11-30 elle düzeltildi; ikinci satır aynı 7 kadronun sertifika yolu)."
  },
  "reading": 3,
- "korunsun": true
+ "korunsun": true,
+ "sozluk": {
+  "tarih": "2026-12-18",
+  "cevrilen_satir": 1,
+  "geri_donulen": [],
+  "olu": []
+ },
+ "okuyucu_read_at": "2026-12-01T10:05:12Z"
 }
