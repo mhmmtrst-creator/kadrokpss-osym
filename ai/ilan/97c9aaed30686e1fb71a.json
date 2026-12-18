@@ -4,7 +4,7 @@
  "institution": "GAZİ ÜNİVERSİTESİ",
  "title": "20 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "14 Aralık - 29 Aralık",
- "read_at": "2026-12-18T05:00:09Z",
+ "read_at": "2026-12-18T18:30:09Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 20,
@@ -210,7 +210,8 @@
      "Acil Yardım Teknikerliği",
      "Ambulans ve Acil Bakım Teknikerliği",
      "Paramedik",
-     "Acil Yardım, Ambulans ve Acil Bakım",
+     "Acil Yardım",
+     "Ambulans ve Acil Bakım",
      "İlk ve Acil Yardım"
     ],
     "any_department": false,
@@ -222,10 +223,23 @@
      "Vardiyalı sistemde çalışmasına engel bir durumu bulunmamak."
     ],
     "experience": null,
+    "departments_ilan": [
+     "Acil Bakım Teknikerliği",
+     "Acil Yardım Teknikerliği",
+     "Ambulans ve Acil Bakım Teknikerliği",
+     "Paramedik",
+     "Acil Yardım, Ambulans ve Acil Bakım",
+     "İlk ve Acil Yardım"
+    ],
     "sozluk": {
-     "yapilamadi": "kapali",
-     "olu": [
-      "Acil Yardım, Ambulans ve Acil Bakım"
+     "cevrildi": [
+      {
+       "ilan": "Acil Yardım, Ambulans ve Acil Bakım",
+       "telefon": [
+        "Acil Yardım",
+        "Ambulans ve Acil Bakım"
+       ]
+      }
      ]
     }
    }
@@ -250,13 +264,8 @@
  "okuyucu_read_at": "2026-12-14T12:18:05Z",
  "sozluk": {
   "tarih": "2026-12-18",
-  "cevrilen_satir": 0,
+  "cevrilen_satir": 1,
   "geri_donulen": [],
-  "olu": [
-   "Acil Yardım, Ambulans ve Acil Bakım"
-  ],
-  "yapilamadi": [
-   6
-  ]
+  "olu": []
  }
 }
