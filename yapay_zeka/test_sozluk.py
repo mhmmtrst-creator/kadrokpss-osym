@@ -626,6 +626,39 @@ class GeriDonusKapali(unittest.TestCase):
         self.assertNotIn("departments_ilan", p)
         self.assertEqual("2026-12-18T05:00:00Z", back["read_at"])
 
+    def test_korunan_okumada_yalnizca_cevrilen_ad_degisir(self):
+        """2026-12-18: korunan (elle yazılmış) okumada sözlükteki ad çevrilir; işaret, geri dönüş ve belge cümlesi eklenmez."""
+        line = "Bilinmeyen bir belge sahibi olmak"
+        d = sozluk.Dictionary({"girdiler": [entry("LISANS", "Hukuk Fakültesi", karsilik=["Hukuk"]), {"grup": "BELGE", "ilan": line, "geri": True}]}, self.v)
+        posts = [post("A", departments=["Hukuk Fakültesi", "Bilinmeyen Bölüm"]), post("B", departments=["Bilinmeyen Bölüm"], other_conditions=[line]),
+                 post("C", departments=["Hukuk Fakültesi"])]
+        for flag in ("korunsun", "denetim_tamam"):
+            for fallback in (False, True):
+                sozluk.GERI_DONUS = fallback
+                rec = reading(posts, **{flag: True})
+                new = sozluk.translate(rec, d, now="2026-12-18T19:00:00Z", day="2026-12-18")
+                a, b, c = new["result"]["positions"]
+                self.assertEqual(["Hukuk", "Bilinmeyen Bölüm"], a["departments"])
+                self.assertEqual(["Hukuk Fakültesi", "Bilinmeyen Bölüm"], a["departments_ilan"])
+                self.assertEqual({"cevrildi": [{"ilan": "Hukuk Fakültesi", "telefon": ["Hukuk"]}]}, a["sozluk"])
+                self.assertEqual(posts[1], b)  # çevrilemeyen satır elle yazıldığı gibi: işaret yok, belge cümlesi yok, boşaltma yok
+                self.assertEqual(["Hukuk"], c["departments"])
+                self.assertTrue(new[flag])
+                self.assertEqual(2, new["sozluk"]["cevrilen_satir"])
+                self.assertNotIn("yapilamadi", new["sozluk"])
+                self.assertEqual("2026-12-01T08:00:00Z", new["okuyucu_read_at"])
+                self.assertIsNone(sozluk.translate(new, d, now="2026-12-18T19:15:00Z", day="2026-12-18"))
+                # Sözlükten girdi çıkınca ilandaki hale döner.
+                back = sozluk.translate(new, sozluk.Dictionary({"girdiler": []}, self.v), now="2026-12-18T19:30:00Z", day="2026-12-18")
+                self.assertEqual(posts, back["result"]["positions"])
+                self.assertNotIn("sozluk", back)
+
+    def test_korunan_okumada_cevrilecek_ad_yoksa_dokunulmaz(self):
+        for fallback in (False, True):
+            sozluk.GERI_DONUS = fallback
+            rec = reading([post("A", departments=["Bilinmeyen Bölüm"]), post("B", departments=["Hemşirelik"])], korunsun=True)
+            self.assertIsNone(sozluk.translate(rec, self.d, now="2026-12-18T19:00:00Z", day="2026-12-18"))
+
     def test_olu_adin_yanindaki_ad_yine_cevrilir(self):
         """2026-12-18: ölü adı olan satırda çözülen ad çevrilir, ölü ad yazıldığı gibi kalır (o ad zaten kimseyle eşleşmiyor)."""
         rec = reading([post("A", departments=["Hukuk Fakültesi", "Bilinmeyen Bölüm", "Hemşirelik"]), post("B", departments=["Ebelik"])])

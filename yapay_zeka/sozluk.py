@@ -19,7 +19,10 @@ satırda adı tutmayan bölümün mezunu "Uygun Değil" görür. Bu kural, okuma
    bildirir (denetim.rule_flags "sozluk"). Sözlüğe girdi eklenince bir sonraki turda okuma ilan yazımından yeniden çevrilir.
 
 Çeviri her zaman ilanın kendi yazımından (varsa "*_ilan", yoksa okumanın kendisi) başlar: aynı sözlükle ikinci tur hiçbir şey
-değiştirmez. Korunan (korunsun), elle onaylanmış (denetim_tamam) ve akademik okumalara dokunulmaz. Değişen okuma yeni read_at
+değiştirmez. Akademik okumalara dokunulmaz. Korunan (korunsun) ve elle onaylanmış (denetim_tamam) okumalarda yalnızca adı
+sözlükle çevrilen satır değişir (2026-12-18: TPAO'nun korunan beş okumasında "Kimya/Kimya Teknolojisi" çevrilmediği için ön lisans
+Kimya mezunu "Uygun Değil" görüyordu): geri dönüş yapılmaz, belge cümlesi eklenmez, çevrilemeyen satıra işaret konmaz; çevrilecek
+ad yoksa okuma hiç yazılmaz. Değişen okuma yeni read_at
 alır (telefonlar yeniden indirir); ai/liste.json'u çağıran yazar (okuyucu.save_state). Kapatmak için SOZLUK = False.
 """
 import argparse
@@ -351,8 +354,12 @@ def with_documents(q: dict, d: Dictionary) -> dict:
 
 def skipped(rec) -> bool:
     r = rec.get("result") if isinstance(rec, dict) else None
-    return (not SOZLUK or not isinstance(r, dict) or r.get("academic") or rec.get("korunsun") or rec.get("denetim_tamam")
-            or not isinstance(r.get("positions"), list))
+    return not SOZLUK or not isinstance(r, dict) or r.get("academic") or not isinstance(r.get("positions"), list)
+
+
+def protected(rec) -> bool:
+    """Elle yazılmış ya da elle onaylanmış okuma: yalnızca adları çevrilir (translate)."""
+    return bool(isinstance(rec, dict) and (rec.get("korunsun") or rec.get("denetim_tamam")))
 
 
 def post_key(i: int, p: dict) -> tuple:
@@ -375,6 +382,7 @@ def translate(rec: dict, d: Dictionary, now: str = None, day: str = None):
     işaretlenir ("yapilamadi") ve denetim ilanı bildirir."""
     if skipped(rec):
         return None
+    keep = protected(rec)
     new = copy.deepcopy(rec)
     posts = new["result"]["positions"]
     base = [restore(p) if isinstance(p, dict) else p for p in posts]
@@ -385,6 +393,10 @@ def translate(rec: dict, d: Dictionary, now: str = None, day: str = None):
         if not isinstance(q, dict):
             continue
         seen, dead = plans[i]
+        if keep:
+            # Korunan okuma: çözülen adlar çevrilir, gerisi elle yazıldığı gibi kalır (işaret, geri dönüş, belge cümlesi yok).
+            posts[i] = translated_post(q, seen) if not dead else partial_post(q, seen, d)
+            continue
         if not dead:
             out = translated_post(q, seen)
         elif not GERI_DONUS:
