@@ -51,7 +51,11 @@ def document(j: dict) -> str:
         lines.append(f"KPSS puan türü: {j['scoreType']}")
     if j.get("minEducation") or j.get("maxEducation"):
         lines.append(f"En az öğrenim: {j.get('minEducation') or 'belirtilmemiş'}; en çok öğrenim: {j.get('maxEducation') or 'belirtilmemiş'}")
-    lines += ["İlanın özel şartları:", " ".join((j.get("specialTerms") or "").split())]
+    months = j.get("experienceMonths")
+    if isinstance(months, int) and not isinstance(months, bool) and months > 0:  # e-Şube'nin "meslekte deneyim süresi" alanı
+        y, m = divmod(months, 12)
+        lines.append("Meslekte deneyim: en az " + " ".join(s for s in (f"{y} yıl" if y else "", f"{m} ay" if m else "") if s))
+    lines +=["İlanın özel şartları:", " ".join((j.get("specialTerms") or "").split())]
     return "\n".join(lines)
 
 

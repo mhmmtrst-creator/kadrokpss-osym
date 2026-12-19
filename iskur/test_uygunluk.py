@@ -59,6 +59,16 @@ class Text(unittest.TestCase):
         self.assertEqual(u.key(u.document(job(1))), u.key(u.document(job(2, il="ANKARA"))))
         self.assertNotEqual(u.key(d), u.key(u.document(job(3, maxEducation="Lisans"))))
 
+    def test_the_experience_field_is_a_line_of_its_own(self):
+        plain = u.document(job(1))
+        self.assertNotIn("deneyim", plain.lower().split("ilanın özel şartları")[0])
+        self.assertEqual(plain, u.document(job(1, experienceMonths=None)))  # nothing new: the key stays
+        self.assertIn("\nMeslekte deneyim: en az 5 yıl\n", u.document(job(1, experienceMonths=60)))
+        self.assertIn("\nMeslekte deneyim: en az 1 yıl 6 ay\n", u.document(job(1, experienceMonths=18)))
+        self.assertIn("\nMeslekte deneyim: en az 6 ay\n", u.document(job(1, experienceMonths=6)))
+        self.assertNotEqual(u.key(plain), u.key(u.document(job(1, experienceMonths=60))))  # read again by itself
+        self.assertEqual(plain, u.document(job(1, experienceMonths=0)))
+
     def test_turkish_names(self):
         self.assertEqual([u.tr_title(s) for s in ("KIRKLARELİ", "İSTANBUL", "AĞRI", "ŞANLIURFA")],
                          ["Kırklareli", "İstanbul", "Ağrı", "Şanlıurfa"])

@@ -687,5 +687,40 @@ class GeriDonusKapali(unittest.TestCase):
         self.assertEqual({"yapilamadi": "kapali", "olu": ["Bilinmeyen Alanı - Bilinmeyen Dalı"]}, p["sozluk"])
 
 
+class SozlukEki(unittest.TestCase):
+    """sozluk-ek.json (deponun kökü, telefonlar main dalından indirir; analysis/ExtraVocab.kt): yalnızca telefonun kendi
+    sözlüğünde olmayan adlar, var olan bir alanın altında, uygulamanın sınırları içinde. Sözlük kuralının bu dosyayı
+    okumasına gerek yok: lise dalı ayraçlı yazıldığında listed_name ayraç içini zaten atar (alanın adına iner)."""
+
+    FILE = Path(__file__).resolve().parent.parent / "sozluk-ek.json"
+
+    def test_only_missing_names_under_known_alanlar(self):
+        if not self.FILE.exists():
+            self.skipTest("sozluk-ek.json yok")
+        ek = json.loads(self.FILE.read_text(encoding="utf-8"))
+        phone = json.loads(sozluk.VOCAB_FILE.read_text(encoding="utf-8"))
+        self.assertEqual(1, ek["schema"])
+        self.assertLessEqual(set(ek), {"schema", "bolumler", "lise_alanlari", "lise_dallari", "belgeler"})
+        alanlar = set(phone["lise_alanlari"]) | set(ek.get("lise_alanlari") or [])
+        known = set(phone["lise_alanlari"]) | {d for ds in phone["lise_dallari"].values() for d in ds}
+        names = 0
+        for alan, dals in (ek.get("lise_dallari") or {}).items():
+            self.assertIn(alan, alanlar)
+            for d in dals:
+                names += 1
+                self.assertTrue(d.startswith(alan + " (") and d.endswith(")"), d)
+                self.assertNotIn(d, known)
+                self.assertLessEqual(len(d), 120)
+        for a in ek.get("lise_alanlari") or []:
+            names += 1
+            self.assertNotIn(a, known)
+        self.assertLessEqual(names, 2000)
+        # Ayraçlı dal adı sözlük kuralında olduğu gibi kalır (ölü sayılmaz).
+        d = sozluk.Dictionary({"girdiler": []}, sozluk.Vocab(phone))
+        for dals in (ek.get("lise_dallari") or {}).values():
+            for n in dals:
+                self.assertEqual(("yazildigi_gibi", []), d.resolve(n, ["ORTAOGRETIM"]))
+
+
 if __name__ == "__main__":
     unittest.main()

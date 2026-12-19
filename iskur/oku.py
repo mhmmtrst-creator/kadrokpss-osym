@@ -48,6 +48,15 @@ MAX_DETAILS = 80        # bir çalıştırmada en çok bu kadar ilan sayfası (s
 PULSE_HOURS = 2         # saglik.json en az bu kadar saatte bir yazılır (nabız)
 SAVE_EVERY = 10         # ilan sayfası okunurken liste bu kadar sayfada bir kaydedilir
 
+# Mac'e özel ilan ayrıntıları (2026-12-19): telefonların bilmediği alanlar liste.json'a yazılmaz (iki uygulamadaki
+# IskurMacParityTest "Mac yalnızca telefonun alan adlarını yazar" der), ayrinti.json'da ilan numarasıyla saklanır.
+#   experienceMonths  ilan sayfasının "meslekte deneyim süresi" alanı, ay olarak (yıl × 12 + ay); aranmıyorsa yok
+#   detailVersion     sayfayı okuyan ayrıştırıcının sürümü; DETAIL_V'den eskiyse sayfa bir kez yeniden okunur (sayfa
+#                     okunana kadar saklanan ayrıntılar yerinde kalır; normal sıra ve MAX_DETAILS sınırıyla)
+AYRINTI = OUT / "ayrinti.json"
+DETAIL_V = 2            # 1: deneyim alanı okunmadan (2026-12-18), 2: deneyim süresiyle (2026-12-19)
+MAC_ONLY = ("experienceMonths", "detailVersion")
+
 # Java'nın \d ve \s'i yalnızca ASCII'dir (Kotlin Regex); Python'unkiler Unicode. Aynı olsun diye açık yazılır.
 D = "[0-9]"
 S = "[ \t\n\x0b\f\r]"
@@ -200,7 +209,8 @@ def new_job(**kw) -> dict:
     j = {"id": "", "occupation": "", "employer": "", "period": "", "workType": "", "openings": None, "scope": "", "il": "",
          "ilce": "", "deadline": None, "minEducation": None, "maxEducation": None, "method": "UNKNOWN", "scoreType": None,
          "specialTerms": None, "detailLoaded": False, "detailKey": "",
-         "kind": None, "reading": None, "kodlu": None, "kod": None}  # son dördü: uygunluk.py (kapalıyken hep boş, yazılmaz)
+         "kind": None, "reading": None, "kodlu": None, "kod": None,  # bu dördü: uygunluk.py (kapalıyken hep boş, yazılmaz)
+         "experienceMonths": None, "detailVersion": None}  # Mac'e özel (MAC_ONLY): liste.json'a değil ayrinti.json'a
     j.update(kw)
     return j
 
@@ -379,8 +389,23 @@ def special_terms(terms: str) -> str | None:
     return own if len(own) > 3 else None
 
 
+def experience(doc) -> int | None:
+    """Meslekte deneyim süresi, ay olarak: her meslek satırında "<span …ctlMeslekDeneyimSuresiLabel>5</span> Yıl" ve
+    "<span …ctlMeslekDeneyimSuresiLabelAy></span>" (ay); boş ya da sayısız ("aranmıyor") alan 0 sayılır. Birden çok meslekte
+    en uzunu. Hiç deneyim aranmıyorsa (ya da akla yatmayan bir değer, 50 yıldan uzun) None."""
+    def num(e) -> int:
+        m = re.search(f"{D}+", text(e)) if e is not None else None
+        return int(m.group(0)) if m else 0
+    best = 0
+    for y in doc.select(_ends("span", "ctlMeslekDeneyimSuresiLabel")):
+        row = y.find_parent("tr") or y.parent
+        ay = row.select_one(_ends("span", "ctlMeslekDeneyimSuresiLabelAy")) if row is not None else None
+        best = max(best, num(y) * 12 + num(ay))
+    return best if 0 < best <= 600 else None
+
+
 def detail(job: dict, doc) -> dict:
-    """IskurParser.detail: ilanın kendi sayfasındaki alanlar."""
+    """IskurParser.detail: ilanın kendi sayfasındaki alanlar (telefonla birebir; Mac'e özel alanlar mac_detail'de)."""
     def span(suffix: str) -> str | None:
         e = doc.select_one(_ends("span", suffix))
         v = kt_trim(text(e)) if e is not None else ""
@@ -399,6 +424,18 @@ def detail(job: dict, doc) -> dict:
         detailLoaded=True,
     )
     return j
+
+
+def mac_detail(job: dict, doc) -> dict:
+    """detail + Mac'e özel alanlar (MAC_ONLY): pipeline sayfayı bununla okur."""
+    j = detail(job, doc)
+    j.update(experienceMonths=experience(doc), detailVersion=DETAIL_V)
+    return j
+
+
+def stale(j: dict) -> bool:
+    """Sayfası okunmuş ama eski bir ayrıştırıcıyla (DETAIL_V'den önce): bir kez yeniden okunur."""
+    return bool(j.get("detailLoaded")) and (j.get("detailVersion") or 1) < DETAIL_V
 
 
 def is_job_page(doc) -> bool:
@@ -514,7 +551,7 @@ def write_atomic(path: Path, data: str) -> None:
 
 def out_job(j: dict) -> dict:
     """Yayımlanan ilan: uygulamaların IskurJob alanları, boş (null) olanlar yazılmaz; firstSeen telefonun kendisinindir."""
-    return {k: v for k, v in j.items() if v is not None and k != "firstSeen"}
+    return {k: v for k, v in j.items() if v is not None and k != "firstSeen" and k not in MAC_ONLY}
 
 
 def dumps_list(doc: dict) -> str:
@@ -548,9 +585,43 @@ def load_list() -> dict | None:
     v = load_json(LISTE)
     if not v or v.get("v") != V or not isinstance(v.get("jobs"), list):
         return None
-    jl = [new_job(**{k: x[k] for k in x if k in new_job()}) for x in v["jobs"] if isinstance(x, dict) and x.get("id")]
+    side = load_side()
+    allowed = [k for k in new_job() if k not in MAC_ONLY]
+    jl = [new_job(**{k: x[k] for k in x if k in allowed}) for x in v["jobs"] if isinstance(x, dict) and x.get("id")]
+    for j in jl:
+        if j["detailLoaded"]:
+            j.update(side.get(j["id"]) or {})
     v["jobs"] = jl
     return v
+
+
+def load_side() -> dict:
+    """ayrinti.json: {ilan no: {MAC_ONLY alanları}}; yoksa ya da bozuksa boş (o zaman okunmuş sayfalar bir kez yeniden okunur)."""
+    v = load_json(AYRINTI) or {}
+    jobs = v.get("jobs") if v.get("v") == 1 else None
+    out = {}
+    for i, x in (jobs or {}).items() if isinstance(jobs, dict) else ():
+        if not isinstance(x, dict):
+            continue
+        rec = {}
+        if isinstance(x.get("detailVersion"), int) and not isinstance(x.get("detailVersion"), bool):
+            rec["detailVersion"] = x["detailVersion"]
+        if isinstance(x.get("experienceMonths"), int) and not isinstance(x.get("experienceMonths"), bool) and x["experienceMonths"] > 0:
+            rec["experienceMonths"] = x["experienceMonths"]
+        if rec:
+            out[i] = rec
+    return out
+
+
+def dumps_side(jobs: list) -> str:
+    """Sayfası okunmuş ilanların Mac'e özel alanları, numara sırasında, ilan başına bir satır."""
+    rows = []
+    for j in sorted(jobs, key=lambda x: x["id"]):
+        rec = {k: j.get(k) for k in MAC_ONLY if j.get(k) is not None}
+        if j.get("detailLoaded") and rec:
+            rows.append(f"{json.dumps(j['id'])}: {json.dumps(rec, sort_keys=True, separators=(',', ':'))}")
+    body = ",\n".join(rows)
+    return '{"v": 1, "jobs": {\n' + body + ("\n" if rows else "") + "}}\n"
 
 
 def same_jobs(a: list, b: list) -> bool:
@@ -652,18 +723,19 @@ def run(limit: float, again: bool = False, site_factory=Site, clock=now_utc, log
         def save():
             d = dict(doc)
             d["changed"] = iso(clock()) if prev is None or not same_jobs(d["jobs"], prev["jobs"]) else (prev.get("changed") or iso(now))
-            text_ = dumps_list(d)
-            try:
-                if LISTE.read_text(encoding="utf-8") == text_:
-                    return
-            except OSError:
-                pass
-            write_atomic(LISTE, text_)
+            for path, text_ in ((AYRINTI, dumps_side(d["jobs"])), (LISTE, dumps_list(d))):  # önce ayrıntılar: liste hep onlardan yeni
+                try:
+                    if path.read_text(encoding="utf-8") == text_:
+                        continue
+                except OSError:
+                    pass
+                write_atomic(path, text_)
 
         save()  # önce liste
         res.update(ok=True, jobs=len(listed))
-        queue = sorted((j for j in listed if not j.get("detailLoaded") and j.get("detailKey")),
-                       key=lambda j: (j.get("deadline") or "9999", j["id"]))[:MAX_DETAILS]
+        # Önce hiç okunmamış sayfalar, sonra eski ayrıştırıcıyla okunmuşlar (stale; saklanan ayrıntıları yerinde kalır).
+        queue = sorted((j for j in listed if (not j.get("detailLoaded") or stale(j)) and j.get("detailKey")),
+                       key=lambda j: (bool(j.get("detailLoaded")), j.get("deadline") or "9999", j["id"]))[:MAX_DETAILS]
         at = {j["id"]: i for i, j in enumerate(listed)}
         n = 0
         for j in queue:
@@ -678,7 +750,7 @@ def run(limit: float, again: bool = False, site_factory=Site, clock=now_utc, log
                 continue
             if not is_job_page(page):
                 continue
-            listed[at[j["id"]]] = detail(j, page)
+            listed[at[j["id"]]] = mac_detail(j, page)
             n += 1
             if n % SAVE_EVERY == 0:
                 save()

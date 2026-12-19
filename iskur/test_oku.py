@@ -96,6 +96,28 @@ class ParserTest(unittest.TestCase):
         self.assertEqual("kendi şartları", oku.special_terms("... YASAL İŞLEM YAPMA HAKLARI SAKLIDIR. kendi şartları"))
         self.assertEqual("ilisan", oku.fold("İLİŞAN"))
 
+    def test_the_experience_field(self):
+        doc = page("detail_2026-12-18.html")
+        self.assertEqual(60, oku.experience(doc))  # "5 Yıl"
+        j = oku.mac_detail(oku.new_job(id="1", detailKey="k"), doc)
+        self.assertEqual((60, oku.DETAIL_V), (j["experienceMonths"], j["detailVersion"]))
+        # The phone's fields only in detail(): the parity file stays the phone's.
+        self.assertIsNone(oku.detail(oku.new_job(id="1", detailKey="k"), doc)["experienceMonths"])
+
+        def row(y, m, occ="Aşçı"):
+            return (f'<tr><td><span id="r_ctlMeslekLabel">{occ}</span></td><td><span id="r_ctlMeslekDeneyimSuresiLabel">{y}</span> Yıl'
+                    f' &nbsp <span id="r_ctlMeslekDeneyimSuresiLabelAy">{m}</span></td></tr>')
+        def exp(*rows):
+            return oku.experience(oku.parse("<table>" + "".join(rows) + "</table>"))
+        self.assertIsNone(exp(row("", "")))  # the lottery page's empty field: none asked
+        self.assertIsNone(exp(row("Aranmıyor", "")))
+        self.assertIsNone(exp(row("0", "0")))
+        self.assertEqual(18, exp(row("1", "6")))
+        self.assertEqual(6, exp(row("", "6 Ay")))
+        self.assertEqual(36, exp(row("1", ""), row("3", "", "Garson")))  # the longest of the occupations
+        self.assertIsNone(exp(row("99", "")))  # not believable
+        self.assertIsNone(exp(""))  # no field at all
+
     def test_the_parity_file_is_what_the_parser_gives(self):
         self.assertEqual(json.loads(PARITY.read_text(encoding="utf-8")), parity())
 
@@ -166,13 +188,13 @@ class RunTest(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
         out = Path(self.dir.name) / "ai" / "iskur"
-        self.saved = (oku.LISTE, oku.SAGLIK, oku.PACE)
-        oku.LISTE, oku.SAGLIK, oku.PACE = out / "liste.json", out / "saglik.json", 0
+        self.saved = (oku.LISTE, oku.SAGLIK, oku.PACE, oku.AYRINTI)
+        oku.LISTE, oku.SAGLIK, oku.PACE, oku.AYRINTI = out / "liste.json", out / "saglik.json", 0, out / "ayrinti.json"
         self.w = World()
         self.now = dt.datetime(2026, 12, 18, 12, 5, tzinfo=dt.timezone.utc)
 
     def tearDown(self):
-        oku.LISTE, oku.SAGLIK, oku.PACE = self.saved
+        oku.LISTE, oku.SAGLIK, oku.PACE, oku.AYRINTI = self.saved
         self.dir.cleanup()
 
     def run_once(self, minutes=0, limit=180.0, again=False):
@@ -294,6 +316,50 @@ class RunTest(unittest.TestCase):
         self.assertEqual(['],', '"total": 45,', '"v": 1', '}'], lines[50:])
         self.assertTrue(all(None not in j.values() for j in jobs))
         self.assertEqual(sorted(jobs[0]), list(jobs[0]))
+
+    def side(self):
+        return json.loads(oku.AYRINTI.read_text(encoding="utf-8"))["jobs"]
+
+    def test_mac_only_fields_go_to_the_side_file_not_the_list(self):
+        self.run_once()
+        t = oku.LISTE.read_text(encoding="utf-8")
+        for k in oku.MAC_ONLY:
+            self.assertNotIn(k, t)
+        side = self.side()
+        self.assertEqual(40, len(side))
+        self.assertTrue(all(v == {"experienceMonths": 60, "detailVersion": oku.DETAIL_V} for v in side.values()))
+        # The list keeps them in memory: uygunluk sees them.
+        self.assertEqual(40, sum(1 for j in oku.load_list()["jobs"] if j["experienceMonths"] == 60))
+
+    def test_pages_read_by_an_older_parser_are_read_once_more(self):
+        self.run_once()
+        self.run_once(15)  # all 45 pages read
+        oku.AYRINTI.unlink()  # as the 79 pages read before 2026-12-19: no detail version
+        before, changed = oku.LISTE.read_bytes(), self.listing()["changed"]
+        r = self.run_once(15)
+        self.assertEqual((40, 40), (r["details"], self.w.details))  # the normal limit
+        self.assertEqual(before, oku.LISTE.read_bytes())  # nothing new on the pages: the list is byte for byte the same
+        self.assertEqual(40, len(self.side()))
+        self.assertEqual(45, sum(1 for j in self.listing()["jobs"] if j["detailLoaded"]))  # kept meanwhile
+        r = self.run_once(15)
+        self.assertEqual(5, r["details"])
+        self.assertEqual(45, len(self.side()))
+        r = self.run_once(15)
+        self.assertEqual(0, r["details"])
+        self.assertEqual(changed, self.listing()["changed"])
+
+    def test_unread_pages_go_before_stale_ones(self):
+        self.run_once()  # 40 read, 5 waiting
+        unread = {j["id"] for j in self.listing()["jobs"] if not j["detailLoaded"]}
+        oku.AYRINTI.write_text('{"v": 1, "jobs": {}}\n', encoding="utf-8")  # the 40 become stale
+        self.run_once(15)
+        self.assertTrue(unread <= set(self.side()))
+
+    def test_a_broken_side_file_only_costs_a_reread(self):
+        self.run_once()
+        oku.AYRINTI.write_text("{bozuk", encoding="utf-8")
+        self.assertEqual({}, oku.load_side())
+        self.assertTrue(all(oku.stale(j) for j in oku.load_list()["jobs"] if j["detailLoaded"]))
 
     def test_main_never_raises(self):
         saved = oku.run
