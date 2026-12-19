@@ -27,7 +27,7 @@ import hashlib
 import json
 import re
 
-AKADEMIK = False  # telefon tarafı (2. aşama) doğrulanıp kullanıcıya sorulmadan açılmaz
+AKADEMIK = True   # 2026-12-19 22:55 açıldı (kullanıcı: "100 dolar kolay kolay bitmez"); kapatmak: False
 SURUM = 1         # "akademik" alanının biçimi; telefonlar bilmedikleri büyük sürümü kullanmaz
 TALIMAT = 1       # talimat sürümü: büyüyünce akademik okumalar bir kez daha okunur
 MAX_PER_RUN = 15  # bir çalıştırmada en çok bu kadar akademik ilan (okuyucu.MAX_PER_RUN'ın kalanından)
