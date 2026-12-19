@@ -31,6 +31,7 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # -I ile çalışır: uygunluk.py buradan bulunur
 OUT = ROOT / "ai" / "iskur"
 LISTE = OUT / "liste.json"
 SAGLIK = OUT / "saglik.json"
@@ -198,7 +199,8 @@ def detail_key(address: str) -> str:
 def new_job(**kw) -> dict:
     j = {"id": "", "occupation": "", "employer": "", "period": "", "workType": "", "openings": None, "scope": "", "il": "",
          "ilce": "", "deadline": None, "minEducation": None, "maxEducation": None, "method": "UNKNOWN", "scoreType": None,
-         "specialTerms": None, "detailLoaded": False, "detailKey": ""}
+         "specialTerms": None, "detailLoaded": False, "detailKey": "",
+         "kind": None, "reading": None, "kodlu": None, "kod": None}  # son dördü: uygunluk.py (kapalıyken hep boş, yazılmaz)
     j.update(kw)
     return j
 
@@ -450,10 +452,11 @@ class Site:
         fields.update(extra)
         return self._done(self.http.post(url, data=fields, headers={"Referer": url, "Origin": ESUBE}))
 
-    def search_kamu(self):
+    def search_kamu(self, extra: dict | None = None):
         page = self.get(KAMU_SEARCH)
         time.sleep(PACE)
         result = self.post_back(KAMU_SEARCH, page, {
+            **(extra or {}),
             "ctl04$IsyeriTuruRadios": "kamuRadio",
             "__EVENTTARGET": "ctl04$ctlAcikIsPageCommand$CommandItem_Search",
             "__EVENTARGUMENT": "",
@@ -679,6 +682,17 @@ def run(limit: float, again: bool = False, site_factory=Site, clock=now_utc, log
             n += 1
             if n % SAVE_EVERY == 0:
                 save()
+        import uygunluk
+        if uygunluk.UYGUNLUK:
+            try:
+                got = uygunluk.apply(doc, prev, full=full, site=site, left=left, today=now.date(), log=log)
+                res["uygunluk"] = got
+            except TimeUp:
+                raise
+            except Exception as e:  # noqa: BLE001 - uygunluk okuması listeyi durdurmaz
+                log("uygunluk: " + clean_error(e))
+        else:
+            uygunluk.strip(doc)
         save()
         res["details"] = n
         write_health(True, "", last_full, now)
