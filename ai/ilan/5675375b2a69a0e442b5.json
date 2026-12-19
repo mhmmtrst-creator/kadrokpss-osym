@@ -127,5 +127,128 @@
   ],
   "notes": "Akademik ilan (Araştırma Görevlisi). ALES puan türü SAY. KPSS aranmıyor. Merkezi sınav muafiyetinden yararlananların ALES puanı 70 kabul edilir. Yüksek lisans (tezli) öğrenciliği şartı aranır; eğitim düzeyi lisans ve yüksek lisans olarak işaretlendi."
  },
- "reading": 3
+ "reading": 3,
+ "akademik": {
+  "declared_total": 3,
+  "apply_start": "2026-12-08",
+  "apply_end": "2026-12-22",
+  "apply_end_hour": "23:59",
+  "pre_eval_date": "2026-12-30",
+  "exam_date": "2027-01-07",
+  "result_date": "2027-01-15",
+  "apply_method": "https://basvuru.btu.edu.tr adresinden elektronik ortamda",
+  "apply_where": "https://basvuru.btu.edu.tr",
+  "general_conditions": [
+   "657 sayılı Kanunun 48. maddesindeki genel şartları taşımak.",
+   "ALES'ten en az 70 puan almış olmak.",
+   "YÖK tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puana denk puan almış olmak.",
+   "Merkezi sınav muafiyetinden yararlananların ALES puanı ön ve nihai değerlendirmede 70 kabul edilir.",
+   "Araştırma Görevlisi adaylarının ilgili lisansüstü programda öğrenci olması gerekir; aynı anda birden fazla lisansüstü programa kayıtlı olunamaz (tezsiz yüksek lisans hariç).",
+   "Araştırma Görevlisi kadroları 2547 sayılı Kanunun 50/d maddesine göre alınır."
+  ],
+  "application_rules": [
+   "Başvurular yalnızca https://basvuru.btu.edu.tr adresinden yapılır; şahsen veya posta yoluyla başvuru kabul edilmez.",
+   "Başvuru sistemi son başvuru gününde saat 23:59'da otomatik olarak kapanır.",
+   "Aynı anda birden fazla lisansüstü programa kayıtlı olan adayın başvurusu geçersiz sayılır.",
+   "Atanmaya hak kazanan adaylar e-Devletten alınan diploma ve öğrenci belgelerinin aslını veya onaylısını teslim etmek zorundadır."
+  ],
+  "rows": [
+   {
+    "no": "B26-02/01",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "Araştırma Görevlisi",
+    "faculty": "Mühendislik ve Doğa Bilimleri",
+    "department": "Elektrik-Elektronik Mühendisliği",
+    "division": "Elektronik",
+    "count": 1,
+    "grade": "6",
+    "conditions": "Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği lisans mezunu olmak, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği anabilim dalında tezli yüksek lisans yapıyor olmak.",
+    "fields": [
+     "Elektronik Mühendisliği",
+     "Elektrik-Elektronik Mühendisliği",
+     "Elektronik ve Haberleşme Mühendisliği",
+     "Kontrol ve Otomasyon Mühendisliği"
+    ],
+    "degree": "LISANS",
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": ""
+   },
+   {
+    "no": "B26-02/02",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "Araştırma Görevlisi",
+    "faculty": "Mühendislik ve Doğa Bilimleri",
+    "department": "Veri Bilimi ve Analitiği",
+    "division": "Veri Bilimi ve Analitiği",
+    "count": 1,
+    "grade": "6",
+    "conditions": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Matematik Mühendisliği, Matematik veya İstatistik lisans mezunu olmak, Bilgisayar Mühendisliği, Siber Güvenlik, Veri Bilimi ve Analitiği, Yapay Zeka ve Veri Bilimi, Yapay Zeka ve Makine Öğrenmesi, Endüstri Mühendisliği, Matematik Mühendisliği, Matematik veya İstatistik alanında tezli yüksek lisans yapıyor olmak.",
+    "fields": [
+     "Bilgisayar Mühendisliği",
+     "Yazılım Mühendisliği",
+     "Matematik Mühendisliği",
+     "Matematik",
+     "İstatistik",
+     "Siber Güvenlik",
+     "Veri Bilimi ve Analitiği",
+     "Yapay Zeka ve Veri Bilimi",
+     "Yapay Zeka ve Makine Öğrenmesi",
+     "Endüstri Mühendisliği"
+    ],
+    "degree": "LISANS",
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": ""
+   },
+   {
+    "no": "B26-02/03",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "Araştırma Görevlisi",
+    "faculty": "Mühendislik ve Doğa Bilimleri",
+    "department": "Yapay Zeka ve Makine Öğrenmesi",
+    "division": "Yapay Zeka ve Makine Öğrenmesi",
+    "count": 1,
+    "grade": "6",
+    "conditions": "Yapay Zeka Mühendisliği, Yapay Zeka ve Veri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik-Elektronik Mühendisliği veya Yapay Zeka ve Makine Öğrenmesi lisans mezunu olmak, Yapay Zeka Mühendisliği, Yapay Zeka ve Veri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik-Elektronik Mühendisliği, Yapay Zeka ve Makine Öğrenmesi veya Yapay Zeka anabilim dalında tezli yüksek lisans yapıyor olmak.",
+    "fields": [
+     "Yapay Zeka Mühendisliği",
+     "Yapay Zeka ve Veri Mühendisliği",
+     "Bilgisayar Mühendisliği",
+     "Yazılım Mühendisliği",
+     "Elektrik-Elektronik Mühendisliği",
+     "Yapay Zeka ve Makine Öğrenmesi",
+     "Yapay Zeka"
+    ],
+    "degree": "LISANS",
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": ""
+   }
+  ],
+  "notes": "Ön değerlendirme, sınav ve sonuç tarihleri belgede açıkça yazılıdır. Sınav saati 10:00. Her satırda lisans mezunluğu ve ilgili alanda tezli yüksek lisans öğrenciliği aranıyor; öğrencilik durumu derece sayılmadığından degree LISANS alındı. Yaş sınırı belirtilmemiştir.",
+  "surum": 1,
+  "talimat": 1,
+  "read_at": "2026-12-19T20:32:37Z",
+  "model": "claude-sonnet-5-5",
+  "uyarilar": []
+ }
 }
