@@ -234,6 +234,141 @@ class Kpss(unittest.TestCase):
             self.assertEqual(doc["readings"][j["reading"]]["result"]["positions"][0]["kpss_types"], ["P94"])
 
 
+B3_TERMS = ("1- Ortaöğretim (lise) mezunu olmak. 2- Ön lisans ve lisans mezunları başvuramaz. "
+            "3- Bilgisayar işletmenliği sertifikasına sahip olmak.")
+B3_NOTES = ("Belgede çelişki var: öğrenim aralığı önlisans-lisans ve bölüm önlisans (Büro Yönetimi ve Yönetici Asistanlığı) olarak "
+            "verilmiş, ancak özel şartlar ortaöğretim mezunu olmayı ister ve önlisans ile lisans mezunlarının başvuramayacağını söyler. "
+            "Belgedeki gibi aktarıldı; adayın ilan metnini kontrol etmesi gerekir. İşveren, il, ilçe ve başvuru tarihleri belgede yoktur.")
+
+
+def b3_job(**kw):
+    """Sahte ilan denemesi 3. tur, 00009990008 (B3): e-Şube önlisans-lisans, özel şartlar yalnızca lise."""
+    j = job("00009990008", il="KONYA", occupation="Büro Memuru", minEducation="Önlisans", maxEducation="Lisans", method="KPSS",
+            scoreType="P94", specialTerms=B3_TERMS, programs=[{"level": "Önlisans", "name": "BÜRO YÖNETİMİ VE YÖNETİCİ ASİSTANLIĞI"}])
+    j.update(kw)
+    return j
+
+
+def b3_raw(j):
+    r = raw(j)
+    p = r["result"]["positions"][0]
+    p.update(education=["ONLISANS", "LISANS"], kpss_types=["P94"], departments=["Büro Yönetimi ve Yönetici Asistanlığı"],
+             any_department=False, age_years=None, age_rule=None,
+             other_conditions=["Ortaöğretim (lise) mezunu olmak.", "Ön lisans ve lisans mezunları başvuramaz.",
+                               "Belge: Bilgisayar işletmenliği sertifikası"])
+    r["result"]["notes"] = B3_NOTES
+    return r
+
+
+def checks(doc, j):
+    rec = doc["readings"][j["reading"]]
+    return [e for e in rec["result"]["positions"][0].get("kod") or [] if e.get("tur") == "kontrol"]
+
+
+class SelfContradicting(unittest.TestCase):
+    """2026-12-20, sahte ilan B3: kendi içinde çelişkili ilanda kimse Tam Uygun olmaz (satıra "kontrol" kodu)."""
+
+    def run_once(self, jobs, store, reader):
+        doc = {"v": 1, "jobs": jobs}
+        u.apply(doc, None, full=False, today=TODAY, reader=reader, gate=lambda r, d: {}, store=Path(store), log=lambda *_: None)
+        return doc
+
+    def test_the_fake_job_gets_a_check_code(self):
+        with tempfile.TemporaryDirectory() as t:
+            j = b3_job()
+            doc = self.run_once([j], t, b3_raw)
+            got = checks(doc, j)
+            self.assertEqual(len(got), 1)
+            self.assertEqual(set(got[0]), {"tur", "metin"})                       # kapının kontrol koduyla aynı biçim
+            self.assertIn("“Ön lisans ve lisans mezunları başvuramaz.”", got[0]["metin"])
+            self.assertIn("ön lisans–lisans", got[0]["metin"])
+            self.assertLessEqual(len(got[0]["metin"]), 300)
+            kinds = [e["tur"] for e in doc["readings"][j["reading"]]["result"]["positions"][0]["kod"]]
+            self.assertEqual(kinds.count("kontrol"), 1)                           # ust_ogrenim_yok / belge kodları yerinde
+            # Saklanan okuma değişmez (yalnızca yayımlanan kopyaya eklenir); ikinci çalıştırma okumadan, aynı tek kodu yazar.
+            stored = json.loads((Path(t) / f"{j['reading']}.json").read_text(encoding="utf-8"))
+            self.assertFalse(any(e.get("tur") == "kontrol" for e in stored["result"]["positions"][0].get("kod") or []))
+            again = b3_job()
+            doc2 = self.run_once([again], t, Reads())
+            self.assertEqual(again["reading"], j["reading"])
+            self.assertEqual(checks(doc2, again), got)
+
+    def test_the_key_and_the_text_do_not_change(self):
+        self.assertEqual(u.document(b3_job()), u.document(b3_job(kind="GENERAL")))  # okuma metni ilanın kendi alanlarıdır
+        r = b3_raw(b3_job())
+        before = json.dumps(r, sort_keys=True)
+        u.with_check(r, b3_job())
+        self.assertEqual(json.dumps(r, sort_keys=True), before)
+
+    def test_switched_off_nothing_is_added(self):
+        was, u.CELISKI = u.CELISKI, False
+        try:
+            r = b3_raw(b3_job())
+            self.assertIs(u.with_check(r, b3_job()), r)
+        finally:
+            u.CELISKI = was
+
+    def test_a_ban_that_agrees_with_e_sube_adds_nothing(self):
+        for lo, hi, terms in (("İlköğretim", "Ortaöğretim (Lise ve Dengi)", "1) 18 yaşını tamamlamış olmak. 2) Lisans mezunları başvuramaz."),
+                              ("İlköğretim", "Ortaöğretim (Lise ve Dengi)", "Ön lisans ve lisans mezunları başvuru yapamaz."),
+                              ("Ortaöğretim (Lise ve Dengi)", "Ortaöğretim (Lise ve Dengi)", "Üniversite mezunları başvuramaz."),
+                              ("Ortaöğretim (Lise ve Dengi)", "Önlisans", "Lisans ve üzeri mezunlar başvuramaz."),
+                              ("Önlisans", "Lisans", "En fazla lisans mezunu olmak; daha üst öğrenim mezunları başvuramaz."),
+                              ("Önlisans", "Lisans", "Lisans mezunu olmayanlar başvuramaz. Ön lisans mezunları dışındakiler başvuramaz."),
+                              ("Lisans", "Lisans", "Ön lisans mezunları başvuramaz.")):
+            j = job(1, minEducation=lo, maxEducation=hi, specialTerms=terms)
+            self.assertIsNone(u.clash(raw(j), j), terms)
+        j = job(1, minEducation=None, maxEducation=None, specialTerms="Lisans mezunları başvuramaz.")
+        self.assertIsNone(u.clash(raw(j), j))                                    # e-Şube düzey vermiyor: karşılaştırılacak bir şey yok
+
+    def test_a_ban_against_e_sube_is_caught_in_its_usual_forms(self):
+        for lo, hi, programs, terms in (
+                ("İlköğretim", "Ortaöğretim (Lise ve Dengi)", None, "Lise ve üzeri öğrenim mezunları başvuramaz."),
+                ("Ortaöğretim (Lise ve Dengi)", "Lisans", None, "Lise mezunu olmak, üniversite mezunları başvuru yapamaz."),
+                (None, None, [{"level": "Lisans", "name": "İŞLETME"}], "1) Lisans mezunları bu ilana başvuramaz."),
+                ("Önlisans", None, None, "Ön lisans (MYO) mezunlarının başvuruları kabul edilmeyecektir."),
+                ("Ortaöğretim (Lise ve Dengi)", "Lisans", None, "Lisans mezunu olmamak.")):
+            j = job(1, minEducation=lo, maxEducation=hi, programs=programs, specialTerms=terms)
+            self.assertIsNotNone(u.clash(raw(j), j), terms)
+
+    def test_the_readers_note_counts_only_when_it_says_the_page_contradicts_itself(self):
+        j = job(1, minEducation=None, maxEducation=None)
+        def note(text):
+            r = raw(j)
+            r["result"]["notes"] = text
+            return u.clash(r, j)
+        self.assertEqual(note(B3_NOTES), u.CHECK_NOTE)
+        self.assertEqual(note("Öğrenim düzeyi e-Şube alanı ile ilan metninde tutarsız; metindeki yazıldı."), u.CHECK_NOTE)
+        self.assertEqual(note("Bölüm listesi e-Şube alanıyla uyuşmuyor."), u.CHECK_NOTE)
+        for quiet in ("Belgede çelişki yok; öğrenim lisans olarak verilmiştir.",
+                      "Öğrenim şartında herhangi bir çelişki bulunmamaktadır.",
+                      "Öğrenim aralığı ile özel şartlar arasında bir çelişkiye rastlanmadı.",
+                      "e-Şube alanı ile ilan metni çelişmiyor, öğrenim lisans.",
+                      "Bölüm listesi e-Şube alanıyla uyuşmaktadır.",
+                      "İşveren adı ile il çelişkili görünüyor.",                    # şart değil
+                      "Seçim yöntemi KPSS puan sıralaması olarak belirtilmiş ancak KPSS puan türü, yılı ve asgari puan verilmemiştir.",
+                      "İlan metnindeki öğrenim bölümleri e-Şube alanındaki listeden biraz daha geniştir.", "", None):
+            self.assertIsNone(note(quiet), quiet)
+
+    def test_banned_levels(self):
+        for text, levels in (("Ön lisans ve lisans mezunları başvuramaz.", {2, 3}),
+                             ("Ön lisans, lisans ve yüksek lisans mezunları bu ilana başvuramaz.", {2, 3, 4}),
+                             ("Ortaöğretim mezunu olup, ön lisans ve üzeri mezunlar başvuru yapamaz.", {2, 3, 4, 5}),
+                             ("Yükseköğretim kurumlarından mezun olanlar başvuramaz.", {2, 3, 4, 5}),
+                             ("Lise mezunları için P94, lisans mezunları başvuramaz.", {3}),
+                             ("Yükseköğretim kurumlarından mezun olmamak.", {2, 3, 4, 5}),
+                             ("Herhangi bir önlisans veya lisans programında kayıtlı öğrenci ve yükseköğretim mezunu olmamak.", {2, 3, 4, 5}),
+                             ("Açıköğretim lisesinde kayıtlı öğrenci ve lisans mezunu olmamak.", {3}),
+                             ("Lisans programında kayıtlı öğrenci olmamak.", set()),
+                             ("Ortaöğretim (lise) mezunu olmak.", set()),
+                             ("Lisans mezunu olmayanlar başvuramaz.", set()),
+                             ("Lisans mezunları dışındakiler başvuramaz.", set()),
+                             ("En fazla lise mezunu olmak; daha üst öğrenim mezunları başvuramaz.", set()),
+                             ("Meslek liselerinin ilgili bölümlerinden mezun olanlarda başvuru yapabilecektir.", set()),
+                             ("Elden teslim etmeyen adaylar kuraya dahil olamayacaklardır.", set())):
+            self.assertEqual(u.barred_levels(text), levels, text)
+
+
 class Off(unittest.TestCase):
     def test_switched_off_the_list_is_written_as_before(self):
         j = job(1, kind="GENERAL", reading="abc", kodlu=["ikamet"], kod=[{"tur": "ikamet"}])

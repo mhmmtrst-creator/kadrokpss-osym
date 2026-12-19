@@ -16,6 +16,7 @@ from __future__ import annotations
 import datetime as dt
 import hashlib
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -23,6 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OKUMA = ROOT / "ai" / "iskur" / "okuma"
 
 UYGUNLUK = True         # açıldı 2026-12-19 (kullanıcı: "Evet, aç"). False: liste eskisi gibi yazılır, ek istek ve okuma harcaması olmaz
+CELISKI = True          # 2026-12-20 (sahte ilan B3): kendi içinde çelişkili ilanın satırına "kontrol" kodu. False: liste bugünkü gibi
 MAX_READS = 12          # bir çalıştırmada en çok bu kadar yeni okuma
 READ_SECONDS = 45       # bir okuma için kalması gereken süre
 EXTRA = ("kind", "reading", "kodlu", "kod")
@@ -120,6 +122,114 @@ def with_kpss(rec: dict, j: dict) -> dict:
         return rec
     rec = json.loads(json.dumps(rec))
     rec["result"]["positions"][0]["kpss_types"] = types
+    return rec
+
+
+# ---------------------------------------------------------------- kendi içinde çelişkili ilan (2026-12-20, sahte ilan B3)
+# e-Şube "önlisans-lisans" der, özel şartlar "Ön lisans ve lisans mezunları başvuramaz" der: okuyucu ikisini de yazar, telefon
+# ön lisanslıya Tam Uygun diyordu. Böyle satıra "kontrol" kodu eklenir (kimse Tam Uygun olmaz, telefon "İlandan kontrol edin").
+
+RANK = {**LEVEL, "Yüksek Lisans": 4, "Doktora": 5}     # e-Şube'nin öğrenim adları; bilinmeyen ad sayılmaz
+LEVEL_WORD = {0: "ilköğretim", 1: "ortaöğretim (lise)", 2: "ön lisans", 3: "lisans", 4: "yüksek lisans", 5: "doktora"}
+# Cümlenin öznesindeki öğrenim adları sırayla "§n" olur ("ön lisans" "lisans"tan, "meslek lisesi" "lise"den önce).
+_TOKENS = ((r"yüksek\s*-?\s*lisans\w*", "§4"), (r"(?:ön\s*-?\s*lisans|meslek\s+yüksek\s*okul)\w*", "§2"), (r"doktora\w*", "§5"),
+           (r"lisans\w*", "§3"), (r"(?:ortaöğretim|meslek\s+lise|lise)\w*", "§1"), (r"(?:ilköğretim|ilkokul|ortaokul)\w*", "§0"),
+           (r"(?:üniversite|yükseköğretim|yükseköğrenim|yüksek\s+öğretim|yüksek\s+öğrenim)\w*", "§u"))
+_UP = re.compile(r"§([0-5])\s+(?:mezun\w*\s+)?(?:ve|veya|ya\s+da)\s+(?:daha\s+)?(?:üzeri|üstü|yukarı\w*)")
+# "… mezunları başvuramaz" ve aynı anlamdakiler; arada yalnızca bu sözcükler olabilir ("olmayanlar", "dışındakiler" değil).
+_BARS = re.compile(r"mezun(?:u|ları|lar|ların|larının|unun)?\s+(?:(?:olan|olanlar|olanların|adaylar|adayların|kişiler|kişilerin|bu|"
+                   r"ilana|ilanımıza|alıma|da|de)\s+){0,3}(?:başvuramaz|başvuramayacak\w*|başvur\w*\s+(?:yapamaz|yapamayacak\w*|"
+                   r"bulunamaz|bulunamayacak\w*|kabul\s+edilme\w*|geçersiz\w*)|müracaat\w*\s+(?:edemez|edemeyecek\w*|kabul\s+edilme\w*)|"
+                   r"alınmaz|alınmayacak\w*)|mezunu?\s+olmamak")
+# Öznenin başı: cümle başı, noktalama, önceki şartın fiili, önceki "mezun…" ya da "öğrenci" sözcüğü ("lisans programında
+# kayıtlı öğrenci ve yükseköğretim mezunu olmamak": öznede yalnızca "yükseköğretim").
+_HEAD = re.compile(r".*(?:[.;:!?]|(?<!\w)(?:olmak|olup|olması|mezun\w*|öğrenci\w*|ancak|fakat|ise)(?!\w))", re.S)
+# Okuyucunun notunda "sayfa kendi içinde çelişkili" sözü; olumsuzu ("çelişki yok", "çelişmiyor") sayılmaz.
+_CLASH = re.compile(r"(?<!\w)(?:çeliş(?!m(?:iyor|ez|eme|eye|edi))\w*|tutarsız\w*|uyuşm(?:uyor|az|ayan|amakta)\w*|uyumsuz\w*|"
+                    r"bağdaşm(?:ıyor|az|ayan|amakta)\w*|örtüşm(?:üyor|ez|eyen|emekte)\w*)")
+_NOT = re.compile(r"^\s*(?:\w+\s+){0,2}?(?:yok|yoktur|bulunm\w*|görülm\w*|değil\w*|olmadı\w*|olmayan\w*|tespit\s+edilme\w*|"
+                  r"saptanma\w*|rastlanma\w*|olmadan|içerm(?:ez|iyor|emekte)\w*)(?!\w)")
+# Çelişkinin bir şart üstüne olduğu: aynı cümlede bu sözcüklerden biri ("belge" sayılmaz: notlarda "belgede" = metinde).
+_ABOUT = re.compile(r"(?<!\w)(?:öğrenim|eğitim|mezun|düzey|ortaöğretim|lise|lisans|ön\s*lisans|önlisans|bölüm|program|alan|yaş|"
+                    r"cinsiyet|kadın|erkek|deneyim|tecrübe|ehliyet|sürücü|sertifika|kpss|puan|şart|koşul|nitelik|başvur|aran)")
+CHECK_NOTE = ("İlanın şartları kendi içinde çelişkili görünüyor; hangisinin geçerli olduğunu ilanın kendisinden ya da "
+              "İŞKUR'dan kontrol edin.")
+
+
+def _low(s: str) -> str:
+    return (s or "").replace("I", "ı").replace("İ", "i").lower()
+
+
+def barred_levels(sentence: str) -> set:
+    """Cümlenin "… mezunları başvuramaz" (ya da aynı anlamda) diyerek dışladığı öğrenim düzeyleri (0 ilköğretim … 5 doktora).
+    Yalnızca adıyla anılan düzeyler: "daha üst öğrenim mezunları başvuramaz" hiçbir düzey vermez (üst sınır ayrıca kodlanır)."""
+    t = _low(sentence)
+    for pattern, mark in _TOKENS:
+        t = re.sub(rf"(?<!\w){pattern}", f" {mark} ", t)
+    out: set = set()
+    for m in _BARS.finditer(t):
+        head = _HEAD.match(t[:m.start()])
+        subject = t[head.end() if head else 0:m.start()]
+        for lv in re.findall(r"§([0-5u])", subject):
+            out |= {2, 3, 4, 5} if lv == "u" else {int(lv)}
+        for lv in _UP.findall(subject):
+            out |= set(range(int(lv), 6))
+    return out
+
+
+def asked_levels(j: dict) -> set:
+    """e-Şube'nin bu ilan için aradığı öğrenim düzeyleri: en az – en çok aralığı (biri yoksa bilineni) ve bölüm tablosunun
+    düzeyleri. Yalnızca okuma metnine (document) giren alanlar: aynı okumayı paylaşan ilanların hepsinde aynıdır."""
+    lo, hi = RANK.get(j.get("minEducation") or ""), RANK.get(j.get("maxEducation") or "")
+    out = set(range(lo, hi + 1)) if lo is not None and hi is not None else {x for x in (lo, hi) if x is not None}
+    for p in j.get("programs") or []:
+        if isinstance(p, dict) and isinstance(p.get("name"), str) and p["name"].strip() and isinstance(p.get("level"), str):
+            if p["level"].strip() in RANK:
+                out.add(RANK[p["level"].strip()])
+    return out
+
+
+def clash_note(notes) -> bool:
+    """Okuyucunun notu sayfanın bir şart üstünde kendi içinde çeliştiğini söylüyor mu (aynı cümlede şart sözcüğüyle)."""
+    for s in re.split(r"(?<=[.!?])\s+", _low(notes if isinstance(notes, str) else "")):
+        for m in _CLASH.finditer(s):
+            if not _NOT.match(s[m.end():]) and _ABOUT.search(s):
+                return True
+    return False
+
+
+def clash(rec: dict, j: dict) -> str | None:
+    """Kendi içinde çelişkili ilanın "kontrol" cümlesi, yoksa None. (b) Özel şartlardaki "… mezunları başvuramaz" cümlesi
+    e-Şube'nin aradığı bir düzeyi dışlıyor; (a) okuyucunun notu sayfanın bir şart üstünde çeliştiğini söylüyor."""
+    asked = asked_levels(j)
+    if asked:
+        terms = " ".join((j.get("specialTerms") or "").split())          # okuma metnindeki gibi
+        for s in re.split(r"(?<=[.;])\s+", terms):
+            if barred_levels(s) & asked:
+                lo, hi = min(asked), max(asked)
+                span = LEVEL_WORD[lo] if lo == hi else f"{LEVEL_WORD[lo]}–{LEVEL_WORD[hi]}"
+                quote = re.sub(r"^\(?[0-9]+\s*[-.)]+\s*", "", s).strip()
+                quote = quote if len(quote) <= 120 else quote[:119].rstrip() + "…"
+                return (f"İlan kendi içinde çelişkili: e-Şube'deki öğrenim alanı {span} diyor, özel şartlarda ise “{quote}” "
+                        f"yazıyor. Hangisinin geçerli olduğunu İŞKUR'dan ya da işverenden öğrenin.")[:300]
+    if clash_note((rec.get("result") or {}).get("notes")):
+        return CHECK_NOTE
+    return None
+
+
+def with_check(rec: dict, j: dict) -> dict:
+    """Kendi içinde çelişkili ilanın tek satırına "kontrol" kodu (kapının kontrol koduyla aynı biçim: {"tur", "metin"}).
+    Saklanan okuma değişmez: kopyası döner. CELISKI kapalıyken okuma olduğu gibi döner."""
+    posts = (rec.get("result") or {}).get("positions") or []
+    if not CELISKI or len(posts) != 1 or not isinstance(posts[0], dict):
+        return rec
+    why = clash(rec, j)
+    entry = {"tur": "kontrol", "metin": why}
+    if not why or entry in (posts[0].get("kod") or []):
+        return rec
+    rec = json.loads(json.dumps(rec))
+    p = rec["result"]["positions"][0]
+    p["kod"] = list(p.get("kod") or []) + [entry]
     return rec
 
 
@@ -270,7 +380,7 @@ def apply(doc: dict, prev: dict | None, *, full: bool, site=None, left=lambda: 1
             made += 1
         if rec.get("okunamadi"):
             continue
-        readings[k] = with_kpss(rec, j)
+        readings[k] = with_check(with_kpss(rec, j), j)
         j["reading"] = k
     doc["readings"] = readings
     return {"okunan": made, "bekleyen": waiting, "tur": sum(1 for j in doc["jobs"] if j.get("kind"))}
