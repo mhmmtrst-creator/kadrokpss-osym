@@ -198,7 +198,8 @@ def apply(doc: dict, prev: dict | None, *, full: bool, site=None, left=lambda: 1
     store = store or OKUMA
     old = {j["id"]: j for j in (prev or {}).get("jobs") or []}
     kind_of = None
-    if full and site is not None:
+    unknown = any(not (old.get(j["id"]) or {}).get("kind") for j in doc["jobs"])  # ilk açılış ya da yarıda kalmış tür araması
+    if (full or unknown) and site is not None:
         try:
             kind_of = kinds(site, left, [j["id"] for j in doc["jobs"]])
         except Exception as e:  # noqa: BLE001 - tür okunamadıysa eldeki kalır
@@ -206,7 +207,7 @@ def apply(doc: dict, prev: dict | None, *, full: bool, site=None, left=lambda: 1
     made = waiting = 0
     readings: dict = {}
     for j in sorted(doc["jobs"], key=lambda x: (x.get("deadline") or "9999", x["id"])):
-        j["kind"] = (kind_of or {}).get(j["id"]) if kind_of is not None else (old.get(j["id"]) or {}).get("kind")
+        j["kind"] = (kind_of or {}).get(j["id"]) or (None if full and kind_of is not None else (old.get(j["id"]) or {}).get("kind"))
         j["kodlu"], j["kod"] = residence(j)
         j["reading"] = None
         if not j.get("detailLoaded"):

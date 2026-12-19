@@ -172,6 +172,25 @@ class Kinds(unittest.TestCase):
         self.assertEqual(self.kinds({"10": ["2"], "13": ["2"]})[0], {"1": "GENERAL", "3": "GENERAL", "4": "GENERAL"})
 
 
+class KindsWhen(unittest.TestCase):
+    def test_missing_kinds_are_read_on_a_light_run_too_and_known_ones_are_kept(self):
+        real = u.kinds
+        calls = []
+        u.kinds = lambda site, left, ids: calls.append(ids) or {"1": "DISABLED"}
+        try:
+            with tempfile.TemporaryDirectory() as t:
+                doc = {"v": 1, "jobs": [job(1), job(2)]}
+                prev = {"jobs": [dict(job(1)), dict(job(2), kind="GENERAL")]}
+                u.apply(doc, prev, full=False, site=object(), today=TODAY, reader=Reads(), gate=lambda r, d: {}, store=Path(t), log=lambda *_: None)
+                self.assertEqual(len(calls), 1)
+                self.assertEqual([j["kind"] for j in doc["jobs"]], ["DISABLED", "GENERAL"])   # bulunmayan, eldeki türüyle kalır
+                u.apply(doc, {"jobs": [dict(j) for j in doc["jobs"]]}, full=False, site=object(), today=TODAY, reader=Reads(),
+                        gate=lambda r, d: {}, store=Path(t), log=lambda *_: None)
+                self.assertEqual(len(calls), 1)                                                # hepsi biliniyor: arama yok
+        finally:
+            u.kinds = real
+
+
 class Off(unittest.TestCase):
     def test_switched_off_the_list_is_written_as_before(self):
         j = job(1, kind="GENERAL", reading="abc", kodlu=["ikamet"], kod=[{"tur": "ikamet"}])
