@@ -4,7 +4,7 @@
  "institution": "BURSA TEKNİK ÜNİVERSİTESİ",
  "title": "11 ÖĞRETİM ÜYESİ ALACAK",
  "range": "8 Aralık - 22 Aralık",
- "read_at": "2026-12-19T20:32:37Z",
+ "read_at": "2026-12-19T23:02:06Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 11,
@@ -30,11 +30,11 @@
   "apply_where": "https://basvuru.btu.edu.tr",
   "general_conditions": [
    "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki şartları taşımak.",
-   "2547 ve 2914 sayılı Kanun ile ilgili yönetmelik hükümlerine ve Bursa Teknik Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi'ne uygun olmak."
+   "2547 ve 2914 sayılı Kanunlar ile ilgili yönetmelik hükümlerinde ve Bursa Teknik Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi'nde aranan şartları taşımak."
   ],
   "application_rules": [
    "Başvurular yalnızca https://basvuru.btu.edu.tr adresinden yapılacaktır.",
-   "Şahsen veya posta yoluyla yapılacak başvurular kabul edilmeyecektir."
+   "Şahsen ya da posta yoluyla yapılan başvurular kabul edilmeyecektir."
   ],
   "rows": [
    {
@@ -51,7 +51,8 @@
      "Biyomühendislik",
      "Biyoteknoloji"
     ],
-    "degree": "LISANS",
+    "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -74,7 +75,8 @@
      "Geoteknik",
      "Yer Bilimleri ve Mühendisliği"
     ],
-    "degree": "DOKTORA",
+    "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -97,7 +99,8 @@
      "İnşaat Mühendisliği",
      "Yapı Malzemesi"
     ],
-    "degree": "LISANS",
+    "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -119,7 +122,8 @@
     "fields": [
      "Kimya Mühendisliği"
     ],
-    "degree": "LISANS",
+    "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -141,7 +145,8 @@
     "fields": [
      "Makine Mühedisliği"
     ],
-    "degree": "LISANS",
+    "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -165,7 +170,8 @@
      "Elektrik-Elektronik Mühendisliği",
      "Elektronik ve Haberleşme Mühendisliği"
     ],
-    "degree": "LISANS",
+    "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -188,7 +194,8 @@
      "Malzeme Bilimi ve Mühendisliği",
      "Malzeme ve Metalurji Mühendisliği"
     ],
-    "degree": "DOKTORA",
+    "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -211,7 +218,8 @@
      "Mekatronik Mühendisliği",
      "Elektrik-Elektronik Mühendisliği"
     ],
-    "degree": "LISANS",
+    "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -233,7 +241,8 @@
     "fields": [
      "Uluslararası İlişkiler"
     ],
-    "degree": "DOKTORA",
+    "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -256,6 +265,7 @@
      "Sosyoloji"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -277,7 +287,8 @@
     "fields": [
      "Makine Mühendisliği"
     ],
-    "degree": "LISANS",
+    "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -287,10 +298,10 @@
     "age_rule": ""
    }
   ],
-  "notes": "Tabloda sütunlar: K/D (kadro derecesi) ve Ad (adet). A26-03/09 satırında tek sayı (1) K/D sütununda görünüyor, Ad sütunu boş; derece 1, adet 1 alındı. Başvuru bitişi ilanda Resmî Gazete'den itibaren 15. gün saat 23:59 olarak yazılmış, tarihler ilandaki Başvuru Başlama/Bitiş satırlarından alındı. Ön değerlendirme, sınav ve sonuç tarihi ilanda yok. Dipnotlar: Profesör ve doçent kadroları daimi statüdedir; Rektörlük gerekli görürse ilanın her aşamasını iptal edebilir; bilgilendirmeler https://idari.btu.edu.tr/pdb adresinden yapılacak, ayrıca yazılı bildirim yapılmayacaktır. A26-03/07'de 'İngilizce ders verme yeterliliği' istendiği için foreign_language_post true işaretlendi (şüpheli olabilir). Satır 5'te 'Makine Mühedisliği' yazımı belgedeki gibi bırakıldı.",
+  "notes": "Tabloda K/D sütunu kadro derecesi, Ad sütunu kadro adedidir. A26-03/09 satırında tek sayı (1) yazılıdır ve K/D sütununda yer aldığı için derece 1 alındı, adet belirtilmediğinden 1 kabul edildi. A26-03/07 satırında İngilizce ders verme yeterliliği istendiği için yabancı dille eğitim kabul edilip foreign_language_post true yapıldı. Önişlem, sınav ve sonuç tarihleri ilanda yazılı değildir. Satır 05'teki 'Mühedisliği' yazımı ilandaki gibi bırakıldı. Dr. Öğr. Üyesi satırlarında lisans alanı da istenmektedir, en düşük derece olarak doktora yazıldı. Profesör ve doçent kadroları daimi statüdedir. Rektörlük ilanın her aşamasını iptal edebilir. Başvuru ve atama sürecindeki duyurular https://idari.btu.edu.tr/pdb adresinden yapılacak, ayrıca yazılı bildirim yapılmayacaktır.",
   "surum": 1,
-  "talimat": 1,
-  "read_at": "2026-12-19T20:32:37Z",
+  "talimat": 2,
+  "read_at": "2026-12-19T23:02:06Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": []
  },

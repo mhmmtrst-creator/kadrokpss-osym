@@ -4,7 +4,7 @@
  "institution": "GEBZE TEKNİK ÜNİVERSİTESİ",
  "title": "4 ADET ÖĞRETİM ELEMANI ALACAK",
  "range": "7 Aralık - 21 Aralık",
- "read_at": "2026-12-19T20:32:37Z",
+ "read_at": "2026-12-19T23:02:06Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 4,
@@ -26,22 +26,23 @@
   "pre_eval_date": "2026-12-28",
   "exam_date": "2027-01-04",
   "result_date": "2027-01-11",
-  "apply_method": "Şahsen veya posta yoluyla, ilgili birimlere",
-  "apply_where": "Mühendislik Fakültesi Dekanlığı, Temel Bilimler Fakültesi Dekanlığı veya Yer ve Deniz Bilimleri Enstitüsü Müdürlüğü, Gebze Teknik Üniversitesi Rektörlüğü, Gebze/KOCAELİ",
+  "apply_method": "Şahsen veya posta yoluyla",
+  "apply_where": "İlgili birimlerin dekanlık/müdürlük adresleri: Gebze Teknik Üniversitesi Rektörlüğü - Mühendislik Fakültesi Dekanlığı, Temel Bilimler Fakültesi Dekanlığı veya Yer ve Deniz Bilimleri Enstitüsü Müdürlüğü, Gebze/KOCAELİ",
   "general_conditions": [
-   "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki şartları taşımak.",
+   "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinde belirtilen şartları taşımak.",
    "ALES'ten en az 70 puan almış olmak.",
-   "YÖK tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğer bir sınavdan muadili puan almış olmak; ilandaki satırlarda üniversite senatosunun belirlediği daha yüksek dil puanı aranır.",
-   "Merkezi sınav muafiyetinden yararlanmak isteyenlerin ALES puanı ön değerlendirme ve nihai değerlendirmede 70 kabul edilir.",
+   "Merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan muadili puan almış olmak (ilanda her kadro için ayrıca daha yüksek asgari dil puanı belirtilmiştir).",
+   "Merkezi sınav muafiyetinden yararlananların ALES puanı ön ve nihai değerlendirmede 70 kabul edilir.",
    "Araştırma görevlisi kadrosuna başvuranların giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olması gerekir.",
    "Araştırma görevlisi kadrolarına başvuranların tezli yüksek lisans, doktora veya sanatta yeterlik öğrencisi olması gerekir.",
-   "Doktora veya uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarla yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlar için merkezi sınav şartı aranmaz."
+   "Yurt dışından alınmış diplomalar için YÖK denklik belgesi gerekir."
   ],
   "application_rules": [
    "Adaylar eş zamanlı yayınlanan ilanlardan yalnızca bir kadroya başvurabilir; birden fazla kadroya başvuranların tüm başvuruları geçersiz sayılır.",
-   "Belgeler son başvuru gününün mesai bitimine kadar ilanda belirtilen başvuru adreslerine teslim edilmelidir.",
-   "Postadaki gecikmelerden ve eksik belgelerden üniversite sorumlu değildir.",
-   "Şartları taşımayan, ilgili birimlere yapılmayan, süresi içinde yapılmayan veya eksik belgeyle yapılan başvurular işleme alınmaz."
+   "Başvurular ilgili birimlere yapılmalıdır; ilgili birimlere yapılmayan başvurular işleme alınmaz.",
+   "Belgeler son başvuru gününün mesai bitimine kadar başvuru adreslerine teslim edilmelidir.",
+   "Süresi içinde yapılmayan veya eksik belgeyle yapılan başvurular işleme alınmaz.",
+   "Postadaki gecikmelerden ve eksik belgelerden üniversite sorumlu değildir."
   ],
   "rows": [
    {
@@ -61,6 +62,9 @@
      "Kontrol ve Otomasyon Mühendisliği"
     ],
     "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
     "ales_types": [],
     "ales_min": 70,
     "language_min": 75,
@@ -84,6 +88,10 @@
      "Organik Kimya"
     ],
     "degree": "LISANS",
+    "study": [
+     "YL",
+     "DOKTORA"
+    ],
     "ales_types": [],
     "ales_min": 70,
     "language_min": 65,
@@ -106,6 +114,9 @@
      "Moleküler Biyoloji ve Genetik"
     ],
     "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
     "ales_types": [],
     "ales_min": 70,
     "language_min": 65,
@@ -130,6 +141,9 @@
      "Yer ve Deniz Bilimleri"
     ],
     "degree": "LISANS",
+    "study": [
+     "DOKTORA"
+    ],
     "ales_types": [],
     "ales_min": 70,
     "language_min": 65,
@@ -139,10 +153,10 @@
     "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
    }
   ],
-  "notes": "Başlangıç tarihi 'Resmi Gazete'de yayımlandığı tarih' olarak yazıldığı için boş bırakıldı. Son başvuru günü 'mesai bitimine kadar' denmiş, saat yazılmadığından 17:00 varsayıldı. ALES türü belirtilmemiş. Satırlardaki dil puanları (75, 65) üniversite senatosunun belirlediği asgari puanlardır. Genel şartlardaki 50 puan bunların altında kalır. Yer ve Deniz Bilimleri satırında bölüm '-' olarak yazılmış, boş bırakıldı. Lisans derecesi, ilanda satırın istediği en düşük mezuniyet olarak alındı.",
+  "notes": "Duyuru başlama tarihi 'Resmi Gazete'de yayımlandığı tarih' olarak yazıldığından apply_start boş bırakıldı. Son başvuru 'mesai bitimine kadar' yazıldığı için kapanış saati 17:00 varsayıldı, ilanda saat yazmıyor. ALES türü belirtilmemiş. 20261209 için yüksek lisans mezuniyeti de isteniyor ancak en düşük derece LISANS olarak alındı. ALES için ilanda 70 yazıyor; dil puanı her satırın kendi DİL sütunundan alındı.",
   "surum": 1,
-  "talimat": 1,
-  "read_at": "2026-12-19T20:32:37Z",
+  "talimat": 2,
+  "read_at": "2026-12-19T23:02:06Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": []
  },

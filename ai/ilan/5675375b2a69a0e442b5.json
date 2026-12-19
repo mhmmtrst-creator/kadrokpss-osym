@@ -139,18 +139,18 @@
   "apply_method": "https://basvuru.btu.edu.tr adresinden elektronik ortamda",
   "apply_where": "https://basvuru.btu.edu.tr",
   "general_conditions": [
-   "657 sayılı Kanunun 48. maddesindeki genel şartları taşımak.",
-   "ALES'ten en az 70 puan almış olmak.",
-   "YÖK tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puana denk puan almış olmak.",
-   "Merkezi sınav muafiyetinden yararlananların ALES puanı ön ve nihai değerlendirmede 70 kabul edilir.",
+   "657 sayılı Kanunun 48 inci maddesindeki genel şartları taşımak gerekir.",
+   "Araştırma Görevlisi adaylarının ALES'ten en az 70 puan almış olması gerekir.",
+   "Yükseköğretim Kurulunca kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puana denk puan almış olmak gerekir.",
+   "Merkezi sınav muafiyetinden yararlananların ALES puanı ön değerlendirme ve nihai değerlendirmede 70 kabul edilir.",
    "Araştırma Görevlisi adaylarının ilgili lisansüstü programda öğrenci olması gerekir; aynı anda birden fazla lisansüstü programa kayıtlı olunamaz (tezsiz yüksek lisans hariç).",
-   "Araştırma Görevlisi kadroları 2547 sayılı Kanunun 50/d maddesine göre alınır."
+   "Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelikteki şartlar sağlanmalıdır."
   ],
   "application_rules": [
-   "Başvurular yalnızca https://basvuru.btu.edu.tr adresinden yapılır; şahsen veya posta yoluyla başvuru kabul edilmez.",
+   "Başvurular yalnızca https://basvuru.btu.edu.tr adresinden elektronik ortamda yapılır; şahsen veya posta yoluyla başvuru kabul edilmez.",
    "Başvuru sistemi son başvuru gününde saat 23:59'da otomatik olarak kapanır.",
    "Aynı anda birden fazla lisansüstü programa kayıtlı olan adayın başvurusu geçersiz sayılır.",
-   "Atanmaya hak kazanan adaylar e-Devletten alınan diploma ve öğrenci belgelerinin aslını veya onaylısını teslim etmek zorundadır."
+   "E-Devletten alınan karekodlu diploma ve öğrenci belgeleri başvuruda kullanılabilir; atanmaya hak kazananlar belgelerin aslını veya onaylısını teslim etmek zorundadır."
   ],
   "rows": [
    {
@@ -170,6 +170,9 @@
      "Kontrol ve Otomasyon Mühendisliği"
     ],
     "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
     "ales_types": [
      "SAYISAL"
     ],
@@ -203,6 +206,9 @@
      "Endüstri Mühendisliği"
     ],
     "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
     "ales_types": [
      "SAYISAL"
     ],
@@ -233,6 +239,9 @@
      "Yapay Zeka"
     ],
     "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
     "ales_types": [
      "SAYISAL"
     ],
@@ -244,10 +253,10 @@
     "age_rule": ""
    }
   ],
-  "notes": "Ön değerlendirme, sınav ve sonuç tarihleri belgede açıkça yazılıdır. Sınav saati 10:00. Her satırda lisans mezunluğu ve ilgili alanda tezli yüksek lisans öğrenciliği aranıyor; öğrencilik durumu derece sayılmadığından degree LISANS alındı. Yaş sınırı belirtilmemiştir.",
+  "notes": "Satırlarda ALES türü 'SAY' (Sayısal) olarak yazılı. Yaş sınırı ilanda belirtilmemiştir. Tablodaki faculty/bölüm/ABD hücresindeki üç satır sırasıyla faculty, department, division olarak alınmıştır.",
   "surum": 1,
-  "talimat": 1,
-  "read_at": "2026-12-19T20:32:37Z",
+  "talimat": 2,
+  "read_at": "2026-12-19T23:02:06Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": []
  }
