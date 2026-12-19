@@ -55,6 +55,17 @@ def document(j: dict) -> str:
     if isinstance(months, int) and not isinstance(months, bool) and months > 0:  # e-Şube'nin "meslekte deneyim süresi" alanı
         y, m = divmod(months, 12)
         lines.append("Meslekte deneyim: en az " + " ".join(s for s in (f"{y} yıl" if y else "", f"{m} ay" if m else "") if s))
+    groups: dict = {}  # e-Şube'nin "öğrenim / bölüm" tablosu (Mac'e özel alan): düzeye göre, sayfadaki sırayla
+    for p in j.get("programs") or []:
+        if isinstance(p, dict) and isinstance(p.get("name"), str) and p["name"].strip():
+            names = groups.setdefault((p.get("level") or "").strip() if isinstance(p.get("level"), str) else "", [])
+            name = " ".join(w if w not in ("Ve", "İle") else w.replace("İ", "i").lower()  # "ELEKTRİK-ELEKTRONİK" → "Elektrik-Elektronik"
+                            for w in ("-".join(tr_title(x) for x in w.split("-")) for w in p["name"].split()))
+            if name not in names:
+                names.append(name)
+    if groups:
+        lines.append("Aranan öğrenim ve bölümler (e-Şube alanı): " + " / ".join(
+            (f"{lv}: " if lv else "Düzey belirtilmemiş: ") + "; ".join(ns) for lv, ns in groups.items()))
     lines +=["İlanın özel şartları:", " ".join((j.get("specialTerms") or "").split())]
     return "\n".join(lines)
 

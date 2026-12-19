@@ -51,11 +51,13 @@ SAVE_EVERY = 10         # ilan sayfası okunurken liste bu kadar sayfada bir kay
 # Mac'e özel ilan ayrıntıları (2026-12-19): telefonların bilmediği alanlar liste.json'a yazılmaz (iki uygulamadaki
 # IskurMacParityTest "Mac yalnızca telefonun alan adlarını yazar" der), ayrinti.json'da ilan numarasıyla saklanır.
 #   experienceMonths  ilan sayfasının "meslekte deneyim süresi" alanı, ay olarak (yıl × 12 + ay); aranmıyorsa yok
+#   programs          ilan sayfasının "öğrenim / bölüm" tablosu, sayfadaki sırayla, tekrarsız: [{"level": "Lisans", "name":
+#                     "İŞLETME"}, …] (düzey o satırda yoksa ""); tablo yoksa yok
 #   detailVersion     sayfayı okuyan ayrıştırıcının sürümü; DETAIL_V'den eskiyse sayfa bir kez yeniden okunur (sayfa
 #                     okunana kadar saklanan ayrıntılar yerinde kalır; normal sıra ve MAX_DETAILS sınırıyla)
 AYRINTI = OUT / "ayrinti.json"
-DETAIL_V = 2            # 1: deneyim alanı okunmadan (2026-12-18), 2: deneyim süresiyle (2026-12-19)
-MAC_ONLY = ("experienceMonths", "detailVersion")
+DETAIL_V = 3            # 1: deneyim alanı okunmadan (2026-12-18), 2: deneyim süresiyle, 3: bölüm tablosuyla (2026-12-19)
+MAC_ONLY = ("experienceMonths", "programs", "detailVersion")
 
 # Java'nın \d ve \s'i yalnızca ASCII'dir (Kotlin Regex); Python'unkiler Unicode. Aynı olsun diye açık yazılır.
 D = "[0-9]"
@@ -210,7 +212,7 @@ def new_job(**kw) -> dict:
          "ilce": "", "deadline": None, "minEducation": None, "maxEducation": None, "method": "UNKNOWN", "scoreType": None,
          "specialTerms": None, "detailLoaded": False, "detailKey": "",
          "kind": None, "reading": None, "kodlu": None, "kod": None,  # bu dördü: uygunluk.py (kapalıyken hep boş, yazılmaz)
-         "experienceMonths": None, "detailVersion": None}  # Mac'e özel (MAC_ONLY): liste.json'a değil ayrinti.json'a
+         "experienceMonths": None, "programs": None, "detailVersion": None}  # Mac'e özel (MAC_ONLY): liste.json'a değil ayrinti.json'a
     j.update(kw)
     return j
 
@@ -404,6 +406,23 @@ def experience(doc) -> int | None:
     return best if 0 < best <= 600 else None
 
 
+def programs(doc) -> list | None:
+    """Aranan öğrenim ve bölümler: her tablo satırında "<span …ctlGenelBolumAdiLabel>İŞLETME</span>" ve aynı satırda
+    "<span …ctlGenelOgrenimSeviyesiLabel>Lisans</span>". Sayfadaki sırayla, tekrarsız; bölüm adı boş satır atlanır, düzeyi
+    olmayan satırın düzeyi "". Hiç bölüm yoksa None."""
+    out: list = []
+    for b in doc.select(_ends("span", "ctlGenelBolumAdiLabel")):
+        name = " ".join(text(b).split())
+        if not name:
+            continue
+        row = b.find_parent("tr") or b.parent
+        lv = row.select_one(_ends("span", "ctlGenelOgrenimSeviyesiLabel")) if row is not None else None
+        rec = {"level": " ".join(text(lv).split()) if lv is not None else "", "name": name}
+        if rec not in out:
+            out.append(rec)
+    return out or None
+
+
 def detail(job: dict, doc) -> dict:
     """IskurParser.detail: ilanın kendi sayfasındaki alanlar (telefonla birebir; Mac'e özel alanlar mac_detail'de)."""
     def span(suffix: str) -> str | None:
@@ -429,7 +448,7 @@ def detail(job: dict, doc) -> dict:
 def mac_detail(job: dict, doc) -> dict:
     """detail + Mac'e özel alanlar (MAC_ONLY): pipeline sayfayı bununla okur."""
     j = detail(job, doc)
-    j.update(experienceMonths=experience(doc), detailVersion=DETAIL_V)
+    j.update(experienceMonths=experience(doc), programs=programs(doc), detailVersion=DETAIL_V)
     return j
 
 
@@ -608,6 +627,10 @@ def load_side() -> dict:
             rec["detailVersion"] = x["detailVersion"]
         if isinstance(x.get("experienceMonths"), int) and not isinstance(x.get("experienceMonths"), bool) and x["experienceMonths"] > 0:
             rec["experienceMonths"] = x["experienceMonths"]
+        ps = x.get("programs")
+        if isinstance(ps, list) and ps and all(isinstance(p, dict) and set(p) == {"level", "name"} and isinstance(p["level"], str)
+                                               and isinstance(p["name"], str) and p["name"].strip() for p in ps):
+            rec["programs"] = [{"level": p["level"], "name": p["name"]} for p in ps]
         if rec:
             out[i] = rec
     return out
@@ -619,7 +642,7 @@ def dumps_side(jobs: list) -> str:
     for j in sorted(jobs, key=lambda x: x["id"]):
         rec = {k: j.get(k) for k in MAC_ONLY if j.get(k) is not None}
         if j.get("detailLoaded") and rec:
-            rows.append(f"{json.dumps(j['id'])}: {json.dumps(rec, sort_keys=True, separators=(',', ':'))}")
+            rows.append(f"{json.dumps(j['id'])}: {json.dumps(rec, ensure_ascii=False, sort_keys=True, separators=(',', ':'))}")
     body = ",\n".join(rows)
     return '{"v": 1, "jobs": {\n' + body + ("\n" if rows else "") + "}}\n"
 

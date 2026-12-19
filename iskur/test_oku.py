@@ -118,6 +118,47 @@ class ParserTest(unittest.TestCase):
         self.assertIsNone(exp(row("99", "")))  # not believable
         self.assertIsNone(exp(""))  # no field at all
 
+    def test_the_program_table(self):
+        def row(n, name, level="Lisans", unit=""):
+            p = f"x_repeaterOgrGenelFakulte_ctl{n:02d}_"
+            return (f'<tr class="FGridTableRow"><td><span id="{p}ctlGenelBirimAdiLabel">{unit}</span></td>'
+                    f'<td><span id="{p}ctlGenelBolumAdiLabel">{name}</span></td>'
+                    f'<td><span id="{p}ctlGenelOgrenimSeviyesiLabel">{level}</span></td></tr>')
+        def progs(*rows):
+            return oku.programs(oku.parse('<span id="a_ctlGenelSartlar">x</span><table>' + "".join(rows) + "</table>"))
+        self.assertEqual([{"level": "Lisans", "name": "EKONOMİ VE FİNANS"}, {"level": "Lisans", "name": "İŞLETME"},
+                          {"level": "", "name": "İKTİSAT"}, {"level": "Önlisans", "name": "İŞLETME"}],
+                         progs(row(1, "EKONOMİ VE FİNANS"), row(3, " İŞLETME "), row(5, ""), row(7, "İŞLETME"),
+                               row(9, "İKTİSAT", ""), row(11, "İŞLETME", "Önlisans")))
+        self.assertIsNone(progs())
+        self.assertIsNone(progs(row(1, "")))
+        doc = oku.parse('<span id="a_ctlMeslekLabel">Uzman Yardımcısı</span><table>' + row(1, "HUKUK") + "</table>")
+        j = oku.mac_detail(oku.new_job(id="1", detailKey="k"), doc)
+        self.assertEqual(([{"level": "Lisans", "name": "HUKUK"}], 3), (j["programs"], j["detailVersion"]))
+        self.assertIsNone(oku.detail(oku.new_job(id="1", detailKey="k"), doc)["programs"])  # the phone's parser is unchanged
+        self.assertIsNone(oku.mac_detail(oku.new_job(id="1", detailKey="k"), page("detail_2026-12-18.html"))["programs"])
+
+    def test_the_programs_go_through_the_side_file(self):
+        saved = oku.AYRINTI
+        with tempfile.TemporaryDirectory() as d:
+            oku.AYRINTI = Path(d) / "ayrinti.json"
+            try:
+                ps = [{"level": "Lisans", "name": "EKONOMİ VE FİNANS"}, {"level": "", "name": "İŞLETME"}]
+                js = [oku.new_job(id="2", detailLoaded=True, programs=ps, experienceMonths=12, detailVersion=3),
+                      oku.new_job(id="1", detailLoaded=True, detailVersion=3)]
+                text = oku.dumps_side(js)
+                self.assertIn('"2": {"detailVersion":3,"experienceMonths":12,"programs":[{"level":"Lisans","name":"EKONOMİ VE FİNANS"}', text)
+                oku.AYRINTI.write_text(text, encoding="utf-8")
+                self.assertEqual({"1": {"detailVersion": 3}, "2": {"detailVersion": 3, "experienceMonths": 12, "programs": ps}},
+                                 oku.load_side())
+                self.assertNotIn("programs", json.dumps(oku.out_job(js[0])))
+                for bad in ([], "İŞLETME", [{"level": "Lisans"}], [{"level": 3, "name": "X"}], [{"level": "", "name": " "}],
+                            [{"level": "", "name": "X", "extra": 1}], [ps[0], "X"]):
+                    oku.AYRINTI.write_text(json.dumps({"v": 1, "jobs": {"5": {"detailVersion": 3, "programs": bad}}}), encoding="utf-8")
+                    self.assertEqual({"5": {"detailVersion": 3}}, oku.load_side(), bad)
+            finally:
+                oku.AYRINTI = saved
+
     def test_the_parity_file_is_what_the_parser_gives(self):
         self.assertEqual(json.loads(PARITY.read_text(encoding="utf-8")), parity())
 

@@ -69,6 +69,22 @@ class Text(unittest.TestCase):
         self.assertNotEqual(u.key(plain), u.key(u.document(job(1, experienceMonths=60))))  # read again by itself
         self.assertEqual(plain, u.document(job(1, experienceMonths=0)))
 
+    def test_the_program_table_is_a_line_of_its_own(self):
+        plain = u.document(job(1))
+        # A key that existed before the programs field must not change (frozen 2026-12-19, with the experience line).
+        self.assertEqual("7b725e9f49c6d3227d99", u.key(plain))
+        for none in (None, [], [{"level": "Lisans", "name": "  "}], ["İŞLETME"]):
+            self.assertEqual(plain, u.document(job(1, programs=none)))
+        ps = [{"level": "Lisans", "name": "EKONOMİ VE FİNANS"}, {"level": "Lisans", "name": "İŞLETME"},
+              {"level": "Önlisans", "name": "MUHASEBE VE VERGİ UYGULAMALARI"}, {"level": "Lisans", "name": "İKTİSAT"},
+              {"level": "", "name": "BİLGİSAYAR İLE ÇİZİM"}, {"level": "Lisans", "name": "işletme"}]
+        d = u.document(job(1, programs=ps))
+        self.assertIn("\nAranan öğrenim ve bölümler (e-Şube alanı): Lisans: Ekonomi ve Finans; İşletme; İktisat"
+                      " / Önlisans: Muhasebe ve Vergi Uygulamaları / Düzey belirtilmemiş: Bilgisayar ile Çizim\nİlanın özel şartları:", d)
+        self.assertNotEqual(u.key(plain), u.key(d))
+        with_exp = u.document(job(1, experienceMonths=12, programs=ps[:1]))
+        self.assertIn("\nMeslekte deneyim: en az 1 yıl\nAranan öğrenim ve bölümler (e-Şube alanı): Lisans: Ekonomi ve Finans\n", with_exp)
+
     def test_turkish_names(self):
         self.assertEqual([u.tr_title(s) for s in ("KIRKLARELİ", "İSTANBUL", "AĞRI", "ŞANLIURFA")],
                          ["Kırklareli", "İstanbul", "Ağrı", "Şanlıurfa"])
