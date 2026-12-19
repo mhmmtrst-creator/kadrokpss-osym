@@ -158,22 +158,29 @@ def finish(rec: dict, j: dict, today: dt.date, gate=None) -> dict | None:
     return rec
 
 
-def kinds(site, left) -> dict:
-    """{ilan no: tür}: e-Şube'nin İlan Türü süzgeciyle dört arama. Yarıda kalan aramanın ilanları türsüz kalır."""
+def kinds(site, left, ids) -> dict:
+    """{ilan no: tür}: e-Şube'nin İlan Türü süzgeciyle üç küçük arama (engelli, eski hükümlü, TMY). Üçü de sonuna kadar
+    okunduysa hiçbirinde çıkmayan ilan geneldir; biri yarıda kaldıysa çıkmayanlar türsüz kalır (telefon Tam Uygun göstermez)."""
     import oku
     found: dict = {}
     twice = set()
+    whole = True
     for value, kind in KINDS:
-        if left() < 30:
-            break
-        first = site.search_kamu({KIND_FIELD: value})
-        read = oku.kamu_pages(first, site.next_page, left)
-        if not read.get("complete"):
+        if kind == "GENERAL":
             continue
+        if left() < 30:
+            whole = False
+            break
+        read = oku.kamu_pages(site.search_kamu({KIND_FIELD: value}), site.next_page, left)
+        whole = whole and bool(read.get("complete"))
         for j in read.get("jobs") or []:
-            (twice if j["id"] in found and found[j["id"]] != kind else set()).add(j["id"])
+            if found.get(j["id"], kind) != kind:
+                twice.add(j["id"])
             found[j["id"]] = kind
-    return {i: k for i, k in found.items() if i not in twice}
+    out = {i: k for i, k in found.items() if i not in twice}
+    if whole:
+        out.update({i: "GENERAL" for i in ids if i not in found})
+    return out
 
 
 def stored(k: str, store: Path) -> dict | None:
@@ -192,7 +199,7 @@ def apply(doc: dict, prev: dict | None, *, full: bool, site=None, left=lambda: 1
     kind_of = None
     if full and site is not None:
         try:
-            kind_of = kinds(site, left)
+            kind_of = kinds(site, left, [j["id"] for j in doc["jobs"]])
         except Exception as e:  # noqa: BLE001 - tür okunamadıysa eldeki kalır
             log(f"uygunluk: ilan türleri okunamadı ({type(e).__name__})")
     made = waiting = 0

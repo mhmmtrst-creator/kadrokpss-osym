@@ -41,10 +41,10 @@ KAMU_SEARCH = ESUBE + "/Istihdam/AcikIsIlanAra.aspx"
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36 KadroKPSS"
 
 V = 1
-MAX_PAGES = 20          # IskurParser.MAX_PAGES
+MAX_PAGES = 150         # telefonun kendi okuması 20 sayfada durur (IskurParser.MAX_PAGES); Mac toplu alımda (binlerce ilan) da okur
 PACE = 0.7              # saniye, IskurRepository PACE_MS
 FULL_READ_HOURS = 6     # bu kadar saatte bir, hafif kontrol ne derse desin, bütün liste
-MAX_DETAILS = 40        # bir çalıştırmada en çok bu kadar ilan sayfası
+MAX_DETAILS = 80        # bir çalıştırmada en çok bu kadar ilan sayfası (süre biterse kalanı sonraki çalıştırmada)
 PULSE_HOURS = 2         # saglik.json en az bu kadar saatte bir yazılır (nabız)
 SAVE_EVERY = 10         # ilan sayfası okunurken liste bu kadar sayfada bir kaydedilir
 

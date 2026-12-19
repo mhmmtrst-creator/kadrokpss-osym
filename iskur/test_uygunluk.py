@@ -129,6 +129,40 @@ class Apply(unittest.TestCase):
             self.assertEqual(doc["jobs"][0]["kind"], "DISABLED")
 
 
+class Kinds(unittest.TestCase):
+    class Site:
+        def __init__(self, by_kind):
+            self.by_kind, self.asked = by_kind, []
+
+        def search_kamu(self, extra=None):
+            self.asked.append(extra[u.KIND_FIELD])
+            return self.by_kind.get(extra[u.KIND_FIELD])
+
+        def next_page(self, shown, target):
+            raise AssertionError("tek sayfa")
+
+    def kinds(self, by_kind, complete=True, left=lambda: 1e9):
+        real = oku.kamu_pages
+        oku.kamu_pages = lambda first, nxt, time_left: {"jobs": [{"id": i} for i in first or []], "complete": complete}
+        try:
+            site = self.Site(by_kind)
+            return u.kinds(site, left, ["1", "2", "3", "4"]), site.asked
+        finally:
+            oku.kamu_pages = real
+
+    def test_three_small_searches_and_the_rest_is_general(self):
+        got, asked = self.kinds({"10": ["2"], "13": ["3"]})
+        self.assertEqual(asked, ["10", "13", "15"])               # genel araması yapılmaz
+        self.assertEqual(got, {"1": "GENERAL", "2": "DISABLED", "3": "EX_CONVICT", "4": "GENERAL"})
+
+    def test_an_unfinished_search_leaves_the_rest_unknown(self):
+        self.assertEqual(self.kinds({"10": ["2"]}, complete=False)[0], {"2": "DISABLED"})
+        self.assertEqual(self.kinds({"10": ["2"]}, left=lambda: 5)[0], {})
+
+    def test_a_job_under_two_kinds_stays_unknown(self):
+        self.assertEqual(self.kinds({"10": ["2"], "13": ["2"]})[0], {"1": "GENERAL", "3": "GENERAL", "4": "GENERAL"})
+
+
 class Off(unittest.TestCase):
     def test_switched_off_the_list_is_written_as_before(self):
         self.assertFalse(u.UYGUNLUK)

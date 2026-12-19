@@ -16,6 +16,8 @@ sys.path.insert(0, str(HERE))  # python -I betiğin klasörünü yola eklemez
 
 import oku  # noqa: E402
 
+oku.MAX_DETAILS = 40  # testler 45 ilanla dener: bir çalıştırmada 40 ilan sayfası, kalanı sonrakinde (canlıda 80)
+
 DATA = HERE / "test_veri"
 PARITY = DATA / "uyum_2026-12-18.json"
 
