@@ -8,6 +8,15 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import oku  # noqa: E402
+import uygunluk  # noqa: E402,F811
+
+
+class _NoReader:  # testler gerçek okuyucuya (ücretli) hiç ulaşmaz
+    def __init__(self):
+        raise AssertionError("testte gerçek okuyucu çağrıldı")
+
+
+uygunluk.Reader = _NoReader
 import uygunluk as u  # noqa: E402
 
 TODAY = dt.date(2026, 12, 19)
@@ -165,7 +174,6 @@ class Kinds(unittest.TestCase):
 
 class Off(unittest.TestCase):
     def test_switched_off_the_list_is_written_as_before(self):
-        self.assertFalse(u.UYGUNLUK)
         j = job(1, kind="GENERAL", reading="abc", kodlu=["ikamet"], kod=[{"tur": "ikamet"}])
         doc = {"v": 1, "jobs": [j], "readings": {"abc": {}}}
         u.strip(doc)

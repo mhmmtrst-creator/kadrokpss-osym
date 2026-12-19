@@ -15,6 +15,16 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))  # python -I betiğin klasörünü yola eklemez
 
 import oku  # noqa: E402
+import uygunluk  # noqa: E402
+
+
+class _NoReader:  # testler gerçek okuyucuya (ücretli) hiç ulaşmaz
+    def __init__(self):
+        raise AssertionError("testte gerçek okuyucu çağrıldı")
+
+
+uygunluk.Reader = _NoReader
+uygunluk.UYGUNLUK = False  # bu dosya listenin kendisini dener; uygunluk test_uygunluk.py'de
 
 oku.MAX_DETAILS = 40  # testler 45 ilanla dener: bir çalıştırmada 40 ilan sayfası, kalanı sonrakinde (canlıda 80)
 

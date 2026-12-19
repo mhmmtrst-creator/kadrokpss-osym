@@ -737,7 +737,8 @@ def main(argv=None) -> int:
         mb = r["bytes"] / 1e6
         if r["ok"]:
             kind = "bütün liste okundu" if r["full"] else "hafif kontrol, değişiklik yok"
-            print(f"İŞKUR: {kind}, {r['jobs']} ilan, {r['details']} ilan sayfası, {r['requests']} istek, {mb:.2f} MB, {r['seconds']} sn")
+            print(f"İŞKUR: {kind}, {r['jobs']} ilan, {r['details']} ilan sayfası, {r['requests']} istek, {mb:.2f} MB, {r['seconds']} sn"
+                  + (f" | uygunluk: {r['uygunluk']['okunan']} yeni okuma, {r['uygunluk']['bekleyen']} bekleyen, türü bilinen {r['uygunluk']['tur']}" if r.get("uygunluk") else ""))
         else:
             print(f"İŞKUR okunamadı: {r['error']} ({r['requests']} istek, {mb:.2f} MB, {r['seconds']} sn); önceki liste kaldı")
     except BaseException as e:  # noqa: BLE001 - okuma işi asla durmaz

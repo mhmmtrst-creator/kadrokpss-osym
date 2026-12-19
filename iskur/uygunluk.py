@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""İŞKUR ilanlarının uygunluk okuması (2026-12-19): KAPALI kurulur (UYGUNLUK = False), açılması kullanıcının sözüyle.
+"""İŞKUR ilanlarının uygunluk okuması (2026-12-19): UYGUNLUK anahtarıyla açılır/kapanır (kapatmak için False + gönder).
 
 Kural: Mac okur, telefon hesaplar. Her İŞKUR ilanı memur ilanlarının okuma biçimine (ai/ilan/<id>.json ile aynı şema, tek kadro)
 çevrilir; telefon aynı motorla uygunluğu hesaplar. Yeni anahtarlar yalnızca ai/iskur/liste.json'a eklenir (v değişmez; mağazadaki
@@ -22,7 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OKUMA = ROOT / "ai" / "iskur" / "okuma"
 
-UYGUNLUK = False        # False: liste bugünkü gibi yazılır, e-Şube'ye ek istek ve okuma harcaması yoktur
+UYGUNLUK = True         # açıldı 2026-12-19 (kullanıcı: "Evet, aç"). False: liste eskisi gibi yazılır, ek istek ve okuma harcaması olmaz
 MAX_READS = 12          # bir çalıştırmada en çok bu kadar yeni okuma
 READ_SECONDS = 45       # bir okuma için kalması gereken süre
 EXTRA = ("kind", "reading", "kodlu", "kod")
@@ -192,9 +192,10 @@ def stored(k: str, store: Path) -> dict | None:
 
 
 def apply(doc: dict, prev: dict | None, *, full: bool, site=None, left=lambda: 1e9, today: dt.date | None = None, reader=None,
-          gate=None, store: Path = OKUMA, log=print) -> dict:
+          gate=None, store: Path | None = None, log=print) -> dict:
     """doc'un ilanlarına tür, okuma ve kod yazar; doc["readings"] kullanılan okumalardır. Sonuç: {"okunan", "bekleyen", "tur"}."""
     today = today or dt.date.today()
+    store = store or OKUMA
     old = {j["id"]: j for j in (prev or {}).get("jobs") or []}
     kind_of = None
     if full and site is not None:
