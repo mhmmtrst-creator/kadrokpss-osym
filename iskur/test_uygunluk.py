@@ -191,6 +191,23 @@ class KindsWhen(unittest.TestCase):
             u.kinds = real
 
 
+class Kpss(unittest.TestCase):
+    def test_the_score_type_follows_the_level_when_the_list_gives_none(self):
+        j = job(1, method="KPSS")
+        r = raw(j)
+        self.assertEqual(u.with_kpss(r, j)["result"]["positions"][0]["kpss_types"], ["P94"])
+        self.assertEqual(r["result"]["positions"][0]["kpss_types"], [])                       # saklanan okuma değişmez
+        r["result"]["positions"][0]["education"] = ["ONLISANS", "LISANS"]
+        self.assertEqual(u.with_kpss(r, j)["result"]["positions"][0]["kpss_types"], ["P93", "P3"])
+        r["result"]["positions"][0]["education"] = []
+        self.assertEqual(u.with_kpss(r, j)["result"]["positions"][0]["kpss_types"], [])       # düzey bilinmiyor: dokunulmaz
+        self.assertEqual(u.with_kpss(raw(j), job(1))["result"]["positions"][0]["kpss_types"], [])  # kura ilanı
+        with tempfile.TemporaryDirectory() as t:
+            doc = {"v": 1, "jobs": [j]}
+            u.apply(doc, None, full=False, today=TODAY, reader=Reads(), gate=lambda r, d: {}, store=Path(t), log=lambda *_: None)
+            self.assertEqual(doc["readings"][j["reading"]]["result"]["positions"][0]["kpss_types"], ["P94"])
+
+
 class Off(unittest.TestCase):
     def test_switched_off_the_list_is_written_as_before(self):
         j = job(1, kind="GENERAL", reading="abc", kodlu=["ikamet"], kod=[{"tur": "ikamet"}])

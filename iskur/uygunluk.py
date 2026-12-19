@@ -91,6 +91,23 @@ def with_limit(rec: dict, j: dict) -> dict:
     return rec
 
 
+KPSS_OF = {"ORTAOGRETIM": "P94", "ONLISANS": "P93", "LISANS": "P3"}
+
+
+def with_kpss(rec: dict, j: dict) -> dict:
+    """KPSS sıralamasıyla alımda e-Şube puan türünü yazmıyorsa: işçi alım yönetmeliği gereği ortaöğretim P94, ön lisans P93,
+    lisans P3. Öğrenim düzeyi okunamadıysa dokunulmaz (telefon 'kontrol edin' der). Saklanan okuma değişmez: kopyası döner."""
+    posts = (rec.get("result") or {}).get("positions") or []
+    if j.get("method") != "KPSS" or len(posts) != 1 or posts[0].get("kpss_types"):
+        return rec
+    types = [KPSS_OF[e] for e in posts[0].get("education") or [] if e in KPSS_OF]
+    if not types or len(types) != len(posts[0].get("education") or []):
+        return rec
+    rec = json.loads(json.dumps(rec))
+    rec["result"]["positions"][0]["kpss_types"] = types
+    return rec
+
+
 def _tools():
     yz = str(ROOT / "yapay_zeka")
     if yz not in sys.path:
@@ -213,7 +230,7 @@ def apply(doc: dict, prev: dict | None, *, full: bool, site=None, left=lambda: 1
         if not j.get("detailLoaded"):
             continue
         k = key(document(j))
-        rec = readings.get(k) or stored(k, store)
+        rec = stored(k, store)
         if rec is None:
             if made >= MAX_READS or left() < READ_SECONDS:
                 waiting += 1
@@ -238,7 +255,7 @@ def apply(doc: dict, prev: dict | None, *, full: bool, site=None, left=lambda: 1
             made += 1
         if rec.get("okunamadi"):
             continue
-        readings[k] = rec
+        readings[k] = with_kpss(rec, j)
         j["reading"] = k
     doc["readings"] = readings
     return {"okunan": made, "bekleyen": waiting, "tur": sum(1 for j in doc["jobs"] if j.get("kind"))}
