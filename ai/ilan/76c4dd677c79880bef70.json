@@ -4,7 +4,7 @@
  "institution": "BOLU ABANT İZZET BAYSAL ÜNİVERSİTESİ",
  "title": "64 ÖĞRETİM ÜYESİ ALACAK",
  "range": "16 Aralık - 30 Aralık",
- "read_at": "2026-12-19T20:03:51Z",
+ "read_at": "2026-12-19T22:34:13Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 64,
@@ -26,19 +26,19 @@
   "pre_eval_date": "",
   "exam_date": "",
   "result_date": "",
-  "apply_method": "https://ubys.ibu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?sistemgiristip=1 adresinden elektronik ortamda; profesör ve doçent kadroları için ayrıca fiziki dosya ve USB bellek teslimi",
-  "apply_where": "https://ubys.ibu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?sistemgiristip=1 (Üniversite Bilgi Yönetim Sistemi); profesör ve doçent kadroları için Personel Daire Başkanlığı, doktor öğretim üyesi kadroları için ilgili birim",
+  "apply_method": "Üniversite Bilgi Yönetim Sistemi üzerinden elektronik ortamda; ayrıca fiziki dosya ve USB bellek teslimi",
+  "apply_where": "https://ubys.ibu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?sistemgiristip=1 ; Personel Daire Başkanlığı (profesör ve doçent), ilgili birim (doktor öğretim üyesi)",
   "general_conditions": [
-   "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinde belirtilen şartları sağlamış olmak.",
-   "2547 sayılı Kanun ile Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ve Üniversitenin Akademik Yükseltilme ve Atanma Yönergesi hükümlerine uygun olmak.",
+   "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki şartları sağlamış olmak.",
+   "2547 sayılı Kanun, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ve Üniversite Akademik Yükseltilme ve Atanma Yönergesi şartlarını taşımak.",
    "Yurt dışından alınan diplomaların Üniversitelerarası Kurulca denkliğinin onaylanmış olması gerekir."
   ],
   "application_rules": [
-   "Başvurular Üniversite Bilgi Yönetim Sistemi üzerinden elektronik ortamda yapılmalıdır.",
-   "Profesör ve doçent kadrolarına başvuranlar, elektronik sisteme yükledikleri belgelerin 1 nüshasını fiziki dosya olarak ve dijital kopyaları içeren 1 USB bellek ile başvuru süresi içinde Personel Daire Başkanlığına teslim etmelidir.",
-   "Doktor öğretim üyesi kadrolarına başvuranlar, elektronik sisteme yükledikleri belgelerin 1 nüshasını fiziki dosya olarak ve dijital kopyaları içeren 1 USB bellek ile ilgili birime teslim etmelidir.",
-   "Fiziki dosya ve dijital kopyanın teslimi elektronik başvuru yükümlülüğünü ortadan kaldırmaz; elektronik başvuru da tamamlanmalıdır.",
-   "Başvuru usul ve esaslarına uyulmayan başvurular değerlendirmeye alınmaz."
+   "Başvurular Üniversite Bilgi Yönetim Sistemi üzerinden elektronik ortamda yapılır, E-Devlet karekodlu belgeler kabul edilir.",
+   "Profesör ve doçent kadrolarına başvuranlar elektronik sisteme yükledikleri belgelerin 1 nüshasını fiziki dosya ve dijital kopyaları içeren 1 USB bellek ile başvuru süresi içinde Personel Daire Başkanlığına teslim etmelidir.",
+   "Doktor öğretim üyesi kadrolarına başvuranlar elektronik sisteme yükledikleri belgelerin 1 nüshasını fiziki dosya ve dijital kopyaları içeren 1 USB bellek ile ilgili birime teslim etmelidir.",
+   "Fiziki dosya ve dijital kopya teslimi elektronik başvuru yükümlülüğünü ortadan kaldırmaz; her ikisi de belirtilen sürede tamamlanmalıdır.",
+   "2547 sayılı Kanun ek 38. madde %30 kotası kapsamında başvurulabilecek doktor öğretim üyesi kadrosu yoktur."
   ],
   "rows": [
    {
@@ -55,6 +55,7 @@
      "Bilgisayar ve Öğretim Teknolojileri Eğitimi"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -77,6 +78,7 @@
      "Çok Engelliler Eğitimi"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -99,6 +101,7 @@
      "Eğitimde Ölçme ve Değerlendirme"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -121,6 +124,7 @@
      "Rehberlik ve Psikolojik Danışmanlık"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -143,6 +147,7 @@
      "Sosyal Bilgiler Eğitimi"
     ],
     "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -160,11 +165,12 @@
     "division": "Zihin Engelliler Eğitimi",
     "count": 1,
     "grade": "3",
-    "conditions": "Doktorasını Özel Eğitim alanında yapmış olmak. Özel eğitimde sanalartırılmış gerçeklik ve dijital öğretim materyalleri üzerine çalışmaları olmak.",
+    "conditions": "Doktorasını Özel Eğitim alanında yapmış olmak. Özel eğitimde sanal-artırılmış gerçeklik ve dijital öğretim materyalleri üzerine çalışmaları olmak.",
     "fields": [
      "Özel Eğitim"
     ],
     "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -185,6 +191,7 @@
     "conditions": "Otoetnografik araştırma ve eleştirel söylem analizi üzerine çalışmaları olmak.",
     "fields": [],
     "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -207,6 +214,7 @@
      "Türk Halk Bilimi"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -229,6 +237,7 @@
      "Klasik Türk Edebiyatı"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -251,6 +260,7 @@
      "Fizik"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -273,6 +283,7 @@
      "Kimya"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -295,6 +306,7 @@
      "Kimya"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -317,6 +329,7 @@
      "Matematik"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -339,6 +352,7 @@
      "Mütercim-Tercümanlık"
     ],
     "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -359,6 +373,7 @@
     "conditions": "Elastomerler, kompozitler, alaşımlar ve ayakkabı malzemeleri üzerine çalışmaları olmak.",
     "fields": [],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -381,6 +396,7 @@
      "Muhasebe"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -401,6 +417,7 @@
     "conditions": "Uluslararası lojistik ve yapay zekânın ekonomik etkileri üzerine çalışmaları olmak.",
     "fields": [],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -423,6 +440,7 @@
      "Uluslararası Ticaret"
     ],
     "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -443,6 +461,7 @@
     "conditions": "Sürdürülebilirlik performansı ve denetim dışı ücret üzerine çalışmaları olmak.",
     "fields": [],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -465,6 +484,7 @@
      "Müzik Eğitimi"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -487,6 +507,7 @@
      "Plastik Sanatlar Bilim/Sanat"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -509,6 +530,7 @@
      "Medeni Hukuk"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -531,6 +553,7 @@
      "Ticaret Hukuku"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -553,6 +576,7 @@
      "Ceza ve Ceza Muhakemesi Hukuku"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -575,6 +599,7 @@
      "Özel Hukuk"
     ],
     "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -597,6 +622,7 @@
      "Nicel Kararlar Yöntemleri"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -619,6 +645,7 @@
      "Maliye"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -641,6 +668,7 @@
      "İktisat"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -663,6 +691,7 @@
      "İşletme"
     ],
     "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -680,11 +709,12 @@
     "division": "Hadis",
     "count": 1,
     "grade": "1",
-    "conditions": "Doçentliğini Hadis alanında almış olmak. Erken dönem muhaddisleri, hadiskelâm, hadis-fıkıh ilişkileri üzerine çalışmaları olmak.",
+    "conditions": "Doçentliğini Hadis alanında almış olmak. Erken dönem muhaddisleri, hadis-kelâm, hadis-fıkıh ilişkileri üzerine çalışmaları olmak.",
     "fields": [
      "Hadis"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -707,6 +737,7 @@
      "İslam Tarihi"
     ],
     "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -729,6 +760,7 @@
      "Hadis"
     ],
     "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -751,6 +783,7 @@
      "Halkla İlişkiler"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -771,6 +804,7 @@
     "conditions": "Göstergebilim analizi ve çevresel iletişim üzerine çalışmaları olmak.",
     "fields": [],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -793,6 +827,7 @@
      "Okul Öncesi Eğitimi"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -815,6 +850,7 @@
      "Ortodonti"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -835,6 +871,7 @@
     "conditions": "Sağlık yapıları tasarımı ve tasarım eğitimi üzerine çalışmaları olmak.",
     "fields": [],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -857,6 +894,7 @@
      "Mimarlık"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -877,6 +915,7 @@
     "conditions": "Kentsel mekânın planlanması-tasarlanması ve ekolojik sürdürülebilirlik üzerine çalışmaları olmak.",
     "fields": [],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -899,6 +938,7 @@
      "Mimarlık"
     ],
     "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -921,6 +961,7 @@
      "Şehir Planlama"
     ],
     "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -943,6 +984,7 @@
      "Bilgisayar Bilimleri ve Mühendisliği"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -956,7 +998,7 @@
     "rank": "DOCENT",
     "rank_text": "Doçent",
     "faculty": "Mühendislik Fakültesi",
-    "department": "ElektrikElektronik Mühendisliği",
+    "department": "Elektrik-Elektronik Mühendisliği",
     "division": "Elektrik Makinaları",
     "count": 1,
     "grade": "1",
@@ -965,6 +1007,7 @@
      "Elektrik-Elektronik ve Haberleşme Mühendisliği"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -987,6 +1030,7 @@
      "Endüstri Mühendisliği"
     ],
     "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1009,6 +1053,7 @@
      "Halk Sağlığı Hemşireliği"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1031,6 +1076,7 @@
      "Cerrahi Hastalıklar Hemşireliği"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1053,6 +1099,7 @@
      "Hemşirelik Esasları"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1075,6 +1122,7 @@
      "Beslenme ve Diyetetik"
     ],
     "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1097,6 +1145,7 @@
      "Beslenme ve Diyetetik"
     ],
     "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1119,6 +1168,7 @@
      "Göz Hastalıkları"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1141,6 +1191,7 @@
      "Kadın Hastalıkları ve Doğum"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1163,6 +1214,7 @@
      "Kulak Burun Boğaz"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1185,6 +1237,7 @@
      "Çocuk Endokrinolojisi"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1207,6 +1260,7 @@
      "Aile Hekimliği"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1229,6 +1283,7 @@
      "İç Hastalıkları"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1251,6 +1306,7 @@
      "Anatomi"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1273,6 +1329,7 @@
      "Üroloji"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1295,6 +1352,7 @@
      "Acil Tıp"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1317,6 +1375,7 @@
      "Kardiyoloji"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1339,6 +1398,7 @@
      "Radyoloji"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1361,6 +1421,7 @@
      "Histoloji ve Embriyoloji"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1384,6 +1445,7 @@
      "Gelişimsel Pediatri"
     ],
     "degree": "DOKTORA",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1406,6 +1468,7 @@
      "Bahçe Bitkileri Yetiştirme ve Islahı"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1428,6 +1491,7 @@
      "Bitki Koruma"
     ],
     "degree": "DOCENTLIK",
+    "study": [],
     "ales_types": [],
     "ales_min": 0,
     "language_min": 0,
@@ -1437,10 +1501,10 @@
     "age_rule": ""
    }
   ],
-  "notes": "Toplam 64 kadro (ÖÜ/2026-51 ile ÖÜ/2026-114 arası 64 satır). Tabloda DER (kadro derecesi) ve AD. (adet) sütunları vardır; her satırda adet 1, ilk sayı derecedir (Tıp Fakültesi satırlarındaki '11' ve '41' derece+adet olarak okundu). Başvuru bitiş saati ilanda yazmıyor. Ön değerlendirme, sınav ve sonuç tarihleri ilanda yok; başvuru süresi yayım tarihinden itibaren 15 gündür. ALES, yabancı dil puanı ve yaş sınırı ilanda yok. Doçent/profesör satırlarında derece DOCENTLIK olarak alındı; ÖÜ/2026-65, 67, 69, 84, 87 ve 89 satırlarında doçentlik alanı yazılmamıştır. ÖÜ/2026-57 satırında doktora alanı belirtilmemiştir. İlanda 2547 sayılı Kanun ek 38. madde kapsamında %30 kota ile başvurulabilecek doktor öğretim üyesi kadrosu bulunmadığı belirtilmiştir.",
+  "notes": "Tabloda 64 satır var (ÖÜ/2026-51 ile ÖÜ/2026-114), başlıktaki 64 ile uyumlu. Tablodaki DER sütunu kadro derecesi, AD. sütunu adet olarak okundu; her satırın adedi 1'dir (örn. '3 1' derece 3, adet 1). Kapanış saati ve ön değerlendirme, sınav, sonuç tarihleri belgede yazmıyor; başvuru süresi ilan tarihinden itibaren 15 gün olarak belirtilmiş. Doçentlik/doktora alanı yazmayan satırlarda degree unvandan çıkarıldı (profesör ve doçent için DOCENTLIK, doktor öğretim üyesi için DOKTORA). ALES, yabancı dil puanı ve yaş sınırı belgede belirtilmemiş. Metindeki satır sonu tireleri (sanal-artırılmış, hadis-kelâm) birleştirilerek yazıldı.",
   "surum": 1,
-  "talimat": 1,
-  "read_at": "2026-12-19T20:03:51Z",
+  "talimat": 2,
+  "read_at": "2026-12-19T22:34:13Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": []
  },

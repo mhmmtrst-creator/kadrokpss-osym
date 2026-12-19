@@ -4,7 +4,7 @@
  "institution": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
  "title": "1 ÖĞRETİM ELEMANI ALACAK",
  "range": "16 Aralık - 30 Aralık",
- "read_at": "2026-12-19T20:03:51Z",
+ "read_at": "2026-12-19T22:34:13Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 1,
@@ -32,11 +32,13 @@
    "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinde belirtilen şartları taşımak.",
    "ALES'ten en az 70 puan almış olmak.",
    "Öğretim görevlisi kadrosuna başvuracak adaylarda en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak.",
-   "Senato tarafından belirlenen ve tabloda belirtilen yabancı dil şartlarını taşımak (Yönetmelik 6/2)."
+   "Senato tarafından belirlenen ve tabloda belirtilen yabancı dil şartlarını taşımak.",
+   "Doktora, tıpta uzmanlık veya sanatta yeterlik eğitimini tamamlamış olanlarda, MYO'ların YÖK tarafından belirlenen uzmanlık alanlarına atananlarda ve yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz."
   ],
   "application_rules": [
-   "Başvurular yalnızca ÜBYS üzerinden çevrim içi yapılmalıdır; posta veya şahsen yapılan başvurular dikkate alınmayacaktır.",
-   "Şartlara ilişkin tüm belgeler son başvuru gün ve saatine kadar sisteme eksiksiz yüklenmelidir."
+   "Başvurular yalnızca çevrim içi yapılır; posta veya şahsen yapılan başvurular dikkate alınmaz.",
+   "Başvuru, son başvuru günü ve saatine kadar yapılmalı ve tüm belgeler sisteme eksiksiz yüklenmelidir.",
+   "Muafiyet talep edenler muafiyete esas belgelerini çevrim içi başvuru modülüne yüklemelidir."
   ],
   "rows": [
    {
@@ -53,21 +55,22 @@
      "Bilgisayar Mühendisliği"
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
     "ales_types": [
      "SAYISAL"
     ],
     "ales_min": 70,
-    "language_min": 85,
+    "language_min": 70,
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
     "age_rule": ""
    }
   ],
-  "notes": "Giriş sınavı tarihi ön değerlendirme sonucunda ilan edilecek, tarih yazılmamış. Sonuçlar https://tibu.edu.tr/ adresinde ilan edilecek; sonuç tarihi yazılmamış. Satırda İngilizce için en az 85, Arapça için en az 70 dil puanı isteniyor; language_min en düşük değil, İngilizce şartı olan 85 yerine en düşük değer 70 olabilir, doğrulayınız. Doktora, uzmanlık, sanatta yeterlik sahipleri ve öğretim elemanı kadrosunda çalışmış olanlar için merkezi sınav (ALES) muafiyeti var.",
+  "notes": "Giriş sınavı tarihi ön değerlendirme sonucunda ilan edilecek, sonuç tarihi yazılmamış. Satırda İngilizce için en az 85, Arapça için en az 70 dil puanı isteniyor; language_min en düşük değer olan 70 olarak alındı. Ders dili yabancı dil olarak belirtilmediği için foreign_language_post false bırakıldı.",
   "surum": 1,
-  "talimat": 1,
-  "read_at": "2026-12-19T20:03:51Z",
+  "talimat": 2,
+  "read_at": "2026-12-19T22:34:13Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": []
  },

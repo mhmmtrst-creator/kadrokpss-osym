@@ -4,7 +4,7 @@
  "institution": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ",
  "title": "5 UYGULAMALI BİRİM ÖĞRETİM ELEMANI ALACAK",
  "range": "15 Aralık - 29 Aralık",
- "read_at": "2026-12-19T20:03:51Z",
+ "read_at": "2026-12-19T22:34:13Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -27,16 +27,21 @@
   "exam_date": "2027-01-08",
   "result_date": "2027-01-12",
   "apply_method": "Şahsen veya posta yoluyla",
-  "apply_where": "ODTÜ Araştırma Parkı Binası Araştırmalar Koordinatörlüğü (Tel: 0312 210 82 61); 2026/II-4 için Uzaktan Eğitim Uygulama ve Araştırma Merkezi (Tel: 0312 210 35 71)",
+  "apply_where": "ODTÜ Araştırma Parkı Binası Araştırmalar Koordinatörlüğü, Tel: 0312 210 82 61 (2026/II-4 için Uzaktan Eğitim Uygulama ve Araştırma Merkezi, Tel: 0312 210 35 71); başvuru formu http://www.pdb.metu.edu.tr adresinden indirilebilir",
   "general_conditions": [
    "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinde belirtilen şartları taşımak.",
-   "Yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlar ile doktora eğitimini tamamlamış olanlar ALES muafiyetinden yararlanmak için dilekçe vermelidir; bu adaylar için ALES puanı 70 kabul edilir."
+   "ALES'ten en az 70 puan almış olmak (ALES puan şartı değerlendirme aşamalarında 70 olarak kabul edilir).",
+   "Yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlar ile doktora eğitimini tamamlamış olanlar ALES muafiyetinden yararlanmayı talep edebilir.",
+   "Yabancı dil sınav sonucu (YDS veya eşdeğerliği kabul edilen bir sınavdan muadili puan) belgesi sunmak; sonuç belgesi sınav sonuçlarının açıklanma tarihinden itibaren 5 yıl geçerlidir.",
+   "Yurt dışından alınan diplomaların denklik belgesini sunmak.",
+   "Erkek adaylar için askerlikle ilgili tecil veya terhis belgesi sunmak."
   ],
   "application_rules": [
-   "Adaylar ilan edilen kadrolardan yalnızca birine başvurabilir.",
-   "Başvurular ilanda belirtilen başvuru yerlerine şahsen veya posta yoluyla yapılmalıdır.",
-   "Süresi içinde yapılmayan başvurular, eksik belgeli dosyalar ve postadaki gecikmeler nedeniyle son başvuru tarihinden sonra ulaşan başvurular kabul edilmez.",
-   "İstenen belgelerde gerçeğe aykırı beyanda bulunduğu tespit edilenlerin sınavı geçersiz sayılır ve atamaları yapılmaz veya iptal edilir."
+   "Adaylar ilan edilen kadrolardan yalnızca birine başvuruda bulunabilir.",
+   "Başvurular ilanda belirtilen yerlere şahsen veya posta yoluyla yapılacaktır.",
+   "Süresi içinde yapılmayan başvurular, eksik belgeli dosyalar ve postadaki gecikmeler nedeniyle son başvuru tarihinden sonra ulaşan başvurular kabul edilmeyecektir.",
+   "Adaylar e-Devlet'ten alınmış karekodlu öğrenci ve mezuniyet belgeleri ile transkript ile başvuru yapabilecektir; atanmaya hak kazanılması halinde söz konusu belgelerin asılları veya onaylı suretleri ibraz edilecektir.",
+   "İstenilen belgelerde gerçeğe aykırı beyanda bulunduğu tespit edilenlerin sınavı geçersiz sayılacak, atamaları yapılmayacak ve atamaları yapılmış olsa dahi iptal edilecektir."
   ],
   "rows": [
    {
@@ -53,6 +58,7 @@
      "İnşaat Mühendisliği"
     ],
     "degree": "DOKTORA",
+    "study": [],
     "ales_types": [
      "SAYISAL"
     ],
@@ -72,12 +78,13 @@
     "division": "",
     "count": 1,
     "grade": "",
-    "conditions": "Maden Mühendisliği veya Metalurji ve Malzeme Mühendisliği Bölümü lisans mezunu olmak. Maden Mühendisliği veya Metalurji ve Malzeme Mühendisliği Anabilim Dalı tezli yüksek lisans mezunu olmak. Metalurji ve Malzeme Mühendisliği Anabilim Dalı doktora mezunu olmak. Tıbbi Görüntüleme Uygulamaları ve Algılayıcı Sistem Geliştirilmesi konularında deneyim sahibi olmak ve bu deneyimini belgelendirmek. Teknoloji Transfer Ofisi görevleri hakkında bilgi sahibi olmak.",
+    "conditions": "Maden Mühendisliği veya Metalurji ve Malzeme Mühendisliği Bölümü lisans mezunu olmak. Maden Mühendisliği veya Metalurji ve Malzeme Mühendisliği Anabilim Dalı tezli yüksek lisans mezunu olmak. Metalurji ve Malzeme Mühendisliği Anabilim Dalı doktora mezunu olmak. Tıbbi Görüntüleme Uygulamaları ve Algılayıcı Sistem Geliştirilmesi konularında deneyim sahibi olmak ve bu deneyimini belgelemek. Teknoloji Transfer Ofisi görevleri hakkında bilgi sahibi olmak.",
     "fields": [
      "Maden Mühendisliği",
      "Metalurji ve Malzeme Mühendisliği"
     ],
     "degree": "DOKTORA",
+    "study": [],
     "ales_types": [
      "SAYISAL"
     ],
@@ -103,6 +110,7 @@
      "Bölge Çalışmaları"
     ],
     "degree": "DOKTORA",
+    "study": [],
     "ales_types": [
      "ESIT_AGIRLIK"
     ],
@@ -127,6 +135,7 @@
      "Psikoloji"
     ],
     "degree": "DOKTORA",
+    "study": [],
     "ales_types": [
      "ESIT_AGIRLIK"
     ],
@@ -146,12 +155,12 @@
     "division": "",
     "count": 1,
     "grade": "",
-    "conditions": "Gıda Mühendisliği Bölümü lisans mezunu olmak. Gıda Mühendisliği Anabilim Dalı tezli yüksek lisans mezunu olmak. Biyoteknoloji Alanı derecesini aldıktan sonra ulusal ve uluslararası fonlu projelerde yürütücü olarak en az 2 yıllık deneyime sahip olmak ve bunu belgelendirmek.",
+    "conditions": "Gıda Mühendisliği Bölümü lisans mezunu olmak. Gıda Mühendisliği Anabilim Dalı Biyoteknoloji Alanı tezli yüksek lisans derecesini aldıktan sonra ulusal veya uluslararası fonlu projelerde yürütücü olarak en az 2 yıllık deneyime sahip olmak ve bunu belgelendirmek.",
     "fields": [
-     "Gıda Mühendisliği",
-     "Biyoteknoloji"
+     "Gıda Mühendisliği"
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
     "ales_types": [
      "SAYISAL"
     ],
@@ -163,10 +172,10 @@
     "age_rule": ""
    }
   ],
-  "notes": "Başvuru son günü için saat belirtilmemiş. Tarihler her satırda aynı. Sonuçlar 2026/II-4 için https://odtuzem.metu.edu.tr/, diğerleri için https://ak.metu.edu.tr/ adresinde duyurulacak. Taranmış sayfa döndürülmüş olduğundan 2026/II-5 koşul metninde 'Biyoteknoloji Alanı' sonrasındaki ifade (derece türü) okunduğu şekilde alınmıştır, doktora olup olmadığı net değildir; bu yüzden derece TEZLI_YUKSEK_LISANS verilmiştir. Yabancı dil puanı İngilizce 65, ALES SAY:70 veya EA:70 satırlarda yazılıdır.",
+  "notes": "Başvuru son günü için saat belirtilmemiş, apply_end_hour boş bırakıldı. Kadro derecesi tabloda yok. Satırlardaki 'Görev Yeri' sütunu faculty alanına yazıldı. Tablo taranmış ve döndürülmüş olduğundan 2026/II-2 koşul metni kısmen okunması zor olabilir. Yabancı dil puanı tabloda 'İngilizce: 65' olarak yazılmıştır.",
   "surum": 1,
-  "talimat": 1,
-  "read_at": "2026-12-19T20:03:51Z",
+  "talimat": 2,
+  "read_at": "2026-12-19T22:34:13Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": []
  },

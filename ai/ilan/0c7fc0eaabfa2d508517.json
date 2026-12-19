@@ -4,7 +4,7 @@
  "institution": "SAMSUN ÜNİVERSİTESİ",
  "title": "2 ARAŞTIRMA GÖREVLİSİ ALACAK",
  "range": "17 Aralık - 31 Aralık",
- "read_at": "2026-12-19T20:03:51Z",
+ "read_at": "2026-12-19T22:34:13Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -29,19 +29,18 @@
   "apply_method": "Şahsen veya posta yoluyla",
   "apply_where": "İlanda belirtilen kadronun ait olduğu birim",
   "general_conditions": [
-   "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinde belirtilen şartları taşımak.",
+   "657 sayılı Devlet Memurları Kanununun 48'inci maddesinde belirtilen şartları taşımak.",
    "ALES'ten en az 70 puan almış olmak.",
-   "YÖK tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak.",
-   "Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ALES puanı ön değerlendirme ve nihai değerlendirmede 70 kabul edilir.",
+   "Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak.",
+   "Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir.",
    "Araştırma görevlisi kadrolarına atamalar 2547 sayılı Kanun'un 50'inci maddesinin birinci fıkrasının (d) bendi kapsamında yapılır.",
-   "Yabancı yükseköğretim kurumu mezunlarının diplomalarının YÖK tarafından denkliğini gösteren onaylı belge ibraz etmeleri gerekir."
+   "Yabancı yükseköğretim kurumu mezunlarının diplomalarının Yükseköğretim Kurulu Başkanlığınca denkliğini gösteren onaylı belgeyi ibraz etmesi gerekir."
   ],
   "application_rules": [
-   "Adaylar ilan edilen kadrolardan yalnızca birine başvurabilir; birden fazla kadroya başvuranların tüm başvuruları iptal edilir.",
+   "Adaylar ilan edilen kadrolardan yalnızca birine başvuru yapabilir; birden fazla kadroya başvuranların tüm başvuruları iptal edilir.",
    "Başvurular son başvuru tarihi mesai bitimine kadar kadronun ait olduğu birime şahsen veya posta ile yapılmalıdır.",
-   "Posta ile yapılacak başvuruların son başvuru tarihine kadar ilgili birime ulaşması gerekir.",
-   "İnternet üzerinden yapılan başvurular ve eksik belgeli başvurular değerlendirmeye alınmaz.",
-   "Yanlış birime veya adrese teslim ve postadaki gecikmelerden üniversite sorumlu değildir."
+   "Posta ile yapılan başvurular son başvuru tarihine kadar ilgili birime ulaşmalıdır.",
+   "İnternet üzerinden yapılan başvurular, eksik belgeli ve süresi içinde yapılmayan başvurular değerlendirmeye alınmaz."
   ],
   "rows": [
    {
@@ -58,6 +57,9 @@
      "Mimarlık"
     ],
     "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
     "ales_types": [],
     "ales_min": 70,
     "language_min": 50,
@@ -80,6 +82,9 @@
      "Mimarlık"
     ],
     "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
     "ales_types": [],
     "ales_min": 70,
     "language_min": 50,
@@ -89,10 +94,10 @@
     "age_rule": ""
    }
   ],
-  "notes": "Son başvuru günü için kapanış saati yalnızca 'mesai bitimi' olarak yazılmış, saat belirtilmemiş; bu yüzden apply_end_hour boş bırakıldı. ALES puan türü belirtilmemiş. İlan başlığındaki toplam 2 kadro tablodaki satırlarla uyumlu.",
+  "notes": "Son başvuru günü için kesin saat yazılmamış, yalnızca 'mesai bitimine kadar' denmiştir; bu yüzden apply_end_hour boş bırakıldı. ALES puan türü belirtilmemiştir. Yaş sınırı yazılmamıştır.",
   "surum": 1,
-  "talimat": 1,
-  "read_at": "2026-12-19T20:03:51Z",
+  "talimat": 2,
+  "read_at": "2026-12-19T22:34:13Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": []
  },
