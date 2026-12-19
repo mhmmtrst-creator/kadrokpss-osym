@@ -1,0 +1,246 @@
+# -*- coding: utf-8 -*-
+"""Kalıp çevirisi (2026-12-19, sahte ilan ve geçmiş yıl denemeleri): okumadaki beş şart yazımı telefonun tanıdığı kalıba çevrilir.
+
+Telefon bu şartları okumanın serbest cümlelerinden kendi kalıplarıyla çıkarıyor; okuyucu aynı şartı başka sözlerle yazınca
+telefon şartı görmüyor (yanlış "Kısmen" / "Tam Uygun") ya da KPSS'siz kadroya puan soruyor (yanlış "Uygun Değil"):
+  1. İkamet: "Kastamonu ilinde ikamet etmek", "… ikamet etmesi şarttır"  →  "… ikamet ediyor olmak"
+  2. Üst öğrenim yasağı: "en fazla ortaöğretim mezunu olmak", "ön lisans, lisans mezunlarının başvuruları geçersizdir"
+     →  kadronun şartlarına "Üst öğrenim mezunu olmamak." eklenir (ilanın kendi cümlesi yerinde kalır)
+  3. KPSS'siz kadro: "KPSS puanı şartından muaftır"  →  kadronun şartlarına "KPSS şartı aranmaz." eklenir
+  4. Adı bilinmeyen sertifika: telefon, içinde "test / sınav / çalış / sağlık / rapor / kimlik" gibi bir söz geçen belge
+     cümlesini evrak sanıp hiç uyarı vermiyor ("ISTQB yazılım test sertifikası", "Yüksekte çalışma eğitimi sertifikası");
+     sertifikası olmayan adaya "Tam Uygun" çıkıyor. Kadronun kendi cümlesi sahip olunacak bir sertifika / yetki belgesi /
+     ruhsat istiyorsa, telefon onu adıyla tanımıyor ve kendi kuralıyla da uyarmıyorsa satıra sözlüğün "belge istiyor"
+     cümlesi eklenir. Evrak (sağlık raporu, diploma, SGK dökümü, adli sicil …) ve "tercihen" eklenmez.
+  5. Lise alanı yazımı: "Meslek liseleri Elektrik-Elektronik Teknolojisi alanı (herhangi bir dalı)" → "Elektrik-Elektronik
+     Teknolojisi". Bu kural sözlüğün ad çözümünde çalışır (sozluk.Dictionary.resolve, lise_plain): yalnızca sade ad telefonun
+     alan listesindeyse.
+Yalnızca telefonun BUGÜN tanımadığı yazıma dokunulur (telefonun kalıpları aşağıda birebir yazılıdır: RequirementExtractor.kt
+residenceRule, noHigherRule, kpssFree; ExtractionAudit.kt unknownDocumentPhrase); tanıdığı cümle olduğu gibi kalır.
+
+Bu dosya yalnızca kuralları taşır, dosya okumaz yazmaz. Kuralları sozluk.translate çağırır (apply): çeviri her turda ilanın
+kendi yazımından başlar, değişen kadronun ilandaki cümleleri other_conditions_ilan'da, genel şartların ilandaki hali
+okumanın "sozluk" işaretinde (genel_ilan) kalır; aynı okumada ikinci tur hiçbir şey değiştirmez, KALIP = False yapılınca
+okuma ilandaki haline döner. Elle yazılmış / onaylanmış okumaya (korunsun, denetim_tamam) dokunulmaz; kalıptan geçmiş bir
+okuma sonradan elle korunursa çevirisi geri alınır: elle koruyan, cümleleri telefonun kalıbıyla kendisi yazmalıdır.
+Okuyucunun talimatı değişmez. Denemeler ve ölçümler: inceleme/sahte-ilan-denemesi-2026-12-19 (özel depo).
+"""
+import re
+
+KALIP = True
+UST = "Üst öğrenim mezunu olmamak."
+KPSSSIZ = "KPSS şartı aranmaz."
+L = r"[^\W\d_]"  # Kotlin'in \p{L}'si
+
+
+def lower(s: str) -> str:
+    """TrText.lower: Türkçe küçük harf."""
+    return (s or "").replace("İ", "i").replace("I", "ı").lower()
+
+
+# --- telefonun kalıpları (birebir) ---------------------------------------------------------------------------------------
+P_RES = re.compile(r"[^.;]{0,140}ikamet\s*(ediyor|etmek|etmekte|eden|ettiğ|şart)[^.;]{0,100}|[^.;]{0,140}ikametgâh?[^.;]{0,40}(olmak|şart)[^.;]{0,60}")
+P_RES_NEG = re.compile(r"ikamet[^.;]{0,40}(aranmaz|aranmayacak|aranmamaktadır|şartı yoktur|şartı bulunmamaktadır)")
+P_RES_IS = re.compile(r"(olmak|olması|edenler|etmekte olan|şartı aranacak|şartı aranır|başvurabilir)")
+P_RES_NOT = re.compile(r"adres kayıt sistemi|taşıyan adaylar|dikkate alınır|öncelik|tercih\s+(sebeb|neden)|görev\s+yerinde")
+P_UST = re.compile(
+    rf"üst\s+öğrenim{L}*\s+mezun{L}*\s+(?:aday{L}*\s+)?başvuru{L}*\s+(?:kabul\s+edilme|alınma)|yükseköğretim[^.;]{{0,140}}?mezun{L}*\s+olmama|"
+    rf"(?:ön\s?lisans|lisans)\s+(?:ve\s+üzeri\s+)?mezunlar{L}*\s+(?:başvuru{L}*\s+kabul\s+edilme|başvuramaz)|yükseköğretim\s+mezunlar{L}*\s+başvuramaz|"
+    rf"üst\s+öğrenim{L}*\s+mezun{L}*\s+(?:olmama|bulunmama|başvuramaz)|öğrenim\s+düzeyinin\s+üstünde[^.;]{{0,80}}?mezun{L}*\s+olmama|"
+    rf"(?:ön\s?lisans|lisans)[^.;]{{0,40}}?mezuniyet{L}*\s+(?:bulunmama|olmama)|"
+    rf"(?:sadece|yalnızca|yalnız)\s+(?:ortaöğretim|lise)(?:\s*\([^)]{{0,30}}\))?(?:\s+ve\s+dengi(?:\s+okul)?)?\s+mezun{L}*\s+(?:başvur|aday)")
+P_KPSS = re.compile(
+    r"kpss(?:\s+puan[ıi]?)?\s+(?:şartı\s+)?(?:aranmaz|aranmayacak|aranmamaktadır|aranmaksızın|istenmez|istenmeyecek|istenmemektedir)|"
+    r"kpss[^.,;:]{0,30}şartı\s+(?:aranmaz|aranmayacak|aranmamaktadır|aranmaksızın|yoktur|istenmez|istenmeyecek)")
+
+# --- telefonun kaçırdığı yazımlar ------------------------------------------------------------------------------------------
+# İkamet şartı bildiren ama telefonun "şart" saymadığı bitişler.
+RES_TAIL = re.compile(r"ikamet\s+etme(?:k|si|leri)(?:\s+(?:şart(?:tır)?|zorunlu(?:dur)?|zorunda(?:dır|lar)?|gerek(?:ir|mektedir|li(?:dir)?)?|mecburi(?:dir)?))?"
+                      r"|ikamet\s+şartı\s+(?:aranmaktadır|vardır|bulunmaktadır)")
+# "en fazla ortaöğretim mezunu", "ön lisans, lisans ve üzeri mezunların başvuruları geçersizdir", "yalnızca ilköğretim ve
+# ortaöğretim mezunları başvurabilir". "En az …" hiçbir zaman yasak değildir.
+UST_SAYS = re.compile(
+    r"en\s+(?:fazla|çok)\s+(?:ilköğretim|ilkokul|ortaokul|ortaöğretim|lise|ön\s?lisans)[^.;]{0,60}mezun"
+    r"|(?:ön\s?lisans|lisans|yükseköğretim|üst\s+öğrenim)[^.;]{0,45}mezun\w*(?:\s+olan\w*)?[^.;]{0,25}(?:başvuru\w*\s+(?:kabul\s+edilme|geçersiz|değerlendirilme|dikkate\s+alınma)|başvuramaz)"
+    r"|(?:yalnızca|sadece|yalnız)\s+(?:(?:ilköğretim|ilkokul|ortaokul)\s+(?:ve|veya|ya\s+da)\s+)?(?:ortaöğretim|lise)[^.;]{0,40}mezun\w*\s+başvur")
+UST_NOT = re.compile(r"üst\s+öğrenim\w*[^.;]{0,50}(?:de|da)\s+başvurabil|olup\s|olmayan|bulunmayan")
+KPSS_SAYS = re.compile(r"kpss[^.;:]{0,40}(?:muaf|aranma[zy]|aranmamakta|istenme[zy]|istenmemekte|gerekme[zy]|gerekmemekte|şartı\s+yok|şart\s+değil)|kpss['’]?\s*s[ıi]z")
+
+
+# --- 4. kural: telefonun belge kalıpları (ExtractionAudit.kt, mağazadaki sürüm) ve kaçırdıkları -----------------------------------
+P_DOC_ROW = re.compile(r"belge|sertifika|ruhsat|kurs\b|kimlik kart|yeterlik|brevet|kokart")
+P_DOC_NOT = re.compile(r"sağlık|rapor|adli sicil|diploma|nüfus|fotoğraf|askerlik|öğrenim belgesi|mezuniyet|transkript|denklik|eşdeğerlik|yeterlikte|"
+                       r"sınav|mülakat|test|deneyim|tecrübe|çalış|tercihen|alternatif|ikinci yol|yds|yökdil|ales|kpss")
+P_DOC_PAPER = re.compile(r"özgeçmiş|dilekçe|formu|form çıktı|vekaletname|zarf|hizmet dökü|sgk|beyan|taahhüt|muvafakat|nitelik belgesi|muaf")
+P_DOC_KNOWN = re.compile(r"sürücü|ehliyet|src|psikoteknik|diploma|mezuniyet|kpss|ales|yds|yökdil|dil\s+belge|sonuç\s+belge|öğrenim\s+belge|askerlik|sağlık|"
+                         r"adli\s+sicil|ikamet|nüfus|kimlik|vukuat")
+P_DOC_SOME = re.compile(rf"^(?:belge:\s*)?[^.:;]{{0,80}}?(?:branş|aday|başvuran|kontenjan|statü){L}*\s+için(?:\s|:|$)")
+P_DOC_REFUSE = re.compile(r"(?:\s+ile|y?la|y?le)\s+(?:yapılan\s+başvuru\w*\s+(?:geçersiz|kabul\s+edilme|değerlendirilme|değerlendirmeye\s+alınma)|başvuru\s+yapılama)")
+# Sahip olunacak bir yeterlik: sertifika, kurs / eğitim / yetki / yeterlilik belgesi, ustalık, ruhsat, kimlik kartı, tescil.
+DOC_CERT = re.compile(r"sertifika|kurs\w*(?:\s+\w+){0,2}\s+belge|eğitim\w*(?:\s+\w+)?\s+belge|yetki\s+belge|yeterlilik\s+belge|yetkinlik\s+belge|"
+                      r"operatör\w*\s+belge|ustalık|kalfalık|ruhsat|görevli\w*\s+kimlik\s+kart|bröve|pilot\w*\s+lisans|tescil|basın\s+kart|gemi\s*adam\w*\s+cüzdan")
+# Evrak ya da başka şartın işi: bunlar için telefonun susması doğrudur.
+DOC_PAPER = re.compile(r"t\.?\s?c\.?\s*kimlik|kimlik\s+kart\w*\s+(?:fotokopi|asl|suret)|sağlık\s+(?:kurul|rapor)|rapor[uı]?(?:\s|$|[.,;)])|adli\s+sicil|diploma|mezuniyet|transkript|denklik\s+belge|eşdeğerlik\s+belge|terhis|"
+                       r"askerlik|nüfus|fotoğraf|özgeçmiş|dilekçe|formu|form\s+çıktı|vekaletname|zarf|hizmet\s+dökü|sgk|beyan|taahhüt|muvafakat|"
+                       r"nitelik\s+belgesi|çalışma\s+belge|çalıştığını|görev\s+yaptığını|deneyim|tecrübe|yds|yökdil|ales|kpss|tercihen|tercih\s+(?:sebeb|neden)|"
+                       r"zorunlu\s+değil|öğrenim\s+belge|sürücü|ehliyet|src|psikoteknik|bilgi\s+sahibi|bilgi\s+ve|hakim\s+olmak|hâkim\s+olmak")
+DOC_HOLD = re.compile(r"(?:sertifika|belge|ruhsat|kart|tescil|cüzdan)\w*(?:['’]\w+)?\s+(?:sahibi|sahip|almış|bulunmak|bulunan|ibraz|sunmak)|tescilli\s+ol")
+# 5. kural: "Meslek liseleri Elektrik-Elektronik Teknolojisi alanı (herhangi bir dalı)" → telefonun bildiği alan adı.
+LISE_PRE = re.compile(r"^(?:mesleki\s+ve\s+teknik\s+(?:anadolu\s+)?(?:lise\w*|ortaöğretim\s+kurum\w*|eğitim\s+merkez\w*)|(?:endüstri\s+)?meslek\s+lise\w*|"
+                      r"ortaöğretim\s+kurum\w*|lise\w*)\s+")
+LISE_SUF = re.compile(r"\s*(?:\((?:herhangi\s+bir\s+dal\w*|tüm\s+dal\w*|bütün\s+dal\w*)\s*\)|alan\w*\s+(?:herhangi\s+bir|tüm|bütün)\s+dal\w*|alan\w*\s+ve\s+dal\w*|"
+                      r"alan\w*(?:\s+mezun\w*)?)\s*$")
+
+
+LISE_ANY = re.compile(r"(?:herhangi\s+bir|tüm|bütün)\s+dal")
+
+
+
+def lise_plain(name: str):
+    """"… alanı (herhangi bir dalı)" diye yazılmış lise alanının sade adı; öyle yazılmamışsa None. Telefon öteki yazımları
+    ("… Alanı", "Meslek liseleri … alanı", "(DAL YOK)") zaten tanıyor (2026-12-19 denemesi): onlara dokunulmaz."""
+    t = (name or "").strip()
+    l = lower(t)
+    if not LISE_ANY.search(l):
+        return None
+    m = LISE_PRE.match(l)
+    cut = bool(m)
+    if m:
+        t, l = t[m.end():], l[m.end():]
+    while True:
+        m = LISE_SUF.search(l)
+        if not m or m.start() == 0:
+            break
+        t, l, cut = t[:m.start()], l[:m.start()], True
+    return t.strip() if cut and t.strip() else None
+
+
+def phone_warns_document(sentence: str, keys) -> bool:
+    """Telefon bu cümle için kendiliğinden bir belge uyarısı / şartı çıkarır mı: adıyla tanıdığı belge (keys: telefon
+    sözlüğündeki belgelerin küçük harfli anahtar kelimeleri) ya da ExtractionAudit.unknownDocumentPhrase (mağazadaki sürüm)."""
+    l = lower(sentence)
+    if any(k in l for k in keys or []):
+        return True
+    if not P_DOC_ROW.search(l) or P_DOC_NOT.search(l) or P_DOC_PAPER.search(l):
+        return False
+    if not l.startswith("belge:") and P_DOC_REFUSE.search(re.sub(r"\([^()]*\)", " ", l)):
+        return False
+    return not P_DOC_KNOWN.search(l)
+
+
+def silent_certificate(sentence: str, keys, warning: str) -> bool:
+    """Kadronun cümlesi sahip olunacak bir sertifika istiyor ama telefon hiçbir uyarı vermiyor (warning: eklenecek cümle)."""
+    l = lower(sentence).strip()
+    if not l or l == lower(warning) or phone_warns_document(sentence, keys):
+        return False
+    if not DOC_CERT.search(l) or DOC_PAPER.search(l) or P_DOC_SOME.search(l) or P_DOC_REFUSE.search(re.sub(r"\([^()]*\)", " ", l)):
+        return False
+    return l.startswith("belge:") or bool(DOC_HOLD.search(l))
+
+
+def phone_residence(sentence: str) -> bool:
+    """RequirementExtractor.residence(...).required, bir cümle için."""
+    t = lower(sentence)
+    if "ikamet" not in t or P_RES_NEG.search(t):
+        return False
+    found = [m.group(0) for c in re.split(r"[.;]", t) if "ikamet" in c for m in P_RES.finditer(c)]
+    return any(P_RES_IS.search(s) and not P_RES_NOT.search(s) for s in found)
+
+
+def residence(sentence: str):
+    """Telefonun görmediği ikamet şartının çevrilmiş cümlesi; çevrilecek bir şey yoksa None."""
+    t = lower(sentence)
+    if "ikamet" not in t or phone_residence(sentence) or P_RES_NEG.search(t) or P_RES_NOT.search(t) or not RES_TAIL.search(t):
+        return None
+    m = RES_TAIL.search(t)  # lower() uzunluğu korur: aynı yer asıl cümlede de geçerlidir
+    out = (sentence[:m.start()] + "ikamet ediyor olmak" + sentence[m.end():]).strip()
+    return out if phone_residence(out) else None
+
+
+def bars_higher(sentence: str) -> bool:
+    t = lower(sentence)
+    return bool(UST_SAYS.search(t)) and not UST_NOT.search(t)
+
+
+def fold(s: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", lower(s).translate(str.maketrans("çğıöşüâîû", "cgiosuaiu"))).strip()
+
+
+def named_posts(sentence: str, posts: list) -> list:
+    """Genel şart cümlesinin adını andığı kadrolar (başlığın ayraçsız hali cümlede geçiyorsa)."""
+    f = f" {fold(sentence)} "
+    out = []
+    for i, p in enumerate(posts):
+        title = fold(re.sub(r"\([^)]*\)", " ", str(p.get("title") or "")).split(",")[0])
+        if len(title) >= 4 and f" {title} " in f:
+            out.append(i)
+    return out
+
+
+def own_list(p: dict) -> list:
+    if not isinstance(p.get("other_conditions"), list):
+        p["other_conditions"] = []
+    return p["other_conditions"]
+
+
+def apply(result: dict, keys, warning: str) -> list:
+    """1-4. kurallar, okuma sonucunun (ilan yazımından başlayan, sözlükten geçmiş) üzerinde; result yerinde değişir.
+    Değişen kadronun önceki cümleleri other_conditions_ilan'a yazılır (varsa dokunulmaz: o zaten ilandaki halidir).
+    Yapılanların listesi: {"kural", "satir" (kadronun sırası; genel şartlarda None), …}."""
+    if not KALIP or not isinstance(result, dict) or not isinstance(result.get("positions"), list):
+        return []
+    rows = [(i, p) for i, p in enumerate(result["positions"]) if isinstance(p, dict)]
+    posts = [p for _, p in rows]
+    before = {i: list(p["other_conditions"]) if isinstance(p.get("other_conditions"), list) else [] for i, p in rows}
+    general = result.get("general_conditions") if isinstance(result.get("general_conditions"), list) else []
+    done = []
+    # 1. İkamet: genel şartlarda ve kadronun kendi şartlarında.
+    for where, items in [(None, general)] + [(i, p.get("other_conditions")) for i, p in rows]:
+        for k, s in enumerate(items if isinstance(items, list) else []):
+            out = residence(s) if isinstance(s, str) else None
+            if out:
+                items[k] = out
+                done.append({"kural": "ikamet", "satir": where, "once": s, "sonra": out})
+    # 2. Üst öğrenim yasağı: kadronun kendi cümlesi ya da kadronun adını anan genel şart.
+    barred = {}
+    for i, p in rows:
+        for s in p.get("other_conditions") or []:
+            if isinstance(s, str) and bars_higher(s):
+                barred.setdefault(i, s)
+    everyone = None
+    for s in general:
+        if isinstance(s, str) and bars_higher(s):
+            named = named_posts(s, posts)
+            for n in named:
+                barred.setdefault(rows[n][0], s)
+            if not named:
+                everyone = everyone or s
+    for i, why in barred.items():
+        own = own_list(result["positions"][i])
+        if not any(isinstance(s, str) and P_UST.search(lower(s)) for s in own):
+            own.insert(0, UST)
+            done.append({"kural": "ust-ogrenim", "satir": i, "neden": why})
+    if everyone and not any(isinstance(s, str) and P_UST.search(lower(s)) for s in general):
+        general.append(UST)
+        result["general_conditions"] = general
+        done.append({"kural": "ust-ogrenim", "satir": None, "neden": everyone})
+    # 3. KPSS'siz kadro: puan türü boş, kendi cümlesi KPSS aranmadığını söylüyor, telefon o sözü tanımıyor.
+    for i, p in rows:
+        own = [s for s in p.get("other_conditions") or [] if isinstance(s, str)]
+        if p.get("kpss_types") or p.get("min_score") is not None or any(P_KPSS.search(lower(s)) for s in own):
+            continue
+        why = next((s for s in own if KPSS_SAYS.search(lower(s))), None)
+        if why:
+            own_list(p).insert(0, KPSSSIZ)
+            done.append({"kural": "kpss-siz", "satir": i, "neden": why})
+    # 4. Adı bilinmeyen sertifika: telefon susuyorsa satıra sözlüğün "belge istiyor" cümlesi eklenir.
+    for i, p in rows:
+        own = p.get("other_conditions") or []
+        hit = [s for s in own if isinstance(s, str) and silent_certificate(s, keys, warning)]
+        if hit and warning not in own:
+            own_list(p).append(warning)
+            done.append({"kural": "belge", "satir": i, "neden": hit[0]})
+    for i, p in rows:
+        if any(x["satir"] == i for x in done) and p.get("other_conditions") != before[i]:
+            p.setdefault("other_conditions_ilan", before[i])
+    return done

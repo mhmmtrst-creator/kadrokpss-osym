@@ -24,15 +24,22 @@ sözlükle çevrilen satır değişir (2026-12-18: TPAO'nun korunan beş okumas�
 Kimya mezunu "Uygun Değil" görüyordu): geri dönüş yapılmaz, belge cümlesi eklenmez, çevrilemeyen satıra işaret konmaz; çevrilecek
 ad yoksa okuma hiç yazılmaz. Değişen okuma yeni read_at
 alır (telefonlar yeniden indirir); ai/liste.json'u çağıran yazar (okuyucu.save_state). Kapatmak için SOZLUK = False.
+
+Kalıp çevirisi (kalip.py, 2026-12-19) aynı turda, sözlükten sonra çalışır: telefonun serbest cümleden okuduğu dört şart
+(ikamet, üst öğrenim yasağı, KPSS'siz kadro, adı bilinmeyen sertifika) telefonun tanıdığı kalıba çevrilir; "… alanı
+(herhangi bir dalı)" diye yazılmış lise alanı da ad çözümünde telefonun alan adına iner. Değişen kadronun ilandaki cümleleri
+other_conditions_ilan'da, genel şartların ilandaki hali okumanın işaretinde (genel_ilan) kalır. Kapatmak için kalip.KALIP = False.
 """
 import argparse
 import copy
+import hashlib
 import json
 import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import kalip  # noqa: E402
 import okuyucu  # noqa: E402
 
 SOZLUK = True
@@ -116,6 +123,10 @@ class Vocab:
             self.names["LISE"].add(n)
             if listed_name(n):
                 self.index["LISE"].setdefault(listed_name(n), set()).add(n)
+        # Kalıp çevirisi için: lise alanlarının sade adı → telefondaki yazımı; telefonun adıyla tanıdığı belgelerin anahtarları.
+        self.fields = {listed_name(a): a for a in data.get("lise_alanlari") or [] if isinstance(a, str) and listed_name(a)}
+        self.cert_keys = [kalip.lower(k) for b in data.get("belgeler") or [] if isinstance(b, dict)
+                          for k in b.get("anahtar") or [] if isinstance(k, str) and k.strip()]
 
     def exact(self, name: str, group: str) -> bool:
         return bool(listed_name(name)) and listed_name(name) in self.index[group]
@@ -187,6 +198,12 @@ class Dictionary:
         as_is, out = False, []
         for g in groups:
             kind, names = self.entries.get((g, key(name)), (None, []))
+            if kind is None and g == "LISE" and kalip.KALIP:
+                # Kalıp çevirisi, 5. kural: "… alanı (herhangi bir dalı)" yazımı telefonun bildiği alan adına iner.
+                plain = kalip.lise_plain(name)
+                field = self.vocab.fields.get(listed_name(plain)) if plain else None
+                if field and field != name.strip():
+                    kind, names = "karsilik", [field]
             if kind in ("karsilik", "karsilik_yazim"):
                 out += [n for n in names if n not in out]  # çıktının satırda tuttuğuna resolve_post ayrıca bakar
             elif g == "LISE" and lise_line is False:
@@ -235,11 +252,30 @@ def restore(p: dict) -> dict:
 def restored(rec: dict) -> dict:
     """Okumanın okuyucunun yazdığı hali: bütün satırlar ilandaki yazımıyla, sözlük izleri olmadan (denetimin motoru için)."""
     out = copy.deepcopy(rec)
-    out.pop("sozluk", None)
     r = out.get("result")
-    if isinstance(r, dict) and isinstance(r.get("positions"), list):
-        r["positions"] = [restore(p) if isinstance(p, dict) else p for p in r["positions"]]
+    if isinstance(r, dict):
+        general = general_as_read(out)
+        if general is not None:
+            r["general_conditions"] = general
+        if isinstance(r.get("positions"), list):
+            r["positions"] = [restore(p) if isinstance(p, dict) else p for p in r["positions"]]
+    out.pop("sozluk", None)
     return out
+
+
+def trace(general) -> str:
+    """Genel şart listesinin izi: saklanan ilan yazımı yalnızca okumadaki liste hâlâ bizim yazdığımız listeyse geri konur
+    (denetimin düzeltmesi genel şartları yeniden yazmışsa eski yedek kullanılmaz)."""
+    return hashlib.sha1(json.dumps(general, ensure_ascii=False).encode("utf-8")).hexdigest()[:12]
+
+
+def general_as_read(rec: dict):
+    """Kalıp çevirisinin değiştirdiği genel şartların ilandaki hali; değiştirilmemişse ya da yedek artık geçerli değilse None."""
+    m = rec.get("sozluk") if isinstance(rec.get("sozluk"), dict) else {}
+    r = rec.get("result") if isinstance(rec.get("result"), dict) else {}
+    if isinstance(m.get("genel_ilan"), list) and m.get("genel_iz") == trace(r.get("general_conditions")):
+        return copy.deepcopy(m["genel_ilan"])
+    return None
 
 
 def names_of(q: dict) -> list:
@@ -384,6 +420,9 @@ def translate(rec: dict, d: Dictionary, now: str = None, day: str = None):
         return None
     keep = protected(rec)
     new = copy.deepcopy(rec)
+    general = general_as_read(rec)
+    if general is not None:
+        new["result"]["general_conditions"] = general
     posts = new["result"]["positions"]
     base = [restore(p) if isinstance(p, dict) else p for p in posts]
     plans = [resolve_post(q, d) if isinstance(q, dict) else ({}, []) for q in base]
@@ -410,9 +449,15 @@ def translate(rec: dict, d: Dictionary, now: str = None, day: str = None):
         else:
             out = fallen_post(q, dead) if len(keys) >= 2 else dict(copy.deepcopy(q), sozluk={"yapilamadi": "tek-kadro", "olu": dead})
         posts[i] = with_documents(out, d)
+    # Kalıp çevirisi (kalip.py): sözlükten geçmiş satırların ve genel şartların cümleleri. Korunan okumaya dokunulmaz.
+    general_read = copy.deepcopy(new["result"].get("general_conditions"))
+    rules = [] if keep else kalip.apply(new["result"], d.vocab.cert_keys, BELGE_GERI)
+    for i in sorted({x["satir"] for x in rules if x["satir"] is not None}):
+        posts[i]["sozluk"] = dict(posts[i].get("sozluk") or {}, kalip=sorted({x["kural"] for x in rules if x["satir"] == i}))
+    general_rules = sorted({x["kural"] for x in rules if x["satir"] is None})
     marked = [p.get("sozluk") for p in posts if isinstance(p, dict) and p.get("sozluk")]
     new.pop("sozluk", None)
-    if marked:
+    if marked or general_rules:
         dead = []
         for m in marked:
             dead = _merge(dead, m.get("olu") or [])
@@ -426,7 +471,13 @@ def translate(rec: dict, d: Dictionary, now: str = None, day: str = None):
         papers = [i for i, p in enumerate(posts) if isinstance(p, dict) and (p.get("sozluk") or {}).get("belge")]
         if papers:
             new["sozluk"]["belge"] = papers
+        shaped = [i for i, p in enumerate(posts) if isinstance(p, dict) and (p.get("sozluk") or {}).get("kalip")]
+        if shaped:
+            new["sozluk"]["kalip"] = shaped
+        if general_rules:
+            new["sozluk"].update(genel=general_rules, genel_ilan=general_read, genel_iz=trace(new["result"].get("general_conditions")))
     same = new["result"]["positions"] == rec["result"]["positions"] and \
+        new["result"].get("general_conditions") == rec["result"].get("general_conditions") and \
         {k: v for k, v in (new.get("sozluk") or {}).items() if k != "tarih"} == {k: v for k, v in (rec.get("sozluk") or {}).items() if k != "tarih"}
     if same:
         return None
@@ -465,6 +516,9 @@ def sweep(dry: bool = False) -> list:
             if not dry:
                 okuyucu.write_atomic(f, json.dumps(new, ensure_ascii=False, indent=1))
             m = new.get("sozluk") or {}
+            shaped = sorted({k for p in new["result"]["positions"] if isinstance(p, dict) for k in (p.get("sozluk") or {}).get("kalip") or []} | set(m.get("genel") or []))
+            if shaped:
+                print(f"Kalıp: {f.stem} | {new.get('institution', '')} | {', '.join(shaped)}")
             back, stuck = len(m.get("geri_donulen") or []), len(m.get("yapilamadi") or [])
             if back or stuck:
                 what = "; ".join(x for x in (f"{back} satır \"Kısmen – kontrol edin\" biçimine düştü" if back else "",

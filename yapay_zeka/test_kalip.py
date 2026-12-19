@@ -1,0 +1,269 @@
+# -*- coding: utf-8 -*-
+"""Kalıp çevirisi (kalip.py, 2026-12-19): telefonun serbest cümleden okuduğu şartların telefonun kalıbına çevrilmesi, sözlük
+turunun içinde. Claude'a ve portala gitmez:
+~/.kadrokpss/venv/bin/python -I -m unittest discover -s yapay_zeka -p 'test_kalip.py'"""
+import copy
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import kalip  # noqa: E402
+import okuyucu  # noqa: E402
+import sozluk  # noqa: E402
+from test_sozluk import DICT, post, reading  # noqa: E402
+
+VOCAB = {
+    "bolumler": {"ONLISANS": ["Adalet"], "LISANS": ["Hemşirelik", "Hukuk"]},
+    "lise_alanlari": ["Elektrik-Elektronik Teknolojisi", "Makine Teknolojisi"],
+    "lise_dallari": {"Elektrik-Elektronik Teknolojisi": ["Elektrik-Elektronik Teknolojisi (Bobinaj)"]},
+    "belgeler": [{"id": "hijyen", "ad": "Hijyen Eğitimi Belgesi", "anahtar": ["hijyen eğitim", "hijyen belge"]},
+                 {"id": "ogg", "ad": "Özel Güvenlik Kimlik Kartı", "anahtar": ["özel güvenlik görevlisi kimlik"]}],
+}
+KEYS = ["hijyen eğitim", "hijyen belge", "özel güvenlik görevlisi kimlik"]
+W = sozluk.BELGE_GERI
+
+
+def lise(title="İŞÇİ", **kw):
+    return post(title, **dict({"education": ["ORTAOGRETIM"], "kpss_types": ["P94"], "any_department": True}, **kw))
+
+
+class Sentences(unittest.TestCase):
+    """Kuralların tek tek cümlelerdeki kararı (telefonun kalıpları kalip.py'de birebir yazılıdır)."""
+
+    def test_residence(self):
+        self.assertEqual("Kastamonu ilinde ikamet ediyor olmak.", kalip.residence("Kastamonu ilinde ikamet etmek."))
+        self.assertEqual("Adayın Emet ilçesinde ikamet ediyor olmak.", kalip.residence("Adayın Emet ilçesinde ikamet etmesi şarttır."))
+        for s in ("Kastamonu ilinde ikamet ediyor olmak.",  # telefon zaten tanıyor
+                  "İkamet şartı aranmaz.", "Kastamonu ilinde ikamet edenlere öncelik tanınır.",
+                  "İkametgâh belgesi adres kayıt sisteminden alınır.", "Vardiyalı çalışmaya engel durumu olmamak."):
+            self.assertIsNone(kalip.residence(s), s)
+
+    def test_higher_education_ban(self):
+        for s in ("En fazla ortaöğretim mezunu olmak.", "Ön lisans, lisans ve üzeri mezunların başvuruları geçersiz sayılır.",
+                  "Yalnızca ilköğretim ve ortaöğretim mezunları başvurabilir."):
+            self.assertTrue(kalip.bars_higher(s), s)
+        for s in ("En az ilköğretim mezunu olmak.", "En az ortaöğretim mezunu olmak.", "Üst öğrenim mezunları da başvurabilir.",
+                  "Lisans mezunu olup ön lisans mezunu olmayan adaylar başvurabilir."):
+            self.assertFalse(kalip.bars_higher(s), s)
+
+    def test_silent_certificates(self):
+        for s in ("Belge: ISTQB yazılım test sertifikası", "Yüksekte çalışma eğitimi sertifikasına sahip olmak.",
+                  "Belge: Tehlikeli ve çok tehlikeli işlerde çalışacaklar için mesleki eğitim belgesi", "Belge: Kokpit görevlisi kimlik kartı"):
+            self.assertTrue(kalip.silent_certificate(s, KEYS, W), s)
+        for s in ("Belge: Sağlık kurulu raporu", "Belge: T.C. kimlik kartı fotokopisi", "Belge: Kimlik kartı", "Belge: Adli sicil belgesi",
+                  "Tercihen ISTQB test sertifikasına sahip olmak.", "Sertifika servisleri (PKI/CA) konularında bilgi ve tecrübe sahibi olmak.",
+                  "Belge: Hijyen eğitimi belgesi",  # telefon adıyla tanıyor
+                  "Belge: Arıcılık kursu bitirme belgesi",  # telefon kendi kuralıyla uyarıyor
+                  "Belge: SGK hizmet dökümü", "En az iki yıl çalıştığını gösteren belge sunmak.", W, ""):
+            self.assertFalse(kalip.silent_certificate(s, KEYS, W), s)
+
+    def test_fancy_lise_field(self):
+        self.assertEqual("Elektrik-Elektronik Teknolojisi", kalip.lise_plain("Meslek liseleri Elektrik-Elektronik Teknolojisi alanı (herhangi bir dalı)"))
+        self.assertEqual("Makine Teknolojisi", kalip.lise_plain("Makine Teknolojisi alanının herhangi bir dalı"))
+        for s in ("Elektrik-Elektronik Teknolojisi Alanı", "Meslek liseleri Elektrik-Elektronik Teknolojisi alanı", "Elektrik-Elektronik Teknolojisi",
+                  "Elektrik-Elektronik Teknolojisi (Bobinaj)", "herhangi bir dalı", ""):
+            self.assertIsNone(kalip.lise_plain(s), s)
+
+
+class Translate(unittest.TestCase):
+    def setUp(self):
+        self.d = sozluk.Dictionary(DICT, sozluk.Vocab(VOCAB))
+
+    def tr(self, rec):
+        return sozluk.translate(rec, self.d, now="2026-12-19T10:00:00Z", day="2026-12-19")
+
+    def stable(self, rec, new):
+        """İkinci tur hiçbir şey değiştirmez; okuyucunun okuduğu geri alınabilir."""
+        self.assertIsNone(sozluk.translate(new, self.d, now="t2", day="2026-12-20"))
+        back = sozluk.restored(new)
+        self.assertEqual(rec["result"], back["result"])
+        self.assertNotIn("sozluk", back)
+
+    def test_nothing_to_do(self):
+        rec = reading([lise(other_conditions=["Kastamonu ilinde ikamet ediyor olmak.", "Belge: Hijyen eğitimi belgesi", "Belge: Sağlık kurulu raporu",
+                                              "En az ilköğretim mezunu olmak."])])
+        rec["result"]["general_conditions"] = ["Türk vatandaşı olmak.", "KPSS şartı aranmaz."]
+        self.assertIsNone(self.tr(rec))
+
+    def test_residence_in_a_row_and_in_the_general_conditions(self):
+        rec = reading([lise(other_conditions=["Vardiyalı çalışmak.", "Artvin ilinde ikamet etmek."])])
+        rec["result"]["general_conditions"] = ["Türk vatandaşı olmak.", "Emet ilçesinde ikamet etmesi şarttır."]
+        new = self.tr(rec)
+        p = new["result"]["positions"][0]
+        self.assertEqual(["Vardiyalı çalışmak.", "Artvin ilinde ikamet ediyor olmak."], p["other_conditions"])
+        self.assertEqual(["Vardiyalı çalışmak.", "Artvin ilinde ikamet etmek."], p["other_conditions_ilan"])
+        self.assertEqual({"kalip": ["ikamet"]}, p["sozluk"])
+        self.assertEqual(["Türk vatandaşı olmak.", "Emet ilçesinde ikamet ediyor olmak."], new["result"]["general_conditions"])
+        self.assertEqual(["Türk vatandaşı olmak.", "Emet ilçesinde ikamet etmesi şarttır."], new["sozluk"]["genel_ilan"])
+        self.assertEqual([0], new["sozluk"]["kalip"])
+        self.assertEqual(["ikamet"], new["sozluk"]["genel"])
+        self.assertEqual("2026-12-01T08:00:00Z", new["okuyucu_read_at"])
+        self.assertEqual("2026-12-19T10:00:00Z", new["read_at"])
+        self.assertEqual([], sozluk.fallback_rows(new))
+        self.stable(rec, new)
+
+    def test_only_the_general_conditions_change(self):
+        rec = reading([lise()])
+        rec["result"]["general_conditions"] = ["Bartın ilinde ikamet etmek."]
+        new = self.tr(rec)
+        self.assertEqual(["Bartın ilinde ikamet ediyor olmak."], new["result"]["general_conditions"])
+        self.assertNotIn("sozluk", new["result"]["positions"][0])
+        self.stable(rec, new)
+
+    def test_higher_education_ban(self):
+        rec = reading([lise("BÜRO İŞÇİSİ", other_conditions=["En fazla ortaöğretim mezunu olmak."]),
+                       lise("TEMİZLİK GÖREVLİSİ", other_conditions=["En az ilköğretim mezunu olmak."]), lise("BEKÇİ")])
+        rec["result"]["general_conditions"] = ["Bekçi kadrosuna ön lisans ve lisans mezunlarının başvuruları kabul edilmeyecektir."]
+        new = self.tr(rec)
+        a, b, c = new["result"]["positions"]
+        self.assertEqual([kalip.UST, "En fazla ortaöğretim mezunu olmak."], a["other_conditions"])
+        self.assertEqual(["En az ilköğretim mezunu olmak."], b["other_conditions"])  # "en az" yasak değildir
+        self.assertNotIn("sozluk", b)
+        self.assertEqual([kalip.UST], c["other_conditions"])  # genel şart kadronun adını anıyor
+        self.assertEqual([], c["other_conditions_ilan"])
+        self.assertEqual(rec["result"]["general_conditions"], new["result"]["general_conditions"])
+        self.assertNotIn("genel_ilan", new["sozluk"])
+        self.stable(rec, new)
+
+    def test_a_general_ban_that_names_no_post_goes_to_the_general_conditions(self):
+        rec = reading([lise()])
+        rec["result"]["general_conditions"] = ["Ön lisans, lisans ve üzeri mezunların başvuruları geçersiz sayılır."]
+        new = self.tr(rec)
+        self.assertEqual(rec["result"]["general_conditions"] + [kalip.UST], new["result"]["general_conditions"])
+        self.assertEqual(["ust-ogrenim"], new["sozluk"]["genel"])
+        self.stable(rec, new)
+
+    def test_a_post_without_kpss(self):
+        rec = reading([lise("TELKARİ USTASI", kpss_types=[], other_conditions=["Bu kadro KPSS puanı şartından muaftır."]),
+                       lise("MEMUR", other_conditions=["KPSS puanı şartından muaf değildir, P94 aranır."]),
+                       lise("USTA", kpss_types=[], other_conditions=["KPSS şartı aranmaz."])])
+        new = self.tr(rec)
+        a, b, c = new["result"]["positions"]
+        self.assertEqual([kalip.KPSSSIZ, "Bu kadro KPSS puanı şartından muaftır."], a["other_conditions"])
+        self.assertNotIn("sozluk", b)  # puan türü yazılı kadroya dokunulmaz
+        self.assertNotIn("sozluk", c)  # telefon bu sözü zaten tanıyor
+        self.stable(rec, new)
+
+    def test_an_unknown_certificate_gets_the_phones_own_warning(self):
+        own = ["Belge: ISTQB yazılım test sertifikası", "Belge: Sağlık kurulu raporu"]
+        rec = reading([lise("TEST UZMANI", other_conditions=own), lise("AŞÇI", other_conditions=["Belge: Hijyen eğitimi belgesi"])])
+        new = self.tr(rec)
+        a, b = new["result"]["positions"]
+        self.assertEqual(own + [W], a["other_conditions"])
+        self.assertEqual(own, a["other_conditions_ilan"])
+        self.assertEqual({"kalip": ["belge"]}, a["sozluk"])
+        self.assertNotIn("sozluk", b)
+        self.stable(rec, new)
+
+    def test_the_dictionarys_own_document_sentence_is_not_doubled(self):
+        line = "Belge: Sağlık Bakanlığınca Klinik Psikolog olarak tescil belgesi"
+        d = sozluk.Dictionary({"girdiler": DICT["girdiler"] + [{"grup": "BELGE", "ilan": line, "geri": True}]}, sozluk.Vocab(VOCAB))
+        rec = reading([lise(other_conditions=[line, "Artvin ilinde ikamet etmek."])])
+        new = sozluk.translate(rec, d, now="t", day="2026-12-19")
+        p = new["result"]["positions"][0]
+        self.assertEqual([line, "Artvin ilinde ikamet ediyor olmak.", W], p["other_conditions"])
+        self.assertEqual([line, "Artvin ilinde ikamet etmek."], p["other_conditions_ilan"])
+        self.assertEqual({"belge": [line], "kalip": ["ikamet"]}, p["sozluk"])
+        self.assertIsNone(sozluk.translate(new, d, now="t2", day="2026-12-20"))
+        self.assertEqual(rec["result"], sozluk.restored(new)["result"])
+
+    def test_fancy_lise_field_is_translated_by_the_dictionary(self):
+        name = "Meslek liseleri Elektrik-Elektronik Teknolojisi alanı (herhangi bir dalı)"
+        rec = reading([post("TEKNİSYEN", education=["ORTAOGRETIM"], kpss_types=["P94"], departments=[name])])
+        new = self.tr(rec)
+        p = new["result"]["positions"][0]
+        self.assertEqual(["Elektrik-Elektronik Teknolojisi"], p["departments"])
+        self.assertEqual([name], p["departments_ilan"])
+        self.assertEqual([], sozluk.fallback_rows(new))
+        self.stable(rec, new)
+        # Alan telefonun listesinde yoksa ad çözülmez (satır bugünkü gibi kalır).
+        other = reading([post("TEKNİSYEN", education=["ORTAOGRETIM"], departments=["Meslek liseleri Uçak Bakım alanı (herhangi bir dalı)"])])
+        self.assertEqual(["Meslek liseleri Uçak Bakım alanı (herhangi bir dalı)"], (self.tr(other) or other)["result"]["positions"][0]["departments"])
+
+    def test_protected_and_academic_readings_are_left_alone(self):
+        posts = [lise(other_conditions=["Artvin ilinde ikamet etmek.", "Belge: ISTQB yazılım test sertifikası"])]
+        for rec in (reading(posts, korunsun=True), reading(posts, denetim_tamam=True), reading(posts, result={"academic": True, "positions": posts})):
+            self.assertIsNone(self.tr(rec), rec)
+
+    def test_switch_brings_the_listing_wording_back(self):
+        rec = reading([lise(other_conditions=["Artvin ilinde ikamet etmek."])])
+        rec["result"]["general_conditions"] = ["Emet ilçesinde ikamet etmek."]
+        new = self.tr(rec)
+        old = kalip.KALIP
+        kalip.KALIP = False
+        try:
+            self.assertIsNone(self.tr(rec))
+            back = self.tr(new)
+            self.assertEqual(rec["result"], back["result"])
+            self.assertNotIn("sozluk", back)
+        finally:
+            kalip.KALIP = old
+
+    def test_a_correction_of_the_general_conditions_is_not_overwritten_by_the_old_backup(self):
+        rec = reading([lise()])
+        rec["result"]["general_conditions"] = ["Emet ilçesinde ikamet etmek."]
+        new = self.tr(rec)
+        fixed = copy.deepcopy(new)  # denetimin düzeltmesi: yeni sonuç, eski işaretler yerinde
+        fixed["result"]["general_conditions"] = ["Simav ilçesinde ikamet etmek.", "Türk vatandaşı olmak."]
+        again = self.tr(fixed)
+        self.assertEqual(["Simav ilçesinde ikamet ediyor olmak.", "Türk vatandaşı olmak."], again["result"]["general_conditions"])
+        self.assertEqual(["Simav ilçesinde ikamet etmek.", "Türk vatandaşı olmak."], again["sozluk"]["genel_ilan"])
+        self.assertEqual(fixed["result"]["general_conditions"], sozluk.restored(again)["result"]["general_conditions"])
+
+    def test_rows_without_a_list_of_conditions(self):
+        p = lise("BEKÇİ")
+        p["other_conditions"] = None
+        rec = reading([p])
+        rec["result"]["general_conditions"] = ["Bekçi kadrosuna lisans mezunları başvuramaz."]
+        new = self.tr(rec)
+        self.assertEqual([kalip.UST], new["result"]["positions"][0]["other_conditions"])
+        self.assertIsNone(sozluk.translate(new, self.d, now="t2", day="2026-12-20"))
+
+
+class Files(unittest.TestCase):
+    """sweep: kalıp çevirisi sözlük turunun içinde yazılır; ikinci tur dosyalara dokunmaz."""
+
+    def setUp(self):
+        self.dir = tempfile.TemporaryDirectory()
+        self.old = (okuyucu.OUT, okuyucu.RESULTS, okuyucu.STATE, okuyucu.HEALTH, sozluk.VOCAB_FILE, sozluk.DICT_FILE)
+        okuyucu.OUT = Path(self.dir.name) / "ai"
+        okuyucu.RESULTS = okuyucu.OUT / "ilan"
+        okuyucu.STATE = okuyucu.OUT / "durum.json"
+        okuyucu.HEALTH = okuyucu.OUT / "saglik.json"
+        okuyucu.RESULTS.mkdir(parents=True)
+        sozluk.VOCAB_FILE = Path(self.dir.name) / "telefon-sozlugu.json"
+        sozluk.DICT_FILE = Path(self.dir.name) / "es-anlam.json"
+        sozluk.VOCAB_FILE.write_text(json.dumps(VOCAB, ensure_ascii=False), encoding="utf-8")
+        sozluk.DICT_FILE.write_text(json.dumps(DICT, ensure_ascii=False), encoding="utf-8")
+
+    def tearDown(self):
+        okuyucu.OUT, okuyucu.RESULTS, okuyucu.STATE, okuyucu.HEALTH, sozluk.VOCAB_FILE, sozluk.DICT_FILE = self.old
+        self.dir.cleanup()
+
+    def test_twice_is_once(self):
+        for lid, own in (("a", ["Artvin ilinde ikamet etmek."]), ("b", ["Belge: ISTQB yazılım test sertifikası"]), ("c", ["Vardiyalı çalışmak."])):
+            rec = reading([lise(other_conditions=own)], lid=lid)
+            (okuyucu.RESULTS / f"{lid}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
+        self.assertEqual(["a", "b"], sozluk.sweep())
+        after = {f.name: f.read_bytes() for f in okuyucu.RESULTS.iterdir()}
+        self.assertEqual([], sozluk.sweep())
+        self.assertEqual([], sozluk.sweep())
+        self.assertEqual(after, {f.name: f.read_bytes() for f in okuyucu.RESULTS.iterdir()})
+
+
+class Installed(unittest.TestCase):
+    def test_the_phone_vocabulary_carries_what_the_rules_need(self):
+        d, why = sozluk.load()
+        self.assertIsNone(why)
+        self.assertGreater(len(d.vocab.cert_keys), 80)
+        self.assertGreater(len(d.vocab.fields), 50)
+        self.assertIn("Elektrik-Elektronik Teknolojisi", d.vocab.fields.values())
+        self.assertFalse(kalip.silent_certificate("Belge: Hijyen eğitimi belgesi", d.vocab.cert_keys, W))
+        self.assertTrue(kalip.silent_certificate("Belge: Yüksekte çalışma eğitimi sertifikası", d.vocab.cert_keys, W))
+
+
+if __name__ == "__main__":
+    unittest.main()
