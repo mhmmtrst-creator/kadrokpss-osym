@@ -34,6 +34,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # python -I betiğin klasörünü yola eklemez (sozluk.py)
+import akademik  # noqa: E402  akademik kadro okuması (2026-12-19); akademik.AKADEMIK = False iken hiçbir şey değişmez
 
 try:
     from zoneinfo import ZoneInfo
@@ -928,6 +929,8 @@ def load_state() -> dict:
 def published_at(rec):
     """Yayımlanmış bir okumanın read_at'i; okuma bir nesne değilse ya da read_at'i yoksa None. ai/liste.json'a yalnızca
     bunlar girer, portal.json'da da yalnızca bunlar "okundu"dur (ai_status): ikisi hiç çelişmez."""
+    if isinstance(rec, dict) and rec.get("akademik_yalniz"):
+        return None  # yalnızca akademik okuması olan dosya: eski telefonlar görmesin (akademik.py), durumu bugünkü gibi "okunmayacak"
     at = rec.get("read_at") if isinstance(rec, dict) else None
     return at if isinstance(at, str) and at else None
 
@@ -943,6 +946,7 @@ def save_state(state: dict) -> None:
             index[f.stem] = at
     # The list's own format has not changed: it stays 1 (a file's format is in the file).
     write_atomic(OUT / "liste.json", json.dumps({"schema": 1, "ilanlar": index}, ensure_ascii=False, sort_keys=True))
+    akademik.write_index()  # ai/akademik.json, yalnızca akademik.AKADEMIK açıkken
 
 
 def now_iso() -> str:
@@ -1419,7 +1423,7 @@ def collect(client, state: dict, quiet: bool = False) -> None:
                 print(f"Toplu iş sürüyor: {len(p['ids'])} ilan, gönderildi {p['sent']}")
             continue
         try:
-            got, answered, failed = take_results(client, state, p)
+            got, answered, failed = (akademik.take_results if p.get("kip") == "akademik" else take_results)(client, state, p)
         finally:
             save_state(state)  # yarıda kalsa da toplananlar kayıtlı (main ayrıca kaydeder)
         print(f"Toplu iş bitti: {got} / {len(p['ids'])} ilan okundu")
@@ -1537,6 +1541,8 @@ def submit(client, state: dict, listings: list, dry: bool) -> None:
         and state["attempts"].get(l["id"], 0) < MAX_ATTEMPTS and not (SKIP_ACADEMIC and ACADEMIC.search(l["title"]))
         and state["listings"].get(l["id"], {}).get("kesildi", 0) < MAX_CUTS
     ][:MAX_PER_RUN]
+    # Akademik kadrolar ayrı toplu işte, kalan yerle (akademik.py; anahtar kapalıyken hiçbir şey yapmaz).
+    akademik.submit(client, state, listings, dry, MAX_PER_RUN - len(todo), {l["id"] for l in todo})
     if not todo:
         print("Okunacak yeni ilan yok")
         return
@@ -1651,7 +1657,7 @@ def ai_status(l: dict, state: dict) -> str:
         return "okundu"
     if (RESULTS / f"{lid}.json").exists():
         return "okunmayacak"
-    if any(lid in p.get("ids", []) for p in state.get("pending", [])):
+    if any(lid in p.get("ids", []) for p in state.get("pending", []) if p.get("kip") != "akademik"):
         return "okunuyor"
     if (state.get("saglik") or {}).get("hatali", 0) >= FAILS_TO_ALERT:
         # Okuma üst üste FAILS_TO_ALERT çalıştırmadır başarısız (deneme isteği geçmiyor, API yok): yeni ilanlar beklemez,
@@ -1673,8 +1679,8 @@ def write_portal(listings: list, state: dict) -> None:
     değişince değişir; boş bir okuma (hata sayfası) son iyi listenin yerine yazılmaz."""
     if not listings or not RESULTS.parent.exists():
         return
-    rows = sorted(({"id": l["id"], "institution": l["institution"], "title": l["title"], "range": l["range"], "ai": ai_status(l, state)}
-                   for l in listings), key=lambda r: r["id"])
+    rows = sorted(({"id": l["id"], "institution": l["institution"], "title": l["title"], "range": l["range"], "ai": ai_status(l, state),
+                    **akademik.portal_fields(l, state)} for l in listings), key=lambda r: r["id"])
     text = json.dumps({"schema": 1, "ilanlar": rows}, ensure_ascii=False, indent=0, sort_keys=True)
     path = OUT / "portal.json"
     if not path.exists() or path.read_text(encoding="utf-8") != text:
