@@ -4,7 +4,7 @@
  "institution": "İNÖNÜ ÜNİVERSİTESİ",
  "title": "4 ÖĞRETİM ELEMANI ALACAK",
  "range": "9 Aralık - 23 Aralık",
- "read_at": "2026-12-19T20:18:03Z",
+ "read_at": "2026-12-19T22:48:34Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 4,
@@ -31,17 +31,18 @@
   "general_conditions": [
    "657 sayılı Kanunun 48. maddesinde belirtilen şartları taşımak.",
    "ALES'ten en az 70 puan almış olmak.",
-   "Merkezi yabancı dil sınavından (YDS, YÖKDİL) en az 50 puan veya eşdeğer bir sınavdan muadili puan almış olmak.",
-   "Yabancı dille eğitim yapılan programlarda, bilim alanı yabancı dille ilgili kadrolarda ve zorunlu yabancı dil dersi kadrolarında ilgili dilde YDS/YÖKDİL en az 85 puan veya eşdeğeri aranır.",
-   "Merkezi sınav muafiyetinden yararlananların ALES puanı 70 kabul edilir.",
-   "Doktora, tıpta uzmanlık veya sanatta yeterlik tamamlayanlar, MYO'larda YÖK'ün belirlediği uzmanlık alanlarına atananlar ve yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış veya çalışanlar için merkezi sınav şartı aranmaz.",
-   "Genel Şartlar 4. madde kapsamındaki kadrolar dışında Meslek Yüksekokullarının öğretim elemanı kadrolarına başvuruda yabancı dil şartı aranmaz.",
-   "Araştırma görevlisi kadrolarına başvuranlar öğrenci belgesi sunmalıdır (ilanda bu unvanda kadro yoktur)."
+   "Merkezi yabancı dil sınavından (YDS, YÖKDİL) en az 50 puan veya eşdeğer bir sınavdan bu puan muadili puan almış olmak.",
+   "Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ALES puanı ön ve nihai değerlendirmede 70 olarak kabul edilir.",
+   "Yabancı dille eğitim yapılan programlardaki öğretim görevlisi kadrolarında programın eğitim dilinde, bilim alanı yabancı dille ilgili kadrolarda ve zorunlu yabancı dil dersi kadrolarında ilgili dilde, uluslararası ilişkiler ve yabancı dille ilgili uygulamalı birimlerde en az bir dilde YÖK kabullü merkezi yabancı dil sınavından en az 85 puan veya eşdeğeri aranır.",
+   "Doktora, tıpta/diş hekimliğinde/eczacılıkta/veteriner hekimlikte uzmanlık veya sanatta yeterliği tamamlamış olanlarda, MYO'ların YÖK'çe belirlenen uzmanlık alanlarına atananlarda ve yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz.",
+   "Genel şartların 4. maddesi kapsamındaki kadrolar dışında Meslek Yüksekokullarının öğretim elemanı kadrolarına başvurularda yabancı dil şartı aranmaz.",
+   "Araştırma görevlisi kadrolarına başvuranların ilan süresi içinde alınmış öğrenci belgesi sunması gerekir."
   ],
   "application_rules": [
    "Adaylar sadece bir ana bilim dalı/programa başvurabilir; birden fazla kadroya başvuranların tüm başvuruları geçersiz sayılır.",
+   "Başvurular şahsen veya posta ile kadronun bulunduğu ilgili birimlere yapılır.",
    "Süresi içinde yapılmayan başvurular ve eksik belgeli dosyalar değerlendirmeye alınmaz.",
-   "Başvurular kadronun bulunduğu ilgili birimlere şahsen veya posta ile yapılır; postadaki gecikmelerden üniversite sorumlu değildir."
+   "Postadaki gecikmelerden üniversite sorumlu değildir."
   ],
   "rows": [
    {
@@ -59,6 +60,7 @@
      "Özel Hukuk"
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
     "ales_types": [
      "ESIT_AGIRLIK"
     ],
@@ -83,6 +85,7 @@
      "Elektrik-Elektronik Mühendisliği"
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
     "ales_types": [
      "SAYISAL"
     ],
@@ -108,6 +111,7 @@
      "Enerji"
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
     "ales_types": [
      "SAYISAL"
     ],
@@ -132,6 +136,7 @@
      "Dil ve Konuşma Terapisi"
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
     "ales_types": [
      "SAYISAL"
     ],
@@ -143,10 +148,10 @@
     "age_rule": ""
    }
   ],
-  "notes": "Son başvuru günü için kapanış saati ilanda yazılı değil, boş bırakıldı. Satır 1-3 MYO olduğundan, muafiyet maddesi 2 gereği yabancı dil şartı aranmaz (language_min 0). Satır 4'te YDS/YÖKDİL 50 puan (İngilizce) belirtilmiş; bu sınav dilidir, eğitim dili yabancı dil olarak belirtilmediği için foreign_language_post false bırakıldı. İlan başlığı 4 kadro bildiriyor; 4 satır çıkarıldı. Yaş sınırı ilanda yazılı değil.",
+  "notes": "Başvuru kapanış saati belgede yazılmamıştır, boş bırakıldı. 4. satırda YDS puanı 50 (İngilizce) olarak belirtilmiştir; bölüm yabancı dille eğitim veya yabancı dil alanı olarak belirtilmediği için foreign_language_post false bırakıldı. 1-3. satırlarda MYO olduğundan genel şart 2 gereği yabancı dil şartı aranmaz (language_min 0). Satır 1'de (EA) eşit ağırlık, (Say) sayısal olarak okundu. Tüm satırlarda derece, tezli yüksek lisans olarak çıkarıldı; satır 2 ve 3'te lisans alanı ayrıca fields içinde verildi. Sonuç açıklama internet adresi: www.inonu.edu.tr. Ayrıntılı bilgi ve belgeler https://www.inonu.edu.tr/personeldb/ adresinde.",
   "surum": 1,
-  "talimat": 1,
-  "read_at": "2026-12-19T20:18:03Z",
+  "talimat": 2,
+  "read_at": "2026-12-19T22:48:34Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": []
  },

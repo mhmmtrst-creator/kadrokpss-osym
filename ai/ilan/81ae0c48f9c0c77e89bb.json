@@ -4,7 +4,7 @@
  "institution": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ",
  "title": "3 ÖĞRETİM ELEMANI ALACAK",
  "range": "10 Aralık - 24 Aralık",
- "read_at": "2026-12-19T20:18:03Z",
+ "read_at": "2026-12-19T22:48:34Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 3,
@@ -12,7 +12,7 @@
   "kpss_year": null,
   "apply_start": "2026-12-10",
   "apply_end": "2026-12-24",
-  "apply_end_hour": "17:00",
+  "apply_end_hour": null,
   "positions": [],
   "general_conditions": [],
   "notes": "Akademik kadro ilanı: satırlar \"akademik\" alanında."
@@ -22,7 +22,7 @@
   "declared_total": 3,
   "apply_start": "2026-12-10",
   "apply_end": "2026-12-24",
-  "apply_end_hour": "17:00",
+  "apply_end_hour": "",
   "pre_eval_date": "2026-12-30",
   "exam_date": "2027-01-05",
   "result_date": "2027-01-08",
@@ -30,22 +30,18 @@
   "apply_where": "İlanda belirtilen kadro birimlerine (Fakülte Dekanlıkları, Meslek Yüksekokulu Müdürlükleri)",
   "general_conditions": [
    "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinde belirtilen şartları taşımak gerekir.",
-   "ALES'ten en az 70 puan almış olmak gerekir; merkezi sınav muafiyetinden yararlanmayı talep edenlerin ALES puanı ön ve nihai değerlendirmede 70 kabul edilir.",
-   "Yabancı dille eğitim yapılan programlarda, bilim alanı yabancı dille ilgili kadrolarda, zorunlu yabancı dil dersi verecek ve uluslararası ilişkiler ile yabancı dille ilgili uygulamalı birimlerde istihdam edilecek öğretim görevlisi kadrolarında YÖK'ün kabul ettiği merkezi yabancı dil sınavından en az 85 puan veya eşdeğer puan aranır.",
+   "ALES'ten en az 70 puan almış olmak gerekir; merkezi sınav muafiyetinden yararlananlar için ALES puanı 70 kabul edilir.",
+   "Yabancı dille eğitim yapılan programlardaki, bilim alanı yabancı dille ilgili ve zorunlu yabancı dil dersi verecek öğretim görevlisi kadrolarında merkezi yabancı dil sınavından en az 85 puan veya eşdeğer bir puana sahip olmak gerekir.",
    "ALES puanının geçerlilik süresi sonuç açıklama tarihi itibariyle 5 yıldır.",
-   "Öğretim Görevlisi kadrosunda adayın lisans mezuniyet alanındaki ya da ilan edilen programın öğrenci aldığı alandaki ALES puan türü, adayın tercihine göre kullanılır.",
-   "Araştırma Görevlisi kadrosunda ilan edilen bölüm/anabilim dalı/programın öğrenci aldığı alandaki ALES puan türü kullanılır.",
-   "Özel yetenekle veya yabancı dil puanıyla öğrenci alan programlarda ALES puan türlerinden en yüksek olanı değerlendirilir.",
    "Araştırma Görevlisi kadroları 2547 sayılı Kanun'un 50/d maddesi kapsamındadır.",
-   "Araştırma Görevlisi kadrosuna başvuranların giriş sınavının yapıldığı yılın ocak ayının birinci günü itibariyle otuz beş yaşını doldurmamış olması gerekir.",
-   "Araştırma Görevlisi kadroları için öğrenci belgesi istenir.",
-   "Doktora, tıpta/diş hekimliğinde/eczacılıkta/veteriner hekimlikte uzmanlık veya sanatta yeterliği tamamlayanlar, ilgili MYO programı öğretim görevlisi kadrolarına başvuranlar ile yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışanlar için merkezi sınav şartı aranmaz.",
+   "Araştırma Görevlisi kadrosuna başvuranlar giriş sınavının yapıldığı yılın ocak ayının birinci günü itibariyle otuz beş yaşını doldurmamış olmalıdır.",
+   "Doktora veya uzmanlık ya da sanatta yeterlik eğitimini tamamlayanlar ile yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlar için merkezi sınav şartı aranmaz (MYO uzmanlık alanı koşullarıyla).",
    "Yurt dışından alınmış diplomalar için YÖK denklik belgesi eklenmelidir."
   ],
   "application_rules": [
-   "Adaylar ilanda belirtilen kadrolardan sadece birine başvurabilir.",
-   "Başvurular şahsen veya posta yoluyla yapılır; süresi içinde yapılmayan başvurular, eksik belgeli dosyalar ve postadaki gecikmeler dikkate alınmaz.",
-   "Atanmaya hak kazanıldığında istenen belgelerin resmi kurumlarca onaylanması veya noter onaylı olması gerekir; onaysız belgeler geçersizdir."
+   "Adaylar ilanda belirtilen kadrolardan sadece birine başvuruda bulunabilir.",
+   "Süresi içinde yapılmayan başvurular, eksik belgeli dosyalar ve postadaki gecikmeler dikkate alınmaz.",
+   "Başvurular şahsen veya posta yoluyla ilgili birime yapılmalıdır."
   ],
   "rows": [
    {
@@ -65,6 +61,7 @@
      "Yönetim Bilişim Sistemleri"
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
     "ales_types": [],
     "ales_min": 70,
     "language_min": 0,
@@ -87,6 +84,9 @@
      "Makine Mühendisliği"
     ],
     "degree": "LISANS",
+    "study": [
+     "DOKTORA"
+    ],
     "ales_types": [],
     "ales_min": 70,
     "language_min": 50,
@@ -110,6 +110,9 @@
      "İç Hastalıkları Hemşireliği"
     ],
     "degree": "LISANS",
+    "study": [
+     "DOKTORA"
+    ],
     "ales_types": [],
     "ales_min": 70,
     "language_min": 50,
@@ -119,10 +122,10 @@
     "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibariyle otuz beş yaşını doldurmamış olmak"
    }
   ],
-  "notes": "Son başvuru günü 'mesai bitimine kadar' yazıyor; saat belirtilmediği için 17:00 varsayıldı, doğrulayınız. Öğretim görevlisi satırında yabancı dil puanı 'Muaf' yazıyor, bu yüzden language_min 0 verildi. ALES puan türü ilanda satır bazında belirtilmemiş, genel şartta bölüm/lisans alanına göre belirleneceği yazıyor; ales_types boş bırakıldı. Başlıktaki 3 kadro, tablodaki 3 satırla uyumlu. Başvuru süresi 'Resmi Gazete'de yayımlandığı tarihten itibaren 15 gün' denmiş, takvimdeki tarihler kullanıldı. Araştırma görevlisi satırlarında 'Doktora yapıyor olmak' öğrenci durumudur, derece LISANS olarak alındı.",
+  "notes": "Son başvuru saati belirtilmemiş, 'mesai bitimine kadar' yazıyor; apply_end_hour boş bırakıldı. Başlıktaki toplam 3 kadro, tabloda ise 3 satır (1 Öğretim Görevlisi, 2 Araştırma Görevlisi) var. Akseki MYO satırında yabancı dil puanı 'Muaf' yazıyor, language_min 0 verildi. ALES puan türü satırlarda ayrıca belirtilmemiş; genel kısımda alan/programa göre belirleniyor, bu yüzden ales_types boş bırakıldı. Başvuru başlangıcı ilanda 10.12.2026 olarak yazılmış.",
   "surum": 1,
-  "talimat": 1,
-  "read_at": "2026-12-19T20:18:03Z",
+  "talimat": 2,
+  "read_at": "2026-12-19T22:48:34Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": []
  },
