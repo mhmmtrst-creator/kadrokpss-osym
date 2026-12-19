@@ -127,6 +127,8 @@ class Vocab:
         self.fields = {listed_name(a): a for a in data.get("lise_alanlari") or [] if isinstance(a, str) and listed_name(a)}
         self.cert_keys = [kalip.lower(k) for b in data.get("belgeler") or [] if isinstance(b, dict)
                           for k in b.get("anahtar") or [] if isinstance(k, str) and k.strip()]
+        # Kod dili için (kod.py): telefonun belge listesi, kimlikleriyle.
+        self.certs = [b for b in data.get("belgeler") or [] if isinstance(b, dict)]
 
     def exact(self, name: str, group: str) -> bool:
         return bool(listed_name(name)) and listed_name(name) in self.index[group]
@@ -246,6 +248,9 @@ def restore(p: dict) -> dict:
         if f + "_ilan" in q:
             q[f] = q.pop(f + "_ilan")
     q.pop("sozluk", None)
+    # Kod dili (kod.py): kodlar her çeviride cümlelerden yeniden yazılır; elle yazılan "kod_el" / "kodlu_el" kalır.
+    q.pop("kod", None)
+    q.pop("kodlu", None)
     return q
 
 
@@ -454,6 +459,10 @@ def translate(rec: dict, d: Dictionary, now: str = None, day: str = None):
     rules = [] if keep else kalip.apply(new["result"], d.vocab.cert_keys, BELGE_GERI)
     for i in sorted({x["satir"] for x in rules if x["satir"] is not None}):
         posts[i]["sozluk"] = dict(posts[i].get("sozluk") or {}, kalip=sorted({x["kural"] for x in rules if x["satir"] == i}))
+    # Kod dili (kod.py): kadroların şartları telefonun karşılaştıracağı kodlarla da yazılır (kod.KOD kapalıyken hiçbir şey
+    # yazılmaz). Mağazadaki eski sürümler bu alanları atlar; cümleler onlar için yerinde kalır.
+    import kod  # burada: kod.py bu dosyayı içe aktarır
+    kod.apply(new["result"], d.vocab.certs, BELGE_GERI)
     general_rules = sorted({x["kural"] for x in rules if x["satir"] is None})
     marked = [p.get("sozluk") for p in posts if isinstance(p, dict) and p.get("sozluk")]
     new.pop("sozluk", None)

@@ -304,9 +304,12 @@ def single(rec: dict, post: dict, general, today: dt.date) -> dict:
     return out
 
 
-def judge(recs: list, today=None, engine=probe) -> dict:
+def judge(recs: list, today=None, engine=probe, coder=None) -> dict:
     """{ilan kimliği: [işaret]}; işaret: {"satir", "kadro", "tur", "nasil" ("gormuyor" | "yalniz-bilgi"), "sartlar": [...]}.
-    Kapı çalıştırılamadıysa None. Akademik ve kadrosuz okumalar atlanır."""
+    Kapı çalıştırılamadıysa None. Akademik ve kadrosuz okumalar atlanır.
+    coder: verilirse denenen her tek kadroluk okumanın sonucuna uygulanır (kod.coder: kod.py'nin kodlarını yazar; çağrı
+    coder(tek kadroluk sonuç, okumanın bütün sonucu, kadronun sırası)): kod dilini anlayan motorla, şartın KOD olarak da görülüp
+    görülmediği böyle denenir."""
     if not KAPI:
         return {}
     today = today or dt.date.today()
@@ -321,10 +324,13 @@ def judge(recs: list, today=None, engine=probe) -> dict:
             x = rec.get("result") or {}
             if x.get("academic") or not isinstance(x.get("positions"), list):
                 continue
-            general = x.get("general_conditions") if isinstance(x.get("general_conditions"), list) else []
+            everyone = x.get("general_conditions") if isinstance(x.get("general_conditions"), list) else []
+            named = {k: kalip.named_posts(s, x["positions"]) for k, s in enumerate(everyone) if isinstance(s, str)} if all(isinstance(q, dict) for q in x["positions"]) else {}
             for i, post in enumerate(x["positions"]):
                 if not isinstance(post, dict):
                     continue
+                # Başka kadronun adını anan genel şart bu kadronun şartı değildir ("Temizlik görevlisi için yalnızca … başvurabilir").
+                general = [s for k, s in enumerate(everyone) if not named.get(k) or i in named[k]]
                 kinds = {k: found(k, post, general, warning) for k in KINDS}
                 kinds = {k: v for k, v in kinds.items() if v and relevant(k, post, people)}
                 if not kinds:
@@ -334,7 +340,10 @@ def judge(recs: list, today=None, engine=probe) -> dict:
                 for name, drop in [("yalin", set(kinds))] + [(k, set(kinds) - {k}) for k in kinds]:
                     p, g = strip(drop, post, general, warning)
                     f = tmp / f"{n}-{i}-{name}.json"
-                    f.write_text(json.dumps(single(rec, p, g, today), ensure_ascii=False), encoding="utf-8")
+                    one = single(rec, p, g, today)
+                    if coder:
+                        coder(one["result"], x, i)
+                    f.write_text(json.dumps(one, ensure_ascii=False), encoding="utf-8")
                     files.append(f)
                 plan.append((rec.get("id"), n, i, post, kinds))
         if not files:
@@ -370,6 +379,68 @@ def judge(recs: list, today=None, engine=probe) -> dict:
                 how = "yalniz-bilgi" if any(shown(own[x]) != shown(bare[x]) for x in names) else "gormuyor"
                 out.setdefault(lid, []).append({"satir": i, "kadro": str(post.get("title") or "")[:80], "tur": k, "nasil": how, "sartlar": why[:3],
                                                 "karar": own[names[0]].get("tier")})
+        return out
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+RANK = {"FULL": 4, "PARTIAL": 3, "LOW": 2, "BLOCKED": 1}
+
+
+def bad_keys(verdict: dict) -> set:
+    return {c.get("key") for c in verdict.get("conds") or [] if c.get("check") in BAD}
+
+
+def looser(recs: list, coder, today=None, engine=probe):
+    """Kodlar hiçbir adayın kararını İYİLEŞTİRMEMELİ: her kadro bir kez kodsuz, bir kez kodlu sorulur; şartı taşımayan bir
+    aday kodlu halde daha iyi karar alıyorsa ya da kodsuz halde eksik bulunan bir başlık (belge, ikamet …) kodlu halde
+    kayboluyorsa kod o kadroda bir şartı düşürüyordur. [{"id", "satir", "kadro", "aday", "kodsuz", "kodlu", "kaybolan"}]; motor
+    çalışmadıysa None. Kod taşımayan kadro sorulmaz. (Telefonun yanlış gördüğü şartı kaldıran elle kod da burada görünür:
+    liste gözden geçirmek içindir.)"""
+    today = today or dt.date.today()
+    tmp = Path(tempfile.mkdtemp(prefix="kapi-kod-"))
+    try:
+        text = " ".join(lower(json.dumps(rec.get("result") or {}, ensure_ascii=False)) for rec in recs)
+        city = next((c for c in CITIES if lower(c) not in text), CITIES[0])
+        # Boyu tutan ama kilosu tutmayan aday da sorulur: boy-kilo tablosunu kendisi okuyan motorda kod, kilo reddini uyarıya
+        # düşürmemeli (2026-12-19'da böyle bir kod ölçüldü ve kaldırıldı).
+        people = candidates(today, city) + [(f"kilolu {e}", ("kilo",), e, profile(today, city, e, "ERKEK", heightCm=175, weightKg=130)) for e in EDUS]
+        plan, files = [], []
+        for n, rec in enumerate(recs):
+            x = rec.get("result") or {}
+            if x.get("academic") or not isinstance(x.get("positions"), list):
+                continue
+            general = x.get("general_conditions") if isinstance(x.get("general_conditions"), list) else []
+            for i, post in enumerate(x["positions"]):
+                if not isinstance(post, dict):
+                    continue
+                plain = single(rec, post, general, today)
+                coded = copy.deepcopy(plain)
+                coder(coded["result"], x, i)
+                if coded == plain:
+                    continue
+                for name, one in (("kodsuz", plain), ("kodlu", coded)):
+                    f = tmp / f"{n}-{i}-{name}.json"
+                    f.write_text(json.dumps(one, ensure_ascii=False), encoding="utf-8")
+                    files.append(f)
+                plan.append((rec.get("id"), n, i, post))
+        if not files:
+            return []
+        got = engine(files, people, today)
+        if got is None:
+            return None
+        out = []
+        for lid, n, i, post in plan:
+            a = (got.get(f"{n}-{i}-kodsuz.json") or {}).get("adaylar") or {}
+            b = (got.get(f"{n}-{i}-kodlu.json") or {}).get("adaylar") or {}
+            for who in a:
+                ra, rb = RANK.get((a[who] or {}).get("tier")), RANK.get((b.get(who) or {}).get("tier"))
+                # Karar iyileşti ya da telefonun eksik bulduğu bir başlık kodla kayboldu.
+                gone = sorted(bad_keys(a[who]) - bad_keys(b.get(who) or {}))
+                if ra and rb and (rb > ra or gone):
+                    out.append({"id": lid, "satir": i, "kadro": str(post.get("title") or "")[:80], "aday": who,
+                                "kodsuz": a[who].get("tier"), "kodlu": b[who].get("tier"), "kaybolan": gone})
+                    break
         return out
     finally:
         shutil.rmtree(tmp, ignore_errors=True)

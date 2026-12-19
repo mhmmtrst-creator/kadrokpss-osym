@@ -130,6 +130,11 @@ class Decision(unittest.TestCase):
         rec = reading("a1", [post("A"), post("B")], result={"general_conditions": ["Artvin ilinde ikamet etmek."]})
         self.assertEqual([(x["satir"], x["tur"]) for x in flags(rec)], [(0, "ikamet"), (1, "ikamet")])
 
+    def test_a_general_condition_naming_another_post_is_not_tried_on_this_one(self):
+        rec = reading("a1", [post("TEMİZLİK GÖREVLİSİ"), post("ŞOFÖR")],
+                      result={"general_conditions": ["Temizlik görevlisi kadrosu için Artvin ilinde ikamet etmek."]})
+        self.assertEqual([(x["satir"], x["tur"]) for x in flags(rec)], [(0, "ikamet")])
+
     def test_kpss_free_post_must_not_be_asked_for_a_score(self):
         free = dict(kpss_types=[], min_score=None)
         self.assertEqual(flags(reading("a1", [post(other_conditions=["KPSS şartı aranmaz."], **free)])), [])
@@ -204,6 +209,45 @@ class Decision(unittest.TestCase):
         self.assertEqual(len(t), 9)
         self.assertIn("\"K0\" kadrosunda sertifika / yetki belgesi şartı var, telefon bu şartı görmüyor", t[0])
         self.assertEqual(t[-1], "… ve aynı durumda 2 kadro daha.")
+
+
+class WithCodes(unittest.TestCase):
+    """Kod dili (kod.py) ile: kodu anlayan sahte telefon, "kod" alanındaki şartı görür."""
+
+    @staticmethod
+    def coder(result, full=None, i=0):
+        for p in result["positions"]:
+            if any("ikamet" in c for c in p.get("other_conditions") or []):
+                p["kodlu"], p["kod"] = ["ikamet"], [{"tur": "ikamet", "iller": ["Artvin"], "metin": "GÖRÜR"}]
+
+    @staticmethod
+    def coding_phone(files, people, today):
+        """Kodun "metin"ini de okuyan sahte telefon; "DÜŞÜR" yazan kod, kadronun kendi "GÖRÜR" şartını siler."""
+        for f in files:
+            rec = json.loads(Path(f).read_text(encoding="utf-8"))
+            p = rec["result"]["positions"][0]
+            words = [e.get("metin", "") for e in p.get("kod") or []]
+            if "DÜŞÜR" in words:
+                p["other_conditions"] = [c for c in p["other_conditions"] if "GÖRÜR" not in c]
+            p["other_conditions"] = p["other_conditions"] + [w for w in words if w != "DÜŞÜR"]
+            Path(f).write_text(json.dumps(rec, ensure_ascii=False), encoding="utf-8")
+        return phone()(files, people, today)
+
+    def test_a_coded_requirement_is_seen(self):
+        rec = reading("a1", [post(other_conditions=["Artvin ilinde ikamet etmek."])])
+        self.assertEqual([x["tur"] for x in kapi.judge([rec], TODAY, engine=self.coding_phone).get("a1", [])], ["ikamet"])
+        self.assertEqual(kapi.judge([rec], TODAY, engine=self.coding_phone, coder=self.coder), {})
+
+    def test_codes_must_not_make_a_verdict_better(self):
+        def drops(result, full=None, i=0):
+            for p in result["positions"]:
+                if p["title"] == "TEKNİSYEN":
+                    p["kodlu"], p["kod"] = ["belge"], [{"tur": "kontrol", "metin": "DÜŞÜR"}]
+        rec = reading("a1", [post("TEKNİSYEN", other_conditions=["Belge: GÖRÜR eğitimi sertifikası"]), post("MEMUR")])
+        out = kapi.looser([rec], drops, TODAY, engine=self.coding_phone)
+        self.assertEqual([(x["satir"], x["kodsuz"], x["kodlu"]) for x in out], [(0, "PARTIAL", "FULL")])
+        self.assertEqual(kapi.looser([rec], self.coder, TODAY, engine=self.coding_phone), [])  # kod yazılmayan kadro sorulmaz
+        self.assertIsNone(kapi.looser([rec], drops, TODAY, engine=lambda files, people, today: None))
 
 
 class InTheAudit(Rig):
