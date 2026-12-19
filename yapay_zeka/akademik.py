@@ -29,7 +29,10 @@ import re
 
 AKADEMIK = True   # 2026-12-19 22:55 açıldı (kullanıcı: "100 dolar kolay kolay bitmez"); kapatmak: False
 SURUM = 1         # "akademik" alanının biçimi; telefonlar bilmedikleri büyük sürümü kullanmaz
-TALIMAT = 1       # talimat sürümü: büyüyünce akademik okumalar bir kez daha okunur
+# Talimat sürümü: büyüyünce akademik okumalar bir kez daha okunur (çalıştırmada en çok MAX_PER_RUN; yeni okuma gelene kadar
+# eskisi yayında kalır). 2 (2026-12-20): satıra "study" (8a. kural): Kafkas 9cb537ef 5. satır "doktora yapıyor olmak"
+# diyordu, telefon tezli yüksek lisans öğrencisine %100 Tam Uygun dedi.
+TALIMAT = 2
 MAX_PER_RUN = 15  # bir çalıştırmada en çok bu kadar akademik ilan (okuyucu.MAX_PER_RUN'ın kalanından)
 MAX_ATTEMPTS = 4
 MAX_CUTS = 2
@@ -38,6 +41,7 @@ INDEX = "akademik.json"  # ai/akademik.json: {"schema": 1, "ilanlar": {kimlik: a
 RANKS = ["PROFESOR", "DOCENT", "DR_OGR_UYESI", "OGRETIM_UYESI", "OGRETIM_GOREVLISI", "ARASTIRMA_GOREVLISI", "OGRETIM_ELEMANI"]
 DEGREES = ["LISANS", "TEZLI_YUKSEK_LISANS", "DOKTORA", "DOCENTLIK", ""]
 ALES_TYPES = ["SAYISAL", "SOZEL", "ESIT_AGIRLIK"]
+STUDIES = ["YL", "DOKTORA"]  # satırın kabul ettiği şu anki öğrenim: tezli yüksek lisans; doktora / bütünleşik doktora / sanatta yeterlik
 
 SYSTEM = """You read Turkish university announcements for academic staff (öğretim üyesi, öğretim görevlisi, araştırma görevlisi, öğretim elemanı alım ilanları) from kamuilan.sbb.gov.tr and extract every post row, exactly as the document states it, for an app that checks whether a candidate fits each post. Candidates rely on this, so completeness and accuracy matter more than anything.
 
@@ -50,6 +54,7 @@ Rules:
 6. conditions: the row's own condition text (açıklama, nitelikler, özel şartlar) copied word for word, including its line breaks as spaces. Never shorten, summarize or translate it. An empty string when the row has none. Never put the announcement's general conditions here.
 7. fields: the fields the candidate's own degrees must be in, as the row names them: the bölüm, program, anabilim dalı or alan of the lisans, yüksek lisans, doktora, tıpta uzmanlık, sanatta yeterlik or doçentlik the row asks for or that the candidate must be studying in ("Endüstri Mühendisliği", "Makine Mühendisliği", "Diş Hekimliği Fakültesi"). One per item, as written, without "alanında", "lisans mezunu olmak" or "doktora yapmış olmak". Never research topics, thesis titles, techniques or subjects to have worked on or published about ("… konularında çalışmalar yapmış olmak", "… üzerine çalışmaları olmak"): those stay only in conditions. Empty when the row names no such field.
 8. degree: the lowest degree the row itself or the general part asks for this row: LISANS, TEZLI_YUKSEK_LISANS (tezli yüksek lisans mezunu), DOKTORA (doktora, tıpta uzmanlık, sanatta yeterlik), DOCENTLIK (doçent unvanı); an empty string when the document does not say. A student status ("tezli yüksek lisans öğrencisi olmak") is not a degree: it stays in conditions.
+8a. study: the levels the row itself requires the candidate to be studying at now ("… yapıyor olmak", "… öğrencisi olmak", "… eğitimine devam ediyor olmak"): YL for a tezli yüksek lisans student, DOKTORA for a doktora, bütünleşik doktora or sanatta yeterlik student; both when the row accepts either or says lisansüstü öğrencisi without the level. Only a requirement counts, not a tercih sebebi. Examples: "Fizik alanında doktora yapıyor olmak" → ["DOKTORA"]; "Tarih alanında yüksek lisans yapıyor olmak" → ["YL"]; "İktisat Anabilim Dalında tezli yüksek lisans veya doktora öğrencisi olmak" → ["YL", "DOKTORA"]; "Fizik alanında yüksek lisans mezunu olmak" or "doktorasını Fizik alanında yapmış olmak" (completed degrees, they go in degree) → []. Empty when the row says nothing about current study.
 9. ales_types: the ALES score types asked for the row (SAYISAL, SOZEL, ESIT_AGIRLIK), from the row or from the general part; empty when none is named. ales_min: the lowest ALES score asked for the row (the row's own when it states one, else the general part's, usually 70); 0 when no ALES score is asked (öğretim üyesi posts) or none is stated.
 10. language_min: the lowest foreign language score (YDS, YÖKDİL or equivalent) asked for the row, the row's own when it states one, else the general part's; 0 when none is stated or it is not asked.
 11. foreign_language_post: true only when the post teaches in or about a foreign language: the document says the language of instruction is a foreign language ("%100 İngilizce", "yabancı dille eğitim"), the unit is a Yabancı Diller Yüksekokulu or a hazırlık program, or the field is a foreign language or its literature, translation or teaching (İngiliz Dili ve Edebiyatı, Mütercim ve Tercümanlık, İngilizce Öğretmenliği). Else false.
@@ -80,6 +85,7 @@ ROW = _strict({
     "conditions": {"type": "string"},
     "fields": {"type": "array", "items": {"type": "string"}},
     "degree": {"type": "string", "enum": DEGREES},
+    "study": {"type": "array", "items": {"type": "string", "enum": STUDIES}},
     "ales_types": {"type": "array", "items": {"type": "string", "enum": ALES_TYPES}},
     "ales_min": {"type": "integer"},
     "language_min": {"type": "integer"},
@@ -196,6 +202,8 @@ def check(result, title: str = "") -> tuple:
             row["count"] = 1
         row["fields"] = _strs(r.get("fields"))
         row["degree"] = r.get("degree") if r.get("degree") in DEGREES else ""
+        given = r.get("study") if isinstance(r.get("study"), list) else []
+        row["study"] = [s for s in STUDIES if s in given]  # bilinmeyen atılır, tekrarlar teke iner, sıra YL, DOKTORA; yoksa []
         row["ales_types"] = [t for t in dict.fromkeys(r.get("ales_types") or []) if t in ALES_TYPES]
         for k, lo in (("ales_min", 50), ("language_min", 30)):
             v = _int(r.get(k))
