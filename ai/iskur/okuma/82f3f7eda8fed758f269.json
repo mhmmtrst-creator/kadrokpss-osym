@@ -1,0 +1,78 @@
+{
+ "schema": 2,
+ "id": "82f3f7eda8fed758f269",
+ "institution": "İŞKUR kamu işçi alımı",
+ "title": "Muhasebeci",
+ "range": "",
+ "read_at": "2026-12-19T15:03:15Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": null,
+  "academic": false,
+  "kpss_year": null,
+  "apply_start": null,
+  "apply_end": null,
+  "apply_end_hour": null,
+  "positions": [
+   {
+    "code": null,
+    "title": "Muhasebeci",
+    "place": null,
+    "count": null,
+    "places": [],
+    "education": [
+     "ORTAOGRETIM",
+     "ONLISANS",
+     "LISANS"
+    ],
+    "kpss_types": [],
+    "department_kpss": [],
+    "min_score": null,
+    "departments": [],
+    "any_department": true,
+    "gender": null,
+    "age_years": null,
+    "age_rule": null,
+    "license_classes": [],
+    "other_conditions": [
+     "En fazla lisans mezunu olmak; daha üst öğrenim mezunları başvuramaz.",
+     "Muhasebe mesleğinde en az 5 yıl deneyimli olmak ve bunu 5 yıllık SGK hizmet dökümü ile belgelemek.",
+     "Belge: MEB veya üniversitelerden alınmış Bilgisayar İşletmenliği sertifikası",
+     "Seçim noter kurası ile yapılır; KPSS puanı aranmaz.",
+     "Başvuru şartlarını gösteren belgeleri 23/12/2026 tarihi mesai bitimine kadar Askeri Gazino Müdürlüğüne elden teslim etmek."
+    ],
+    "experience": {
+     "min_days": 1800,
+     "jobs": [
+      "muhasebe"
+     ],
+     "job_text": "muhasebe mesleği",
+     "sgk_codes": [],
+     "sector": null,
+     "proof": "SGK hizmet dökümü",
+     "cutoff_ref": null,
+     "cutoff": null,
+     "instead": null
+    },
+    "kodlu": [
+     "ust_ogrenim_yok",
+     "kpss_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": "En fazla lisans mezunu olmak; daha üst öğrenim mezunları başvuramaz."
+     },
+     {
+      "tur": "kpss_yok",
+      "metin": "Seçim noter kurası ile yapılır; KPSS puanı aranmaz."
+     }
+    ]
+   }
+  ],
+  "general_conditions": [],
+  "notes": "İŞKUR özet ilanı: işveren, il, ilçe ve başvuru tarihleri belgede yok. Belgeler 23/12/2026 mesai bitimine kadar elden teslim edilecek (başvuru bitiş tarihi olarak yazılmadı). Öğrenim aralığı ortaöğretimden lisansa kadar; bölüm şartı yok."
+ },
+ "reading": 3,
+ "okuyucu_read_at": "2026-12-19T15:03:15Z"
+}
