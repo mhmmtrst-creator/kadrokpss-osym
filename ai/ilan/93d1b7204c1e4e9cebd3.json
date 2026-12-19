@@ -1,0 +1,97 @@
+{
+ "schema": 2,
+ "id": "93d1b7204c1e4e9cebd3",
+ "institution": "BOĞAZİÇİ ÜNİVERSİTESİ",
+ "title": "2 ÖĞRETİM ELEMANI ALACAK",
+ "range": "16 Aralık - 30 Aralık",
+ "read_at": "2026-12-19T20:03:51Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": 2,
+  "academic": true,
+  "kpss_year": null,
+  "apply_start": "2026-12-16",
+  "apply_end": "2026-12-30",
+  "apply_end_hour": null,
+  "positions": [],
+  "general_conditions": [],
+  "notes": "Akademik kadro ilanı: satırlar \"akademik\" alanında."
+ },
+ "reading": 3,
+ "akademik": {
+  "declared_total": 2,
+  "apply_start": "2026-12-16",
+  "apply_end": "2026-12-30",
+  "apply_end_hour": "",
+  "pre_eval_date": "2027-01-05",
+  "exam_date": "2027-01-08",
+  "result_date": "2027-01-15",
+  "apply_method": "Şahsen veya posta yoluyla",
+  "apply_where": "Personel Daire Başkanlığı",
+  "general_conditions": [
+   "2547 sayılı Yükseköğretim Kanunu ve 657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları taşımak.",
+   "Öğretim görevlisi kadroları için ALES puanı ve yabancı dil (YDS veya eşdeğeri) puanı ilanda satır bazında belirtilen asgari puanlara sahip olmak."
+  ],
+  "application_rules": [
+   "Başvuru, Akademik Görev için Müracaat Formu doldurularak şahsen veya posta ile ilgili birime yapılmalıdır.",
+   "Süresi içinde yapılmayan ve eksik belgeli başvurular dikkate alınmaz.",
+   "Posta ile yapılan başvuruların son başvuru tarihinde mesai bitimine kadar ilgili birime ulaşmış olması gerekir; postadaki gecikmeler dikkate alınmaz."
+  ],
+  "rows": [
+   {
+    "no": "",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "Öğretim Görevlisi (Uygulamalı Birim)",
+    "faculty": "Rektörlük",
+    "department": "",
+    "division": "",
+    "count": 1,
+    "grade": "6",
+    "conditions": "En az tezli yüksek lisans mezunu olmak; belgelendirmek şartıyla, lisans eğitimi sonrası yükseköğretim kurumlarında en az 1 yıl uluslararası ilişkiler ofisinde çalışma tecrübesi olmak ve belgelendirmek şartıyla, ikinci yabancı dil olarak Fransızca, Almanca veya İspanyolca dillerinden birinde Yükseköğretim Kurulu Başkanlığı tarafından kabul edilen merkezi yabancı dil sınavından en az 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puana sahip olmak. (Öğretim Görevlisi, Uluslararası İlişkiler Genel Koordinatörlüğü’nde görevlendirilecektir.)",
+    "fields": [],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "ales_types": [],
+    "ales_min": 70,
+    "language_min": 85,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": ""
+   },
+   {
+    "no": "",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "Öğretim Görevlisi (Uygulamalı Birim)",
+    "faculty": "Rektörlük",
+    "department": "",
+    "division": "",
+    "count": 1,
+    "grade": "5",
+    "conditions": "Fizik, Kimya, Biyoloji, Moleküler Biyoloji ve Genetik, Biyokimya veya Mühendislik alanlarından birinde en az tezli yüksek lisans derecesine sahip olmak. Aşağıda belirtilen analiz cihazlarından veya tekniklerinden en az birini lisansüstü tez çalışmasında ya da iş deneyiminde bizzat kullanmış olduğunu belgelendirmek (cihaz eğitim sertifikası, uzman kullanıcıdan alınacak ıslak imzalı bir yetkinlik belgesi vb.): (1) Malzeme ve kimyasal karakterizasyon: SEM/ESEM-EDS, XRD, XPS, AFM, NMR, GC-MS, LC-MS/MS, TGA, DSC; (2) Biyolojik analiz: akış sitometrisi, konfokal veya floresan mikroskopi, gerçek zamanlı PCR (qPCR), yeni nesil dizileme, HPLC/FPLC ile biyomolekül analizi veya saflaştırması. (Öğretim Görevlisi, İleri Teknolojiler AR-GE Merkez Laboratuvarı’nda görevlendirilecektir.)",
+    "fields": [
+     "Fizik",
+     "Kimya",
+     "Biyoloji",
+     "Moleküler Biyoloji ve Genetik",
+     "Biyokimya",
+     "Mühendislik"
+    ],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "ales_types": [],
+    "ales_min": 70,
+    "language_min": 85,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": ""
+   }
+  ],
+  "notes": "Son başvuru günü için kapanış saati belgede yazılmamış (posta için 'mesai bitimi' denmiş), bu yüzden apply_end_hour boş bırakıldı. Tabloda ALES türü (sayısal/sözel/eşit ağırlık) belirtilmediği için ales_types boş. Satırların numarası yok; sayfa sonundaki 12805/1-1 ilan numarasıdır. İlan başlığındaki '2 öğretim elemanı' ile tablodaki iki satır (her biri 1 kadro) uyumlu. Birinci satırda ikinci yabancı dil (Fransızca/Almanca/İspanyolca) için de 85 puan şartı var; bu satırın kadrosu yabancı dil öğretimi değil, uluslararası ilişkiler ofisi görevi olduğu için foreign_language_post false bırakıldı.",
+  "surum": 1,
+  "talimat": 1,
+  "read_at": "2026-12-19T20:03:51Z",
+  "model": "claude-sonnet-5-5",
+  "uyarilar": []
+ },
+ "akademik_yalniz": true
+}

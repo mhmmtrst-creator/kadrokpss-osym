@@ -1,0 +1,75 @@
+{
+ "schema": 2,
+ "id": "dd006a9faf5ff611accd",
+ "institution": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+ "title": "1 ÖĞRETİM ELEMANI ALACAK",
+ "range": "16 Aralık - 30 Aralık",
+ "read_at": "2026-12-19T20:03:51Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": 1,
+  "academic": true,
+  "kpss_year": null,
+  "apply_start": "2026-12-16",
+  "apply_end": "2026-12-30",
+  "apply_end_hour": "23:59",
+  "positions": [],
+  "general_conditions": [],
+  "notes": "Akademik kadro ilanı: satırlar \"akademik\" alanında."
+ },
+ "reading": 3,
+ "akademik": {
+  "declared_total": 1,
+  "apply_start": "2026-12-16",
+  "apply_end": "2026-12-30",
+  "apply_end_hour": "23:59",
+  "pre_eval_date": "2027-01-06",
+  "exam_date": "",
+  "result_date": "",
+  "apply_method": "ÜBYS üzerinden çevrim içi başvuru",
+  "apply_where": "http://ubys.tibu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris",
+  "general_conditions": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinde belirtilen şartları taşımak.",
+   "ALES'ten en az 70 puan almış olmak.",
+   "Öğretim görevlisi kadrosuna başvuracak adaylarda en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak.",
+   "Senato tarafından belirlenen ve tabloda belirtilen yabancı dil şartlarını taşımak (Yönetmelik 6/2)."
+  ],
+  "application_rules": [
+   "Başvurular yalnızca ÜBYS üzerinden çevrim içi yapılmalıdır; posta veya şahsen yapılan başvurular dikkate alınmayacaktır.",
+   "Şartlara ilişkin tüm belgeler son başvuru gün ve saatine kadar sisteme eksiksiz yüklenmelidir."
+  ],
+  "rows": [
+   {
+    "no": "2026/1",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "Öğr. Gör. (Ders Verecek)",
+    "faculty": "Rektörlük",
+    "department": "Ortak Dersler Bölümü",
+    "division": "Ortak Dersler Ana Bilim Dalı",
+    "count": 1,
+    "grade": "1",
+    "conditions": "-Bilgisayar Mühendisliği Lisans mezunu olmak. Tezli Yüksek Lisans yapmış olmak. -Yükseköğretim Kurulu tarafından geçerliliği kabul edilen İngilizce dil sınavından en az 85 puana sahip olmak. -Yükseköğretim Kurulu tarafından geçerliliği kabul edilen Arapça dil sınavından en az 70 puana sahip olmak.",
+    "fields": [
+     "Bilgisayar Mühendisliği"
+    ],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 85,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": ""
+   }
+  ],
+  "notes": "Giriş sınavı tarihi ön değerlendirme sonucunda ilan edilecek, tarih yazılmamış. Sonuçlar https://tibu.edu.tr/ adresinde ilan edilecek; sonuç tarihi yazılmamış. Satırda İngilizce için en az 85, Arapça için en az 70 dil puanı isteniyor; language_min en düşük değil, İngilizce şartı olan 85 yerine en düşük değer 70 olabilir, doğrulayınız. Doktora, uzmanlık, sanatta yeterlik sahipleri ve öğretim elemanı kadrosunda çalışmış olanlar için merkezi sınav (ALES) muafiyeti var.",
+  "surum": 1,
+  "talimat": 1,
+  "read_at": "2026-12-19T20:03:51Z",
+  "model": "claude-sonnet-5-5",
+  "uyarilar": []
+ },
+ "akademik_yalniz": true
+}
