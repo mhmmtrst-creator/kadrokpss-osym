@@ -60,6 +60,15 @@ class Sentences(unittest.TestCase):
                   "Belge: SGK hizmet dökümü", "En az iki yıl çalıştığını gösteren belge sunmak.", W, ""):
             self.assertFalse(kalip.silent_certificate(s, KEYS, W), s)
 
+    def test_height_table(self):
+        table = "Boy ve kilo, Ek-2 standartları içinde olmalıdır: 164 cm: 51-72 kg; 165 cm: 52-72 kg; 166 cm: 52-72 kg; 210 cm: 84-115 kg"
+        self.assertEqual("Boy ve kilo: boy en az 164 cm, en çok 210 cm olmalı ve kilo ilandaki tablodaki sınırlar içinde olmalıdır.",
+                         kalip.height_table(table))
+        for s in ("Boy en az 1,67 metre olmak.", "Boy ve kilo: boy en az 165 cm, en çok 190 cm olmalı ve kilo nomogramdaki sınırlar içinde olmalıdır.",
+                  "Boy en az 164 cm olmalıdır (164 cm: 51-72 kg; 165 cm: 52-72 kg; 166 cm: 52-72 kg).", "Kilo: 164 cm: 51-72 kg; 165 cm: 52-72 kg; 166 cm: 52-72 kg",
+                  "Boy ve kilo: 164 cm: 51-72 kg; 165 cm: 52-72 kg"):
+            self.assertIsNone(kalip.height_table(s), s)
+
     def test_fancy_lise_field(self):
         self.assertEqual("Elektrik-Elektronik Teknolojisi", kalip.lise_plain("Meslek liseleri Elektrik-Elektronik Teknolojisi alanı (herhangi bir dalı)"))
         self.assertEqual("Makine Teknolojisi", kalip.lise_plain("Makine Teknolojisi alanının herhangi bir dalı"))
@@ -182,6 +191,24 @@ class Translate(unittest.TestCase):
         # Alan telefonun listesinde yoksa ad çözülmez (satır bugünkü gibi kalır).
         other = reading([post("TEKNİSYEN", education=["ORTAOGRETIM"], departments=["Meslek liseleri Uçak Bakım alanı (herhangi bir dalı)"])])
         self.assertEqual(["Meslek liseleri Uçak Bakım alanı (herhangi bir dalı)"], (self.tr(other) or other)["result"]["positions"][0]["departments"])
+
+    def test_height_table_in_the_rows_or_in_the_general_conditions(self):
+        table = "Boy ve kilo, Ek-2 standartları içinde olmalıdır: 164 cm: 51-72 kg; 165 cm: 52-72 kg; 166 cm: 52-72 kg; 210 cm: 84-115 kg"
+        said = "Boy ve kilo: boy en az 164 cm, en çok 210 cm olmalı ve kilo ilandaki tablodaki sınırlar içinde olmalıdır."
+        rec = reading([lise("UZMAN ERBAŞ", other_conditions=["Türk vatandaşı olmak.", table]), lise("BEKÇİ")])
+        rec["result"]["general_conditions"] = [table]
+        new = self.tr(rec)
+        self.assertEqual([said, "Türk vatandaşı olmak.", table], new["result"]["positions"][0]["other_conditions"])
+        self.assertEqual({"kalip": ["boy"]}, new["result"]["positions"][0]["sozluk"])
+        self.assertNotIn("sozluk", new["result"]["positions"][1])
+        self.assertEqual([table], new["result"]["general_conditions"])  # kadroda varsa genel şartlara eklenmez
+        self.stable(rec, new)
+        only = reading([lise("UZMAN ERBAŞ"), lise("BEKÇİ")])
+        only["result"]["general_conditions"] = ["Türk vatandaşı olmak.", table]
+        new = self.tr(only)
+        self.assertEqual(["Türk vatandaşı olmak.", table, said], new["result"]["general_conditions"])
+        self.assertEqual(["boy"], new["sozluk"]["genel"])
+        self.stable(only, new)
 
     def test_protected_and_academic_readings_are_left_alone(self):
         posts = [lise(other_conditions=["Artvin ilinde ikamet etmek.", "Belge: ISTQB yazılım test sertifikası"])]

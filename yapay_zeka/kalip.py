@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Kalıp çevirisi (2026-12-19, sahte ilan ve geçmiş yıl denemeleri): okumadaki beş şart yazımı telefonun tanıdığı kalıba çevrilir.
+"""Kalıp çevirisi (2026-12-19, sahte ilan ve geçmiş yıl denemeleri): okumadaki altı şart yazımı telefonun tanıdığı kalıba çevrilir.
 
 Telefon bu şartları okumanın serbest cümlelerinden kendi kalıplarıyla çıkarıyor; okuyucu aynı şartı başka sözlerle yazınca
 telefon şartı görmüyor (yanlış "Kısmen" / "Tam Uygun") ya da KPSS'siz kadroya puan soruyor (yanlış "Uygun Değil"):
@@ -15,6 +15,11 @@ telefon şartı görmüyor (yanlış "Kısmen" / "Tam Uygun") ya da KPSS'siz kad
   5. Lise alanı yazımı: "Meslek liseleri Elektrik-Elektronik Teknolojisi alanı (herhangi bir dalı)" → "Elektrik-Elektronik
      Teknolojisi". Bu kural sözlüğün ad çözümünde çalışır (sozluk.Dictionary.resolve, lise_plain): yalnızca sade ad telefonun
      alan listesindeyse.
+  6. Boy-kilo tablosu (2026-12-19, kapının canlıda bulduğu ilk kaçak: MSB uzman erbaş): "Boy ve kilo, Ek-2 standartları
+     içinde olmalıdır: 164 cm: 51-72 kg; 165 cm: 52-72 kg; …" cümlesinde telefon boy şartını görmüyor (150 cm'lik adaya
+     "Tam Uygun"). Tablonun en kısa ve en uzun boyu telefonun tanıdığı cümleyle eklenir: "Boy ve kilo: boy en az 164 cm,
+     en çok 210 cm olmalı ve kilo ilandaki tablodaki sınırlar içinde olmalıdır." (kısa adaya "Uygun Değil", boyu tutana
+     "Kilo şartı var" uyarısı; mağazadaki motorla denendi). Tablo cümlesi yerinde kalır.
 Yalnızca telefonun BUGÜN tanımadığı yazıma dokunulur (telefonun kalıpları aşağıda birebir yazılıdır: RequirementExtractor.kt
 residenceRule, noHigherRule, kpssFree; ExtractionAudit.kt unknownDocumentPhrase); tanıdığı cümle olduğu gibi kalır.
 
@@ -93,6 +98,21 @@ LISE_SUF = re.compile(r"\s*(?:\((?:herhangi\s+bir\s+dal\w*|tüm\s+dal\w*|bütün
 
 
 LISE_ANY = re.compile(r"(?:herhangi\s+bir|tüm|bütün)\s+dal")
+# 6. kural: boy-kilo tablosu ("164 cm: 51-72 kg; 165 cm: 52-72 kg; …").
+BOY_ROW = re.compile(r"(\d{3})\s*cm\s*:?\s*\d{2,3}\s*[-–]\s*\d{2,3}\s*kg")
+BOY_SAYS = re.compile(r"boy\s+en\s+az\s+\d")
+
+
+def height_table(sentence: str):
+    """Boy-kilo tablosu taşıyan cümlenin telefonun tanıdığı hali; tablo yoksa (ya da cümle boyu zaten "boy en az …" diye
+    söylüyorsa) None."""
+    l = lower(sentence)
+    if "boy" not in l or BOY_SAYS.search(l):
+        return None
+    heights = [int(m.group(1)) for m in BOY_ROW.finditer(l)]
+    if len(heights) < 3 or not 140 <= min(heights) < max(heights) <= 230:
+        return None
+    return f"Boy ve kilo: boy en az {min(heights)} cm, en çok {max(heights)} cm olmalı ve kilo ilandaki tablodaki sınırlar içinde olmalıdır."
 
 
 
@@ -184,7 +204,7 @@ def own_list(p: dict) -> list:
 
 
 def apply(result: dict, keys, warning: str) -> list:
-    """1-4. kurallar, okuma sonucunun (ilan yazımından başlayan, sözlükten geçmiş) üzerinde; result yerinde değişir.
+    """1-4. ve 6. kurallar, okuma sonucunun (ilan yazımından başlayan, sözlükten geçmiş) üzerinde; result yerinde değişir.
     Değişen kadronun önceki cümleleri other_conditions_ilan'a yazılır (varsa dokunulmaz: o zaten ilandaki halidir).
     Yapılanların listesi: {"kural", "satir" (kadronun sırası; genel şartlarda None), …}."""
     if not KALIP or not isinstance(result, dict) or not isinstance(result.get("positions"), list):
@@ -240,6 +260,22 @@ def apply(result: dict, keys, warning: str) -> list:
         if hit and warning not in own:
             own_list(p).append(warning)
             done.append({"kural": "belge", "satir": i, "neden": hit[0]})
+    # 6. Boy-kilo tablosu: kadronun kendi cümlesinde; hiçbir kadroda yoksa genel şartlarda.
+    tabled = False
+    for i, p in rows:
+        own = p.get("other_conditions") or []
+        out = next((height_table(s) for s in own if isinstance(s, str) and height_table(s)), None)
+        if out:
+            tabled = True
+            if out not in own:
+                own_list(p).insert(0, out)
+                done.append({"kural": "boy", "satir": i, "sonra": out})
+    if not tabled:
+        out = next((height_table(s) for s in general if isinstance(s, str) and height_table(s)), None)
+        if out and out not in general:
+            general.append(out)
+            result["general_conditions"] = general
+            done.append({"kural": "boy", "satir": None, "sonra": out})
     for i, p in rows:
         if any(x["satir"] == i for x in done) and p.get("other_conditions") != before[i]:
             p.setdefault("other_conditions_ilan", before[i])

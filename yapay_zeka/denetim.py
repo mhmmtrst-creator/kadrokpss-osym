@@ -458,6 +458,10 @@ SOZLUK_WHY = ("sözlük: ilandaki bölüm ya da alan adı telefonun sözlüğün
               " yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin (karşılık, olduğu gibi ya da belirsiz)")
 
 
+KAPI_WHY = ("kapı: ilanda duran bir şartı telefon görmüyor (şartı taşımayan aday olduğundan iyi çıkıyor); yapay_zeka/kalip.py'ye"
+            " kural ya da sözlüğe girdi ekleyin, sonra `python yapay_zeka/kapi.py` ile yeniden bakın")
+
+
 # ---------------------------------------------------------------- 2. motor denetimi
 
 def jar_path():
@@ -538,6 +542,21 @@ def engine_flags(item) -> list:
     if len(rows) > 8:
         out.append(flag("motor", ERROR, f"… ve aynı durumda {len(rows) - 8} satır daha."))
     return out
+
+
+def gate_flags(todo: list, today) -> dict:
+    """Kapı (kapi.py, 2026-12-19): telefonun görmediği şartlar, {kimlik: [işaret]}. Okumanın YAYIMLANAN hali denenir
+    (sözlük ve kalıp çevirisinden geçmiş: telefona giden odur). Uyarıdır: düzeltme çağrısı açmaz (okuma doğrudur, eksik
+    olan telefonun kalıbıdır), ilan çözülemeyenler listesine girer. Kapının hatası denetimi durdurmaz."""
+    try:
+        import kapi
+        got = kapi.judge([rec for _, rec in todo], today)
+        if got is None:
+            return {}
+        return {lid: [flag("kapi", WARNING, t) for t in kapi.texts(v)] for lid, v in got.items()}
+    except Exception as e:  # noqa: BLE001
+        print(f"Kapı çalışmadı: {type(e).__name__}: {e}"[:300])
+        return {}
 
 
 # ---------------------------------------------------------------- durum
@@ -825,8 +844,10 @@ def portal_ids():
         return None
 
 
-def run(dry: bool = False, everything: bool = False, today=None, engine=run_engine, fetch=fetch_documents, client_factory=make_client, call=call_claude) -> dict:
-    """Bir denetim turu. Deneme için motor, indirme ve Claude dışarıdan verilebilir. Özet sözlüğü döner."""
+def run(dry: bool = False, everything: bool = False, today=None, engine=run_engine, fetch=fetch_documents, client_factory=make_client, call=call_claude,
+        gate=None) -> dict:
+    """Bir denetim turu. Deneme için motor, indirme, Claude ve kapı dışarıdan verilebilir. Özet sözlüğü döner.
+    gate: (todo, today) → {kimlik: [işaret]}; verilmezse gerçek motorla çalışan turda kapi.py, sahte motorlu denemede boş."""
     today = today or tr_today()
     audit = load_audit_state()
     reader = okuyucu.load_state()
@@ -885,6 +906,10 @@ def run(dry: bool = False, everything: bool = False, today=None, engine=run_engi
             save_report(unresolved)
         return summary
 
+    if gate is None:
+        gate = gate_flags if engine is run_engine else (lambda todo, today: {})
+    gated = gate(todo, today) if todo else {}
+
     client, client_tried, calls, halted, transient = None, False, 0, False, False
     # Düzeltme okuyucunun modeli, talimatı ve şemasıyla gider. Okuyucu bu ayarı deneme isteğiyle (canary) henüz denemediyse
     # (yeni sürüm yeni kurulmuş) çağrı yapılmaz, okuma ertelenir: 11 Aralık'ta 3f77ce94'ün hakkı, okuyucunun kendi şeması
@@ -893,7 +918,7 @@ def run(dry: bool = False, everything: bool = False, today=None, engine=run_engi
     for f, rec in todo:
         lid = rec["id"]
         name = f"{lid} | {rec.get('institution', '')} | {rec.get('title', '')}"
-        flags = rule_flags(rec) + engine_flags(judged.get(lid))
+        flags = rule_flags(rec) + engine_flags(judged.get(lid)) + gated.get(lid, [])
         errors = [x for x in flags if x["level"] == ERROR]
         if rec.get("denetim_tamam"):
             # Elle bakılıp doğru bulunmuş okuma: işaretler yazılır ama sorun sayılmaz.
@@ -902,14 +927,16 @@ def run(dry: bool = False, everything: bool = False, today=None, engine=run_engi
         if not errors:
             mark["sonuc"] = WARNED if flags else CLEAN
             audit["audited"][lid] = mark
-            if any(x["code"] == "sozluk" for x in flags):
-                # Sözlükte karşılığı olmayan ad: düzeltme çağrısı yapılmaz (Claude ilanın yazımını değiştiremez), ilan
-                # çözülemeyenler listesine girer (bir kez e-posta); sözlük büyüyüp okuma çevrilince sonraki tur düşürür.
+            whys = [w for code, w in (("sozluk", SOZLUK_WHY), ("kapi", KAPI_WHY)) if any(x["code"] == code for x in flags)]
+            if whys:
+                # Sözlükte karşılığı olmayan ad ya da telefonun görmediği şart (kapı): düzeltme çağrısı yapılmaz (Claude ilanın
+                # yazımını değiştiremez), ilan çözülemeyenler listesine girer (bir kez e-posta); sözlük ya da kalıp büyüyüp
+                # okuma çevrilince sonraki tur düşürür.
                 if lid not in unresolved:
                     summary["unresolved_new"].append(lid)
                 unresolved[lid] = {
                     "id": lid, "institution": rec.get("institution", ""), "title": rec.get("title", ""), "flags": [x["text"] for x in flags],
-                    "first_seen": unresolved.get(lid, {}).get("first_seen") or okuyucu.now_iso(), "why": SOZLUK_WHY,
+                    "first_seen": unresolved.get(lid, {}).get("first_seen") or okuyucu.now_iso(), "why": "; ".join(whys),
                 }
             else:
                 unresolved.pop(lid, None)  # sonraki iyi okuma listeden düşürür
