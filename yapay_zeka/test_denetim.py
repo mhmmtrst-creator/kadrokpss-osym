@@ -952,6 +952,218 @@ class RealEngineRoundCopies(unittest.TestCase):
         self.assertEqual([], denetim.engine_flags(judged["pam-kopya"]))
 
 
+# ---------------------------------------------------------------- üst derece şartı (2026-12-20)
+
+YL_SENTENCE = "Klinik Psikoloji alanında yüksek lisans yapmış olmak."
+UST = {"key": "EDUCATION", "title": "Mezuniyet ve Bölüm Şartı", "summary": "UYGUN DEĞİL!", "required": "Klinik Psikoloji alanında yüksek lisans",
+       "yours": "Lisans", "reason": "Yüksek lisans şartı"}
+AGE = {"key": "AGE", "title": "Yaş Şartı", "summary": "UYGUN DEĞİL!", "required": "20 yaşından küçük", "yours": "25", "reason": "Yaş sınırı"}
+
+
+def psikolog(**kw) -> dict:
+    """Atatürk Üniversitesi 21726aea "Psikolog" satırı gibi: düzey LISANS, yüksek lisans şartı serbest cümlede."""
+    return post("Psikolog", 3, **dict({"code": "PSK 01", "place": "Hastane", "any_department": False, "departments": ["Psikoloji"],
+                                        "other_conditions": [YL_SENTENCE, "Hastane emrinde görevlendirilecektir."]}, **kw))
+
+
+def destek() -> dict:
+    return post("Destek Personeli", 2, code="DP 01", place="Hastane", education=["ORTAOGRETIM"], kpss_types=["P94"], any_department=False,
+                departments=["Hasta ve Yaşlı Hizmetleri alanı ve dalları"])
+
+
+def ataturk(lid="yl1", **kw) -> dict:
+    return reading(lid, [psikolog(**kw), destek()])
+
+
+class FakeEngine64:
+    """Motor 64 gibi: aday satırın en düşük düzeyinden kurulur; satırın cümlesi yüksek lisans istiyorsa ve düzeyi altındaysa
+    "Yüksek lisans şartı" ile reddedilir; age_years 25'ten küçükse yaş reddi de gelir. old=True: motor 60 gibi (cümleyi
+    görmez). Sorulan dosyaları (okumalarıyla) saklar."""
+    RANK = {"ORTAOGRETIM": 1, "ONLISANS": 2, "LISANS": 3, "YUKSEK_LISANS": 4, "DOKTORA": 5}
+    SHORT = {"ORTAOGRETIM": "Lise", "ONLISANS": "Önlisans", "LISANS": "Lisans", "YUKSEK_LISANS": "Y. Lisans", "DOKTORA": "Doktora"}
+
+    def __init__(self, old=False, fail_second=False):
+        self.old, self.fail_second, self.asked = old, fail_second, []
+
+    def __call__(self, files):
+        self.asked.append({Path(f).stem: json.loads(Path(f).read_text(encoding="utf-8")) for f in files})
+        if self.fail_second and len(self.asked) > 1:
+            return None
+        out = {}
+        for f in files:
+            rec = json.loads(Path(f).read_text(encoding="utf-8"))
+            rows = []
+            for i, p in enumerate(rec["result"]["positions"]):
+                lv = min(p["education"], key=self.RANK.get)
+                blockers = []
+                if (not self.old and any("yüksek lisans yapmış" in c for c in p.get("other_conditions") or [])
+                        and self.RANK[max(p["education"], key=self.RANK.get)] < self.RANK["YUKSEK_LISANS"]):
+                    blockers.append(dict(UST, yours=self.SHORT[lv]))
+                if p.get("age_years") and p["age_years"] < 25:
+                    blockers.append(AGE)
+                rows.append({"code": p.get("code") or f"{i + 1}. Kadro", "title": p["title"] + (f" – {p['place']}" if p.get("place") else ""),
+                             "flagged": bool(blockers), "tier": "Uygun Değil" if blockers else "Tam Uygun", "percent": 0 if blockers else 100,
+                             "candidate": f"{self.SHORT[lv]} · {(p.get('departments') or ['-'])[0]} · P3=90 · Erkek", "blockers": blockers, "warnings": []})
+            out[Path(f).stem] = {"suspicious": any(r["flagged"] for r in rows), "rows": rows}
+        return out
+
+
+class Degree(unittest.TestCase):
+    """Satırın cümlesindeki yüksek lisans / doktora şartı (motor 64): şartı taşımayan adayın reddi bulgu değildir, şartı
+    taşıyan adayın reddi bulgudur."""
+
+    def judge(self, engine, *recs):
+        with tempfile.TemporaryDirectory() as d:
+            files = []
+            for rec in recs:
+                files.append(Path(d) / f"{rec['id']}.json")
+                files[-1].write_text(json.dumps(rec, ensure_ascii=False), encoding="utf-8")
+            before = [f.read_bytes() for f in files]
+            got = denetim.judge_files(engine, files)
+            self.assertEqual(before, [f.read_bytes() for f in files])  # okuma dosyalarına dokunulmaz
+            return got
+
+    def test_a_lisans_candidate_refused_only_for_the_degree_is_asked_again_with_it(self):
+        e = FakeEngine64()
+        got = self.judge(e, ataturk())
+        self.assertEqual(2, len(e.asked))
+        # Yalnız reddedilen kadro dereceye çıkarılır; öteki kadro ve cümle olduğu gibi kalır.
+        again = e.asked[1]["yl1"]["result"]["positions"]
+        self.assertEqual((["YUKSEK_LISANS"], ["ORTAOGRETIM"]), (again[0]["education"], again[1]["education"]))
+        self.assertIn(YL_SENTENCE, again[0]["other_conditions"])
+        self.assertFalse(got["yl1"]["suspicious"])
+        self.assertEqual([], denetim.engine_flags(got["yl1"]))
+        row = got["yl1"]["rows"][0]
+        self.assertEqual(("Tam Uygun", "YUKSEK_LISANS"), (row["tier"], row["ust_derece"]["duzey"]))
+        self.assertTrue(row["candidate"].startswith("Y. Lisans"))
+        self.assertTrue(row["ust_derece"]["ilk_aday"].startswith("Lisans"))
+
+    def test_a_holder_of_the_degree_who_is_still_refused_stays_a_finding(self):
+        got = self.judge(FakeEngine64(), ataturk(age_years=20))
+        self.assertTrue(got["yl1"]["suspicious"])
+        flags = denetim.engine_flags(got["yl1"])
+        self.assertEqual(1, len(flags))
+        self.assertIn("Y. Lisans", flags[0]["text"])
+        self.assertIn("Yaş", flags[0]["text"])
+        self.assertIn("yüksek lisans", flags[0]["text"])  # neden o derecede bir aday kurulduğu da yazar
+
+    def test_other_refusals_and_the_old_engine_are_not_asked_again(self):
+        e = FakeEngine64()
+        got = self.judge(e, reading("y2", [post("MEMUR", age_years=20)]))
+        self.assertEqual(1, len(e.asked))
+        self.assertTrue(got["y2"]["suspicious"])
+        # Motor 60 cümleyi görmez, lisans adayına "Tam Uygun" der: hiçbir şey yeniden sorulmaz, bugünkü gibi.
+        old = FakeEngine64(old=True)
+        got = self.judge(old, ataturk(), ataturk("yl3", age_years=20))
+        self.assertEqual(1, len(old.asked))
+        self.assertEqual((False, True), (got["yl1"]["suspicious"], got["yl3"]["suspicious"]))
+        self.assertNotIn("ust_derece", got["yl3"]["rows"][0])
+
+    def test_when_the_second_question_cannot_be_asked_the_first_verdict_stays(self):
+        got = self.judge(FakeEngine64(fail_second=True), ataturk())
+        self.assertTrue(got["yl1"]["suspicious"])
+        self.assertEqual(1, len(denetim.engine_flags(got["yl1"])))
+        # Motorun satırını veren kadro okumada bulunamıyorsa da (başlık başka) ilk karar kalır.
+        e = FakeEngine64()
+        renamed = lambda files: {k: dict(v, rows=[dict(r, title="Başka " + r["title"]) for r in v["rows"]]) for k, v in e(files).items()}
+        got = self.judge(renamed, ataturk())
+        self.assertEqual(1, len(e.asked))
+        self.assertTrue(got["yl1"]["suspicious"])
+
+    def test_the_post_is_found_by_its_title_and_code(self):
+        row = {"code": "PSK 01", "title": "Psikolog – Sağlık Araştırma ve Uygulama Merkezi Müdürlüğü (Hastane)"}
+        self.assertTrue(denetim.same_post({"code": "PSK 01", "title": "Psikolog"}, row))
+        self.assertTrue(denetim.same_post({"code": " PSK 01 ", "title": "Psikolog "}, row))
+        self.assertFalse(denetim.same_post({"code": "PSK 02", "title": "Psikolog"}, row))
+        self.assertFalse(denetim.same_post({"code": "PSK 01", "title": "Psikolog Yardımcısı"}, row))
+        self.assertFalse(denetim.same_post({"code": "PSK 01", "title": "Psiko"}, row))
+        # Kodsuz kadro ("2. Kadro"), bölüme göre puanla bölünmüş başlık, okumanın kendi " – " işareti.
+        self.assertTrue(denetim.same_post({"code": None, "title": "MÜHENDİS"}, {"code": "2. Kadro", "title": "MÜHENDİS (İnşaat, Harita) – ANKARA"}))
+        self.assertTrue(denetim.same_post({"code": "", "title": "BEDEN İŞÇİSİ – ENGELLİ"}, {"code": "1. Kadro", "title": "BEDEN İŞÇİSİ - ENGELLİ"}))
+
+    def test_the_degree_asked(self):
+        self.assertEqual("YUKSEK_LISANS", denetim.degree_asked({"flagged": True, "blockers": [UST]}))
+        self.assertEqual("DOKTORA", denetim.degree_asked({"flagged": True, "blockers": [UST, dict(UST, reason="Doktora şartı")]}))
+        self.assertIsNone(denetim.degree_asked({"flagged": False, "blockers": [UST]}))
+        self.assertIsNone(denetim.degree_asked({"flagged": True, "blockers": [AGE, dict(UST, key="KPSS")]}))
+
+
+class DegreeRun(Rig):
+    """Bir denetim turunda ve düzeltmenin kabul denetiminde."""
+
+    def setUp(self):
+        super().setUp()
+        self.fake = FakeEngine64()
+
+    def engine(self, files):
+        self.engine_runs.append([Path(f).stem for f in files])
+        got = self.fake(files)
+        # Rig gibi: başlığında "BOZUK" geçen satır şüphelidir.
+        for k, item in got.items():
+            for r in item["rows"]:
+                if "BOZUK" in r["title"]:
+                    r.update(flagged=True, tier="Uygun Değil", blockers=[{"title": "KPSS", "summary": "tutmuyor"}])
+            item["suspicious"] = any(r["flagged"] for r in item["rows"])
+        return got
+
+    def test_a_right_postgraduate_reading_is_clean_and_costs_nothing(self):
+        self.put(ataturk())
+        s = denetim.run(today=TODAY, engine=self.engine, fetch=lambda rec: self.fail("indirme olmamalı"),
+                        client_factory=lambda: self.fail("çağrı olmamalı"), call=self.call)
+        self.assertEqual((0, 0), (s["flagged"], s["calls"]))
+        self.assertEqual("temiz", self.state()["audited"]["yl1"]["sonuc"])
+        self.assertFalse(denetim.report_path().exists())
+        self.assertEqual(ataturk(), self.get("yl1"))
+
+    def test_a_holder_refused_for_another_reason_is_still_sent(self):
+        self.put(ataturk(age_years=20))
+        self.answer = message(ataturk()["result"])
+        s = self.run_audit()
+        self.assertEqual((1, 1, 1), (s["flagged"], s["calls"], s["fixed"]))
+        self.assertIn("Y. Lisans", self.calls[0]["messages"][0]["content"][-1]["text"])
+
+    def test_a_correction_that_keeps_the_degree_sentence_is_accepted(self):
+        self.put(reading("yl4", [psikolog(), post("BOZUK MEMUR")]))
+        self.answer = message(reading("yl4", [psikolog(), post("MEMUR")])["result"])
+        s = self.run_audit()
+        self.assertEqual((1, 1), (s["calls"], s["fixed"]))
+        problems = self.calls[0]["messages"][0]["content"][-1]["text"].split("Earlier reading")[0]
+        self.assertIn("BOZUK", problems)
+        self.assertNotIn("Psikolog", problems)  # doğru satır düzeltmeye işaret olarak gitmez
+        new = self.get("yl4")
+        self.assertTrue(new["denetlendi"])
+        self.assertEqual((["LISANS"], YL_SENTENCE), (new["result"]["positions"][0]["education"], new["result"]["positions"][0]["other_conditions"][0]))
+
+
+@unittest.skipUnless(denetim.jar_path(), "denetim.jar yok")
+class RealEngineDegree(unittest.TestCase):
+    """Gerçek motorla (KADRO_DENETIM_JAR: motor 64 ya da yedekteki 60)."""
+
+    def run_both(self, rec):
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / f"{rec['id']}.json"
+            f.write_text(json.dumps(rec, ensure_ascii=False), encoding="utf-8")
+            first = denetim.run_engine([f])
+            second = denetim.judge_files(denetim.run_engine, [f])
+        return first[rec["id"]], second[rec["id"]]
+
+    def test_the_ataturk_psikolog_is_not_a_finding(self):
+        first, got = self.run_both(ataturk())
+        # Motor 64 lisans adayını yalnızca yüksek lisans şartıyla reddeder; motor 60 cümleyi görmez ("Tam Uygun").
+        for r in first["rows"]:
+            if r["flagged"]:
+                self.assertEqual("YUKSEK_LISANS", denetim.degree_asked(r), r)
+        self.assertFalse(got["suspicious"], got)
+        self.assertEqual([], denetim.engine_flags(got))
+        if first["suspicious"]:
+            self.assertTrue(got["rows"][0]["candidate"].startswith("Y. Lisans"))
+
+    def test_a_holder_refused_for_another_reason_is_still_a_finding(self):
+        _, got = self.run_both(ataturk(age_years=20))
+        self.assertTrue(got["suspicious"])
+        self.assertEqual(1, len(denetim.engine_flags(got)))
+
+
 @unittest.skipUnless(denetim.jar_path() and (Path(__file__).resolve().parent.parent / "ai" / "ilan" / "a400a053973cf0d6608e.json").exists(), "denetim.jar ya da HSK okuması yok")
 class RealEngine(unittest.TestCase):
     def test_the_fixed_hsk_reading_passes_both_checks(self):

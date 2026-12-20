@@ -16,7 +16,8 @@ Her (ilan, read_at) EN ÇOK BİR KEZ denetlenir (ai/denetim_durum.json):
      yok; hata). Düzeltilemezse o satırların öğrenim düzeyi boşaltılır (guard_thin, bkz. THIN_GUARD).
      Yeni kurallar yalnızca YENİ okumalara (yeni read_at) uygulanır.
   2. Motor denetimi: uygulamanın kendi motoru (kmp core, denetim.jar) her satıra uyan bir aday kurar; aday reddediliyorsa
-     okuma kendi içinde çelişiyordur.
+     okuma kendi içinde çelişiyordur. 2026-12-20'den beri: adayı yalnızca satırın istediği yüksek lisans / doktora
+     reddediyorsa satır o dereceyi taşıyan adayla bir kez daha sorulur (bkz. DEGREES, judge_files).
   3. Düzeltme (Claude'un TEK kullanımı): 1 ya da 2'de işaretlenen ilan için PDF, eldeki okuma ve işaretlerle tek bir
      doğrudan çağrı. Yeni okuma ancak 1 ve 2'den geçer ve eskisinden eksik değilse (okuyucu.worse) yazılır.
 
@@ -521,10 +522,111 @@ def judge_as_read(engine, todo: list):
                 files.append(g)
             else:
                 files.append(f)
-        return engine(files)
+        return judge_files(engine, files)
     finally:
         if tmp:
             shutil.rmtree(tmp, ignore_errors=True)
+
+
+# Üst derece şartı (2026-12-20). Motor 64'ten beri telefon, satırın kendi cümlesinin ya da genel şartın istediği yüksek
+# lisansı / doktorayı da arar ("Klinik Psikoloji alanında yüksek lisans yapmış olmak", Atatürk 21726aea: lisans psikoloğu
+# artık "Uygun Değil"; motor 60 "Tam Uygun %100" diyordu). denetim.jar'ın adayı ise satırın öğrenim düzeyinden (LISANS)
+# kurulur, o cümleyi taşımaz: doğru okuma şüpheli sayılıyor, ücretli düzeltme ve e-posta açılıyordu. Böyle reddedilen satır
+# motora bir kez daha sorulur: kadronun öğrenim düzeyi istenen dereceye çıkarılmış bir kopyasıyla (aday o derecede kurulur,
+# bölümü, puanı, yaşı … aynı). Satırın kararı o sorunun kararıdır: dereceyi taşıyan aday da reddediliyorsa satır yine
+# şüphelidir. Kopya kurulamazsa ya da motor ikinci kez çalışmazsa ilk karar kalır (bugünkü gibi). Motor 60 bu reddi hiç
+# vermez: onunla hiçbir şey değişmez. Ret, motorun şart satırının kısa nedeninden tanınır (EligibilityAnalyzer: "<düzey> şartı").
+DEGREES = {"Yüksek lisans şartı": "YUKSEK_LISANS", "Doktora şartı": "DOKTORA"}
+DEGREE_RANK = {"YUKSEK_LISANS": 4, "DOKTORA": 5}
+
+
+def degree_asked(row: dict):
+    """Şüpheli satırın adayını üst derece şartı reddediyorsa istenen düzey ("YUKSEK_LISANS" ya da "DOKTORA"), yoksa None."""
+    if not row.get("flagged"):
+        return None
+    asked = [DEGREES.get(b.get("reason")) for b in row.get("blockers") or [] if b.get("key") == "EDUCATION"]
+    asked = [a for a in asked if a]
+    return max(asked, key=DEGREE_RANK.get) if asked else None
+
+
+def post_title(s) -> str:
+    return " ".join(str(s or "").replace("–", "-").split())
+
+
+def same_post(p: dict, row: dict) -> bool:
+    """Okumanın p kadrosu motorun bu satırını mı verdi: motorun başlığı kadronun adıdır ya da onunla başlar (" – yer",
+    bölüme göre puanla bölünmüş satırda " (bölümler)"); kadronun kodu varsa satırınki de odur."""
+    t, rt = post_title(p.get("title")), post_title(row.get("title"))
+    if not t or not (rt == t or rt.startswith(t + " - ") or rt.startswith(t + " (")):
+        return False
+    code = str(p.get("code") or "").strip()
+    return not code or code == str(row.get("code") or "").strip()
+
+
+def judge_files(engine, files: list):
+    """engine(files) ve üst derece şartıyla reddedilen satırların yeniden sorusu (bkz. DEGREES). {kimlik: sonuç} ya da None."""
+    got = engine(files)
+    if not got:
+        return got
+    plan = []  # (kimlik, satır sırası, düzey)
+    variants = {}  # kimlik → dereceye çıkarılmış kopya
+    try:
+        for f in files:
+            stem = Path(f).stem
+            rows = (got.get(stem) or {}).get("rows") or []
+            for k, row in enumerate(rows):
+                level = degree_asked(row)
+                if not level:
+                    continue
+                key = (row.get("code"), row.get("title"))
+                rec = variants.get(stem) or json.loads(Path(f).read_text(encoding="utf-8"))
+                posts = [p for p in (rec.get("result") or {}).get("positions") or [] if isinstance(p, dict) and same_post(p, row)]
+                # Birkaç kadro tutarsa en uzun adlılar ("MÜHENDİS (MAKİNE)", "MÜHENDİS"in değil).
+                longest = max((len(post_title(p.get("title"))) for p in posts), default=0)
+                posts = [p for p in posts if len(post_title(p.get("title"))) == longest]
+                if not posts or sum((r.get("code"), r.get("title")) == key for r in rows) != 1:
+                    print(f"Üst derece: {stem} \"{row.get('title')}\" yeniden sorulamadı (kadro okumada bulunamadı); ilk karar kalır"[:300])
+                    continue
+                for p in posts:
+                    p["education"] = [level]
+                variants[stem] = rec
+                plan.append((stem, k, level))
+    except (OSError, ValueError, TypeError, AttributeError) as e:
+        print(f"Üst derece: yeniden sorulamadı ({type(e).__name__}: {e}); ilk karar kalır"[:300])
+        return got
+    if not plan:
+        return got
+    tmp = Path(tempfile.mkdtemp(prefix="denetim-derece-"))
+    try:
+        files2 = []
+        for stem, rec in variants.items():
+            g = tmp / f"{stem}.json"
+            g.write_text(json.dumps(rec, ensure_ascii=False), encoding="utf-8")
+            files2.append(g)
+        again = engine(files2)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    if again is None:
+        print("Üst derece: motor ikinci kez çalışmadı; ilk karar kalır")
+        return got
+    out = dict(got)
+    for stem, k, level in plan:
+        row = got[stem]["rows"][k]
+        key = (row.get("code"), row.get("title"))
+        twins = [r for r in (again.get(stem) or {}).get("rows") or [] if (r.get("code"), r.get("title")) == key]
+        if len(twins) != 1:
+            print(f"Üst derece: {stem} \"{row.get('title')}\" yeniden sorulamadı (motorun yanıtında yok); ilk karar kalır"[:300])
+            continue
+        new = dict(twins[0], ust_derece={"duzey": level, "ilk_aday": row.get("candidate"), "ilk_sonuc": row.get("tier"),
+                                         "sart": next((b.get("required") for b in row.get("blockers") or [] if DEGREES.get(b.get("reason"))), None)})
+        item = out[stem] = dict(out[stem])
+        item["rows"] = list(item["rows"])
+        item["rows"][k] = new
+        item["suspicious"] = any(r.get("flagged") for r in item["rows"])
+        then = "da reddediliyor: satır şüpheli kalır" if new.get("flagged") else "uygun: bulgu değil (okuma da telefon da doğru)"
+        print(f"Üst derece: {stem} \"{row.get('title')}\": {row.get('candidate')} adayını \"{new['ust_derece']['sart'] or level}\" şartı"
+              f" reddediyor; şartı taşıyan aday ({new.get('candidate')}, \"{new.get('tier')}\") {then}"[:400])
+    return out
 
 
 def engine_flags(item) -> list:
@@ -538,7 +640,10 @@ def engine_flags(item) -> list:
             f"{c.get('title')}: {c.get('summary')}" + (f" (ilan: {c.get('required')}, aday: {c.get('yours')})" if c.get("required") else "")
             for c in (r.get("blockers") or []) + (r.get("warnings") or [])
         )
-        out.append(flag("motor", ERROR, f"\"{r.get('title')}\" satırına uyan aday ({r.get('candidate')}) uygulamada \"{r.get('tier')}\" çıkıyor: {why}"[:600]))
+        # Üst derece şartıyla yeniden sorulmuş satır (judge_files): aday satırın istediği derecededir.
+        ust = r.get("ust_derece") or {}
+        asked = f"; satırın istediği \"{ust.get('sart') or ust.get('duzey')}\" ile" if ust else ""
+        out.append(flag("motor", ERROR, f"\"{r.get('title')}\" satırına uyan aday ({r.get('candidate')}{asked}) uygulamada \"{r.get('tier')}\" çıkıyor: {why}"[:600]))
     if len(rows) > 8:
         out.append(flag("motor", ERROR, f"… ve aynı durumda {len(rows) - 8} satır daha."))
     return out
@@ -808,7 +913,7 @@ def correct(client, rec: dict, flags: list, audit: dict, reader: dict, engine, f
     with tempfile.TemporaryDirectory() as d:
         f = Path(d) / f"{lid}.json"
         okuyucu.write_atomic(f, json.dumps(new, ensure_ascii=False))
-        judged = engine([f])
+        judged = judge_files(engine, [f])  # üst derece şartı da ilk denetimdeki gibi (bkz. DEGREES)
     if judged is None:
         return refuse("motor denetimi çalıştırılamadı")
     left = engine_flags(judged.get(lid))
