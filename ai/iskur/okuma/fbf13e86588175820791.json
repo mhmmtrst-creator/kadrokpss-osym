@@ -1,0 +1,97 @@
+{
+ "schema": 2,
+ "id": "fbf13e86588175820791",
+ "institution": "İŞKUR kamu işçi alımı",
+ "title": "Tahlisiye Personeli",
+ "range": "",
+ "read_at": "2026-12-20T21:32:02Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": null,
+  "academic": false,
+  "kpss_year": null,
+  "apply_start": null,
+  "apply_end": null,
+  "apply_end_hour": null,
+  "positions": [
+   {
+    "code": null,
+    "title": "Tahlisiye Personeli",
+    "place": null,
+    "count": null,
+    "places": [],
+    "education": [
+     "ONLISANS"
+    ],
+    "kpss_types": [],
+    "department_kpss": [],
+    "min_score": null,
+    "departments": [],
+    "any_department": true,
+    "gender": null,
+    "age_years": 36,
+    "age_rule": "son başvuru tarihi itibariyla 36 yaşından gün almamış olmak",
+    "license_classes": [],
+    "other_conditions": [
+     "En fazla ön lisans mezunu olmak; daha üst öğrenim mezunları başvuramaz.",
+     "Belge: Geçerliliği devam eden en az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak.",
+     "En az 1 yıl deniz hizmeti tecrübesine sahip olmak ve bunu belgelemek.",
+     "Adayların yüzme yetenekleri uygulamalı olarak mülakatta test edilecektir.",
+     "Belge: Yeterliliği ile ilgili güncel ve uluslararası kuralların gerektirdiği sertifikalara (STCW vb.) ve belgelere sahip olmak.",
+     "Meslekte en az 1 yıl deneyim sahibi olmak.",
+     "Güvenlik soruşturması ve arşiv araştırması olumlu gelmelidir.",
+     "Kuruluşun öngördüğü yerde çalışmaya muvafakat vermek.",
+     "İş yeri il düzeyinde (İSTANBUL) karşılanacaktır."
+    ],
+    "experience": {
+     "min_days": 360,
+     "jobs": [
+      "diger"
+     ],
+     "job_text": "deniz hizmeti",
+     "sgk_codes": [],
+     "sector": null,
+     "proof": null,
+     "cutoff_ref": null,
+     "cutoff": null,
+     "instead": null
+    },
+    "kodlu": [
+     "ust_ogrenim_yok",
+     "belge"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": "En fazla ön lisans mezunu olmak; daha üst öğrenim mezunları başvuramaz."
+     },
+     {
+      "tur": "belge",
+      "kimlik": [],
+      "ad": "Geçerliliği devam eden en az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak.",
+      "metin": "Belge: Geçerliliği devam eden en az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak."
+     },
+     {
+      "tur": "belge",
+      "kimlik": [
+       "gemiadami"
+      ],
+      "ad": "Gemiadamı Yeterlik ve STCW Belgeleri",
+      "metin": "Belge: Yeterliliği ile ilgili güncel ve uluslararası kuralların gerektirdiği sertifikalara (STCW vb.) ve belgelere sahip olmak."
+     },
+     {
+      "tur": "kontrol",
+      "metin": "En fazla ön lisans mezunu olmak; daha üst öğrenim mezunları başvuramaz."
+     }
+    ]
+   }
+  ],
+  "general_conditions": [
+   "Güvenlik soruşturması ve arşiv araştırması olumlu gelmelidir.",
+   "Kuruluşun öngördüğü yerde çalışmaya muvafakat vermek."
+  ],
+  "notes": "İŞKUR işçi ilanı özeti: işveren, ilçe ve başvuru tarihleri belgede yok. Seçim yöntemi KPSS puan sıralaması olarak belirtilmiş ancak KPSS puan türü, yılı ve asgari puan verilmemiştir. İş deneyimi 'Meslekte deneyim: en az 1 yıl' ve 'en az 1 yıl deniz hizmeti' olarak geçiyor."
+ },
+ "reading": 3,
+ "okuyucu_read_at": "2026-12-20T21:32:02Z"
+}

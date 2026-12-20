@@ -1,0 +1,85 @@
+{
+ "schema": 2,
+ "id": "d2daae662abee9469949",
+ "institution": "İŞKUR kamu işçi alımı",
+ "title": "Tahlisiye Personeli",
+ "range": "",
+ "read_at": "2026-12-20T21:32:08Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": null,
+  "academic": false,
+  "kpss_year": null,
+  "apply_start": null,
+  "apply_end": null,
+  "apply_end_hour": null,
+  "positions": [
+   {
+    "code": null,
+    "title": "Tahlisiye Personeli",
+    "place": null,
+    "count": null,
+    "places": [],
+    "education": [
+     "ONLISANS"
+    ],
+    "kpss_types": [],
+    "department_kpss": [],
+    "min_score": null,
+    "departments": [],
+    "any_department": true,
+    "gender": null,
+    "age_years": 36,
+    "age_rule": "36 yaşından gün almamış olmak",
+    "license_classes": [
+     "CE"
+    ],
+    "other_conditions": [
+     "En fazla ön lisans mezunu olmak; daha üst öğrenim mezunları başvuramaz.",
+     "Belge: Geçerliliği devam eden en az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak.",
+     "Belge: CE sürücü ehliyetine sahip olmak.",
+     "Adayların sürücü belgesine uygun araç kullanma yetenekleri uygulamalı olarak mülakat esnasında test edilecektir.",
+     "Belge: Yeterliliği ile alakalı her türlü güncel ve uluslararası kuralların gerektirdiği sertifikalara (STCW vb.) ve belgelere sahip olmak.",
+     "İŞKUR'da ilan edilen işgücü talebinin son başvuru tarihi itibarıyla 36 yaşından gün almamış olmak.",
+     "İşe yerleştirme il düzeyinde (İSTANBUL) karşılanacaktır."
+    ],
+    "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok",
+     "belge"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": "En fazla ön lisans mezunu olmak; daha üst öğrenim mezunları başvuramaz."
+     },
+     {
+      "tur": "belge",
+      "kimlik": [],
+      "ad": "Geçerliliği devam eden en az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak.",
+      "metin": "Belge: Geçerliliği devam eden en az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak."
+     },
+     {
+      "tur": "belge",
+      "kimlik": [
+       "gemiadami"
+      ],
+      "ad": "Gemiadamı Yeterlik ve STCW Belgeleri",
+      "metin": "Belge: Yeterliliği ile alakalı her türlü güncel ve uluslararası kuralların gerektirdiği sertifikalara (STCW vb.) ve belgelere sahip olmak."
+     },
+     {
+      "tur": "kontrol",
+      "metin": "En fazla ön lisans mezunu olmak; daha üst öğrenim mezunları başvuramaz."
+     }
+    ]
+   }
+  ],
+  "general_conditions": [
+   "Güvenlik soruşturması ve arşiv araştırmasının olumlu gelmesi gerekir.",
+   "Kuruluşun öngördüğü yerde çalışmaya muvafakat vermiş sayılır."
+  ],
+  "notes": "İŞKUR işçi ilanı özeti: tek kadro satırı, adet ve başvuru tarihleri belgede yok. Seçim yöntemi KPSS puan sıralaması olarak belirtilmiş, ancak KPSS puan türü, yılı ve asgari puan verilmemiştir. Yaş sınırı için sayılan gün 'İŞKUR'da ilan edilen işgücü talebinin son başvuru tarihi' olup belgede takvim günü yazılı değildir."
+ },
+ "reading": 3,
+ "okuyucu_read_at": "2026-12-20T21:32:08Z"
+}
