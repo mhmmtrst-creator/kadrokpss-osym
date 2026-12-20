@@ -293,6 +293,22 @@ class InTheAudit(Rig):
 JAR = kapi.jar_path()
 
 
+def engine_version(jar) -> int:
+    """denetim.jar'ın motor sürümü (RequirementExtractor.VERSION); okunamazsa -1."""
+    import re
+    import subprocess
+    javap = shutil.which("javap") or "/usr/bin/javap"
+    try:
+        out = subprocess.run([javap, "-cp", str(jar), "-constants", "app.kadro.analysis.RequirementExtractor"], capture_output=True, timeout=60).stdout.decode()
+    except (OSError, subprocess.TimeoutExpired):
+        return -1
+    m = re.search(r"VERSION = (\d+)", out)
+    return int(m.group(1)) if m else -1
+
+
+MOTOR = engine_version(JAR) if JAR else -1
+
+
 @unittest.skipUnless(JAR and (shutil.which("javac") or Path("/usr/bin/javac").exists()), "denetim.jar ya da javac yok")
 class RealEngine(unittest.TestCase):
     """Gerçek motorla (mağazadaki sürümün denetim.jar'ı): 2026-12-19 gecesi elle bulunan kaçakları kapı kendisi bulur."""
@@ -332,8 +348,11 @@ class RealEngine(unittest.TestCase):
 
     def test_height(self):
         self.assertEqual(self.kinds(self.lise("Boy en az 1,67 metre olmak.")), [])
-        self.assertEqual(self.kinds(self.lise("Boy ve kilo, Ek-2 standartları içinde olmalıdır: 164 cm: 51-72 kg; 165 cm: 52-72 kg; 166 cm: 52-72 kg")),
-                         [("boy", "gormuyor")])
+        table = "Boy ve kilo, Ek-2 standartları içinde olmalıdır: 164 cm: 51-72 kg; 165 cm: 52-72 kg; 166 cm: 52-72 kg"
+        # Motor 64 (Android 1.4.9, iPhone 1.1.6) boy-kilo tablosunu kendisi okuyor; mağazadaki eski motor (60) görmüyordu
+        # (2026-12-20, iki jar'la ölçüldü). Kalıp çevirisinin (kalip.py 6. kural) yazdığı cümleyi ikisi de görür.
+        self.assertEqual(self.kinds(self.lise(table)), [] if MOTOR >= 64 else [("boy", "gormuyor")])
+        self.assertEqual(self.kinds(self.lise(kapi.kalip.height_table(table))), [])
 
     def test_paperwork_is_left_alone(self):
         self.assertEqual(self.kinds(self.lise("Belge: Sağlık kurulu raporu", "Belge: Adli sicil kaydı", "Türk vatandaşı olmak.")), [])

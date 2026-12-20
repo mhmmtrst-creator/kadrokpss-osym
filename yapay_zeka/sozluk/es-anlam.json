@@ -1,7 +1,7 @@
 {
  "aciklama": "Sözlük kuralının eş anlamları (yapay_zeka/sozluk.py). grup: LISE, ONLISANS ya da LISANS (yüksek lisans ve doktora lisans programlarıyla). ilan: ilandaki yazım (büyük/küçük harf, Türkçe harfler ve noktalama fark etmez). Üç türden biri: karsilik (telefonun sözlüğündeki adlar; telefon-sozlugu.json'da olmayan ad kullanılmaz), oldugu_gibi: true (motor bu yazımı kendi kuralıyla anlıyor, dokunma), belirsiz: true (bilerek çevrilmedi; satır 'Kısmen – kontrol edin' olur). Emin olmadığınızı karsilik yapmayın: yanlış karşılık yanlış 'Tam Uygun' demektir. kaynak: tarih, ilan, yol (elle, motor-kabul, kural:...). grup BELGE: ilandaki belge cümlesi (birebir); geri: true ise telefon onu tanımadığı ve uyarı da vermediği için satıra telefonun 'Bu kadro belge istiyor' dediği cümle eklenir. karsilik_yazim (2. tur): yalnızca fakülte olabilen ad → motorun fakülte yoluyla kabul ettiği yazım; parmak_izi telefon sözlüğününkiyle aynı değilse kullanılmaz. Elle yazılan her çevirinin gerekçesi 'not'tadır (G1 yazım biçimi, G2 kaynaklı eski/yeni ad, G3 fakülte yazımı).",
  "surum": 1,
- "telefon_sozlugu": "dfaf7b51d3d2e9da7bcb1f9dc6d305321be4bd97ab355ba6bbc6cfe08b049d62",
+ "telefon_sozlugu": "e7a71b9aaaeea06d1df268c52e4235c6f21d26b846c41e8e0b668bbbbae67d81",
  "girdiler": [
   {
    "grup": "BELGE",
@@ -203,7 +203,7 @@
    "karsilik_yazim": [
     "İletişim Fakültesi"
    ],
-   "parmak_izi": "dfaf7b51d3d2e9da7bcb1f9dc6d305321be4bd97ab355ba6bbc6cfe08b049d62",
+   "parmak_izi": "e7a71b9aaaeea06d1df268c52e4235c6f21d26b846c41e8e0b668bbbbae67d81",
    "not": "G3: iletişim fakültesinin öbür adı (ör. Anadolu Üniversitesi İletişim Bilimleri Fakültesi); motorun fakülte yolu yalnızca 'İletişim Fakültesi' yazımını tanıyor (ILETISIM ailesi). Satır 'İletişim Fakültesi'ni zaten sayıyor: çeviri ölü adı o yazıma katar.",
    "kaynak": [
     {
