@@ -4,7 +4,7 @@
  "institution": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
  "title": "1 ÖĞRETİM ELEMANI ALACAK",
  "range": "16 Aralık - 30 Aralık",
- "read_at": "2026-12-19T22:34:13Z",
+ "read_at": "2026-12-21T20:39:46Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 1,
@@ -60,7 +60,7 @@
      "SAYISAL"
     ],
     "ales_min": 70,
-    "language_min": 70,
+    "language_min": 85,
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
@@ -70,9 +70,11 @@
   "notes": "Giriş sınavı tarihi ön değerlendirme sonucunda ilan edilecek, sonuç tarihi yazılmamış. Satırda İngilizce için en az 85, Arapça için en az 70 dil puanı isteniyor; language_min en düşük değer olan 70 olarak alındı. Ders dili yabancı dil olarak belirtilmediği için foreign_language_post false bırakıldı.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-19T22:34:13Z",
+  "read_at": "2026-12-21T20:39:46Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": []
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "reading_note": "Elle (2026-12-21): İngilizce en az 85 (Arapça için ayrıca en az 70) isteniyor; language_min 70 yerine 85 yazıldı.",
+ "korunsun": true
 }

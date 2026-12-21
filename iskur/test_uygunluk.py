@@ -123,6 +123,20 @@ class Text(unittest.TestCase):
         r["result"]["positions"][0]["other_conditions"].append("En fazla ortaokul mezunu olmak.")
         self.assertEqual(u.with_floor(r, job(1, maxEducation=None))["result"]["positions"][0]["education"], [])
 
+    def test_other_ways_to_say_primary_school(self):
+        def edu(sentences, **kw):
+            r = raw(job(1))
+            p = r["result"]["positions"][0]
+            p["education"], p["any_department"], p["other_conditions"] = [], False, sentences
+            return u.with_floor(r, job(1, **dict({"minEducation": None, "maxEducation": None, "specialTerms": ""}, **kw)))["result"]["positions"][0]["education"]
+        every = ["ORTAOGRETIM", "ONLISANS", "LISANS"]
+        for s in ("Asgari ilkokul mezunu olmak.", "İlköğretim ve üzeri mezun olmak.", "En az ilk öğretim mezunu olmak.", "En az okuryazar olmak.", "Öğrenim şartı aranmaz."):
+            self.assertEqual(edu([s]), every, s)
+        # Yalnızca e-Şube alanı: metin öğrenimden söz ediyorsa ona güvenilmez.
+        self.assertEqual(edu(["Vardiyalı çalışmak."], minEducation="İlköğretim"), every)
+        self.assertEqual(edu(["Gemi makineleri bölümü mezunu olmak."], minEducation="İlköğretim"), [])
+        self.assertEqual(edu(["Lise mezunu olmak."]), [])
+
     def test_en_fazla_about_age_is_not_an_education_limit(self):
         # "En fazla 40 yaşında olmak" öğrenim sınırı sanılıyor, iki öğrenim düzeltmesi de atlanıyordu (2026-12-21).
         r = raw(job(1))
@@ -380,6 +394,7 @@ class SelfContradicting(unittest.TestCase):
                       "Öğrenim aralığı ile özel şartlar arasında bir çelişkiye rastlanmadı.",
                       "e-Şube alanı ile ilan metni çelişmiyor, öğrenim lisans.",
                       "Bölüm listesi e-Şube alanıyla uyuşmaktadır.",
+                      "İlköğretim düzeyi öğrenim şemasıyla uyuşmuyor, alan boş bırakıldı.",  # okuyucunun kendi şeması
                       "İşveren adı ile il çelişkili görünüyor.",                    # şart değil
                       "Seçim yöntemi KPSS puan sıralaması olarak belirtilmiş ancak KPSS puan türü, yılı ve asgari puan verilmemiştir.",
                       "İlan metnindeki öğrenim bölümleri e-Şube alanındaki listeden biraz daha geniştir.", "", None):

@@ -312,6 +312,8 @@ class CardAndBmi(unittest.TestCase):
         self.assertEqual("Belge: ADR temel ve ADR tanker eğitimi belgesi (ADR belgesi)", kalip.cert_alias("Belge: ADR temel ve ADR tanker eğitimi belgesi", KEYS))
         self.assertIn("Gemiadamı Yeterlik", kalip.cert_alias("Belge: Gemici veya yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak", KEYS))
         self.assertIn("İş Güvenliği Uzmanlığı", kalip.cert_alias("Belge: C sınıfı iş sağlığı ve güvenliği sertifikası", KEYS))
+        for s in ("Özel güvenlik görevlisi kimliğine sahip olmak", "Belge: Özel güvenlik görevlisi çalışma izni belgesi", "Belge: ÖGG kimlik kartı"):
+            self.assertTrue(kalip.cert_alias(s, KEYS).endswith("(Özel Güvenlik Görevlisi Kimlik Kartı)"), s)
         for s in ["Belge: Silahlı özel güvenlik görevlisi kimlik kartı",          # telefon zaten tanıyor
                   "Özel güvenlik görevlisi eğitim sertifikasıyla yapılan başvuru geçersizdir",
                   "'Özel güvenlik görevlisi olur' ibareli sağlık raporu",

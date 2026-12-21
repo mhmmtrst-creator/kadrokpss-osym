@@ -118,7 +118,8 @@ def with_limit(rec: dict, j: dict) -> dict:
     return rec
 
 
-FLOOR = re.compile(r"en\s+az\s+(?:(?:beş|5|sekiz|8)\s+yıllık\s+)?(?:ilkokul|ilköğretim|ortaokul)")
+FLOOR = re.compile(r"(?:en\s+az|asgari|en\s+düşük)\s+(?:(?:beş|5|sekiz|8)\s+yıllık\s+)?(?:ilk\s?okul|ilk\s?öğretim|orta\s?okul|okur\s*-?\s*yazar)"
+                   r"|(?:ilk\s?okul|ilk\s?öğretim|orta\s?okul)\w*\s+(?:mezun\w*\s+)?ve\s+(?:üzeri|üstü)|öğrenim\s+şartı\s+aranma")
 
 
 def with_floor(rec: dict, j: dict) -> dict:
@@ -130,7 +131,9 @@ def with_floor(rec: dict, j: dict) -> dict:
         return rec
     said = [s for s in posts[0].get("other_conditions") or [] if isinstance(s, str)] + [j.get("specialTerms") or ""]
     texts = [low(s) for s in said]
-    if not any(FLOOR.search(s) for s in texts) or any(CEILING.search(s) for s in texts):
+    # Metin öğrenimden hiç söz etmiyorsa e-Şube'nin "en az öğrenim: İlköğretim" alanı yeter.
+    field = j.get("minEducation") == "İlköğretim" and not any("mezun" in s or "öğrenim" in s for s in texts)
+    if not (field or any(FLOOR.search(s) for s in texts)) or any(CEILING.search(s) for s in texts):
         return rec
     hi = LEVEL.get(j.get("maxEducation") or "", 3)
     levels = [e for e, lv in (("ORTAOGRETIM", 1), ("ONLISANS", 2), ("LISANS", 3)) if lv <= hi]
@@ -228,7 +231,8 @@ def clash_note(notes) -> bool:
     """Okuyucunun notu sayfanın bir şart üstünde kendi içinde çeliştiğini söylüyor mu (aynı cümlede şart sözcüğüyle)."""
     for s in re.split(r"(?<=[.!?])\s+", _low(notes if isinstance(notes, str) else "")):
         for m in _CLASH.finditer(s):
-            if not _NOT.match(s[m.end():]) and _ABOUT.search(s):
+            # Okuyucunun kendi şemasından söz eden notu ("ilköğretim şemayla uyuşmuyor") ilanın çelişkisi değildir.
+            if not _NOT.match(s[m.end():]) and _ABOUT.search(s) and not re.search(r"şema|other_conditions|education", s):
                 return True
     return False
 

@@ -213,7 +213,7 @@ def named_posts(sentence: str, posts: list) -> list:
 # Cümlenin sonuna telefonun tanıdığı ad eklenir; cümlenin kendisi yerinde kalır. Her ad telefonun anahtarlarından birini
 # taşır (test_kalip.Installed denetler). Olumsuz ("geçersiz", "kabul edilmez") ve "tercih" cümlelerine dokunulmaz.
 CERT_ALIAS = [
-    (re.compile(rf"özel\s+güvenlik\s+(?:görevlisi\s+)?(?:kart|belge){L}*"), "Özel Güvenlik Görevlisi Kimlik Kartı"),
+    (re.compile(rf"özel\s+güvenlik\s+(?:görevlisi\s+)?(?:kart|belge|kimli|çalışma\s+izn){L}*|(?<!\w)ögg(?!\w)"), "Özel Güvenlik Görevlisi Kimlik Kartı"),
     (re.compile(rf"(?:gemiadamı|gemici|yağcı|kaptan{L}*|zabit{L}*)\s+yeterlilik"), "Gemiadamı Yeterlik ve STCW Belgeleri"),
     (re.compile(rf"(?:kepçe|ekskavatör|loder|silindir|greyder|grayder)\s+(?:{L}+\s+)?operatör"), "İş Makinesi / Forklift Operatörlüğü Belgesi"),
     (re.compile(r"\badr\b"), "ADR belgesi"),
@@ -221,7 +221,7 @@ CERT_ALIAS = [
     (re.compile(r"\b[abc]\s*sınıfı\s+iş\s+sağlığı\s+ve\s+güvenliği"), "İş Güvenliği Uzmanlığı Belgesi (A / B / C)"),
     (re.compile(r"ustalık\s+(?:yeterlilik|ve\s+usta\s+öğretici)"), "Ustalık Belgesi (MEB)"),
 ]
-ALIAS_ROW = re.compile(r"belge|sertifika|kart|ruhsat|yeterli")
+ALIAS_ROW = re.compile(r"belge|sertifika|kart|ruhsat|yeterli|kimli|çalışma\s+izn")
 ALIAS_NOT = re.compile(r"geçersiz|kabul\s+edilme|aranmaz|istenmez|tercih|sağlık\s+(?:kurul|rapor)")
 
 

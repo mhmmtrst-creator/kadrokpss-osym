@@ -243,5 +243,23 @@ class Installed(unittest.TestCase):
         self.assertEqual(kod.certificate_ids("Belge: Hijyen eğitimi belgesi", certs), ["hijyen"])
 
 
+class NotARequirement(unittest.TestCase):
+    """Başvuru şartı olmayan belge sözü (2026-12-21): telefon herkese "bu kadro belge istiyor" diyordu."""
+
+    def test_priority_papers_and_unnamed_documents(self):
+        for s in ("İşe göndermede öncelik hakkına sahip adaylar öncelik durumlarını gösterir belgeye sahip olmak.",
+                  "Belge: Yerleşim yeri belgesi", "Başvuru tarihi itibarıyla ilanda aranan şartlara ve belgelere sahip olmak.",
+                  "Hak kazanan adaylar istenen belgeleri süresi içinde teslim etmek.", "İşe başladıktan sonra hijyen eğitimi belgesi almak."):
+            self.assertEqual(one(s), (["belge"], []), s)
+
+    def test_a_named_certificate_stays_a_requirement(self):
+        for s in ("Belge: Hijyen eğitimi belgesi", "Hijyen eğitimi belgesine sahip olmak ve işe başladıktan sonra yenilemek."):
+            self.assertEqual(kinds(one(s)[1]), ["belge"], s)
+        # Mac üstlenmez, telefon cümleyi kendisi okur.
+        self.assertEqual(one("Gerekli belgeler: hijyen eğitimi belgesine sahip olmak."), ([], []))
+        taken, entries = one("İşe göndermede öncelik durumlarını gösterir belgeye sahip olmak.", "Belge: Hijyen eğitimi belgesi")
+        self.assertEqual((taken, kinds(entries)), (["belge"], ["belge"]))
+
+
 if __name__ == "__main__":
     unittest.main()

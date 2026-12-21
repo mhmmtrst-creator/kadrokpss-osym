@@ -55,6 +55,11 @@ ILCE = re.compile(r"((?:[A-ZÇĞİÖŞÜ][\wçğıöşüâîû]+\s+){1,2})[İi]l
 ALSO = re.compile(r"(?:olanlar|sahipler|edenler)\s*(?:da|de)\s+(?:başvur|müracaat|kabul)")
 # Öğrenim cümlesi; belge sözü yalnızca parantez içinde ("… başarı belgesine sahip olanlar dahil"): belge şartı değildir.
 MEZUN = re.compile(r"mezun")
+# Başvuru şartı olmayan belge sözü (2026-12-21): işe göndermede öncelik belgesi (İzmir DSİ), adı verilmeyen "gerekli belgeler",
+# yerleşim yeri belgesi, aşı kartı; işe başladıktan sonra alınacak belge. Yalnızca adı bilinen bir belge istenmiyorsa.
+PAPER = re.compile(r"öncelik|yerleşim\s+yeri|aşı\s+kart|(?:istenen|istenilen|gerekli|aranan)\s+(?:diğer\s+)?belge|(?:şartlara|niteliklere)\s+ve\s+belge")
+LATER = re.compile(r"işe\s+başla\w*\s+sonra")
+HELD = re.compile(r"sahip|bulun|haiz")
 
 
 def text(s: str) -> str:
@@ -128,6 +133,9 @@ def row_codes(p: dict, own: list, general: list, certs: list, warning: str) -> t
         if l.strip() == kalip.lower(warning):
             continue
         ids = certificate_ids(s, certs)
+        if (PAPER.search(l) and not ids and not kalip.DOC_CERT.search(l)) or (LATER.search(l) and not HELD.search(l)):
+            schooling = True
+            continue
         if not ids and not kalip.P_DOC_ROW.search(l) and not kalip.DOC_CERT.search(l):
             continue
         bare = re.sub(r"\([^()]*\)", " ", l)
