@@ -703,10 +703,15 @@ def write_health(ok: bool, error: str, last_full: dt.datetime | None, now: dt.da
     write_atomic(SAGLIK, json.dumps(rec, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
 
 
+def ek_side() -> Path:
+    """Resmî ilandan eklenen ilanların e-Şube'deki kendi kayıtları (ek.kept)."""
+    return LISTE.with_name("ek-sayfa.json")
+
+
 def shut(raw: dict | None, prev: dict | None, now: dt.datetime) -> None:
     """e-Şube kapalıyken: açık resmî ilan ekleri son iyi listeyle yayımlanır (ek.py). Ek yoksa liste olduğu gibi kalır."""
     import ek
-    d = ek.outage(raw, prev, parse_iso((load_json(SAGLIK) or {}).get("hata_baslangici")), now, hour)
+    d = ek.outage(raw, prev, parse_iso((load_json(SAGLIK) or {}).get("hata_baslangici")), now, hour, load_json(ek_side()))
     if d is None:
         return
     d["changed"] = iso(now) if not same_jobs(d["jobs"], raw["jobs"]) else (raw.get("changed") or iso(now))
@@ -728,7 +733,7 @@ def run(limit: float, again: bool = False, site_factory=Site, clock=now_utc, log
     now = clock()
     import ek
     raw = load_list()
-    prev = ek.without(raw, new_job)  # resmî ilandan eklenen ilanlar okuyucunun durumuna girmez (ek.py)
+    prev = ek.without(raw, new_job, load_json(ek_side()))  # resmî ilandan eklenen ilanlar okuyucunun durumuna girmez (ek.py)
     health = load_json(SAGLIK) or {}
     last_full = parse_iso(health.get("son_tam_okuma"))
     if again and prev is not None:
@@ -758,7 +763,8 @@ def run(limit: float, again: bool = False, site_factory=Site, clock=now_utc, log
         doc = {"v": V, "checked": hour(now), "total": total, "complete": True, "jobs": listed}
 
         def save():
-            d = dict(ek.into(doc, now))
+            side = load_json(ek_side())
+            d = dict(ek.into(doc, now, side))
             d["changed"] = iso(clock()) if raw is None or not same_jobs(d["jobs"], raw["jobs"]) else (raw.get("changed") or iso(now))
             for path, text_ in ((AYRINTI, dumps_side(doc["jobs"])), (LISTE, dumps_list(d))):  # önce ayrıntılar: liste hep onlardan yeni
                 try:
@@ -767,7 +773,12 @@ def run(limit: float, again: bool = False, site_factory=Site, clock=now_utc, log
                 except OSError:
                     pass
                 write_atomic(path, text_)
+            left_over = ek.kept(doc, now, side)
+            if left_over != side and (side is not None or left_over["goruldu"]):
+                write_atomic(ek_side(), json.dumps(left_over, ensure_ascii=False, sort_keys=True) + "\n")
 
+        if raw is not None and raw.get("readings"):
+            doc["readings"] = raw["readings"]  # okuma adımı bitmeden kesilirse öteki ilanların okumaları listede kalır
         save()  # önce liste
         res.update(ok=True, jobs=len(listed))
         # Önce hiç okunmamış sayfalar, sonra eski ayrıştırıcıyla okunmuşlar (stale; saklanan ayrıntıları yerinde kalır).

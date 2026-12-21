@@ -7,7 +7,9 @@ ve kurumun kadro dağılım tablosundan gelir (ilan numaraları e-Şube'nin kend
 
 Kural: e-Şube'nin kendi kaydı her zaman üstündür. Aynı numara e-Şube listesinde çıkınca ilan onun adıyla, sayısıyla ve bağlantı
 anahtarıyla yayımlanır; o ilanın sayfası okunup kendi okuması yapılana kadar buradaki şartlar durur, sonra bu dosya susar.
-Okuyucunun kendi durumu (prev) bu ilanları görmez: without() listeyi okurken ayırır, into() yazarken ekler.
+Okuyucunun kendi durumu (prev) bu ilanları görmez: without() listeyi okurken ayırır, into() yazarken ekler. e-Şube'deki sayfası
+okunmuş ama kendi okuması henüz yapılmamış ilanın e-Şube kaydı ve e-Şube'de görülmüş numaralar ayrı dosyada durur (kept():
+ai/iskur/ek-sayfa.json): sayfa bir kez indirilir, e-Şube'nin kaldırdığı ilan geri gelmez.
 """
 from __future__ import annotations
 
@@ -17,7 +19,6 @@ from pathlib import Path
 
 EK = True                 # False: liste yalnızca e-Şube'den
 KLASOR = Path(__file__).resolve().parent / "ek"
-OUTAGE_HOURS = 24         # e-Şube bu kadar süredir kapalıysa liste artık tazelenmiş sayılmaz (telefon 3 saatten eskiyi almaz)
 KEYS = ("kind", "reading", "kodlu", "kod")
 LISTED = ("id", "employer", "period", "workType", "openings", "scope", "il", "ilce", "deadline", "detailKey")
 
@@ -57,9 +58,25 @@ def known() -> tuple:
     return ids, keys
 
 
-def without(prev: dict | None, blank) -> dict | None:
-    """Saklanan liste, ekler ayrılmış: yalnızca ekten gelen ilan çıkar; ekin şartlarıyla yayımlanmış e-Şube ilanı sayfası
-    okunmamış haline döner (blank: oku.new_job), böylece sayfası okunur."""
+def pages(side) -> dict:
+    return side["sayfa"] if isinstance(side, dict) and isinstance(side.get("sayfa"), dict) else {}
+
+
+def met(side) -> set:
+    return set(side["goruldu"]) if isinstance(side, dict) and isinstance(side.get("goruldu"), list) else set()
+
+
+def kept(doc: dict, now: dt.datetime, side=None) -> dict:
+    """Bir sonraki çalıştırmaya kalan: e-Şube'de görülmüş ek numaraları ve sayfası okunmuş, okuması bekleyen ilanların kendi kaydı."""
+    ek = load(now)["jobs"]
+    mine = [j for j in doc["jobs"] if j["id"] in ek]
+    return {"goruldu": sorted((met(side) & set(ek)) | {j["id"] for j in mine}),
+            "sayfa": {j["id"]: j for j in mine if j.get("detailLoaded") and not j.get("reading")}}
+
+
+def without(prev: dict | None, blank, side=None) -> dict | None:
+    """Saklanan liste, ekler ayrılmış: yalnızca ekten gelen ilan çıkar; ekin şartlarıyla yayımlanmış e-Şube ilanı kendi kaydına
+    döner (side: kept()); kaydı yoksa sayfası okunmamış sayılır (blank: oku.new_job), böylece sayfası okunur."""
     if prev is None:
         return None
     ids, keys = known()
@@ -70,13 +87,15 @@ def without(prev: dict | None, blank) -> dict | None:
         if j["id"] in ids and j.get("reading") in keys:
             if not j.get("detailKey"):
                 continue
-            j = dict(blank(**{k: j[k] for k in LISTED if k in j}), kind=j.get("kind"))
+            listed, own = {k: j[k] for k in LISTED if k in j}, pages(side).get(j["id"])
+            j = {**own, **listed} if isinstance(own, dict) else dict(blank(**listed), kind=j.get("kind"))
         jobs.append(j)
     return dict(prev, jobs=jobs)
 
 
-def into(doc: dict, now: dt.datetime) -> dict:
-    """Yayımlanacak liste: açık ekler eklenmiş. doc değişmez."""
+def into(doc: dict, now: dt.datetime, side=None) -> dict:
+    """Yayımlanacak liste: açık ekler eklenmiş. doc değişmez. e-Şube alımın en az yarısını listelerken daha önce görülmüş bir numara
+    listede yoksa (side: kept()) ilan kaldırılmıştır, eklenmez."""
     ek = load(now)
     if not ek["jobs"]:
         return doc
@@ -87,11 +106,12 @@ def into(doc: dict, now: dt.datetime) -> dict:
             seen.add(j["id"])
             if not (j.get("detailLoaded") and j.get("reading")):
                 # e-Şube'nin kaydı var, okuması henüz yok: kaydın kendi alanları, ekin şartları.
-                j = {**e, **{k: j[k] for k in LISTED if j.get(k) not in (None, "")}}
+                j = {**e, **{k: j[k] for k in LISTED + ("kind", "kodlu", "kod") if j.get(k) not in (None, "")}}
                 used.add(e["reading"])
         jobs.append(j)
+    gone = met(side) - seen if 2 * len(seen) >= len(ek["jobs"]) else set()
     for i, e in ek["jobs"].items():
-        if i not in seen:
+        if i not in seen and i not in gone:
             jobs.append(dict(e))
             used.add(e["reading"])
     out = dict(doc, jobs=jobs)
@@ -100,11 +120,12 @@ def into(doc: dict, now: dt.datetime) -> dict:
     return out
 
 
-def outage(raw: dict | None, prev: dict | None, since: dt.datetime | None, now: dt.datetime, hour) -> dict | None:
-    """e-Şube'ye ulaşılamadığında yayımlanacak liste: son iyi liste ve açık ekler; ek yoksa None (liste olduğu gibi kalır)."""
+def outage(raw: dict | None, prev: dict | None, since: dt.datetime | None, now: dt.datetime, hour, side=None) -> dict | None:
+    """e-Şube'ye ulaşılamadığında yayımlanacak liste: son iyi liste ve açık ekler; ek yoksa None (liste olduğu gibi kalır).
+    Ek açıkken liste, kesinti ne kadar sürerse sürsün taze sayılır (telefon 3 saatten eskisini almaz, ekler de düşerdi)."""
     if raw is None or prev is None or not load(now)["jobs"]:
         return None
-    out = into(prev, now)
-    if since is not None and dt.timedelta(0) <= now - since <= dt.timedelta(hours=OUTAGE_HOURS):
+    out = into(prev, now, side)
+    if since is not None and since <= now:
         out["checked"] = hour(now)
     return out

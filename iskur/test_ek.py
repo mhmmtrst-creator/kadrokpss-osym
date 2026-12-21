@@ -90,7 +90,7 @@ class EkRun(unittest.TestCase):
         self.go(15, down=True)
         self.assertEqual(before, oku.LISTE.read_text(encoding="utf-8"))       # saat değişmedikçe dosya değişmez
         self.go(60 * 25, down=True)
-        self.assertNotEqual("2026-12-19T22:00:00Z", self.liste()["checked"])  # bir günden uzun kesinti taze sayılmaz
+        self.assertEqual("2026-12-19T22:00:00Z", self.liste()["checked"])     # ek açıkken uzun kesintide de telefon listeyi alır
         self.assertEqual(45, self.go(15)["jobs"])                             # site dönünce olağan okuma
         self.assertEqual(46, len(self.liste()["jobs"]))
 
@@ -115,6 +115,35 @@ class EkRun(unittest.TestCase):
         self.assertIsNone(k["reading"])
         doc = {"jobs": [dict(k, detailLoaded=True, reading="b" * 20, specialTerms="kendi")], "readings": {"b" * 20: {}}}
         self.assertEqual(doc, {**ek.into(doc, self.now)})  # kendi okuması gelince ek susar
+
+    def test_a_page_waiting_for_its_reading_is_downloaded_once(self):
+        real = "00009941874"
+        self.put([extra(real)], basla="2026-12-18")
+        pages = [self.go()["details"]]
+        for _ in range(4):
+            self.go(15)
+            pages.append(self.w.details)
+        self.assertEqual([KEY], [self.job(real)["reading"]])                  # şartlar hâlâ ekin
+        self.assertEqual(45, len(self.liste()["jobs"]))
+        side = json.loads(oku.ek_side().read_text(encoding="utf-8"))
+        self.assertEqual([real], side["goruldu"])
+        self.assertTrue(side["sayfa"][real]["detailLoaded"])
+        self.assertIsNone(side["sayfa"][real]["reading"])
+        self.assertEqual(0, pages[-1], pages)
+        prev = ek.without(oku.load_list(), oku.new_job, side)
+        self.assertEqual(side["sayfa"][real]["specialTerms"], next(j for j in prev["jobs"] if j["id"] == real)["specialTerms"])
+
+    def test_a_posting_the_site_took_down_does_not_come_back(self):
+        a, b, c = extra("1"), extra("2"), extra("3")
+        self.put([a, b, c], basla="2026-12-18")
+        site = lambda *ids: {"jobs": [oku.new_job(id=i, detailKey="k") for i in ids]}
+        side = ek.kept(site("1", "2", "3"), self.now)
+        self.assertEqual(["1", "2", "3"], side["goruldu"])
+        ids = lambda doc, s: [j["id"] for j in ek.into(doc, self.now, s)["jobs"]]
+        self.assertEqual(["1", "2"], ids(site("1", "2"), side))
+        self.assertEqual(["1", "2", "3"], ids(site("1", "2"), ek.kept(site("1"), self.now)))   # hiç görülmemiş: henüz yayımlanmadı
+        self.assertEqual(["1", "2", "3"], sorted(ids(site("1"), side)))                         # sitenin çoğu eksikse aksaklıktır
+        self.assertEqual(["1", "2", "3"], sorted(ids(site(), side)))
 
     def test_gone_after_the_last_day_and_a_broken_file_is_no_harm(self):
         self.go()

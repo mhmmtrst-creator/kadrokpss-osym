@@ -409,6 +409,8 @@ def apply(doc: dict, prev: dict | None, *, full: bool, site=None, left=lambda: 1
                 waiting += 1
                 continue
             except Exception as e:  # noqa: BLE001 - okunamayan ilan bir sonraki çalıştırmada yeniden denenir
+                if type(e).__name__ == "TimeUp":  # oku.py'nin süre alarmı: çalıştırma biter
+                    raise
                 log(f"uygunluk: {j['id']} okunamadı ({type(e).__name__})")
                 made += 1
                 waiting += 1
