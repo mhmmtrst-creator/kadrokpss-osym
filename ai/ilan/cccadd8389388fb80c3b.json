@@ -4,7 +4,7 @@
  "institution": "TRABZON ÜNİVERSİTESİ",
  "title": "4 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "21 Aralık - 4 Ocak",
- "read_at": "2026-12-21T06:17:29Z",
+ "read_at": "2026-12-21T11:00:44Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 4,
@@ -36,12 +36,13 @@
     "age_ref_date": "2026-12-21",
     "license_classes": [],
     "other_conditions": [
-     "Belge: İlk başvuru tarihi itibarıyla geçerlilik süresi dolmamış silahlı/silahsız özel güvenlik görevlisi kartı (Asıl listeye giren adayların atama için bu belgeyi ibraz edecekleri zaman belgenin geçerlilik süresinin dolmamış olması gerekir)",
+     "Belge: İlk başvuru tarihi itibarıyla geçerlilik süresi dolmamış silahlı veya silahsız özel güvenlik görevlisi kimlik kartına sahip olmak (asıl listeye giren adayların atama için kartı ibraz edecekleri zaman da kartın geçerlilik süresinin dolmamış olması gerekir)",
      "Nöbet usulü çalışmaya engel bir durumu bulunmamak",
      "10/06/2004 tarihli ve 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanunun 10'uncu maddesinde yer alan şartları taşımak",
      "Boyu 170 cm'den kısa olmamak",
      "Görevini devamlı yapmasına engel olabilecek psikiyatrik hastalığı bulunmamak, bedensel engeli olmamak, şaşılık, körlük, topallık, işitme kaybı, çehrede sabit eser, uzuv noksanlığı, kekemelik ve benzeri engeller bulunmamak",
      "Beden kitle endeksi 18 (dahil) ile 27 (dahil) arasında olmak",
+     "Beden kitle endeksi 18-27 aralığına göre boya göre kilo sınırları (boy cm: kilo kg): 170: 53-78; 171: 53-78; 172: 54-79; 173: 54-80; 174: 55-81; 175: 56-82; 176: 56-83; 177: 57-84; 178: 58-85; 179: 58-86; 180: 59-87; 181: 59-88; 182: 60-89; 183: 61-90; 184: 61-91; 185: 62-92; 186: 63-93; 187: 63-94; 188: 64-95; 189: 65-96; 190: 65-97; 191: 66-98; 192: 67-99; 193: 68-100; 194: 68-101; 195: 69-102; 196: 70-103; 197: 70-104; 198: 71-105; 199: 72-106; 200: 72-108; 201: 73-109; 202: 74-110; 203: 75-111; 204: 75-112; 205: 76-113; 206: 77-114; 207: 78-115; 208: 78-116; 209: 79-117; 210: 80-119; 211: 81-120; 212: 81-121; 213: 82-122; 214: 83-123; 215: 84-124; 216: 84-125; 217: 85-127; 218: 86-128; 219: 87-129; 220: 88-130; 221: 88-131; 222: 89-133; 223: 90-134; 224: 91-135; 225: 92-136; 226: 92-137; 227: 93-139; 228: 94-140; 229: 95-141; 230: 96-142",
      "Vardiya sistemi uygulandığından vardiyalı olarak çalışmayı kabul ve taahhüt etmek",
      "İlk başvuru tarihi itibarıyla Yükseköğrenim Kurumlarında devam zorunluluğu bulunan örgün eğitim öğrencisi olmamak"
     ],
@@ -64,5 +65,7 @@
   ],
   "notes": "Başvuru saatleri: başlangıç günü 09:00, bitiş günü 13:00. Ön değerlendirme sonuçları 18.01.2027, nihai değerlendirme sonuçları 25.01.2027; kazanan adayların evrak teslimi 25.01.2027–08.02.2027. Yaş sınırı için ilk başvuru günü (21.12.2026) esas alınmıştır. Yedek aday sayısı 10 katıdır."
  },
- "reading": 3
+ "reading": 3,
+ "korunsun": true,
+ "reading_note": "Elle (2026-12-21): kart cümlesi telefonun tanıdığı \"özel güvenlik görevlisi kimlik kartı\" yazımıyla yazıldı (silahlı ya da silahsız kart yeter); beden kitle endeksi 18-27 şartı 170-230 cm için boy-kilo tablosu olarak eklendi (alt sınır yukarı, üst sınır aşağı yuvarlandı). Korunuyor: yeniden okuma eski yazımı geri getirirdi."
 }
