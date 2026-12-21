@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-20T21:02:43Z",
+ "checked_at": "2026-12-21T06:47:23Z",
  "schema": 1,
  "unresolved": [
   {
@@ -137,6 +137,18 @@
    "institution": "T.C.DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "title": "77 SüREKLİ İŞÇİ ALACAK",
    "why": "sözlük: ilandaki bölüm ya da alan adı telefonun sözlüğünde yok, satır \"Kısmen – kontrol edin\" biçiminde yayımlandı; yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin (karşılık, olduğu gibi ya da belirsiz)"
+  },
+  {
+   "first_seen": "2026-12-21T06:47:23Z",
+   "flags": [
+    "\"MÜHENDİS\" kadrosunda ilandaki 1 ad telefonun sözlüğünde yok (Gemi Makinaları İşletme Mühendisliği): güvenli geri dönüş yok (geri dönüş kapalı (sozluk.GERI_DONUS)), okuma olduğu gibi bırakıldı: adı listede tutmayan bölümün mezunu \"Uygun Değil\" görebilir. Elle düzeltin ya da yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin.",
+    "\"DENİZ TRAFİK OPERATÖRÜ (TÜRK BOĞAZLARI)\" kadrosunda ilandaki 1 ad telefonun sözlüğünde yok (Denizcilik alanında lisans düzeyinde eğitim veren yükseköğretim kurumları): güvenli geri dönüş yok (geri dönüş kapalı (sozluk.GERI_DONUS)), okuma olduğu gibi bırakıldı: adı listede tutmayan bölümün mezunu \"Uygun Değil\" görebilir. Elle düzeltin ya da yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin.",
+    "\"DENİZ TRAFİK OPERATÖRÜ (TÜRK BOĞAZLARI)\" kadrosunda deneyim şartı var, telefon bu şartı görmüyor (şartı taşımayan adayın sonucu: BLOCKED): En az bir yıl deniz hizmeti tecrübesine sahip olmak."
+   ],
+   "id": "09dd9cc9cb21f797364e",
+   "institution": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
+   "title": "2 SüREKLİ İŞÇİ ALACAK",
+   "why": "sözlük: ilandaki bölüm ya da alan adı telefonun sözlüğünde yok, satır \"Kısmen – kontrol edin\" biçiminde yayımlandı; yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin (karşılık, olduğu gibi ya da belirsiz); kapı: ilanda duran bir şartı telefon görmüyor (şartı taşımayan aday olduğundan iyi çıkıyor); yapay_zeka/kalip.py'ye kural ya da sözlüğe girdi ekleyin, sonra `python yapay_zeka/kapi.py` ile yeniden bakın"
   }
  ]
 }
