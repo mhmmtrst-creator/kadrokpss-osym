@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-21T20:45:12Z",
+ "checked_at": "2026-12-21T21:03:54Z",
  "schema": 1,
  "unresolved": [
   {
@@ -62,17 +62,6 @@
   {
    "first_seen": "2026-12-18T04:45:13Z",
    "flags": [
-    "\"Uzman Yardımcısı\" kadrosunda ilandaki 1 ad telefonun sözlüğünde yok (Finans): güvenli geri dönüş yok (geri dönüş kapalı (sozluk.GERI_DONUS)), okuma olduğu gibi bırakıldı: adı listede tutmayan bölümün mezunu \"Uygun Değil\" görebilir. Elle düzeltin ya da yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin.",
-    "\"Diyetisyen\" kadrosunda ilandaki 1 ad telefonun sözlüğünde yok (Diyetetik): güvenli geri dönüş yok (geri dönüş kapalı (sozluk.GERI_DONUS)), okuma olduğu gibi bırakıldı: adı listede tutmayan bölümün mezunu \"Uygun Değil\" görebilir. Elle düzeltin ya da yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin."
-   ],
-   "id": "5943fd473ca697f9dedc",
-   "institution": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI",
-   "title": "118 KİŞİLİK LİSANS MEZUNU PERSONEL ALICAK",
-   "why": "sözlük: ilandaki bölüm ya da alan adı telefonun sözlüğünde yok, satır \"Kısmen – kontrol edin\" biçiminde yayımlandı; yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin (karşılık, olduğu gibi ya da belirsiz)"
-  },
-  {
-   "first_seen": "2026-12-18T04:45:13Z",
-   "flags": [
     "\"Sağlık Teknikeri\" kadrosunda ilandaki 2 ad telefonun sözlüğünde yok (Tıbbi Laboratuvar Teknikerliği; Tıbbi Laboratuvar Teknolojisi): güvenli geri dönüş yok (geri dönüş kapalı (sozluk.GERI_DONUS)), okuma olduğu gibi bırakıldı: adı listede tutmayan bölümün mezunu \"Uygun Değil\" görebilir. Elle düzeltin ya da yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin."
    ],
    "id": "c264bab522251fb5cc77",
@@ -111,6 +100,17 @@
    "institution": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
    "title": "2 SüREKLİ İŞÇİ ALACAK",
    "why": "sözlük: ilandaki bölüm ya da alan adı telefonun sözlüğünde yok, satır \"Kısmen – kontrol edin\" biçiminde yayımlandı; yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin (karşılık, olduğu gibi ya da belirsiz); kapı: ilanda duran bir şartı telefon görmüyor (şartı taşımayan aday olduğundan iyi çıkıyor); yapay_zeka/kalip.py'ye kural ya da sözlüğe girdi ekleyin, sonra `python yapay_zeka/kapi.py` ile yeniden bakın"
+  },
+  {
+   "first_seen": "2026-12-21T21:03:54Z",
+   "flags": [
+    "İlan 8939 kişilik alım bildiriyor, okunan satırların toplamı 0.",
+    "\"TEMİZLİK GÖREVLİSİ\" kadrosunda öğrenim düzeyi yok: uygulama öğrenim şartını değerlendiremez."
+   ],
+   "id": "954c84fdc20880b3dfb7",
+   "institution": "SAĞLIK BAKANLIĞI",
+   "title": "8939 SüREKLİ İŞÇİ ALACAK",
+   "why": "düzeltme denendi (0.08 $), kabul edilmedi: kural denetiminden geçmedi: İlan 8939 kişilik alım bildiriyor, okunan satırların toplamı 0."
   }
  ]
 }
