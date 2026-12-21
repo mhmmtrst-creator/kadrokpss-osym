@@ -51,6 +51,7 @@ SOZLUK = True
 GERI_DONUS = False
 DIR = Path(__file__).resolve().parent / "sozluk"
 VOCAB_FILE = DIR / "telefon-sozlugu.json"
+TWIN_FILE = VOCAB_FILE.with_name("ikiz-adlar.json")  # aynı programın telefondaki iki yazılışı (with_twins)
 DICT_FILE = DIR / "es-anlam.json"
 
 # Okumanın öğrenim düzeyi → telefon sözlüğünün bölümü (yüksek lisans ve doktora lisans programlarıyla seçilir).
@@ -342,6 +343,47 @@ def translated_post(q: dict, seen: dict) -> dict:
     return q
 
 
+def twins() -> dict:
+    """ikiz-adlar.json: {(grup, listed_name(ad)): aynı programın telefondaki öbür yazılışları}. Dosya yoksa ya da bozuksa boş."""
+    try:
+        data = json.loads(TWIN_FILE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    out = {}
+    for g in GROUPS:
+        for pair in data.get(g) or []:
+            for n in pair:
+                out[(g, listed_name(n))] = [m for m in pair if m != n]
+    return out
+
+
+def with_twins(q: dict, table: dict) -> dict:
+    """Satırda bir programın bir yazılışı varsa telefonun listesindeki öbür yazılışı da eklenir: profilinde onu seçmiş aday
+    da eşleşsin. Yalnızca ekler; ilandaki liste departments_ilan'da kalır."""
+    if not table or q.get("any_department"):
+        return q
+    groups = list(dict.fromkeys(GROUP[lv] for lv in q.get("education") or [] if lv in GROUP))
+
+    def more(name, known):
+        return [m for g in groups for m in table.get((g, listed_name(name)), []) if m not in known] if isinstance(name, str) else []
+
+    deps, rows = list(q.get("departments") or []), list(q.get("department_kpss") or [])
+    added = list(dict.fromkeys(m for n in deps for m in more(n, deps)))
+    known = [e.get("department") for e in rows if isinstance(e, dict)]
+    extra = [dict(e, department=m) for e in rows if isinstance(e, dict) for m in more(e.get("department"), known)]
+    if not added and not extra:
+        return q
+    q = copy.deepcopy(q)
+    if added:
+        q.setdefault("departments_ilan", deps)
+        q["departments"] = deps + added
+    if extra:
+        q.setdefault("department_kpss_ilan", rows)
+        q["department_kpss"] = rows + extra
+    q["sozluk"] = dict(q.get("sozluk") or {}, ikiz=list(dict.fromkeys(added + [e["department"] for e in extra])))
+    return q
+
+
 def partial_post(q: dict, seen: dict, d: Dictionary) -> dict:
     """Ölü adı da olan satırın, çözülen adları çevrilmiş hali (ölüler yazıldığı gibi kalır). Çeviri kendi başına tutmuyorsa
     (çevrilen bir ad yeni listede telefon kelimesi sayılmıyorsa: lise şartı kalemleri değişmiş olabilir) satıra dokunulmaz."""
@@ -454,6 +496,11 @@ def translate(rec: dict, d: Dictionary, now: str = None, day: str = None):
         else:
             out = fallen_post(q, dead) if len(keys) >= 2 else dict(copy.deepcopy(q), sozluk={"yapilamadi": "tek-kadro", "olu": dead})
         posts[i] = with_documents(out, d)
+    # Aynı programın iki yazılışı (ikiz-adlar.json): korunan okumada da eklenir, hiçbir ad silinmez.
+    table = twins()
+    for i, p in enumerate(posts):
+        if isinstance(p, dict):
+            posts[i] = with_twins(p, table)
     # Kalıp çevirisi (kalip.py): sözlükten geçmiş satırların ve genel şartların cümleleri. Korunan okumaya dokunulmaz.
     general_read = copy.deepcopy(new["result"].get("general_conditions"))
     rules = [] if keep else kalip.apply(new["result"], d.vocab.cert_keys, BELGE_GERI)

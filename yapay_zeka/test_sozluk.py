@@ -687,6 +687,36 @@ class GeriDonusKapali(unittest.TestCase):
         self.assertEqual({"yapilamadi": "kapali", "olu": ["Bilinmeyen Alanı - Bilinmeyen Dalı"]}, p["sozluk"])
 
 
+class Ikizler(unittest.TestCase):
+    """Aynı programın telefondaki iki yazılışı (ikiz-adlar.json, 2026-12-22): biri geçerse öbürü de yazılır."""
+
+    T = {("LISANS", sozluk.listed_name("Grafik Tasarım")): ["Grafik Tasarımı"], ("LISANS", sozluk.listed_name("Grafik Tasarımı")): ["Grafik Tasarım"]}
+
+    def test_the_other_spelling_is_added_and_the_original_kept(self):
+        q = sozluk.with_twins(post(departments=["Hukuk", "GRAFİK TASARIMI"]), self.T)
+        self.assertEqual(q["departments"], ["Hukuk", "GRAFİK TASARIMI", "Grafik Tasarım"])
+        self.assertEqual(q["departments_ilan"], ["Hukuk", "GRAFİK TASARIMI"])
+        self.assertEqual(sozluk.restore(q), post(departments=["Hukuk", "GRAFİK TASARIMI"]))
+
+    def test_score_types_go_with_the_name(self):
+        q = sozluk.with_twins(post(departments=["Grafik Tasarım"], department_kpss=[{"department": "Grafik Tasarım", "kpss_types": ["P3"]}]), self.T)
+        self.assertEqual([e["department"] for e in q["department_kpss"]], ["Grafik Tasarım", "Grafik Tasarımı"])
+
+    def test_nothing_to_add(self):
+        for p in (post(departments=["Hukuk"]), post(departments=["Grafik Tasarım", "Grafik Tasarımı"]), post(any_department=True),
+                  post(departments=["Grafik Tasarımı"], education=["ONLISANS"])):
+            self.assertIs(sozluk.with_twins(p, self.T), p)
+
+    def test_the_installed_list_fits_the_phone_vocabulary(self):
+        phone = json.loads(sozluk.VOCAB_FILE.read_text(encoding="utf-8"))["bolumler"]
+        data = json.loads(sozluk.TWIN_FILE.read_text(encoding="utf-8"))
+        for g in ("ONLISANS", "LISANS"):
+            names = [n for pair in data[g] for n in pair]
+            self.assertEqual([n for n in names if n not in phone[g]], [])
+            self.assertEqual(len(names), len(set(names)))
+        self.assertTrue(sozluk.twins())
+
+
 class SozlukEki(unittest.TestCase):
     """sozluk-ek.json (deponun kökü, telefonlar main dalından indirir; analysis/ExtraVocab.kt): yalnızca telefonun kendi
     sözlüğünde olmayan adlar, var olan bir alanın altında, uygulamanın sınırları içinde. Sözlük kuralının bu dosyayı
