@@ -4,7 +4,7 @@
  "institution": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI",
  "title": "23 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK",
  "range": "15 Aralık - 21 Aralık",
- "read_at": "2026-12-18T18:45:10Z",
+ "read_at": "2026-12-21T14:00:11Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 23,
@@ -348,7 +348,7 @@
     "min_score": null,
     "departments": [
      "İş Sağlığı ve Güvenliği",
-     "İşçi Sağlığı ve Güvenliği"
+     "İşçi Sağlığı ve İş Güvenliği"
     ],
     "any_department": false,
     "gender": null,
@@ -356,7 +356,21 @@
     "age_rule": "Sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak",
     "license_classes": [],
     "other_conditions": [],
-    "experience": null
+    "experience": null,
+    "departments_ilan": [
+     "İş Sağlığı ve Güvenliği",
+     "İşçi Sağlığı ve Güvenliği"
+    ],
+    "sozluk": {
+     "cevrildi": [
+      {
+       "ilan": "İşçi Sağlığı ve Güvenliği",
+       "telefon": [
+        "İşçi Sağlığı ve İş Güvenliği"
+       ]
+      }
+     ]
+    }
    },
    {
     "code": "212M",
@@ -549,11 +563,11 @@
  "reading": 3,
  "korunsun": true,
  "reading_note": "Elle (2026-12-17): ilan başvuruların İŞKUR'da Ankara İli düzeyinde yapılacağını yazıyor (ilan metni 2. madde ve tablodaki İLAN YERİ); uygulamanın ikamet şartı olarak tanıması için genel şartlara 'Ankara ilinde ikamet ediyor olmak (başvurular İŞKUR'da Ankara İli düzeyinde yapılır).' eklendi. İlan adres kaydı (ADNKS) ya da tarih yazmadığı için bunlar eklenmedi.",
+ "okuyucu_read_at": "2026-12-16T23:43:42Z",
  "sozluk": {
-  "tarih": "2026-12-18",
-  "cevrilen_satir": 4,
+  "tarih": "2026-12-21",
+  "cevrilen_satir": 5,
   "geri_donulen": [],
   "olu": []
- },
- "okuyucu_read_at": "2026-12-16T23:43:42Z"
+ }
 }
