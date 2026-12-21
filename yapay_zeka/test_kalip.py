@@ -46,8 +46,15 @@ class Sentences(unittest.TestCase):
                   "Yalnızca ilköğretim ve ortaöğretim mezunları başvurabilir."):
             self.assertTrue(kalip.bars_higher(s), s)
         for s in ("En az ilköğretim mezunu olmak.", "En az ortaöğretim mezunu olmak.", "Üst öğrenim mezunları da başvurabilir.",
-                  "Lisans mezunu olup ön lisans mezunu olmayan adaylar başvurabilir."):
+                  "Lisans mezunu olup ön lisans mezunu olmayan adaylar başvurabilir.",
+                  "Belirtilen iki bölümün haricinde başka bir lisans bölümü mezuniyeti ile başvuru kabul edilmez."):
             self.assertFalse(kalip.bars_higher(s), s)
+        # 2026-12-21 canlı okumalarda kuralı tetikleyen öteki cümleler yine yasak sayılır.
+        for s in ("En fazla ön lisans mezunu olmak; daha üst öğrenim mezunları başvuramaz.",
+                  "En fazla lisans mezunu olmak; daha üst öğrenim mezunları başvuramaz.",
+                  "Sadece ortaöğretim mezunlarının başvurusu kabul edilir; yükseköğretim kurumlarında örgün öğretime devam eden öğrencilerin başvurusu kabul edilmez (açık öğretim hariç).",
+                  "En az ilköğretim mezunu olmak; en çok ortaöğretim (lise ve dengi) mezunu olmak."):
+            self.assertTrue(kalip.bars_higher(s), s)
 
     def test_silent_certificates(self):
         for s in ("Belge: ISTQB yazılım test sertifikası", "Yüksekte çalışma eğitimi sertifikasına sahip olmak.",

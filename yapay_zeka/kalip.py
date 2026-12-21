@@ -73,7 +73,10 @@ UST_SAYS = re.compile(
     r"en\s+(?:fazla|çok)\s+(?:ilköğretim|ilkokul|ortaokul|ortaöğretim|lise|ön\s?lisans)[^.;]{0,60}mezun"
     r"|(?:ön\s?lisans|lisans|yükseköğretim|üst\s+öğrenim)[^.;]{0,45}mezun\w*(?:\s+olan\w*)?[^.;]{0,25}(?:başvuru\w*\s+(?:kabul\s+edilme|geçersiz|değerlendirilme|dikkate\s+alınma)|başvuramaz)"
     r"|(?:yalnızca|sadece|yalnız)\s+(?:(?:ilköğretim|ilkokul|ortaokul)\s+(?:ve|veya|ya\s+da)\s+)?(?:ortaöğretim|lise)[^.;]{0,40}mezun\w*\s+başvur")
-UST_NOT = re.compile(r"üst\s+öğrenim\w*[^.;]{0,50}(?:de|da)\s+başvurabil|olup\s|olmayan|bulunmayan")
+# "Belirtilen iki bölümün haricinde başka bir lisans bölümü mezuniyeti ile başvuru kabul edilmez" bölüm şartıdır, üst öğrenim
+# yasağı değil (2026-12-21, Devlet Arşivleri arşiv uzmanı: yüksek lisanslı adaya "Uygun Değil" derdi).
+UST_NOT = re.compile(r"üst\s+öğrenim\w*[^.;]{0,50}(?:de|da)\s+başvurabil|olup\s|olmayan|bulunmayan"
+                     r"|başka\s+bir\s+(?:ön\s?)?lisans\s+(?:bölüm|program)|bölüm\w*\s+mezuniyet|program\w*\s+mezuniyet")
 KPSS_SAYS = re.compile(r"kpss[^.;:]{0,40}(?:muaf|aranma[zy]|aranmamakta|istenme[zy]|istenmemekte|gerekme[zy]|gerekmemekte|şartı\s+yok|şart\s+değil)|kpss['’]?\s*s[ıi]z")
 
 

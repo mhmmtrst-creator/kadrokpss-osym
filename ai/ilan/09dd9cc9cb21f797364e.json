@@ -4,7 +4,7 @@
  "institution": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
  "title": "2 SüREKLİ İŞÇİ ALACAK",
  "range": "21 Aralık - 25 Aralık",
- "read_at": "2026-12-21T11:15:09Z",
+ "read_at": "2026-12-21T12:13:21Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -31,7 +31,7 @@
     "departments": [
      "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
      "Deniz Ulaştırma ve İşletme Mühendisliği",
-     "Gemi Makinaları İşletme Mühendisliği",
+     "Gemi Makineleri İşletme Mühendisliği",
      "Gemi ve Deniz Teknolojisi Mühendisliği"
     ],
     "any_department": false,
@@ -49,10 +49,20 @@
      "Deneme süresi 2 aydır."
     ],
     "experience": null,
+    "departments_ilan": [
+     "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+     "Deniz Ulaştırma ve İşletme Mühendisliği",
+     "Gemi Makinaları İşletme Mühendisliği",
+     "Gemi ve Deniz Teknolojisi Mühendisliği"
+    ],
     "sozluk": {
-     "yapilamadi": "kapali",
-     "olu": [
-      "Gemi Makinaları İşletme Mühendisliği"
+     "cevrildi": [
+      {
+       "ilan": "Gemi Makinaları İşletme Mühendisliği",
+       "telefon": [
+        "Gemi Makineleri İşletme Mühendisliği"
+       ]
+      }
      ]
     }
    },
@@ -123,14 +133,12 @@
  "okuyucu_read_at": "2026-12-21T06:47:20Z",
  "sozluk": {
   "tarih": "2026-12-21",
-  "cevrilen_satir": 0,
+  "cevrilen_satir": 1,
   "geri_donulen": [],
   "olu": [
-   "Gemi Makinaları İşletme Mühendisliği",
    "Denizcilik alanında lisans düzeyinde eğitim veren yükseköğretim kurumları"
   ],
   "yapilamadi": [
-   0,
    1
   ],
   "kalip": [
