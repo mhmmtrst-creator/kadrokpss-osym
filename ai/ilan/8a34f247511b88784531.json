@@ -1,0 +1,176 @@
+{
+ "schema": 2,
+ "id": "8a34f247511b88784531",
+ "institution": "DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ",
+ "title": "3 SÖZLEŞMELİ PERSONEL ALACAK",
+ "range": "21 Aralık - 4 Ocak",
+ "read_at": "2026-12-21T07:31:56Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": 3,
+  "academic": false,
+  "kpss_year": 2026,
+  "apply_start": null,
+  "apply_end": null,
+  "apply_end_hour": null,
+  "positions": [
+   {
+    "code": "KG-1",
+    "title": "Koruma ve Güvenlik Görevlisi",
+    "place": "Merkez",
+    "count": 1,
+    "places": [],
+    "education": [
+     "ONLISANS"
+    ],
+    "kpss_types": [
+     "P93"
+    ],
+    "department_kpss": [],
+    "min_score": 60,
+    "departments": [
+     "Özel Güvenlik ve Koruma"
+    ],
+    "any_department": false,
+    "gender": "KADIN",
+    "age_years": 35,
+    "age_rule": "Son başvuru tarihi itibarıyla 35 (otuz beş) yaşını doldurmamış olmak",
+    "license_classes": [],
+    "other_conditions": [
+     "Belge: Son başvuru tarihi itibarıyla geçerlilik süresi dolmamış özel güvenlik görevlisi kimlik kartına sahip olmak",
+     "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun'un 10 uncu maddesinde yer alan şartları taşımak",
+     "En az fiilen 1 yıl güvenlik hizmetinde çalıştığını belgelemek (e-Devletten alınacak 5414 meslek kodunu gösterir barkodlu SGK Hizmet dökümü)",
+     "Boy uzunluğu 160 cm'den kısa olmamak",
+     "Boy uzunluğunun cm cinsinden son 2 rakamı ile kilosu arasındaki fark 15'den fazla, 13'den az olmamak (örneğin boy 165 cm ise kilo en fazla 80 kg, en az 52 kg) ve bu durumu bir sağlık kuruluşunca belgelendirmek",
+     "Belge: Atamaya hak kazananlardan 'Silahsız Özel Güvenlik Görevlisi Olarak Çalışır' ibareli sağlık kurulu raporu istenecektir",
+     "7/24 saat esasına göre vardiyalı olarak çalışmasına engel durumu olmamak",
+     "Vücutta görünecek şekilde dövmesi bulunmamak",
+     "Başvurunun son günü itibarıyla bir yükseköğretim kurumunda örgün eğitime kayıtlı öğrenci olmamak"
+    ],
+    "experience": {
+     "min_days": 360,
+     "jobs": [
+      "guvenlik"
+     ],
+     "job_text": "güvenlik hizmeti",
+     "sgk_codes": [
+      "5414"
+     ],
+     "sector": null,
+     "proof": "e-Devletten alınacak 5414 meslek kodunu gösterir barkodlu SGK hizmet dökümü",
+     "cutoff_ref": null,
+     "cutoff": null,
+     "instead": null
+    }
+   },
+   {
+    "code": "DPT-1",
+    "title": "Destek Personeli (Temizlik Görevlisi)",
+    "place": "Kayseri",
+    "count": 1,
+    "places": [],
+    "education": [
+     "ORTAOGRETIM"
+    ],
+    "kpss_types": [
+     "P94"
+    ],
+    "department_kpss": [],
+    "min_score": 60,
+    "departments": [],
+    "any_department": true,
+    "gender": "ERKEK",
+    "age_years": 35,
+    "age_rule": "Son başvuru tarihi itibarıyla 35 (otuz beş) yaşını doldurmamış olmak",
+    "license_classes": [],
+    "other_conditions": [
+     "Belge: Üniversite veya Milli Eğitim Bakanlığı onaylı Hijyen Belgesi",
+     "En az fiilen 1 yıl temizlik hizmetinde çalıştığını belgelemek (e-Devletten alınacak 9112.06, 9112.09 veya 9112.13 meslek kodlarından herhangi birini gösterir barkodlu SGK Hizmet dökümü)",
+     "Hizmet binalarında ve sahnelerde temizlik hizmetlerini yerine getirmeye engel teşkil edecek bir rahatsızlığı ya da engeli bulunmamak",
+     "7/24 saat esasına göre vardiyalı olarak çalışmasına engel durumu olmamak",
+     "Başvurunun son günü itibarıyla bir yükseköğretim kurumunda örgün eğitime kayıtlı öğrenci olmamak"
+    ],
+    "experience": {
+     "min_days": 360,
+     "jobs": [
+      "temizlik"
+     ],
+     "job_text": "temizlik hizmeti",
+     "sgk_codes": [
+      "9112.06",
+      "9112.09",
+      "9112.13"
+     ],
+     "sector": null,
+     "proof": "e-Devletten alınacak barkodlu SGK hizmet dökümü",
+     "cutoff_ref": null,
+     "cutoff": null,
+     "instead": null
+    }
+   },
+   {
+    "code": "DPŞ-1",
+    "title": "Destek Personeli (Şoför)",
+    "place": "İstanbul",
+    "count": 1,
+    "places": [],
+    "education": [
+     "ORTAOGRETIM"
+    ],
+    "kpss_types": [
+     "P94"
+    ],
+    "department_kpss": [],
+    "min_score": 60,
+    "departments": [],
+    "any_department": true,
+    "gender": "ERKEK",
+    "age_years": 35,
+    "age_rule": "Son başvuru tarihi itibarıyla 35 (otuz beş) yaşını doldurmamış olmak",
+    "license_classes": [
+     "D"
+    ],
+    "other_conditions": [
+     "Belge: Geçerlilik süresi dolmamış D sınıfı sürücü belgesi",
+     "Belge: SRC 2 belgesi",
+     "Belge: SRC 4 belgesi",
+     "Belge: Geçerli (5 yılı dolmamış) psikoteknik belgesi",
+     "En az fiilen 2 yıl yük veya taşıma hizmetinde çalıştığını belgelemek (e-Devletten alınacak 8331 (Şoför-Yolcu Taşıma) veya 8332 (Şoför-Yük Taşıma) meslek kodlarını gösterir barkodlu SGK Hizmet dökümü)",
+     "Belge: Görevini devamlı yapmasına engel olabilecek herhangi bir hastalığı bulunmadığını gösterir sağlık kurulu raporu (atanmaya hak kazanma durumunda istenecektir)",
+     "7/24 saat esasına göre vardiyalı olarak çalışmasına engel durumu olmamak",
+     "Başvurunun son günü itibarıyla bir yükseköğretim kurumunda örgün eğitime kayıtlı öğrenci olmamak"
+    ],
+    "experience": {
+     "min_days": 720,
+     "jobs": [
+      "sofor"
+     ],
+     "job_text": "yük veya taşıma hizmeti (şoförlük)",
+     "sgk_codes": [
+      "8331",
+      "8332"
+     ],
+     "sector": null,
+     "proof": "e-Devletten alınacak barkodlu SGK hizmet dökümü",
+     "cutoff_ref": null,
+     "cutoff": null,
+     "instead": null
+    }
+   }
+  ],
+  "general_conditions": [
+   "657 sayılı Kanunun 48 inci maddesinde belirtilen genel şartlara sahip olmak",
+   "Başvuru tarihi itibarıyla 18 yaşını tamamlamış olmak",
+   "Herhangi bir sosyal güvenlik kurumundan emeklilik, yaşlılık veya malullük aylığı almaya hak kazanmamış olmak",
+   "Son müracaat tarihi itibarıyla başvuru yapılan pozisyon için istenilen bölümden mezun olmak",
+   "2026 yılı KPSS (B grubu) sınavına girmiş olmak ve tabloda pozisyonlar için belirlenen KPSS taban puanına sahip olmak",
+   "Güvenlik soruşturması ve arşiv araştırması sonucu olumlu olmak",
+   "Sözleşmesi kurumunca feshedilen veya sözleşmeyi tek taraflı fesheden 4/B sözleşmeli personelin fesih veya sözleşme bitiminden itibaren bir yıl geçmiş olması",
+   "Kamu görevinden herhangi bir nedenden dolayı ihraç edilmemiş olmak",
+   "Ön lisans mezunları için KPSSP93, ortaöğretim mezunları için KPSSP94 puan türünden en az 60 puan almış olmak",
+   "Birden fazla il veya unvana başvuru yapılmaması (tabloda belirtilen il ve öğrenim durumuna göre sadece bir unvana başvurulabilir)"
+  ],
+  "notes": "Başvuru tarihleri sabit gün olarak yazılmamış: Resmi Gazete'de yayımlandığı tarihten itibaren 15 gün içinde, son gün mesai bitimine kadar, Kariyer Kapısı üzerinden. Yaş sınırı son başvuru tarihi itibarıyla sayılır, ancak tarih belirli olmadığından age_ref_date boş bırakıldı. Sağlık kurulu raporu ve boy/kilo belgesi gibi bazı belgeler atamada veya başvuruda istenir."
+ },
+ "reading": 3
+}
