@@ -84,6 +84,8 @@ class Sentences(unittest.TestCase):
         self.assertTrue(kapi.is_driving("En az (B) sınıfı sürücü belgesine sahip olmak."))
         self.assertFalse(kapi.is_driving("Genel ve özel şartların (eğitim, sertifika, ehliyet vb.) ilan tarihi itibarıyla sağlanıyor olması gerekir."))
         self.assertFalse(kapi.is_driving("B sınıfı sürücü belgesi tercih sebebidir."))
+        self.assertFalse(kapi.is_driving("Medeni hakları kullanma ehliyetine sahip olmak."))
+        self.assertTrue(kapi.is_driving("Medeni hakları kullanma ehliyetine ve B sınıfı sürücü belgesine sahip olmak."))
 
     def test_language_score(self):
         self.assertTrue(kapi.is_language("İngilizce YDS/E-YDS sınavından en az 60 puan almış olmak."))
@@ -241,6 +243,19 @@ class WithCodes(unittest.TestCase):
         rec = reading("a1", [post(other_conditions=["Artvin ilinde ikamet etmek."])])
         self.assertEqual([x["tur"] for x in kapi.judge([rec], TODAY, engine=self.coding_phone).get("a1", [])], ["ikamet"])
         self.assertEqual(kapi.judge([rec], TODAY, engine=self.coding_phone, coder=self.coder), {})
+
+    def test_a_dropped_requirement_loses_its_code_too(self):
+        # İŞKUR okuması kapıya kodlarıyla gelir (iskur/uygunluk.finish): çıkarılan şartın kodu kalırsa yalın kadro da şartı taşır,
+        # kapı "görmüyor" sanıp "kontrol" kodu ekletiyordu (2026-12-21, en çok ön lisans isteyen üç ilan).
+        ban = "En fazla ön lisans mezunu olmak; daha üst öğrenim mezunları başvuramaz."
+        codes = [{"tur": "ust_ogrenim_yok", "metin": ban}, {"tur": "belge", "kimlik": ["ehliyet"], "metin": "B sınıfı"},
+                 {"tur": "belge", "kimlik": [], "metin": "Belge"}, {"tur": "kontrol", "metin": "x"}]
+        p = post(education=["ONLISANS"], other_conditions=[ban], kod=codes, kodlu=["ust_ogrenim_yok", "belge"])
+        left = lambda kinds: [(c["tur"], c.get("kimlik")) for c in kapi.strip(kinds, p, [], W)[0]["kod"]]  # noqa: E731
+        self.assertEqual(left({"ust-ogrenim"}), [("belge", ["ehliyet"]), ("belge", []), ("kontrol", None)])
+        self.assertEqual(left({"ehliyet"}), [("ust_ogrenim_yok", None), ("belge", []), ("kontrol", None)])
+        self.assertEqual(left({"belge"}), [("ust_ogrenim_yok", None), ("belge", ["ehliyet"]), ("kontrol", None)])
+        self.assertEqual(len(p["kod"]), 4)  # asıl kadro değişmez
 
     def test_codes_must_not_make_a_verdict_better(self):
         def drops(result, full=None, i=0):

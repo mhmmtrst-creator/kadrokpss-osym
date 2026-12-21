@@ -36,7 +36,7 @@
     ],
     "other_conditions": [
      "En fazla ön lisans mezunu olmak; daha üst öğrenim mezunları başvuramaz.",
-     "Belge: Geçerliliği devam eden en az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak.",
+     "Belge: Geçerliliği devam eden en az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak (Gemiadamı Yeterlik ve STCW Belgeleri).",
      "Belge: CE sürücü ehliyetine sahip olmak.",
      "Adayların sürücü belgesine uygun araç kullanma yetenekleri uygulamalı olarak mülakat esnasında test edilecektir.",
      "Belge: Yeterliliği ile alakalı her türlü güncel ve uluslararası kuralların gerektirdiği sertifikalara (STCW vb.) ve belgelere sahip olmak.",
@@ -44,6 +44,20 @@
      "İşe yerleştirme il düzeyinde (İSTANBUL) karşılanacaktır."
     ],
     "experience": null,
+    "other_conditions_ilan": [
+     "En fazla ön lisans mezunu olmak; daha üst öğrenim mezunları başvuramaz.",
+     "Belge: Geçerliliği devam eden en az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak.",
+     "Belge: CE sürücü ehliyetine sahip olmak.",
+     "Adayların sürücü belgesine uygun araç kullanma yetenekleri uygulamalı olarak mülakat esnasında test edilecektir.",
+     "Belge: Yeterliliği ile alakalı her türlü güncel ve uluslararası kuralların gerektirdiği sertifikalara (STCW vb.) ve belgelere sahip olmak.",
+     "İŞKUR'da ilan edilen işgücü talebinin son başvuru tarihi itibarıyla 36 yaşından gün almamış olmak.",
+     "İşe yerleştirme il düzeyinde (İSTANBUL) karşılanacaktır."
+    ],
+    "sozluk": {
+     "kalip": [
+      "belge-adi"
+     ]
+    },
     "kodlu": [
      "ust_ogrenim_yok",
      "belge"
@@ -55,21 +69,11 @@
      },
      {
       "tur": "belge",
-      "kimlik": [],
-      "ad": "Geçerliliği devam eden en az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak.",
-      "metin": "Belge: Geçerliliği devam eden en az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak."
-     },
-     {
-      "tur": "belge",
       "kimlik": [
        "gemiadami"
       ],
       "ad": "Gemiadamı Yeterlik ve STCW Belgeleri",
-      "metin": "Belge: Yeterliliği ile alakalı her türlü güncel ve uluslararası kuralların gerektirdiği sertifikalara (STCW vb.) ve belgelere sahip olmak."
-     },
-     {
-      "tur": "kontrol",
-      "metin": "En fazla ön lisans mezunu olmak; daha üst öğrenim mezunları başvuramaz."
+      "metin": "Belge: Geçerliliği devam eden en az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak (Gemiadamı Yeterlik ve STCW Belgeleri)."
      }
     ]
    }
@@ -81,5 +85,14 @@
   "notes": "İŞKUR işçi ilanı özeti: tek kadro satırı, adet ve başvuru tarihleri belgede yok. Seçim yöntemi KPSS puan sıralaması olarak belirtilmiş, ancak KPSS puan türü, yılı ve asgari puan verilmemiştir. Yaş sınırı için sayılan gün 'İŞKUR'da ilan edilen işgücü talebinin son başvuru tarihi' olup belgede takvim günü yazılı değildir."
  },
  "reading": 3,
- "okuyucu_read_at": "2026-12-20T21:32:08Z"
+ "okuyucu_read_at": "2026-12-20T21:32:08Z",
+ "sozluk": {
+  "tarih": "2026-12-21",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "kalip": [
+   0
+  ]
+ }
 }

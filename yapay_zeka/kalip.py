@@ -25,6 +25,9 @@ telefon şartı görmüyor (yanlış "Kısmen" / "Tam Uygun") ya da KPSS'siz kad
   8. Beden kitle endeksi (2026-12-21): "Beden kitle endeksi 18 (dahil) ile 27 (dahil) arasında olmak" cümlesinin arkasına
      kadronun en az boyundan 230 cm'ye her boy için kilo aralığı tablosu eklenir (yeni sürümler hesaplar; eskiler eskisi gibi
      "Kilo şartı var" der). En az boy yoksa ya da endeks cinsiyete göre ayrıysa dokunulmaz.
+  9. Hak ehliyeti (2026-12-21, Kıyı Emniyeti 00009939322): telefon "ehliyet" sözünü gördüğü her cümleyi sürücü belgesi sayıyor;
+     "Medeni hakları kullanma ehliyetine sahip olmak" sürücü belgesi olmayan adaya "Uygun Değil" diyordu. O söz "yetkisine"
+     olur; aynı cümledeki gerçek ehliyet ("B sınıfı sürücü belgesi", "araç kullanma ehliyeti") olduğu gibi kalır.
 Yalnızca telefonun BUGÜN tanımadığı yazıma dokunulur (telefonun kalıpları aşağıda birebir yazılıdır: RequirementExtractor.kt
 residenceRule, noHigherRule, kpssFree; ExtractionAudit.kt unknownDocumentPhrase); tanıdığı cümle olduğu gibi kalır.
 
@@ -299,6 +302,31 @@ def bmi_table(sentence: str, start: int):
     return f"Beden kitle endeksinin {what} göre {VKI_TABLE} (boy cm: kilo kg): " + "; ".join(rows)
 
 
+# 9. kural: medeni hakları kullanma / fiil / hukuki ehliyet sürücü belgesi değildir (2026-12-21).
+LEGAL = re.compile(rf"(?<!\w)(?:hak(?:kını|lar{L}*)\s+(?:(?!araç|taşıt|motor|iş){L}+\s+){{0,2}}?(?:kullanma|yararlanma|kullanabilme)\s+(?:ve\s+fiil\s+)?"
+                   rf"|meden[iî]\s+|fiil[iî]?\s+|huku[kî]{L}*\s+|temyiz\s+|tasarruf\s+|hak\s+(?:ve\s+fiil\s+)?)(ehliyet{L}*)")
+
+
+def no_legal_licence(sentence: str) -> str:
+    """Cümledeki hak ehliyeti "yetki" olur ("ehliyetine" → "yetkisine"); başka hiçbir yer değişmez."""
+    l = lower(sentence)
+    if "ehliyet" not in l or len(l) != len(sentence):
+        return sentence
+    out, at = [], 0
+    for m in LEGAL.finditer(l):
+        a, b = m.span(1)
+        tail = l[a + len("ehliyet"):b]
+        new = "yetkiye" if tail == "e" else "yetki" + ("si" + tail[1:] if tail[:1] == "i" else tail)
+        was = sentence[a:b]
+        if was.isupper():
+            new = new.replace("i", "İ").upper()
+        elif was[:1].isupper():
+            new = new[:1].upper() + new[1:]
+        out += [sentence[at:a], new]
+        at = b
+    return "".join(out + [sentence[at:]])
+
+
 def own_list(p: dict) -> list:
     if not isinstance(p.get("other_conditions"), list):
         p["other_conditions"] = []
@@ -306,7 +334,7 @@ def own_list(p: dict) -> list:
 
 
 def apply(result: dict, keys, warning: str) -> list:
-    """1-4. ve 6. kurallar, okuma sonucunun (ilan yazımından başlayan, sözlükten geçmiş) üzerinde; result yerinde değişir.
+    """1-4. ve 6-9. kurallar, okuma sonucunun (ilan yazımından başlayan, sözlükten geçmiş) üzerinde; result yerinde değişir.
     Değişen kadronun önceki cümleleri other_conditions_ilan'a yazılır (varsa dokunulmaz: o zaten ilandaki halidir).
     Yapılanların listesi: {"kural", "satir" (kadronun sırası; genel şartlarda None), …}."""
     if not KALIP or not isinstance(result, dict) or not isinstance(result.get("positions"), list):
@@ -323,6 +351,13 @@ def apply(result: dict, keys, warning: str) -> list:
             if out:
                 items[k] = out
                 done.append({"kural": "ikamet", "satir": where, "once": s, "sonra": out})
+    # 9. Hak ehliyeti: genel şartlarda ve kadronun kendi şartlarında (belge kurallarından önce).
+    for where, items in [(None, general)] + [(i, p.get("other_conditions")) for i, p in rows]:
+        for k, s in enumerate(items if isinstance(items, list) else []):
+            out = no_legal_licence(s) if isinstance(s, str) else s
+            if out != s:
+                items[k] = out
+                done.append({"kural": "hak-ehliyeti", "satir": where, "once": s, "sonra": out})
     # 2. Üst öğrenim yasağı: kadronun kendi cümlesi ya da kadronun adını anan genel şart.
     barred = {}
     for i, p in rows:

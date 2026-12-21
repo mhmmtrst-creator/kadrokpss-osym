@@ -358,6 +358,28 @@ class CardAndBmi(unittest.TestCase):
         for _, name in kalip.CERT_ALIAS:
             self.assertTrue(any(k in kalip.lower(name) for k in d.vocab.cert_keys), name)
 
+    def test_legal_capacity_is_not_a_driving_licence(self):
+        # Kıyı Emniyeti 00009939322 (2026-12-21): "ehliyet" geçen her cümle telefonda sürücü belgesiydi.
+        for s, want in (("Medeni hakları kullanma ehliyetine sahip olmak.", "Medeni hakları kullanma yetkisine sahip olmak."),
+                        ("MEDENİ HAKLARI KULLANMA EHLİYETİNE SAHİP OLMAK", "MEDENİ HAKLARI KULLANMA YETKİSİNE SAHİP OLMAK"),
+                        ("Medeni haklardan yararlanma ve bu hakları kullanma ehliyetine sahip olmak.",
+                         "Medeni haklardan yararlanma ve bu hakları kullanma yetkisine sahip olmak."),
+                        ("Fiil ehliyetine sahip olmak.", "Fiil yetkisine sahip olmak."),
+                        ("Medeni haklarını kullanma ehliyetine ve B sınıfı sürücü ehliyetine sahip olmak.",
+                         "Medeni haklarını kullanma yetkisine ve B sınıfı sürücü ehliyetine sahip olmak.")):
+            self.assertEqual(want, kalip.no_legal_licence(s))
+        for s in ("Araç kullanma ehliyetine sahip olmak.", "B sınıfı ehliyete sahip olmak.", "Yönetmelik hakkında bilgi ve araç kullanma ehliyeti",
+                  "Haklarını bilen, araç kullanma ehliyeti olan", "Medeni hakları kullanmaya engel bir durumu bulunmamak."):
+            self.assertEqual(s, kalip.no_legal_licence(s))
+        d = sozluk.Dictionary(DICT, sozluk.Vocab(VOCAB))
+        rec = reading([lise("OPERATÖR", other_conditions=["Medeni hakları kullanma ehliyetine sahip olmak."])])
+        rec["result"]["general_conditions"] = ["Fiil ehliyetine sahip olmak."]
+        new = sozluk.translate(rec, d, now="t", day="2026-12-21")
+        self.assertEqual(["Medeni hakları kullanma yetkisine sahip olmak."], new["result"]["positions"][0]["other_conditions"])
+        self.assertEqual(["Fiil yetkisine sahip olmak."], new["result"]["general_conditions"])
+        self.assertIsNone(sozluk.translate(new, d, now="t2", day="2026-12-22"))
+        self.assertEqual(rec["result"], sozluk.restored(new)["result"])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -95,13 +95,23 @@ def residence(j: dict):
     return ["ikamet"], [{"tur": "ikamet", "iller": [il], "ilce": ilce, "metin": f"{scope}: {il}" + (f" / {ilce}" if ilce else "")}]
 
 
+# Öğrenimin üst sınırı: "en fazla lise mezunu", "en çok 2 yıllık yüksekokul". Yaş, boy ve süre cümlesi ("en fazla 40 yaşında")
+# öğrenim sınırı değildir: önceden öyle sanılıyor, öğrenim düzeltmeleri atlanıyordu (2026-12-21).
+CEILING = re.compile(r"en\s+(?:fazla|çok)\s+(?:(?:\d+|iki|dört|beş|sekiz)\s+yıllık\s+)?(?:[^\W\d_]+\s+){0,2}?"
+                     r"(?:ilk\s?okul|ilk\s?öğretim|orta\s?okul|orta\s?öğretim|lise|ön\s?lisans|lisans|yüksek\s?okul|fakülte|üniversite)")
+
+
+def low(s: str) -> str:
+    return s.replace("İ", "i").replace("I", "ı").lower()
+
+
 def with_limit(rec: dict, j: dict) -> dict:
     """e-Şube'nin 'en çok öğrenim' alanı metinde cümle olarak geçmiyorsa cümlesi eklenir (üst öğrenim mezunu başvuramaz)."""
     hi = LEVEL.get(j.get("maxEducation") or "")
     posts = (rec.get("result") or {}).get("positions") or []
     if hi not in NAME or len(posts) != 1:
         return rec
-    said = any("en fazla" in s.lower() or "en çok" in s.lower() for s in posts[0].get("other_conditions") or [] if isinstance(s, str))
+    said = any(CEILING.search(low(s)) for s in posts[0].get("other_conditions") or [] if isinstance(s, str))
     if not said:
         posts[0]["other_conditions"] = [f"En fazla {NAME[hi]} mezunu olmak; daha üst öğrenim mezunları başvuramaz."] + \
             list(posts[0].get("other_conditions") or [])
@@ -109,7 +119,6 @@ def with_limit(rec: dict, j: dict) -> dict:
 
 
 FLOOR = re.compile(r"en\s+az\s+(?:(?:beş|5|sekiz|8)\s+yıllık\s+)?(?:ilkokul|ilköğretim|ortaokul)")
-CEILING = re.compile(r"en\s+(?:fazla|çok)\s")
 
 
 def with_floor(rec: dict, j: dict) -> dict:
@@ -120,8 +129,8 @@ def with_floor(rec: dict, j: dict) -> dict:
     if len(posts) != 1 or posts[0].get("education"):
         return rec
     said = [s for s in posts[0].get("other_conditions") or [] if isinstance(s, str)] + [j.get("specialTerms") or ""]
-    low = [s.replace("İ", "i").replace("I", "ı").lower() for s in said]
-    if not any(FLOOR.search(s) for s in low) or any(CEILING.search(s) for s in low):
+    texts = [low(s) for s in said]
+    if not any(FLOOR.search(s) for s in texts) or any(CEILING.search(s) for s in texts):
         return rec
     hi = LEVEL.get(j.get("maxEducation") or "", 3)
     levels = [e for e, lv in (("ORTAOGRETIM", 1), ("ONLISANS", 2), ("LISANS", 3)) if lv <= hi]

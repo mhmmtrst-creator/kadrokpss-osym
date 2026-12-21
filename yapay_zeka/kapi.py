@@ -94,7 +94,7 @@ def is_experience(s: str) -> bool:
 
 
 def is_driving(s: str) -> bool:
-    l = lower(s)
+    l = lower(kalip.no_legal_licence(s))  # "medeni hakları kullanma ehliyeti" sürücü belgesi değildir
     return bool(DRIVE.search(l)) and not TERCIH.search(l) and not re.search(r"fotokopi|aslı\s+ve|sureti", l)
 
 
@@ -159,8 +159,22 @@ def found(kind: str, post: dict, general, warning: str) -> list:
     return out
 
 
+# Kapının türü → kod dilindeki tür (kod.py). Sürücü belgesinin kodu da "belge"dir, kimliği yalnızca "ehliyet" olandır.
+CODE_OF = {"belge": "belge", "ehliyet": "belge", "ikamet": "ikamet", "ust-ogrenim": "ust_ogrenim_yok", "kpss-siz": "kpss_yok"}
+
+
+def code_kind(c) -> str:
+    """Bir kodun kapıdaki türü; kapının denemediği kod ("kontrol" gibi) için boş."""
+    t = c.get("tur") if isinstance(c, dict) else None
+    if t == "belge":
+        return "ehliyet" if c.get("kimlik") == ["ehliyet"] else "belge"
+    return next((k for k, v in CODE_OF.items() if v == t), "")
+
+
 def strip(kinds, post: dict, general, warning: str):
-    """(kadro, genel şartlar): verilen türlerin cümleleri ve alanları çıkarılmış."""
+    """(kadro, genel şartlar): verilen türlerin cümleleri, alanları ve kodları çıkarılmış. Kod kalsaydı şart çıkarılmış
+    kadroda da görünürdü: kapı "telefon şartı görmüyor" sanıp okumaya "kontrol" kodu ekliyordu (2026-12-21, İŞKUR'da en çok
+    öğrenimi olan ilanlarda kimse Tam Uygun olamıyordu)."""
     tests = [test_of(k, warning) for k in kinds]
     fields = [f for k in kinds for f in KINDS[k][1]]
 
@@ -171,6 +185,8 @@ def strip(kinds, post: dict, general, warning: str):
         p["other_conditions"] = [s for s in p["other_conditions"] if keep(s)]
     for f in fields:
         p[f] = [] if isinstance(p.get(f), list) else None
+    if isinstance(p.get("kod"), list):
+        p["kod"] = [c for c in p["kod"] if code_kind(c) not in kinds]
     g = [s for s in general if keep(s)] if isinstance(general, list) else general
     return p, g
 

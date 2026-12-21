@@ -123,6 +123,20 @@ class Text(unittest.TestCase):
         r["result"]["positions"][0]["other_conditions"].append("En fazla ortaokul mezunu olmak.")
         self.assertEqual(u.with_floor(r, job(1, maxEducation=None))["result"]["positions"][0]["education"], [])
 
+    def test_en_fazla_about_age_is_not_an_education_limit(self):
+        # "En fazla 40 yaşında olmak" öğrenim sınırı sanılıyor, iki öğrenim düzeltmesi de atlanıyordu (2026-12-21).
+        r = raw(job(1))
+        r["result"]["positions"][0]["other_conditions"] = ["En fazla 40 yaşında olmak."]
+        self.assertIn("daha üst öğrenim mezunları başvuramaz", u.with_limit(r, job(1))["result"]["positions"][0]["other_conditions"][0])
+        r = raw(job(1))
+        p = r["result"]["positions"][0]
+        p["education"], p["other_conditions"] = [], ["En az ilkokul mezunu olmak.", "En fazla 40 yaşında olmak."]
+        self.assertEqual(u.with_floor(r, job(1, maxEducation=None))["result"]["positions"][0]["education"], ["ORTAOGRETIM", "ONLISANS", "LISANS"])
+        for s in ("En fazla lise mezunu olmak.", "EN FAZLA LİSE MEZUNU OLMAK", "En çok 2 yıllık yüksekokul mezunu olmak.", "En fazla ön lisans mezunu olmak."):
+            r = raw(job(1))
+            r["result"]["positions"][0]["other_conditions"] = [s]
+            self.assertEqual(u.with_limit(r, job(1))["result"]["positions"][0]["other_conditions"], [s])
+
 
 class Apply(unittest.TestCase):
     def run_once(self, jobs, store, reader, gate=lambda recs, today: {}, **kw):
