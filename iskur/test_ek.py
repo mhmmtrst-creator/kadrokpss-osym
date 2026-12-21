@@ -1,0 +1,140 @@
+"""iskur/ek.py testleri: python -I iskur/test_ek.py. e-Şube yerine test_oku'nun sahte sitesi; ücretli okuyucuya ulaşılmaz."""
+import datetime as dt
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import ek  # noqa: E402
+
+REAL = ek.KLASOR
+import test_oku as t  # noqa: E402  (UYGUNLUK = False, ücretli okuyucu kapalı)
+import oku  # noqa: E402
+
+KEY = "a" * 20
+
+
+def extra(i="00009990001", **kw):
+    j = {"id": i, "occupation": "Temizlik Görevlisi", "employer": "SAĞLIK BAKANLIĞI", "period": "Daimi", "openings": 18, "scope": "İl Geneli Başvuru",
+         "il": "ADANA", "ilce": "", "deadline": "2026-12-28", "method": "LOTTERY", "specialTerms": "şartlar", "detailLoaded": True, "detailKey": "",
+         "kind": "GENERAL", "reading": KEY, "kodlu": ["ikamet"], "kod": [{"tur": "ikamet", "iller": ["Adana"]}], "workType": ""}
+    return {**j, **kw}
+
+
+class Down:
+    requests = traffic = 0
+
+    def search_kamu(self, *_):
+        raise ConnectionError("[Errno 54] Connection reset by peer")
+
+    def close(self):
+        pass
+
+
+
+
+class EkRun(unittest.TestCase):
+    def setUp(self):
+        self.dir = tempfile.TemporaryDirectory()
+        out = Path(self.dir.name) / "ai" / "iskur"
+        self.saved = (oku.LISTE, oku.SAGLIK, oku.PACE, oku.AYRINTI, ek.KLASOR, ek.EK)
+        oku.LISTE, oku.SAGLIK, oku.PACE, oku.AYRINTI = out / "liste.json", out / "saglik.json", 0, out / "ayrinti.json"
+        ek.KLASOR, ek.EK = Path(self.dir.name) / "ek", True
+        ek.KLASOR.mkdir()
+        self.w = t.World()
+        self.now = dt.datetime(2026, 12, 18, 12, 5, tzinfo=dt.timezone.utc)
+        self.put([extra()], basla="2026-12-18")
+
+    def tearDown(self):
+        oku.LISTE, oku.SAGLIK, oku.PACE, oku.AYRINTI, ek.KLASOR, ek.EK = self.saved
+        self.dir.cleanup()
+
+    def put(self, jobs, basla="2026-12-22", bitir="2026-12-28"):
+        (ek.KLASOR / "a.json").write_text(json.dumps({"basla": basla, "bitir": bitir, "jobs": jobs, "readings": {KEY: {"id": KEY}}}), encoding="utf-8")
+
+    def go(self, minutes=0, down=False):
+        self.now += dt.timedelta(minutes=minutes)
+        self.w.posts = self.w.details = 0
+        return oku.run(180.0, False, site_factory=(Down if down else lambda: t.FakeSite(self.w)), clock=lambda: self.now, log=lambda *_: None)
+
+    def liste(self):
+        return json.loads(oku.LISTE.read_text(encoding="utf-8"))
+
+    def job(self, i="00009990001"):
+        return next((j for j in self.liste()["jobs"] if j["id"] == i), None)
+
+    def test_added_beside_the_sites_own_jobs_and_checks_stay_light(self):
+        self.assertTrue(self.go()["full"])
+        self.assertEqual(46, len(self.liste()["jobs"]))
+        self.assertEqual([KEY], list(self.liste()["readings"]))
+        self.go(15)
+        r = self.go(15)
+        self.assertFalse(r["full"])                       # ekin anahtarsız ilanı her seferinde tam okuma istetmez
+        self.assertEqual(45, r["jobs"])
+        self.assertEqual(46, len(self.liste()["jobs"]))
+        self.assertNotIn("00009990001", oku.AYRINTI.read_text(encoding="utf-8"))
+
+    def test_published_while_the_site_is_down(self):
+        self.put([extra()], basla="2026-12-19")
+        self.go()
+        self.assertIsNone(self.job())
+        self.now = dt.datetime(2026, 12, 18, 21, 5, tzinfo=dt.timezone.utc)   # Türkiye'de 19 Aralık 00:05
+        r = self.go(down=True)
+        self.assertFalse(r["ok"])
+        self.assertEqual("hata", json.loads(oku.SAGLIK.read_text(encoding="utf-8"))["durum"])
+        self.assertEqual("GENERAL", self.job()["kind"])
+        self.assertEqual("2026-12-18T21:00:00Z", self.liste()["checked"])     # telefon listeyi alır
+        before = oku.LISTE.read_text(encoding="utf-8")
+        self.go(15, down=True)
+        self.assertEqual(before, oku.LISTE.read_text(encoding="utf-8"))       # saat değişmedikçe dosya değişmez
+        self.go(60 * 25, down=True)
+        self.assertNotEqual("2026-12-19T22:00:00Z", self.liste()["checked"])  # bir günden uzun kesinti taze sayılmaz
+        self.assertEqual(45, self.go(15)["jobs"])                             # site dönünce olağan okuma
+        self.assertEqual(46, len(self.liste()["jobs"]))
+
+    def test_down_without_an_open_extra_leaves_the_list(self):
+        self.put([extra()], basla="2026-12-22")
+        self.go()
+        before = oku.LISTE.read_text(encoding="utf-8")
+        self.go(60, down=True)
+        self.assertEqual(before, oku.LISTE.read_text(encoding="utf-8"))
+
+    def test_the_sites_own_record_takes_over(self):
+        real = "00009941874"                              # sahte sitenin ilk ilanı
+        self.put([extra(real)], basla="2026-12-18")
+        self.go()
+        j = self.job(real)
+        self.assertEqual(45, len(self.liste()["jobs"]))
+        self.assertEqual(("YUNAK BELEDİYE BAŞKANLIĞI", "KONYA", KEY), (j["employer"], j["il"], j["reading"]))
+        self.assertTrue(j["detailKey"])
+        prev = ek.without(oku.load_list(), oku.new_job)
+        k = next(x for x in prev["jobs"] if x["id"] == real)
+        self.assertFalse(k["detailLoaded"])               # sayfası okunmamış sayılır: okunur
+        self.assertIsNone(k["reading"])
+        doc = {"jobs": [dict(k, detailLoaded=True, reading="b" * 20, specialTerms="kendi")], "readings": {"b" * 20: {}}}
+        self.assertEqual(doc, {**ek.into(doc, self.now)})  # kendi okuması gelince ek susar
+
+    def test_gone_after_the_last_day_and_a_broken_file_is_no_harm(self):
+        self.go()
+        self.now = dt.datetime(2026, 12, 28, 20, 0, tzinfo=dt.timezone.utc)
+        self.go()
+        self.assertIsNotNone(self.job())
+        self.now = dt.datetime(2026, 12, 28, 21, 5, tzinfo=dt.timezone.utc)
+        self.go()
+        self.assertIsNone(self.job())
+        (ek.KLASOR / "b.json").write_text("{", encoding="utf-8")
+        self.assertTrue(self.go(15)["ok"])
+
+    def test_the_real_file(self):
+        d = json.loads((REAL / "saglik-bakanligi-2026-12.json").read_text(encoding="utf-8"))
+        self.assertEqual((118, 8939, 56), (len({j["id"] for j in d["jobs"]}), sum(j["openings"] for j in d["jobs"]), len({j["il"] for j in d["jobs"]})))
+        for j in d["jobs"]:
+            self.assertEqual(("GENERAL", "", "2026-12-28", ["ikamet"]), (j["kind"], j["detailKey"], j["deadline"], j["kodlu"]))
+            self.assertEqual(j["occupation"], d["readings"][j["reading"]]["title"])
+            self.assertLessEqual(set(j), set(oku.new_job()) - set(oku.MAC_ONLY))
+
+
+if __name__ == "__main__":
+    unittest.main()

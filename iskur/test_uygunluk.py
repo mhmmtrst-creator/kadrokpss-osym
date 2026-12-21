@@ -18,6 +18,9 @@ class _NoReader:  # testler gerçek okuyucuya (ücretli) hiç ulaşmaz
 
 uygunluk.Reader = _NoReader
 import uygunluk as u  # noqa: E402
+import ek  # noqa: E402
+
+ek.EK = False  # resmî ilan ekleri test_ek.py'de
 
 TODAY = dt.date(2026, 12, 19)
 

@@ -26,6 +26,9 @@ class _NoReader:  # testler gerçek okuyucuya (ücretli) hiç ulaşmaz
 uygunluk.Reader = _NoReader
 uygunluk.UYGUNLUK = False  # bu dosya listenin kendisini dener; uygunluk test_uygunluk.py'de
 
+import ek  # noqa: E402
+
+ek.EK = False  # resmî ilan ekleri test_ek.py'de
 oku.MAX_DETAILS = 40  # testler 45 ilanla dener: bir çalıştırmada 40 ilan sayfası, kalanı sonrakinde (canlıda 80)
 
 DATA = HERE / "test_veri"

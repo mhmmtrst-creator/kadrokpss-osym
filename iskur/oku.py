@@ -703,6 +703,18 @@ def write_health(ok: bool, error: str, last_full: dt.datetime | None, now: dt.da
     write_atomic(SAGLIK, json.dumps(rec, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
 
 
+def shut(raw: dict | None, prev: dict | None, now: dt.datetime) -> None:
+    """e-Şube kapalıyken: açık resmî ilan ekleri son iyi listeyle yayımlanır (ek.py). Ek yoksa liste olduğu gibi kalır."""
+    import ek
+    d = ek.outage(raw, prev, parse_iso((load_json(SAGLIK) or {}).get("hata_baslangici")), now, hour)
+    if d is None:
+        return
+    d["changed"] = iso(now) if not same_jobs(d["jobs"], raw["jobs"]) else (raw.get("changed") or iso(now))
+    text_ = dumps_list(d)
+    if LISTE.read_text(encoding="utf-8") != text_:
+        write_atomic(LISTE, text_)
+
+
 # ---------------------------------------------------------------- çalıştırma
 
 class TimeUp(Exception):
@@ -714,7 +726,9 @@ def run(limit: float, again: bool = False, site_factory=Site, clock=now_utc, log
     t0 = time.monotonic()
     left = lambda: limit - (time.monotonic() - t0)  # noqa: E731
     now = clock()
-    prev = load_list()
+    import ek
+    raw = load_list()
+    prev = ek.without(raw, new_job)  # resmî ilandan eklenen ilanlar okuyucunun durumuna girmez (ek.py)
     health = load_json(SAGLIK) or {}
     last_full = parse_iso(health.get("son_tam_okuma"))
     if again and prev is not None:
@@ -744,9 +758,9 @@ def run(limit: float, again: bool = False, site_factory=Site, clock=now_utc, log
         doc = {"v": V, "checked": hour(now), "total": total, "complete": True, "jobs": listed}
 
         def save():
-            d = dict(doc)
-            d["changed"] = iso(clock()) if prev is None or not same_jobs(d["jobs"], prev["jobs"]) else (prev.get("changed") or iso(now))
-            for path, text_ in ((AYRINTI, dumps_side(d["jobs"])), (LISTE, dumps_list(d))):  # önce ayrıntılar: liste hep onlardan yeni
+            d = dict(ek.into(doc, now))
+            d["changed"] = iso(clock()) if raw is None or not same_jobs(d["jobs"], raw["jobs"]) else (raw.get("changed") or iso(now))
+            for path, text_ in ((AYRINTI, dumps_side(doc["jobs"])), (LISTE, dumps_list(d))):  # önce ayrıntılar: liste hep onlardan yeni
                 try:
                     if path.read_text(encoding="utf-8") == text_:
                         continue
@@ -803,6 +817,7 @@ def run(limit: float, again: bool = False, site_factory=Site, clock=now_utc, log
         res["ok"] = False
         try:
             write_health(False, res["error"], None, now)
+            shut(raw, prev, now)
         except Exception:  # noqa: BLE001
             pass
     finally:
