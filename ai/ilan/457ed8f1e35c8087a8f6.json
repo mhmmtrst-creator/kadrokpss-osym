@@ -4,7 +4,7 @@
  "institution": "EMNİYET GENEL MÜDÜRLÜĞÜ",
  "title": "75 KOMİSER YARDIMCISI ALACAK",
  "range": "23 Aralık - 28 Aralık",
- "read_at": "2026-12-21T20:39:46Z",
+ "read_at": "2026-12-21T20:45:10Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 75,
@@ -83,13 +83,7 @@
      "2025 veya 2026 yılı içinde yapılan KPSS P3 puan türünden en az 65,00 puan almış olmak",
      "Şahsen müracaata çağrılacak aday sayısı 120"
     ],
-    "experience": null,
-    "sozluk": {
-     "yapilamadi": "kapali",
-     "olu": [
-      "Mühendislik Fakültesi"
-     ]
-    }
+    "experience": null
    },
    {
     "code": null,
@@ -170,20 +164,13 @@
   "notes": "Başvuru tarihleri ilanda yok. Toplam 75 kontenjan: 67 erkek, 8 kadın; kontenjanlar cinsiyete göre kadro bazında ayrılmamış. KPSS yılı 2025 veya 2026 olarak iki yıl verilmiş, kpss_year tek değer olmadığından null bırakıldı. Yaş sınırı sınavın yapıldığı yılın 1 Ocak'ı itibarıyla sayılır, sınav tarihi ilanda olmadığından tarih yazılmadı. Tablodaki fakülte adlarının altındaki bölümler ilanda tek tek sayılmamış, Genel Müdürlükçe belirlenmiş olup ilanda tam liste yok."
  },
  "reading": 3,
- "sozluk": {
-  "tarih": "2026-12-20",
-  "cevrilen_satir": 1,
-  "geri_donulen": [],
-  "olu": [
-   "Mühendislik Fakültesi",
-   "Diğer Fakülteler/Bölümler"
-  ],
-  "yapilamadi": [
-   1,
-   3
-  ]
- },
  "okuyucu_read_at": "2026-12-20T05:47:15Z",
  "reading_note": "Elle (2026-12-21): \"Diğer Fakülteler/Bölümler\" satırı bir bölüm adı değil, her bölüm yazıldı; önceden hiçbir mezunla eşleşmiyordu.",
- "korunsun": true
+ "korunsun": true,
+ "sozluk": {
+  "tarih": "2026-12-21",
+  "cevrilen_satir": 1,
+  "geri_donulen": [],
+  "olu": []
+ }
 }
