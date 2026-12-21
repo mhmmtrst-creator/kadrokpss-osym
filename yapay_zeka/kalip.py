@@ -20,6 +20,11 @@ telefon şartı görmüyor (yanlış "Kısmen" / "Tam Uygun") ya da KPSS'siz kad
      "Tam Uygun"). Tablonun en kısa ve en uzun boyu telefonun tanıdığı cümleyle eklenir: "Boy ve kilo: boy en az 164 cm,
      en çok 210 cm olmalı ve kilo ilandaki tablodaki sınırlar içinde olmalıdır." (kısa adaya "Uygun Değil", boyu tutana
      "Kilo şartı var" uyarısı; mağazadaki motorla denendi). Tablo cümlesi yerinde kalır.
+  7. Başka adla yazılmış belge (2026-12-21): "silahlı/silahsız özel güvenlik görevlisi kartı", "gemici yeterlilik belgesi",
+     "kepçe operatörü belgesi", "ADR tanker eğitimi belgesi" … cümlenin sonuna telefonun listesindeki ad eklenir (CERT_ALIAS).
+  8. Beden kitle endeksi (2026-12-21): "Beden kitle endeksi 18 (dahil) ile 27 (dahil) arasında olmak" cümlesinin arkasına
+     kadronun en az boyundan 230 cm'ye her boy için kilo aralığı tablosu eklenir (yeni sürümler hesaplar; eskiler eskisi gibi
+     "Kilo şartı var" der). En az boy yoksa ya da endeks cinsiyete göre ayrıysa dokunulmaz.
 Yalnızca telefonun BUGÜN tanımadığı yazıma dokunulur (telefonun kalıpları aşağıda birebir yazılıdır: RequirementExtractor.kt
 residenceRule, noHigherRule, kpssFree; ExtractionAudit.kt unknownDocumentPhrase); tanıdığı cümle olduğu gibi kalır.
 
@@ -197,6 +202,100 @@ def named_posts(sentence: str, posts: list) -> list:
     return out
 
 
+# 7. kural: telefonun listesinde olan belge, ilanda başka adla (2026-12-21, Trabzon Üni koruma ve güvenlik: "silahlı/silahsız
+# özel güvenlik görevlisi kartı" telefonun hiçbir anahtarını taşımıyordu, kartı olan herkes "belge istiyor" görüyordu).
+# Cümlenin sonuna telefonun tanıdığı ad eklenir; cümlenin kendisi yerinde kalır. Her ad telefonun anahtarlarından birini
+# taşır (test_kalip.Installed denetler). Olumsuz ("geçersiz", "kabul edilmez") ve "tercih" cümlelerine dokunulmaz.
+CERT_ALIAS = [
+    (re.compile(rf"özel\s+güvenlik\s+(?:görevlisi\s+)?(?:kart|belge){L}*"), "Özel Güvenlik Görevlisi Kimlik Kartı"),
+    (re.compile(rf"(?:gemiadamı|gemici|yağcı|kaptan{L}*|zabit{L}*)\s+yeterlilik"), "Gemiadamı Yeterlik ve STCW Belgeleri"),
+    (re.compile(rf"(?:kepçe|ekskavatör|loder|silindir|greyder|grayder)\s+(?:{L}+\s+)?operatör"), "İş Makinesi / Forklift Operatörlüğü Belgesi"),
+    (re.compile(r"\badr\b"), "ADR belgesi"),
+    (re.compile(rf"telsiz{L}*\s+(?:cihaz{L}*\s+)?(?:kullanma|kullanım|operatör)"), "Telsiz Operatörü Belgesi (GOC / ROC / amatör telsizcilik)"),
+    (re.compile(r"\b[abc]\s*sınıfı\s+iş\s+sağlığı\s+ve\s+güvenliği"), "İş Güvenliği Uzmanlığı Belgesi (A / B / C)"),
+    (re.compile(r"ustalık\s+(?:yeterlilik|ve\s+usta\s+öğretici)"), "Ustalık Belgesi (MEB)"),
+]
+ALIAS_ROW = re.compile(r"belge|sertifika|kart|ruhsat|yeterli")
+ALIAS_NOT = re.compile(r"geçersiz|kabul\s+edilme|aranmaz|istenmez|tercih|sağlık\s+(?:kurul|rapor)")
+
+
+def cert_alias(sentence: str, keys):
+    """Telefonun listesinde olan bir belgeyi başka adla isteyen cümlenin, telefonun tanıdığı ad eklenmiş hali; değilse None."""
+    l = lower(sentence)
+    if not ALIAS_ROW.search(l) or ALIAS_NOT.search(l) or any(k in l for k in keys or []):
+        return None
+    name = next((n for rx, n in CERT_ALIAS if rx.search(l)), None)
+    if not name or lower(name) in l:
+        return None
+    s = sentence.rstrip()
+    dot = s.endswith(".")
+    return f"{s[:-1] if dot else s} ({name})" + ("." if dot else "")
+
+
+# 8. kural: beden kitle endeksi (2026-12-21, Trabzon Üni): telefon endeksi hesaplamıyor ("Kilo şartı var" uyarısı). Endeks, boyun
+# en az değerinden 230 cm'ye her boy için kilo aralığı olarak telefonun tanıdığı tablo cümlesiyle eklenir (BodyRules.inlineTables:
+# "170: 53-78; 171: …", en az 10 satır; alt sınır yukarı, üst sınır aşağı yuvarlanır). Yalnızca kadının ya da genel şartların bir
+# en az boyu varsa (yoksa tablo ilanda olmayan bir boy sınırı söylerdi); cinsiyete göre ayrı endeks varsa dokunulmaz.
+VKI = re.compile(rf"(?:beden|vücut)\s+kitle\s+(?:endeks|indeks){L}*")
+VKI_NUM = re.compile(r"(?<![\d.,])(\d{2}(?:[.,]\d)?)(?!\d)")
+VKI_MIN = re.compile(r"en\s+az|asgari|\baz\s+olmama|altında\s+olmama|küçük\s+olmama")
+VKI_MAX = re.compile(r"altında|geçme|aşma|fazla\s+olmama|üzerinde\s+olmama|en\s+fazla|en\s+çok|azami|büyük\s+olmama")
+VKI_TABLE = "boya göre kilo sınırları"
+MIN_CM = re.compile(r"(\d{3})\s*(?:cm|santim)")
+MIN_M = re.compile(r"(?<![\d.,])1[.,](\d{2})\s*(?:m\b|metre)")
+
+
+def bmi_range(sentence: str):
+    """Cümledeki beden kitle endeksi aralığı (alt, üst; biri None olabilir; onda birler tam sayı: 18,5 → 185); yoksa None."""
+    l = lower(sentence)
+    m = VKI.search(l)
+    if not m or re.search(r"erkek|kadın|bayan", l) or VKI_TABLE in l:
+        return None
+    tail = l[m.end():]
+    nums = [round(float(x.replace(",", ".")) * 10) for x in VKI_NUM.findall(tail)]
+    nums = [n for n in nums if 100 <= n <= 500]
+    if len(nums) >= 2 and nums[0] < nums[1]:
+        return nums[0], nums[1]
+    if len(nums) == 1:
+        if VKI_MIN.search(tail):
+            return nums[0], None
+        if VKI_MAX.search(tail):
+            return None, nums[0]
+    return None
+
+
+def min_height(sentences) -> int:
+    """Boy cümlelerindeki en küçük boy (cm); yoksa None."""
+    out = []
+    for s in sentences:
+        l = lower(s) if isinstance(s, str) else ""
+        if "boy" not in l or VKI_TABLE in l:
+            continue
+        out += [int(x) for x in MIN_CM.findall(l)] + [100 + int(x) for x in MIN_M.findall(l)]
+    out = [h for h in out if 140 <= h <= 200]
+    return min(out) if out else None
+
+
+def bmi_table(sentence: str, start: int):
+    """Endeks cümlesinin telefonun hesaplayacağı tablo cümlesi; endeks okunamadıysa ya da tablo 10 satırı bulmuyorsa None."""
+    r = bmi_range(sentence)
+    if not r or not start:
+        return None
+    lo, hi = r
+    rows = []
+    for h in range(start, 231):
+        a = max(30, (lo * h * h + 99999) // 100000) if lo else 30
+        b = min(170, (hi * h * h) // 100000) if hi else 170
+        if a <= 150 and a < b:
+            rows.append(f"{h}: {a}-{b}")
+    if len(rows) < 10:
+        return None
+    def f(n):
+        return str(n // 10) if n % 10 == 0 else f"{n // 10},{n % 10}"
+    what = f"{f(lo)}-{f(hi)} aralığına" if lo and hi else (f"en az {f(lo)} olmasına" if lo else f"en fazla {f(hi)} olmasına")
+    return f"Beden kitle endeksinin {what} göre {VKI_TABLE} (boy cm: kilo kg): " + "; ".join(rows)
+
+
 def own_list(p: dict) -> list:
     if not isinstance(p.get("other_conditions"), list):
         p["other_conditions"] = []
@@ -253,6 +352,13 @@ def apply(result: dict, keys, warning: str) -> list:
         if why:
             own_list(p).insert(0, KPSSSIZ)
             done.append({"kural": "kpss-siz", "satir": i, "neden": why})
+    # 7. Başka adla yazılmış belge: telefonun tanıdığı ad cümlenin sonuna (4. kuraldan önce: tanınan belgeye uyarı eklenmez).
+    for where, items in [(None, general)] + [(i, p.get("other_conditions")) for i, p in rows]:
+        for k, s in enumerate(items if isinstance(items, list) else []):
+            out = cert_alias(s, keys) if isinstance(s, str) else None
+            if out:
+                items[k] = out
+                done.append({"kural": "belge-adi", "satir": where, "once": s, "sonra": out})
     # 4. Adı bilinmeyen sertifika: telefon susuyorsa satıra sözlüğün "belge istiyor" cümlesi eklenir.
     for i, p in rows:
         own = p.get("other_conditions") or []
@@ -276,6 +382,30 @@ def apply(result: dict, keys, warning: str) -> list:
             general.append(out)
             result["general_conditions"] = general
             done.append({"kural": "boy", "satir": None, "sonra": out})
+    # 8. Beden kitle endeksi: endeks cümlesinin hemen arkasına tablo; boy, kadronun cümlelerinden (yoksa genel şartlardan).
+    gen_start = min_height(general)
+    vki_row = False
+    for i, p in rows:
+        own = p.get("other_conditions") or []
+        start = min_height(own) or gen_start
+        for k, s in enumerate(list(own)):
+            out = bmi_table(s, start) if isinstance(s, str) else None
+            if out:
+                vki_row = True
+                if not any(isinstance(x, str) and VKI_TABLE in lower(x) for x in own):
+                    own_list(p).insert(k + 1, out)
+                    done.append({"kural": "vki", "satir": i, "sonra": out[:80]})
+                break
+    if not vki_row and rows:
+        start = gen_start or min(filter(None, (min_height(p.get("other_conditions") or []) for _, p in rows)), default=None)
+        for k, s in enumerate(list(general)):
+            out = bmi_table(s, start) if isinstance(s, str) else None
+            if out:
+                if not any(isinstance(x, str) and VKI_TABLE in lower(x) for x in general):
+                    general.insert(k + 1, out)
+                    result["general_conditions"] = general
+                    done.append({"kural": "vki", "satir": None, "sonra": out[:80]})
+                break
     for i, p in rows:
         if any(x["satir"] == i for x in done) and p.get("other_conditions") != before[i]:
             p.setdefault("other_conditions_ilan", before[i])

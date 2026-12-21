@@ -292,5 +292,65 @@ class Installed(unittest.TestCase):
         self.assertTrue(kalip.silent_certificate("Belge: Yüksekte çalışma eğitimi sertifikası", d.vocab.cert_keys, W))
 
 
+class CardAndBmi(unittest.TestCase):
+    """7. ve 8. kurallar (2026-12-21, Trabzon Üni koruma ve güvenlik)."""
+    CARD = ("Belge: İlk başvuru tarihi itibarıyla geçerlilik süresi dolmamış silahlı/silahsız özel güvenlik görevlisi kartı "
+            "(Asıl listeye giren adayların atama için bu belgeyi ibraz edecekleri zaman belgenin geçerlilik süresinin dolmamış olması gerekir)")
+    BMI = "Beden kitle endeksi 18 (dahil) ile 27 (dahil) arasında olmak"
+
+    def test_alias_sentences(self):
+        self.assertEqual(self.CARD + " (Özel Güvenlik Görevlisi Kimlik Kartı)", kalip.cert_alias(self.CARD, KEYS))
+        self.assertEqual("Belge: Kepçe operatörü belgesi (İş Makinesi / Forklift Operatörlüğü Belgesi).",
+                         kalip.cert_alias("Belge: Kepçe operatörü belgesi.", KEYS))
+        self.assertEqual("Belge: ADR temel ve ADR tanker eğitimi belgesi (ADR belgesi)", kalip.cert_alias("Belge: ADR temel ve ADR tanker eğitimi belgesi", KEYS))
+        self.assertIn("Gemiadamı Yeterlik", kalip.cert_alias("Belge: Gemici veya yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak", KEYS))
+        self.assertIn("İş Güvenliği Uzmanlığı", kalip.cert_alias("Belge: C sınıfı iş sağlığı ve güvenliği sertifikası", KEYS))
+        for s in ["Belge: Silahlı özel güvenlik görevlisi kimlik kartı",          # telefon zaten tanıyor
+                  "Özel güvenlik görevlisi eğitim sertifikasıyla yapılan başvuru geçersizdir",
+                  "'Özel güvenlik görevlisi olur' ibareli sağlık raporu",
+                  "Kepçe operatörü belgesi tercih sebebidir",
+                  "İş sağlığı ve güvenliği eğitimi almış olmak",
+                  "Adres beyanı"]:
+            self.assertIsNone(kalip.cert_alias(s, KEYS), s)
+
+    def test_bmi_table(self):
+        t = kalip.bmi_table(self.BMI, 170)
+        self.assertTrue(t.startswith("Beden kitle endeksinin 18-27 aralığına göre boya göre kilo sınırları (boy cm: kilo kg): 170: 53-78; 171: 53-78;"), t)
+        self.assertIn("180: 59-87;", t)
+        self.assertIn("185: 62-92;", t)
+        self.assertTrue(t.endswith("230: 96-142"), t)
+        self.assertNotIn(". ", t)  # telefon tabloyu tek cümlede arar
+        self.assertIn("172: 55-79", kalip.bmi_table("Vücut kitle indeksi 18,5-27 arasında olmak", 170))
+        self.assertIn("180: 30-97", kalip.bmi_table("Beden kitle indeksi 30'un altında olmak", 165))
+        self.assertIn("180: 59-170", kalip.bmi_table("Beden kitle indeksi en az 18 olmak", 165))
+        for s, start in [(self.BMI, None), ("Beden kitle endeksi erkeklerde 18-27, kadınlarda 18-25 arasında olmak", 165),
+                         ("Boyu 170 cm'den kısa olmamak", 170), (t, 170)]:
+            self.assertIsNone(kalip.bmi_table(s, start), s)
+        self.assertEqual(170, kalip.min_height(["Boyu 170 cm'den kısa olmamak", self.BMI]))
+        self.assertEqual(165, kalip.min_height(["Erkeklerde en az 1.70 metre, kadınlarda en az 1,65 metre boyunda olmak"]))
+        self.assertIsNone(kalip.min_height([self.BMI]))
+
+    def test_translate(self):
+        d = sozluk.Dictionary(DICT, sozluk.Vocab(VOCAB))
+        own = [self.CARD, "Boyu 170 cm'den kısa olmamak", self.BMI, "Vardiyalı çalışmayı kabul etmek"]
+        rec = reading([lise("KORUMA VE GÜVENLİK GÖREVLİSİ", other_conditions=list(own)), lise("TEMİZLİK", other_conditions=[self.BMI])])
+        new = sozluk.translate(rec, d, now="2026-12-21T10:00:00Z", day="2026-12-21")
+        a, b = new["result"]["positions"]
+        self.assertEqual(self.CARD + " (Özel Güvenlik Görevlisi Kimlik Kartı)", a["other_conditions"][0])
+        self.assertEqual(self.BMI, a["other_conditions"][2])
+        self.assertTrue(a["other_conditions"][3].startswith("Beden kitle endeksinin 18-27 aralığına göre boya göre kilo sınırları"))
+        self.assertNotIn(W, a["other_conditions"])  # tanınan belgeye "belge istiyor" eklenmez
+        self.assertEqual(own, a["other_conditions_ilan"])
+        self.assertEqual([self.BMI], b["other_conditions"])  # boyu olmayan kadroya tablo yok
+        self.assertIsNone(sozluk.translate(new, d, now="t2", day="2026-12-22"))
+        self.assertEqual(rec["result"], sozluk.restored(new)["result"])
+
+    def test_installed_names_are_known_to_the_phone(self):
+        d, why = sozluk.load()
+        self.assertIsNone(why)
+        for _, name in kalip.CERT_ALIAS:
+            self.assertTrue(any(k in kalip.lower(name) for k in d.vocab.cert_keys), name)
+
+
 if __name__ == "__main__":
     unittest.main()
