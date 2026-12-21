@@ -108,6 +108,32 @@ def with_limit(rec: dict, j: dict) -> dict:
     return rec
 
 
+FLOOR = re.compile(r"en\s+az\s+(?:(?:beş|5|sekiz|8)\s+yıllık\s+)?(?:ilkokul|ilköğretim|ortaokul)")
+CEILING = re.compile(r"en\s+(?:fazla|çok)\s")
+
+
+def with_floor(rec: dict, j: dict) -> dict:
+    """'En az ilkokul / ilköğretim / ortaokul mezunu' (Sağlık Bakanlığı temizlik görevlisi, 2026-12-21): şemada ilköğretim yok,
+    okuyucu öğrenimi boş bırakıyor, telefon herkese 'öğrenim okunamadı' diyordu. Üst sınır yoksa (e-Şube'nin 'en çok öğrenim'i
+    ya da 'en fazla' cümlesi) lise, ön lisans ve lisans mezunları başvurabilir; bölüm aranmaz."""
+    posts = (rec.get("result") or {}).get("positions") or []
+    if len(posts) != 1 or posts[0].get("education"):
+        return rec
+    said = [s for s in posts[0].get("other_conditions") or [] if isinstance(s, str)] + [j.get("specialTerms") or ""]
+    low = [s.replace("İ", "i").replace("I", "ı").lower() for s in said]
+    if not any(FLOOR.search(s) for s in low) or any(CEILING.search(s) for s in low):
+        return rec
+    hi = LEVEL.get(j.get("maxEducation") or "", 3)
+    levels = [e for e, lv in (("ORTAOGRETIM", 1), ("ONLISANS", 2), ("LISANS", 3)) if lv <= hi]
+    if levels:
+        posts[0]["education"] = levels
+        posts[0]["any_department"] = True
+        # Okuyucunun kendine notu ("…; ilköğretim düzeyi olduğundan öğrenim düzeyi alanı boş bırakıldı") adayın göreceği cümlede kalmasın.
+        posts[0]["other_conditions"] = [re.sub(r"\s*[;,]\s*[^;.]*boş\s+bırakıl[^;.]*", "", s) if isinstance(s, str) else s
+                                         for s in posts[0].get("other_conditions") or []]
+    return rec
+
+
 KPSS_OF = {"ORTAOGRETIM": "P94", "ONLISANS": "P93", "LISANS": "P3"}
 
 
@@ -283,7 +309,7 @@ def finish(rec: dict, j: dict, today: dt.date, gate=None) -> dict | None:
     posts = (rec.get("result") or {}).get("positions")
     if not isinstance(posts, list) or len(posts) != 1 or (rec.get("result") or {}).get("academic"):
         return None
-    rec = with_limit(json.loads(json.dumps(rec)), j)
+    rec = with_limit(with_floor(json.loads(json.dumps(rec)), j), j)
     d, _why = sozluk.load()
     if d is not None:
         was, kod.KOD = kod.KOD, True

@@ -60,8 +60,12 @@ class Sentences(unittest.TestCase):
         self.assertTrue(kapi.is_certificate("ISTQB yazılım test uzmanı sertifikasına sahip olmak.", W))
         self.assertTrue(kapi.is_certificate(W, W))  # kalıbın eklediği "belge istiyor" cümlesi de denenir
         for s in ("Belge: Sağlık kurulu raporu", "Belge: Diploma fotokopisi", "Tercihen proje yönetimi sertifikasına sahip olmak.",
-                  "Belge: SGK hizmet dökümü"):
+                  "Belge: SGK hizmet dökümü",
+                  # Öğrenim cümlesi; belge sözü yalnızca parantez içinde (Sağlık Bakanlığı temizlik görevlisi, 2026-12-21).
+                  "Öğrenim: En az 5 yıllık ilkokul mezunu olmak (Yetişkinler II. Kademe Eğitimi Başarı Belgesine sahip olanlar dahil)."):
             self.assertFalse(kapi.is_certificate(s, W), s)
+        # Parantez dışında da belge isteyen mezuniyet cümlesi belgedir.
+        self.assertTrue(kapi.is_certificate("Bilgisayar programcılığı mezunu olmak ve ECDL sertifikasına sahip olmak.", W))
 
     def test_residence(self):
         self.assertTrue(kapi.is_residence("Artvin ilinde ikamet etmek."))

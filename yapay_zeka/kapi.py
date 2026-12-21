@@ -72,7 +72,11 @@ def is_certificate(s: str, warning: str) -> bool:
         return True
     if not kalip.DOC_CERT.search(l) or kalip.DOC_PAPER.search(l) or kalip.P_DOC_SOME.search(l):
         return False
-    if kalip.P_DOC_REFUSE.search(re.sub(r"\([^()]*\)", " ", l)):
+    bare = re.sub(r"\([^()]*\)", " ", l)
+    if kalip.P_DOC_REFUSE.search(bare):
+        return False
+    # Öğrenim cümlesi; belge sözü yalnızca parantez içinde ("… başarı belgesine sahip olanlar dahil", kod.MEZUN ile aynı kural).
+    if "mezun" in bare and not kalip.DOC_CERT.search(bare):
         return False
     return l.startswith("belge:") or bool(kalip.DOC_HOLD.search(l))
 

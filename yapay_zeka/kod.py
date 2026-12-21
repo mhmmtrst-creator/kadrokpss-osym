@@ -50,6 +50,11 @@ TERCIH = re.compile(r"tercih\s+(?:sebeb|neden)|tercihen|avantaj")
 GENERIC = re.compile(r"(?:istenen|istenilen|aranan|aranılan|belirtilen|gereken|gerekli|söz\s+konusu)\s+(?:[^\s.;]+\s+){0,4}?(?:belge|sertifika|nitelik|şart)|"
                      r"gibi\s+belge|genel\s+ve\s+özel\s+şart")
 ILCE = re.compile(r"((?:[A-ZÇĞİÖŞÜ][\wçğıöşüâîû]+\s+){1,2})[İi]lçe(?:si|sinde|sinin|sine)?\b")
+# "… kimlik kartına sahip olmak (silahlı … kartına sahip olanlar da başvurabilir)": adı geçen belgelerden biri yeter
+# (Sağlık Bakanlığı sürekli işçi, 2026-12-21: iki ayrı kod olunca silahsız kartı olana "silahlı olduğunu kontrol edin" deniyordu).
+ALSO = re.compile(r"(?:olanlar|sahipler|edenler)\s*(?:da|de)\s+(?:başvur|müracaat|kabul)")
+# Öğrenim cümlesi; belge sözü yalnızca parantez içinde ("… başarı belgesine sahip olanlar dahil"): belge şartı değildir.
+MEZUN = re.compile(r"mezun")
 
 
 def text(s: str) -> str:
@@ -118,7 +123,7 @@ def row_codes(p: dict, own: list, general: list, certs: list, warning: str) -> t
     # koda dökülemediyse tür üstlenilmez: kod, telefonun verdiği bir uyarıyı kendiliğinden kaldırmaz (2026-12-19: "… CCDP vb.
     # sertifikalarından birine sahip olmak" genel söz sayılıp düşmüş, kadronun sertifika uyarısı kaybolmuştu).
     keys = [kalip.lower(k) for b in certs if isinstance(b, dict) for k in b.get("anahtar") or [] if isinstance(k, str) and k.strip()]
-    found, clear = [], True
+    found, clear, schooling = [], True, False
     for s, l in zip(every, low):
         if l.strip() == kalip.lower(warning):
             continue
@@ -126,6 +131,9 @@ def row_codes(p: dict, own: list, general: list, certs: list, warning: str) -> t
         if not ids and not kalip.P_DOC_ROW.search(l) and not kalip.DOC_CERT.search(l):
             continue
         bare = re.sub(r"\([^()]*\)", " ", l)
+        if not ids and MEZUN.search(bare) and not kalip.DOC_CERT.search(bare) and not kalip.P_DOC_ROW.search(bare):
+            schooling = True  # öğrenim cümlesi: telefon belge sanmasın diye tür üstlenilir, kod yazılmaz
+            continue
         entries = []
         if GENERIC.search(l):
             pass  # kendi başına şart değil
@@ -138,7 +146,7 @@ def row_codes(p: dict, own: list, general: list, certs: list, warning: str) -> t
                 clear = False  # koşullu ya da tercih: Mac üstlenmez
             continue
         elif ids:
-            either = len(ids) > 1 and re.search(r"(^|\s)(veya|ya da)(\s|$)", l)
+            either = len(ids) > 1 and (re.search(r"(^|\s)(veya|ya da)(\s|$)", l) or ALSO.search(l))
             for group in ([ids] if either or len(ids) == 1 else [[x] for x in ids]):
                 names = [b.get("ad") for b in certs if isinstance(b, dict) and b.get("id") in group]
                 entries.append({"tur": "belge", "kimlik": group, "ad": text(" veya ".join(n for n in names if n)), "metin": text(s)})
@@ -152,7 +160,7 @@ def row_codes(p: dict, own: list, general: list, certs: list, warning: str) -> t
             found += entries
         elif kalip.phone_warns_document(s, keys):
             clear = False
-    if found and clear:
+    if (found or schooling) and clear:
         taken.append("belge")
         codes += found
 

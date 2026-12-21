@@ -103,6 +103,27 @@ class Text(unittest.TestCase):
         self.assertEqual(len(u.with_limit(raw(job(1)), job(1, maxEducation=None))["result"]["positions"][0]["other_conditions"]), 1)
 
 
+    def test_at_least_primary_school_takes_every_level(self):
+        # Sağlık Bakanlığı temizlik görevlisi (2026-12-21): "En az 5 yıllık ilkokul": okuyucu öğrenimi boş bırakıyor (şemada
+        # ilköğretim yok), telefon herkese "öğrenim okunamadı" diyordu. Lise ve üstü herkes başvurabilir.
+        def bare():
+            r = raw(job(1))
+            p = r["result"]["positions"][0]
+            p["education"], p["any_department"] = [], False
+            p["other_conditions"] = ["Öğrenim: En az 5 yıllık ilkokul mezunu olmak (Yetişkinler II. Kademe Eğitimi Başarı Belgesine sahip olanlar dahil)."]
+            return r
+        out = u.with_floor(bare(), job(1, minEducation=None, maxEducation=None))["result"]["positions"][0]
+        self.assertEqual((out["education"], out["any_department"]), (["ORTAOGRETIM", "ONLISANS", "LISANS"], True))
+        # e-Şube'nin "en çok öğrenim" alanı varsa o düzeye kadar.
+        self.assertEqual(u.with_floor(bare(), job(1))["result"]["positions"][0]["education"], ["ORTAOGRETIM"])
+        # Yalnızca ilköğretim, okunmuş öğrenim ya da "en fazla" cümlesi: dokunulmaz.
+        self.assertEqual(u.with_floor(bare(), job(1, maxEducation="İlköğretim"))["result"]["positions"][0]["education"], [])
+        self.assertEqual(u.with_floor(raw(job(1)), job(1))["result"]["positions"][0]["education"], ["ORTAOGRETIM"])
+        r = bare()
+        r["result"]["positions"][0]["other_conditions"].append("En fazla ortaokul mezunu olmak.")
+        self.assertEqual(u.with_floor(r, job(1, maxEducation=None))["result"]["positions"][0]["education"], [])
+
+
 class Apply(unittest.TestCase):
     def run_once(self, jobs, store, reader, gate=lambda recs, today: {}, **kw):
         doc = {"v": 1, "jobs": jobs}

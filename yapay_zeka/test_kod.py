@@ -86,6 +86,23 @@ class Rows(unittest.TestCase):
         _, entries = one("Hijyen eğitimi belgesi ile operatörlük belgesine sahip olmak.")
         self.assertEqual([e["kimlik"] for e in entries], [["hijyen"], ["ismakinesi"]])
 
+    def test_an_armed_card_allowed_too_is_one_entry(self):
+        # Sağlık Bakanlığı sürekli işçi (2026-12-21): silahsız kart istenir, "silahlı ... sahip olanlar da başvurabilir": biri yeter.
+        certs = CERTS + [{"id": "ogg_silahli", "ad": "Silahlı Özel Güvenlik Kimlik Kartı", "anahtar": ["silahlı özel güvenlik görevlisi kimlik"]}]
+        s = ("Belge: 5188 sayılı Kanun gereğince geçerliliği devam eden özel güvenlik görevlisi kimlik kartına sahip olmak "
+             "(silahlı özel güvenlik görevlisi kimlik kartına sahip olanlar da başvurabilir).")
+        r = reading("a1", [lise(s)], result={"general_conditions": []})["result"]
+        taken, entries = kod.codes(r, certs)[0]
+        self.assertEqual((taken, [e["kimlik"] for e in entries]), (["belge"], [["ogg", "ogg_silahli"]]))
+
+    def test_an_education_sentence_is_no_document(self):
+        # "… başarı belgesine sahip olanlar dahil" yalnızca parantez içinde: belge şartı değil, türü Mac üstlenir (telefon sormaz).
+        s = "Öğrenim: En az 5 yıllık ilkokul mezunu olmak (Yetişkinler II. Kademe Eğitimi Başarı Belgesine sahip olanlar dahil)."
+        self.assertEqual(one(s), (["belge"], []))
+        # Yanında gerçek bir belge varsa yalnızca o yazılır.
+        taken, entries = one(s, "Belge: Hijyen eğitimi belgesi")
+        self.assertEqual((taken, [e["kimlik"] for e in entries]), (["belge"], [["hijyen"]]))
+
     def test_a_general_statement_about_documents_is_no_requirement(self):
         # Telefonun da uyarmadığı genel söz düşer; yanındaki gerçek belge koda dökülür.
         taken, entries = one("Belge: Hijyen eğitimi belgesi", "İlanda aranan niteliklere ilişkin sertifikalar sınavla alınmış olmalıdır.")
