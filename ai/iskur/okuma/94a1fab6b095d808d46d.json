@@ -1,0 +1,68 @@
+{
+ "schema": 2,
+ "id": "94a1fab6b095d808d46d",
+ "institution": "İŞKUR kamu işçi alımı",
+ "title": "Beden İşçisi (Genel)",
+ "range": "",
+ "read_at": "2026-12-22T22:16:04Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": null,
+  "academic": false,
+  "kpss_year": null,
+  "apply_start": null,
+  "apply_end": null,
+  "apply_end_hour": null,
+  "positions": [
+   {
+    "code": null,
+    "title": "Beden İşçisi (Genel)",
+    "place": null,
+    "count": null,
+    "places": [],
+    "education": [
+     "ORTAOGRETIM",
+     "ONLISANS",
+     "LISANS"
+    ],
+    "kpss_types": [],
+    "department_kpss": [],
+    "min_score": null,
+    "departments": [],
+    "any_department": true,
+    "gender": null,
+    "age_years": null,
+    "age_rule": null,
+    "license_classes": [],
+    "other_conditions": [
+     "En az öğrenim düzeyi ilkokuldur; en çok öğrenim düzeyi belirtilmemiştir.",
+     "Seçim yöntemi noter kurasıdır, KPSS puanı aranmaz.",
+     "En az ilkokul mezunu olmak.",
+     "Belirli süreli iştir; işin başlama tarihi 04.01.2027, bitiş tarihi 30.06.2027 olarak planlanmaktadır."
+    ],
+    "experience": null,
+    "kodlu": [
+     "kpss_yok"
+    ],
+    "kod": [
+     {
+      "tur": "kpss_yok",
+      "metin": "Seçim yöntemi noter kurasıdır, KPSS puanı aranmaz."
+     }
+    ]
+   }
+  ],
+  "general_conditions": [
+   "Türkiye Cumhuriyeti vatandaşı olmak.",
+   "Affa uğramış olsa bile devletin güvenliğine karşı suçlar ve casusluk, zimmet, irtikap, edimin ifasına fesat karıştırma, suçtan kaynaklanan mal varlığı değerlerini aklama veya kaçakçılık suçlarından mahkum olmamak ve cezai soruşturması olmamak.",
+   "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik, yaşlılık veya malullük aylığı almamış olmak.",
+   "İlan tarihi itibarıyla 18 yaşını tamamlamış olmak.",
+   "Görevini devamlı yapmasına engel olabilecek akıl hastalığı, vücut sakatlığı ve sağlığıyla ilgili engeli bulunmamak.",
+   "Kamu haklarından mahrum bulunmamak.",
+   "Güvenlik ve arşiv araştırması olumsuz sonuçlanan adayların iş akdi sonlandırılacaktır."
+  ],
+  "notes": "Belgede işveren, il, ilçe ve başvuru tarihleri yoktur (Mersin Yenişehir Belediyesi duyuru sayfası anılmaktadır). En çok öğrenim belirtilmediği için ilkokul alt sınırı other_conditions'a yazıldı; ilkokul düzeyi şemada olmadığından education boş bırakıldı. Aylık net asgari ücret ödenecektir."
+ },
+ "reading": 3,
+ "okuyucu_read_at": "2026-12-22T22:16:04Z"
+}
