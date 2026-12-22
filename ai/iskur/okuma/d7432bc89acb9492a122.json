@@ -1,0 +1,87 @@
+{
+ "schema": 2,
+ "id": "d7432bc89acb9492a122",
+ "institution": "İŞKUR kamu işçi alımı",
+ "title": "Özel Güvenlik Görevlisi (Silahsız)",
+ "range": "",
+ "read_at": "2026-12-22T01:03:18Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": null,
+  "academic": false,
+  "kpss_year": null,
+  "apply_start": null,
+  "apply_end": null,
+  "apply_end_hour": null,
+  "positions": [
+   {
+    "code": null,
+    "title": "Özel Güvenlik Görevlisi (Silahsız)",
+    "place": null,
+    "count": null,
+    "places": [],
+    "education": [
+     "ORTAOGRETIM",
+     "ONLISANS",
+     "LISANS",
+     "YUKSEK_LISANS",
+     "DOKTORA"
+    ],
+    "kpss_types": [],
+    "department_kpss": [],
+    "min_score": null,
+    "departments": [],
+    "any_department": false,
+    "gender": null,
+    "age_years": 40,
+    "age_rule": "Başvuru tarihinin ilk günü itibarıyla 40 yaşını doldurmamış olmak",
+    "license_classes": [],
+    "other_conditions": [
+     "En az öğrenim düzeyi ilköğretimdir; en çok öğrenim düzeyi belirtilmemiştir.",
+     "Belge: 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun gereğince geçerliliği devam eden özel güvenlik kimlik kartı (silahlı özel güvenlik kimlik kartına sahip olanlar da başvurabilir)",
+     "Engelli veya eski hükümlü olmamak.",
+     "5188 sayılı Kanunun 10 uncu maddesinin birinci fıkrasının (d) bendinin (1), (2) ve (3) numaralı alt bentlerindeki şartları ile (g) ve (h) bentlerindeki şartları taşımak.",
+     "Başvurulan meslek için belirlenen bir okuldan (bölümden/programdan) son başvuru tarihi itibarıyla mezun olmak ve istenilen diğer belgelere son başvuru tarihi itibarıyla sahip olmak.",
+     "Görevini devamlı yapmasına engel teşkil edecek bedenen, aklen ve ruhen sağlık problemi bulunmamak (atanmaya hak kazanan adaylardan belgelenmesi istenecektir).",
+     "Askerlik ve KPSS şartı aranmaz; adaylar noter kurasıyla belirlenir."
+    ],
+    "experience": null,
+    "kodlu": [
+     "kpss_yok",
+     "belge"
+    ],
+    "kod": [
+     {
+      "tur": "kpss_yok",
+      "metin": "Askerlik ve KPSS şartı aranmaz; adaylar noter kurasıyla belirlenir."
+     },
+     {
+      "tur": "belge",
+      "kimlik": [
+       "ogg",
+       "ogg_silahli"
+      ],
+      "ad": "Özel Güvenlik Görevlisi Kimlik Kartı veya Silahlı Özel Güvenlik Görevlisi Kimlik Kartı",
+      "metin": "Belge: 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun gereğince geçerliliği devam eden özel güvenlik kimlik kartı (silahlı özel güvenlik kimlik kartına sahip olanlar da başvurabilir)"
+     }
+    ]
+   }
+  ],
+  "general_conditions": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesinin birinci fıkrasının (A) bendinin (1), (4), (6) ve (7) numaralı alt bentlerindeki şartları taşımak.",
+   "Kamu Kurum ve Kuruluşlarına İşçi Alınmasında Uygulanacak Usul ve Esaslar Hakkında Yönetmeliğin 4 üncü maddesinin birinci fıkrasındaki şartları taşımak.",
+   "Yabancı uyruklu adaylar tercih yapamaz.",
+   "Başvuru tarihinin son günü itibarıyla 18 yaşını tamamlamış olmak.",
+   "Başvuru tarihinin ilk günü itibarıyla 40 yaşını doldurmamış olmak (22/12/1986 ve sonrası doğumlular başvurabilir).",
+   "7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu gereğince arşiv araştırması sonucuna göre atama yönünden engeli bulunmamak.",
+   "Kamu kurum ve kuruluşlarının disiplin mevzuatı uyarınca görevinden veya meslekten ihraç edilmemiş olmak ve kamu haklarından mahrum olmamak.",
+   "Herhangi bir sosyal güvenlik kurumundan emeklilik, yaşlılık veya malullük aylığı almamak.",
+   "Başvuru tarihinin son günü itibarıyla Sağlık Bakanlığı merkez ve taşra teşkilatında sürekli işçi kadrosunda görev yapmıyor olmak.",
+   "Adaylar yalnızca bir işyeri ve bir mesleğe başvuru yapabilir.",
+   "Başvurularda Adrese Dayalı Nüfus Kayıt Sistemindeki adres dikkate alınır; alımlar il düzeyinde karşılanır."
+  ],
+  "notes": "Belgede başvuru tarihleri, işveren, il/ilçe ve kadro sayısı yok. Seçim noter kurasıyla yapılır, KPSS aranmaz. En çok öğrenim düzeyi belirtilmediğinden ortaöğretimden doktoraya kadar tüm düzeyler yazıldı; asgari düzey ilköğretimdir. Yaş sınırının sayıldığı gün belgede takvim tarihi olarak verilmediğinden age_ref_date boş bırakıldı."
+ },
+ "reading": 3,
+ "okuyucu_read_at": "2026-12-22T01:03:18Z"
+}

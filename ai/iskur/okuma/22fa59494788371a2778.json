@@ -1,0 +1,81 @@
+{
+ "schema": 2,
+ "id": "22fa59494788371a2778",
+ "institution": "İŞKUR kamu işçi alımı",
+ "title": "Özel Güvenlik Görevlisi (Silahsız)",
+ "range": "",
+ "read_at": "2026-12-22T01:03:00Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": null,
+  "academic": false,
+  "kpss_year": null,
+  "apply_start": null,
+  "apply_end": null,
+  "apply_end_hour": null,
+  "positions": [
+   {
+    "code": null,
+    "title": "Özel Güvenlik Görevlisi (Silahsız)",
+    "place": null,
+    "count": null,
+    "places": [],
+    "education": [],
+    "kpss_types": [],
+    "department_kpss": [],
+    "min_score": null,
+    "departments": [],
+    "any_department": false,
+    "gender": null,
+    "age_years": 40,
+    "age_rule": "Başvuru tarihinin ilk günü itibarıyla 40 yaşını doldurmamış olmak (22/12/1986 ve daha sonraki doğumlular başvuru yapabilecektir)",
+    "license_classes": [],
+    "other_conditions": [
+     "En az öğrenim düzeyi ilköğretimdir; en çok öğrenim düzeyi belirtilmemiştir.",
+     "Belge: 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun gereğince geçerliliği devam eden özel güvenlik kimlik kartı (silahlı özel güvenlik kimlik kartına sahip olanlar da başvurabilir).",
+     "Engelli veya eski hükümlü olmamak.",
+     "5188 sayılı Kanunun 10 uncu maddesinin birinci fıkrasının (d) bendinin (1), (2) ve (3) alt bendindeki şartları taşımak.",
+     "5188 sayılı Kanunun 10 uncu maddesinin birinci fıkrasının (g) ve (h) bendindeki şartları taşımak.",
+     "Başvurulan meslek için belirlenen okuldan (bölümden/programdan) son başvuru tarihi itibarıyla mezun olmak ve istenilen diğer belgelere son başvuru tarihi itibarıyla sahip olmak.",
+     "Seçim noter kurası ile yapılır, KPSS puanı aranmaz."
+    ],
+    "experience": null,
+    "kodlu": [
+     "kpss_yok",
+     "belge"
+    ],
+    "kod": [
+     {
+      "tur": "kpss_yok",
+      "metin": "Seçim noter kurası ile yapılır, KPSS puanı aranmaz."
+     },
+     {
+      "tur": "belge",
+      "kimlik": [
+       "ogg",
+       "ogg_silahli"
+      ],
+      "ad": "Özel Güvenlik Görevlisi Kimlik Kartı veya Silahlı Özel Güvenlik Görevlisi Kimlik Kartı",
+      "metin": "Belge: 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun gereğince geçerliliği devam eden özel güvenlik kimlik kartı (silahlı özel güvenlik kimlik kartına sahip olanlar da başvurabilir)."
+     }
+    ]
+   }
+  ],
+  "general_conditions": [
+   "657 sayılı Devlet Memurları Kanunu 48/A-1 (Türk vatandaşı olmak), 48/A-4 (kamu haklarından mahrum olmamak), 48/A-6 (sağlık yönünden görevini yapmaya engel hali bulunmamak) ve 48/A-7 (askerlikle ilişiği bulunmamak) bentlerindeki şartları taşımak.",
+   "Kamu Kurum ve Kuruluşlarına İşçi Alınmasında Uygulanacak Usul ve Esaslar Hakkında Yönetmeliğin 4 üncü maddesinin birinci fıkrasındaki şartları taşımak.",
+   "Yabancı uyruklu adaylar tercih yapamaz.",
+   "Başvuru tarihinin son günü itibarıyla 18 yaşını tamamlamış olmak.",
+   "Başvuru tarihinin ilk günü itibarıyla 40 yaşını doldurmamış olmak (22/12/1986 ve daha sonraki doğumlular).",
+   "Görevini devamlı yapmasına engel bedenen, aklen ve ruhen sağlık sorunu bulunmamak (atanmaya hak kazananlardan belgelenmesi istenir).",
+   "7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu gereğince arşiv araştırması sonucuna göre atama yönünden engeli bulunmamak.",
+   "Kamu kurum ve kuruluşlarının disiplin mevzuatı uyarınca görevinden veya meslekten ihraç edilmemiş olmak ve kamu haklarından mahrum olmamak.",
+   "Herhangi bir sosyal güvenlik kurumundan emeklilik, yaşlılık veya malullük aylığı almamak.",
+   "Başvuru tarihinin son günü itibarıyla Sağlık Bakanlığı merkez ve taşra teşkilatında sürekli işçi kadrosunda görev yapmıyor olmak.",
+   "Adaylar ilan edilen kadrolardan yalnızca bir işyeri ve bir mesleğe başvuru yapabilir."
+  ],
+  "notes": "İŞKUR kamu işçi ilanı özeti: tek kadro satırı; işveren, il, ilçe, kadro sayısı ve başvuru tarihleri belgede yok. En çok öğrenim belirtilmediği için education boş bırakıldı; en az öğrenim ilköğretimdir (şemada yok). 'Başvurulan meslek için belirlenen okul' şartının içeriği belgede yok."
+ },
+ "reading": 3,
+ "okuyucu_read_at": "2026-12-22T01:03:00Z"
+}
