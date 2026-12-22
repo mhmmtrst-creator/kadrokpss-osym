@@ -144,5 +144,107 @@
   "general_conditions": [],
   "notes": "Düzeltme ilanı: 14.12.2026 tarihli ve 33460 sayılı Resmî Gazete'de yayımlanan öğretim elemanı ilanının sıra no 10, 12 ve 17 numaralı kadroları değiştirilmiştir. Başvuru tarihleri ve genel şartlar bu metinde yer almıyor. ALES puan türü: 10 numarada SAY, 12 numarada SAY, 17 numarada SAY/SÖZ/EA; ALES alt sınırı 70 olduğundan kpss_types boş bırakıldı. Veterinerlik/Biyoloji satırında yüksek lisans şartı nedeniyle eğitim LISANS ve YUKSEK_LISANS yazıldı. Deneyim iş kolları (saglik, guvenlik) metinden yorumlanmıştır; 17 numaralı satırda ders verme deneyimi de ayrıca aranıyor."
  },
- "reading": 3
+ "reading": 3,
+ "akademik": {
+  "declared_total": 0,
+  "apply_start": "",
+  "apply_end": "",
+  "apply_end_hour": "",
+  "pre_eval_date": "",
+  "exam_date": "",
+  "result_date": "",
+  "apply_method": "",
+  "apply_where": "",
+  "general_conditions": [],
+  "application_rules": [],
+  "rows": [
+   {
+    "no": "10",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "Öğretim Görevlisi (Ders Verecek)",
+    "faculty": "Kağızman Meslek Yüksekokulu",
+    "department": "Eczane Hizmetleri",
+    "division": "Eczane Hizmetleri",
+    "count": 1,
+    "grade": "3",
+    "conditions": "Eczacılık Fakültesi mezunu olup Sülfanilamitli hidrozonopirazolonların antibakteriyel etkileri konusunda çalışması olmak. Belgelendirmek koşulu ile alanında en az 1 yıllık iş deneyimine sahip olmak.",
+    "fields": [
+     "Eczacılık Fakültesi"
+    ],
+    "degree": "LISANS",
+    "study": [],
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 0,
+    "foreign_language_post": false,
+    "vocational": true,
+    "age_limit": 0,
+    "age_rule": ""
+   },
+   {
+    "no": "12",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "Öğretim Görevlisi (Ders Verecek)",
+    "faculty": "Kars Meslek Yüksekokulu",
+    "department": "Veterinerlik",
+    "division": "Laborant ve Veteriner Sağlık",
+    "count": 1,
+    "grade": "2",
+    "conditions": "Veterinerlik veya Biyoloji bölümü lisans mezunu olup Biyoloji Anabilim Dalında tezli yüksek lisans yapmış olmak. Moleküler Biyoloji ve Biyokimya alanında SCI indekslerinde in vivo esaslı çalışmaları olmak. Belgelendirmek koşulu ile alanında en az 5 yıl iş deneyime sahip olmak.",
+    "fields": [
+     "Veterinerlik",
+     "Biyoloji",
+     "Biyoloji Anabilim Dalı"
+    ],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 0,
+    "foreign_language_post": false,
+    "vocational": true,
+    "age_limit": 0,
+    "age_rule": ""
+   },
+   {
+    "no": "17",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "Öğretim Görevlisi (Ders Verecek)",
+    "faculty": "Sosyal Bilimler Meslek Yüksekokulu",
+    "department": "Mülkiyet Koruma ve Güvenlik",
+    "division": "Özel Güvenlik ve Koruma",
+    "count": 1,
+    "grade": "4",
+    "conditions": "Acil Yardım ve Afet Yönetimi, Kamu Yönetimi veya Yönetim Bilişim Sistemleri lisans mezunu olup belgelendirmek koşulu ile lisans mezuniyet sonrasında kamu kurumlarında veya özel sektörde güvenlik hizmetleri, risk yönetimi ve güvenlik sistemleri alanlarında en az 4 yıl mesleki tecrübeye ve Yükseköğretim kurumlarında ders verme deneyimine sahip olmak.",
+    "fields": [
+     "Acil Yardım ve Afet Yönetimi",
+     "Kamu Yönetimi",
+     "Yönetim Bilişim Sistemleri"
+    ],
+    "degree": "LISANS",
+    "study": [],
+    "ales_types": [
+     "SAYISAL",
+     "SOZEL",
+     "ESIT_AGIRLIK"
+    ],
+    "ales_min": 70,
+    "language_min": 0,
+    "foreign_language_post": false,
+    "vocational": true,
+    "age_limit": 0,
+    "age_rule": ""
+   }
+  ],
+  "notes": "Bu bir düzeltme ilanıdır; yalnızca 10, 12 ve 17 numaralı satırlar yeniden yayımlanmıştır. Başvuru tarihleri, yöntem ve genel şartlar bu metinde yoktur. İlk ilan 14.12.2026 tarihli ve 33460 sayılı Resmî Gazete'dedir. Yabancı dil puanı sütununda tireli (belirtilmemiş) değer vardır. 12 numaralı satırda 'Biyoloji Anabilim Dalı' yüksek lisans alanı olarak alınmıştır.",
+  "surum": 1,
+  "talimat": 2,
+  "read_at": "2026-12-22T07:17:48Z",
+  "model": "claude-sonnet-5-5",
+  "uyarilar": []
+ }
 }
