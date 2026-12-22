@@ -51,8 +51,8 @@ class EkRun(unittest.TestCase):
         oku.LISTE, oku.SAGLIK, oku.PACE, oku.AYRINTI, ek.KLASOR, ek.EK = self.saved
         self.dir.cleanup()
 
-    def put(self, jobs, basla="2026-12-22", bitir="2026-12-28"):
-        (ek.KLASOR / "a.json").write_text(json.dumps({"basla": basla, "bitir": bitir, "jobs": jobs, "readings": {KEY: {"id": KEY}}}), encoding="utf-8")
+    def put(self, jobs, basla="2026-12-22", bitir="2026-12-28", **kw):
+        (ek.KLASOR / "a.json").write_text(json.dumps({"basla": basla, "bitir": bitir, "jobs": jobs, "readings": {KEY: {"id": KEY}}, **kw}), encoding="utf-8")
 
     def go(self, minutes=0, down=False):
         self.now += dt.timedelta(minutes=minutes)
@@ -132,6 +132,57 @@ class EkRun(unittest.TestCase):
         self.assertEqual(0, pages[-1], pages)
         prev = ek.without(oku.load_list(), oku.new_job, side)
         self.assertEqual(side["sayfa"][real]["specialTerms"], next(j for j in prev["jobs"] if j["id"] == real)["specialTerms"])
+
+    def test_checked_conditions_stay_over_the_sites_own_reading(self):
+        real, mine = "00009941874", "b" * 20
+        self.put([extra(real)], basla="2026-12-18", ustun=True)
+        own = oku.new_job(id=real, occupation="Beden İşçisi", employer="T.C. SAĞLIK BAKANLIĞI", il="KONYA", detailKey="k", deadline="2026-12-28",
+                          detailLoaded=True, specialTerms="kendi", kind="GENERAL", reading=mine)
+        other = oku.new_job(id="5", detailKey="k", detailLoaded=True, reading="c" * 20)
+        doc = {"jobs": [own, other], "readings": {mine: {"id": mine}, "c" * 20: {}}}
+        out = ek.into(doc, self.now)
+        self.assertEqual([dict(own, reading=KEY), other], out["jobs"])         # yalnızca şartlar ekin, gerisi e-Şube'nin
+        self.assertIn(KEY, out["readings"])
+        side = ek.kept(doc, self.now)
+        self.assertEqual({real: mine}, side["okuma"])
+        self.assertEqual(doc["jobs"], ek.without(out, oku.new_job, side)["jobs"])   # sonraki çalıştırma ilanın kendi okumasını bulur
+        lost = ek.without(out, oku.new_job, None)["jobs"][0]
+        self.assertFalse(lost["detailLoaded"])                                 # yan dosya kaybolursa sayfa bir kez yeniden okunur
+        self.now = dt.datetime(2026, 12, 28, 21, 5, tzinfo=dt.timezone.utc)
+        self.assertEqual(doc, ek.into(doc, self.now))                          # başvuru bitince ek susar
+        self.assertNotIn("okuma", ek.kept(doc, self.now))
+
+    def test_checked_conditions_through_whole_runs(self):
+        import uygunluk
+        real, mine = "00009941874", "b" * 20
+        self.put([extra(real)], basla="2026-12-18", ustun=True)
+
+        def reads(doc, prev, **kw):                                            # uygunluk.apply'ın yaptığı: sayfası okunmuş her ilanın kendi okuması
+            for j in doc["jobs"]:
+                j["reading"] = mine if j.get("detailLoaded") else None
+            doc["readings"] = {mine: {"id": mine}}
+            return {}
+
+        saved = uygunluk.UYGUNLUK, uygunluk.apply
+        uygunluk.UYGUNLUK, uygunluk.apply = True, reads
+        try:
+            pages = []
+            for _ in range(6):
+                r = self.go(15)
+                pages.append(r["details"])
+            j = self.job(real)
+            self.assertTrue(r["ok"])
+            self.assertEqual(0, pages[-1], pages)                              # sayfalar yeniden indirilmez
+            self.assertEqual(KEY, j["reading"])
+            self.assertNotEqual("şartlar", j["specialTerms"])                  # metin e-Şube'nin kendi sayfası
+            self.assertEqual("YUNAK BELEDİYE BAŞKANLIĞI", j["employer"])
+            self.assertTrue(all(x["reading"] == mine for x in self.liste()["jobs"] if x["id"] != real and x["detailLoaded"]))
+            self.assertEqual({real: mine}, json.loads(oku.ek_side().read_text(encoding="utf-8"))["okuma"])
+            before = oku.LISTE.read_text(encoding="utf-8")
+            self.go(1)
+            self.assertEqual(before, oku.LISTE.read_text(encoding="utf-8"))    # değişen yoksa dosya da değişmez
+        finally:
+            uygunluk.UYGUNLUK, uygunluk.apply = saved
 
     def test_a_posting_the_site_took_down_does_not_come_back(self):
         a, b, c = extra("1"), extra("2"), extra("3")

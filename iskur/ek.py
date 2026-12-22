@@ -7,6 +7,9 @@ ve kurumun kadro dağılım tablosundan gelir (ilan numaraları e-Şube'nin kend
 
 Kural: e-Şube'nin kendi kaydı her zaman üstündür. Aynı numara e-Şube listesinde çıkınca ilan onun adıyla, sayısıyla ve bağlantı
 anahtarıyla yayımlanır; o ilanın sayfası okunup kendi okuması yapılana kadar buradaki şartlar durur, sonra bu dosya susar.
+Dosyada "ustun": true yazıyorsa susmaz: e-Şube'nin okuması yapılsa da şartlar (reading) başvuru bitene kadar buradakilerdir, geri kalan her
+şey e-Şube'nin kaydıdır (2026-12-22: okuyucu temizlik ve güvenlik ilanlarında öğrenimi boş bıraktı, herkes "Kısmen" gördü). İlanın kendi
+okumasının anahtarı kept()'in "okuma" sözlüğünde durur; sayfa yeniden indirilmez, okuma yeniden ödenmez.
 Okuyucunun kendi durumu (prev) bu ilanları görmez: without() listeyi okurken ayırır, into() yazarken ekler. e-Şube'deki sayfası
 okunmuş ama kendi okuması henüz yapılmamış ilanın e-Şube kaydı ve e-Şube'de görülmüş numaralar ayrı dosyada durur (kept():
 ai/iskur/ek-sayfa.json): sayfa bir kez indirilir, e-Şube'nin kaldırdığı ilan geri gelmez.
@@ -29,7 +32,7 @@ def today_tr(now: dt.datetime) -> str:
 
 def load(now: dt.datetime) -> dict:
     """{"jobs": {no: ilan}, "readings": {…}}: başvurusu bugün açık olan ekler."""
-    out = {"jobs": {}, "readings": {}}
+    out = {"jobs": {}, "readings": {}, "ustun": set()}
     if not EK:
         return out
     day = today_tr(now)
@@ -40,6 +43,8 @@ def load(now: dt.datetime) -> dict:
                 jobs = {j["id"]: j for j in d["jobs"] if j["reading"] in d["readings"]}
                 out["jobs"].update(jobs)
                 out["readings"].update(d["readings"])
+                if d.get("ustun") is True:
+                    out["ustun"].update(jobs)
         except (OSError, ValueError, KeyError, TypeError):
             continue      # bozuk ek dosyası listeyi durdurmaz
     return out
@@ -62,16 +67,24 @@ def pages(side) -> dict:
     return side["sayfa"] if isinstance(side, dict) and isinstance(side.get("sayfa"), dict) else {}
 
 
+def own(side) -> dict:
+    """{no: e-Şube ilanının kendi okuması}: üstün ekin şartlarıyla yayımlanan ilanlar."""
+    return side["okuma"] if isinstance(side, dict) and isinstance(side.get("okuma"), dict) else {}
+
+
 def met(side) -> set:
     return set(side["goruldu"]) if isinstance(side, dict) and isinstance(side.get("goruldu"), list) else set()
 
 
 def kept(doc: dict, now: dt.datetime, side=None) -> dict:
     """Bir sonraki çalıştırmaya kalan: e-Şube'de görülmüş ek numaraları ve sayfası okunmuş, okuması bekleyen ilanların kendi kaydı."""
-    ek = load(now)["jobs"]
+    extra = load(now)
+    ek = extra["jobs"]
     mine = [j for j in doc["jobs"] if j["id"] in ek]
-    return {"goruldu": sorted((met(side) & set(ek)) | {j["id"] for j in mine}),
-            "sayfa": {j["id"]: j for j in mine if j.get("detailLoaded") and not j.get("reading")}}
+    out = {"goruldu": sorted((met(side) & set(ek)) | {j["id"] for j in mine}),
+           "sayfa": {j["id"]: j for j in mine if j.get("detailLoaded") and not j.get("reading")}}
+    read = {j["id"]: j["reading"] for j in mine if j["id"] in extra["ustun"] and j.get("detailLoaded") and j.get("reading")}
+    return dict(out, okuma=read) if read else out
 
 
 def without(prev: dict | None, blank, side=None) -> dict | None:
@@ -87,8 +100,11 @@ def without(prev: dict | None, blank, side=None) -> dict | None:
         if j["id"] in ids and j.get("reading") in keys:
             if not j.get("detailKey"):
                 continue
-            listed, own = {k: j[k] for k in LISTED if k in j}, pages(side).get(j["id"])
-            j = {**own, **listed} if isinstance(own, dict) else dict(blank(**listed), kind=j.get("kind"))
+            listed, page, key = {k: j[k] for k in LISTED if k in j}, pages(side).get(j["id"]), own(side).get(j["id"])
+            if isinstance(key, str) and j.get("detailLoaded"):
+                j = dict(j, reading=key)
+            else:
+                j = {**page, **listed} if isinstance(page, dict) else dict(blank(**listed), kind=j.get("kind"))
         jobs.append(j)
     return dict(prev, jobs=jobs)
 
@@ -107,6 +123,9 @@ def into(doc: dict, now: dt.datetime, side=None) -> dict:
             if not (j.get("detailLoaded") and j.get("reading")):
                 # e-Şube'nin kaydı var, okuması henüz yok: kaydın kendi alanları, ekin şartları.
                 j = {**e, **{k: j[k] for k in LISTED + ("kind", "kodlu", "kod") if j.get(k) not in (None, "")}}
+                used.add(e["reading"])
+            elif j["id"] in ek["ustun"]:
+                j = dict(j, reading=e["reading"])
                 used.add(e["reading"])
         jobs.append(j)
     gone = met(side) - seen if 2 * len(seen) >= len(ek["jobs"]) else set()
