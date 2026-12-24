@@ -1,0 +1,115 @@
+{
+ "schema": 2,
+ "id": "c7d108cb9d4fa139be0b",
+ "institution": "SİİRT ÜNİVERSİTESİ",
+ "title": "5 ÖĞRETİM ÜYESİ ALACAK",
+ "range": "24 Aralık - 5 Ocak",
+ "read_at": "2026-12-24T06:31:47Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": 6,
+  "academic": true,
+  "kpss_year": null,
+  "apply_start": null,
+  "apply_end": null,
+  "apply_end_hour": null,
+  "positions": [],
+  "general_conditions": [],
+  "notes": "Akademik kadro ilanı: satırlar \"akademik\" alanında."
+ },
+ "reading": 3,
+ "akademik": {
+  "declared_total": 6,
+  "apply_start": "",
+  "apply_end": "",
+  "apply_end_hour": "",
+  "pre_eval_date": "",
+  "exam_date": "",
+  "result_date": "",
+  "apply_method": "",
+  "apply_where": "",
+  "general_conditions": [
+   "Öğretim Görevlisi kadrosu için ALES'ten en az 70 puan almış olmak."
+  ],
+  "application_rules": [],
+  "rows": [
+   {
+    "no": "2026-14",
+    "rank": "DR_OGR_UYESI",
+    "rank_text": "DOKTOR ÖĞRETİM ÜYESİ",
+    "faculty": "İKTİSADİ VE İDARİ BİLİMLER FAKÜLTESİ",
+    "department": "SOSYAL HİZMETLER",
+    "division": "SOSYAL HİZMETLER",
+    "count": 1,
+    "grade": "2",
+    "conditions": "Sosyoloji alanında doktora yapmış olmak; Tepkisel sekülerleşme ile dijitalleşme ve ailenin dönüşümü konularında çalışmaları bulunmak.",
+    "fields": [
+     "Sosyoloji"
+    ],
+    "degree": "DOKTORA",
+    "study": [],
+    "ales_types": [],
+    "ales_min": 0,
+    "language_min": 0,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": ""
+   },
+   {
+    "no": "2026-15",
+    "rank": "PROFESOR",
+    "rank_text": "PROFESÖR",
+    "faculty": "İLAHİYAT FAKÜLTESİ",
+    "department": "İSLAM TARİHİ VE SANATLARI",
+    "division": "İSLAM TARİHİ",
+    "count": 1,
+    "grade": "1",
+    "conditions": "Doçentlik unvanını ilgili alanda almış olmak; Haçlı seferlerinde Almanlar ve Onlar tarafından kurulan şövalye tarikatları hakkında çalışmaları bulunmak.",
+    "fields": [],
+    "degree": "DOCENTLIK",
+    "study": [],
+    "ales_types": [],
+    "ales_min": 0,
+    "language_min": 0,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": ""
+   },
+   {
+    "no": "2026-56 57 ve 58",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "ÖĞR. GÖR.",
+    "faculty": "TEKNİK BİLİMLER MYO",
+    "department": "BİTKİSEL VE HAYVANSAL ÜRETİM",
+    "division": "ARICILIK",
+    "count": 3,
+    "grade": "5",
+    "conditions": "Veteriner Fakültesi mezunu olup, Veteriner Klinik Öncesi Bilimleri bölümü, anabilim dallarından birinde tezli yüksek lisans yapmış olmak. Ana arı yetiştiriciliği ve arıcılık eğitimi alanlarında sertifikaya sahip olmak.",
+    "fields": [
+     "Veteriner Fakültesi",
+     "Veteriner Klinik Öncesi Bilimleri"
+    ],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
+    "ales_types": [],
+    "ales_min": 70,
+    "language_min": 0,
+    "foreign_language_post": false,
+    "vocational": true,
+    "age_limit": 0,
+    "age_rule": ""
+   }
+  ],
+  "notes": "Bu bir düzeltme ilanıdır; yalnızca 2026-14, 2026-15 ve 2026-56/57/58 numaralı ilanların açıklama kısmı düzeltilmiştir. Başvuru tarihleri, yöntemi ve yeri belirtilmemiştir; başvuruların devam ettiği yazılıdır. Başlık 5 öğretim üyesi diyor ama tabloda 2 Dr. Öğr. Üyesi + 1 Profesör (kadro adedi sütununa göre 1 ve 1) ile 3 Öğr. Gör. vardır; tablo sütun sırası (DERECE, ADET) nedeniyle 2026-14 için derece 2 adet 1, 2026-15 için derece 1 adet 1, 2026-56-57-58 için derece 5 adet 3 okunmuştur. declared_total satırların adet toplamıdır (1+1+3=5 öğretim üyesi/elemanı değil, 5); başlıktaki sayıyla uyumsuzluk olabilir. ALES türü belirtilmemiştir; ALES 70 yalnızca Öğr. Gör. satırında yazılıdır. Satırın 'Veteriner Klinik Öncesi Bilimleri' alanı ve 'Veteriner Fakültesi' lisans alanı olarak alınmıştır.",
+  "surum": 1,
+  "talimat": 2,
+  "read_at": "2026-12-24T06:31:47Z",
+  "model": "claude-sonnet-5-5",
+  "uyarilar": [
+   "açıklanan toplam 6, satırların toplamı 5"
+  ]
+ },
+ "akademik_yalniz": true
+}
