@@ -1,0 +1,220 @@
+{
+ "schema": 2,
+ "id": "b34c4b2dae1669073697",
+ "institution": "KÜLTÜR VE TURİZM BAKANLIĞI",
+ "title": "7 SÖZLEŞMELİ PERSONEL ALACAK",
+ "range": "25 Aralık - 8 Ocak",
+ "read_at": "2026-12-24T21:10:59Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": 7,
+  "academic": false,
+  "kpss_year": 2026,
+  "apply_start": "2026-12-25",
+  "apply_end": "2027-01-08",
+  "apply_end_hour": "18:00",
+  "age_ref_date": "2027-01-08",
+  "positions": [
+   {
+    "code": "BÜRO-PRS1",
+    "title": "BÜRO PERSONELİ",
+    "place": "İstanbul",
+    "count": 2,
+    "places": [],
+    "education": [
+     "LISANS"
+    ],
+    "kpss_types": [
+     "P3"
+    ],
+    "department_kpss": [],
+    "min_score": 70,
+    "departments": [
+     "İktisat",
+     "İşletme",
+     "Maliye",
+     "Muhasebe",
+     "Çalışma Ekonomisi ve Endüstri İlişkileri",
+     "Kamu Yönetimi",
+     "Siyaset Bilimi ve Kamu Yönetimi"
+    ],
+    "any_department": false,
+    "gender": null,
+    "age_years": null,
+    "age_rule": null,
+    "license_classes": [],
+    "other_conditions": [
+     "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak.",
+     "Seyahat etmesine engel olabilecek hastalık ve benzeri durumu bulunmamak.",
+     "Gece ve gündüz, iç ve dış mekânda vardiyalı sistemde çalışmaya engel durumu olmamak.",
+     "Başvuru yaptığı ilin merkez ve ilçelerindeki Bakanlığa ait tüm hizmet birimlerinde çalıştırılabileceğini kabul etmiş olmak."
+    ],
+    "experience": null
+   },
+   {
+    "code": "TMZ-ERK",
+    "title": "DESTEK PERSONELİ ERKEK",
+    "place": null,
+    "count": null,
+    "places": [
+     {
+      "place": "Ankara",
+      "count": 2
+     },
+     {
+      "place": "İstanbul",
+      "count": 1
+     }
+    ],
+    "education": [
+     "ORTAOGRETIM"
+    ],
+    "kpss_types": [
+     "P94"
+    ],
+    "department_kpss": [],
+    "min_score": 60,
+    "departments": [],
+    "any_department": false,
+    "gender": "ERKEK",
+    "age_years": null,
+    "age_rule": null,
+    "license_classes": [],
+    "other_conditions": [
+     "Erkek olmak.",
+     "Temizlik görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak.",
+     "Gece ve gündüz, iç ve dış mekânda vardiyalı sistemde çalışmaya engel durumu olmamak.",
+     "En az fiilen 90 gün \"9112.01 Destek Personeli (yardımcı hizmetler)\", \"9112.06 Temizlik Görevlisi\" veya \"9622.01 Beden İşçisi (Temizlik)\" meslek kodlarında çalıştığını e-Devletten alınacak barkodlu SGK Hizmet dökümü ile belgelemek.",
+     "Başvuru yaptığı ilin merkez ve ilçelerindeki Bakanlığa ait tüm hizmet birimlerinde çalıştırılabileceğini kabul etmiş olmak."
+    ],
+    "experience": {
+     "min_days": 90,
+     "jobs": [
+      "temizlik"
+     ],
+     "job_text": "destek personeli, temizlik görevlisi ve beden işçisi (temizlik) işleri",
+     "sgk_codes": [
+      "9112.01",
+      "9112.06",
+      "9622.01"
+     ],
+     "sector": null,
+     "proof": "e-Devletten alınan barkodlu SGK hizmet dökümü",
+     "cutoff_ref": null,
+     "cutoff": null,
+     "instead": null
+    }
+   },
+   {
+    "code": "DEST-ŞFR",
+    "title": "DESTEK PERSONELİ ŞOFÖR",
+    "place": "İstanbul",
+    "count": 1,
+    "places": [],
+    "education": [
+     "ORTAOGRETIM"
+    ],
+    "kpss_types": [
+     "P94"
+    ],
+    "department_kpss": [],
+    "min_score": 60,
+    "departments": [],
+    "any_department": false,
+    "gender": "ERKEK",
+    "age_years": null,
+    "age_rule": null,
+    "license_classes": [
+     "D1"
+    ],
+    "other_conditions": [
+     "Erkek olmak.",
+     "Şoförlük görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak.",
+     "Seyahat etmesine engel olabilecek hastalık ve benzeri durumu bulunmamak.",
+     "Vardiyalı çalışmaya engel durumu bulunmamak.",
+     "En az D1 sınıfında 01.01.2023 tarihi öncesinde alınmış geçerli sürücü belgesine sahip olmak.",
+     "En az fiilen 90 gün 8322.06 Makam Şoförü, 8331.02 Şoför (Yolcu Taşıma) meslek kodlarında çalıştığını e-Devletten alınacak barkodlu SGK Hizmet dökümü ile belgelemek.",
+     "Başvuru yaptığı ilin merkez ve ilçelerindeki Bakanlığa ait tüm hizmet birimlerinde çalıştırılabileceğini kabul etmiş olmak."
+    ],
+    "experience": {
+     "min_days": 90,
+     "jobs": [
+      "sofor"
+     ],
+     "job_text": "makam şoförlüğü ve yolcu taşıma şoförlüğü",
+     "sgk_codes": [
+      "8322.06",
+      "8331.02"
+     ],
+     "sector": null,
+     "proof": "e-Devletten alınan barkodlu SGK hizmet dökümü",
+     "cutoff_ref": null,
+     "cutoff": null,
+     "instead": null
+    }
+   },
+   {
+    "code": "MHDS-1",
+    "title": "MÜHENDİS (KİMYA)",
+    "place": "Ankara",
+    "count": 1,
+    "places": [],
+    "education": [
+     "LISANS"
+    ],
+    "kpss_types": [
+     "P3"
+    ],
+    "department_kpss": [],
+    "min_score": 70,
+    "departments": [
+     "Kimya Mühendisliği"
+    ],
+    "any_department": false,
+    "gender": null,
+    "age_years": null,
+    "age_rule": null,
+    "license_classes": [],
+    "other_conditions": [
+     "Arazi ve şantiye şartlarında çalışmaya engel olabilecek sağlık sorunu bulunmamak.",
+     "Atıksu Arıtma Tesislerinde Çalışan Teknik Personele İlişkin Tebliğ kapsamında \"Teknik Sorumlu\" olarak görev yapabilecek niteliklere sahip olmak.",
+     "Atıksu arıtımı, su ve atıksu karakterizasyonu, fiziksel, kimyasal ve biyolojik arıtma prosesleri, arıtma teknolojileri ve/veya çevreye duyarlı malzemeler konularında bilimsel çalışmalarda bulunmak ve bunu belgelemek.",
+     "Sürekli (7gün/24saat) üretimde/faaliyette bulunulan endüstriyel tesis ve/veya evsel atık su arıtma tesisleri, katı atık bertaraf tesisi vb. alanlarda en az 1 yıl mesleki deneyim sahibi olmak ve bunu belgelemek.",
+     "Görevini yapmasına ve/veya seyahat etmesine engel olabilecek hastalık ve benzeri durumu bulunmamak.",
+     "Gece ve gündüz, iç ve dış mekânda vardiyalı sistemde çalışmaya engel durumu olmamak.",
+     "Başvuru yaptığı ilin merkez ve ilçelerindeki Bakanlığa ait tüm hizmet birimlerinde çalıştırılabileceğini kabul etmiş olmak."
+    ],
+    "experience": {
+     "min_days": 360,
+     "jobs": [
+      "diger"
+     ],
+     "job_text": "sürekli üretimde bulunan endüstriyel tesis, evsel atık su arıtma tesisi ve katı atık bertaraf tesisi gibi alanlarda mesleki deneyim",
+     "sgk_codes": [],
+     "sector": null,
+     "proof": null,
+     "cutoff_ref": null,
+     "cutoff": null,
+     "instead": null
+    }
+   }
+  ],
+  "general_conditions": [
+   "Türk vatandaşı olmak.",
+   "Son başvuru tarihi itibarıyla 18 yaşını tamamlamış olmak.",
+   "Kamu haklarından mahrum bulunmamak.",
+   "Türk Ceza Kanunu'nun 53. maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+   "Herhangi bir kamu kurum ve kuruluşunda 4/B sözleşmeli personel pozisyonunda çalışmıyor olmak.",
+   "Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların Ek-1'inci maddesinde istisna edilenler hariç olmak üzere, sözleşmenin feshi sebebiyle görevinden ayrılanların sözleşme fesih tarihinin üzerinden 1 yıl geçmiş olmak.",
+   "Erkek adaylar için askerlik durumu itibarıyla; askerlikle ilgisi bulunmamak, muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+   "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+   "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+   "Adayların son başvuru tarihi itibarıyla ilanda belirtilen öğrenim ve bölüm mezunu olmaları gerekir.",
+   "ÖSYM tarafından 2026 yılında yapılan KPSS'ye girmiş olmak.",
+   "Atanmaya hak kazanan adaylar hakkında 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu'nun 3. maddesi uyarınca yapılacak arşiv araştırmasının olumlu gelmesi.",
+   "Kamu görevinden herhangi bir nedenden dolayı ihraç edilmemiş olmak."
+  ],
+  "notes": "Tüm pozisyonlar için tek başvuru aşaması vardır (Kariyer Kapısı üzerinden, 25.12.2026 saat 08:00 - 08.01.2027 saat 18:00). Mühendis pozisyonu için KPSS puanı yanında sözlü sınav yapılacaktır. Mühendis pozisyonundaki 1 yıllık mesleki deneyim için SGK kodu veya belge türü belirtilmemiştir; işlerin türü 'diger' olarak girilmiştir. Şoför pozisyonunda D1 sınıfı ehliyet 'en az D1' olarak yazılmıştır."
+ },
+ "reading": 3
+}
