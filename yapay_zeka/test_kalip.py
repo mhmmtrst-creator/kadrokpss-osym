@@ -420,3 +420,20 @@ class LevelTypes(unittest.TestCase):
         plain = reading([lise()])
         plain["result"]["general_conditions"] = ["Lisans mezunları için KPSS P3 puan türünden en az 70 almış olmak."]
         self.assertIsNone(self.tr(plain))
+
+    def test_posts_that_need_the_level_types_keep_them(self):
+        """"En az lise mezunu", "üst öğrenimi bitirenler de", iki düzeyli ya da türü düzeyini tutmayan kadro: cümle eklenmez."""
+        own = post("TEKNİKER", education=["ONLISANS"], kpss_types=["P93"], any_department=True)
+        for row in (lise("İTFAİYE ERİ", other_conditions=["En az lise veya dengi okul mezunu olmak."]),
+                    lise("BEKÇİ", other_conditions=["Üst öğrenimi bitirenler de başvurabilir."]),
+                    post("BÜRO", education=["ORTAOGRETIM", "ONLISANS"], kpss_types=["P94"], any_department=True),
+                    post("BÜRO", education=["ORTAOGRETIM", "ONLISANS"], kpss_types=["P94", "P93"], any_department=True),
+                    post("BÜRO", education=["ONLISANS"], kpss_types=["P94"], any_department=True)):
+            rec = reading([row, copy.deepcopy(own)])
+            rec["result"]["general_conditions"] = [self.GRAD]
+            new = self.tr(rec)
+            self.assertTrue(new is None or kalip.DUZEY not in new["result"]["general_conditions"], row["title"])
+        tied = reading([lise("KORUMA", other_conditions=["Silahlı olarak görev yapacaklar için en az lise veya dengi okul mezunu olmak."]), own])
+        tied["result"]["general_conditions"] = [self.GRAD]
+        self.assertIn(kalip.DUZEY, self.tr(tied)["result"]["general_conditions"])
+        self.assertTrue(kalip.plain_levels([post("UZMAN", education=["YUKSEK_LISANS"], kpss_types=["P3"]), {"title": "İŞÇİ"}]))

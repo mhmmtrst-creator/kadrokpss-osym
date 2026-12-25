@@ -36,7 +36,9 @@ telefon şartı görmüyor (yanlış "Kısmen" / "Tam Uygun") ya da KPSS'siz kad
      "Başvurulan kadronun öğrenim düzeyine ait puan türü esas alınır." (RequirementExtractor.typeByPost); telefon düzeye göre
      türü kurmaz, her kadro kendi türüyle istenir (mağazadaki motorla denendi: yalnız üst mezunların bu kadroları "Uygun Değil"e
      döner, lise mezunlarında hiçbir şey değişmez). İlanın kendi cümlesi yerinde kalır. Kadronun puan türünü cümle zaten
-     kadroya bağlıyorsa ("lisans pozisyonları için …") dokunulmaz.
+     kadroya bağlıyorsa ("lisans pozisyonları için …") dokunulmaz. Kadrolardan biri birden çok düzeyliyse, puan türü düzeyiyle
+     tutmuyorsa ya da kendi şartı "en az lise mezunu olmak" / "üst öğrenimi bitirenler de başvurabilir" diyorsa da cümle
+     eklenmez: o kadrolarda telefon adayın düzeyine göre türü arar (kullanıcı: "en az lise mezunu gibi durumlar karışmasın").
 Yalnızca telefonun BUGÜN tanımadığı yazıma dokunulur (telefonun kalıpları aşağıda birebir yazılıdır: RequirementExtractor.kt
 residenceRule, noHigherRule, kpssFree; ExtractionAudit.kt unknownDocumentPhrase); tanıdığı cümle olduğu gibi kalır.
 
@@ -129,6 +131,33 @@ P_GRAD = re.compile(rf"(ön\s?lisans|lisans|lise|orta\s?öğretim)(?:\s*\([^)]{{
                     r"(?:için\s+)?[^.;,]{0,40}?p\s*-?\s*(\d{1,3})(?!\d)")
 P_BYPOST = re.compile(rf"(?:lisans|lise|orta\s?öğretim)\s+(?:düzey{L}*\s+)?(?:pozisyon|kadro|unvan){L}*\s+için|"
                       rf"(?:ilan\s+kodundaki|başvurulan\s+(?:pozisyon|kadro|unvan){L}*)\s+öğrenim")
+
+
+P_ALSO_HIGHER = re.compile(r"üst\s+öğrenim" + L + r"*\s+(?:bitiren|mezun)" + L + r"*\s+(?:da|de|dahi)\s+başvurabil")
+P_AT_LEAST = re.compile(r"en\s+az\s+(?:ilkokul|ilköğretim|ortaokul|lise|ortaöğretim|ön\s*lisans)")
+TYPE_LEVEL = {"P94": "ORTAOGRETIM", "P122": "ORTAOGRETIM", "P93": "ONLISANS", "P123": "ONLISANS"}  # KpssTypes.level: öteki türler lisans
+
+
+def plain_levels(posts) -> bool:
+    """10. kuralın sınırı: KPSS'li her kadro tek düzeyli, puan türü o düzeyin ve kendi şartında "en az lise mezunu"
+    (EligibilityAnalyzer.atLeast; "… için en az lise" sayılmaz) ya da "üst öğrenimi bitirenler de başvurabilir" (higherToo) yok."""
+    for p in posts:
+        types = [t for t in p.get("kpss_types") or [] if isinstance(t, str)]
+        if not types:
+            continue
+        levels = {TYPE_LEVEL.get(t, "LISANS") for t in types}
+        edu = {"LISANS" if e in ("YUKSEK_LISANS", "DOKTORA") else e for e in p.get("education") or [] if isinstance(e, str)}
+        if len(levels) > 1 or len(edu) > 1 or (edu and edu != levels):
+            return False
+        for c in p.get("other_conditions") or []:
+            low = re.sub(r"\s+", " ", lower(c)) if isinstance(c, str) else ""
+            if P_ALSO_HIGHER.search(low):
+                return False
+            for part in re.split(r"[.;]", low):
+                m = P_AT_LEAST.search(part)
+                if m and "için" not in part[:m.start()]:
+                    return False
+    return True
 
 
 def level_types(general) -> bool:
@@ -472,7 +501,7 @@ def apply(result: dict, keys, warning: str) -> list:
                     done.append({"kural": "vki", "satir": None, "sonra": out[:80]})
                 break
     # 10. Düzeye göre puan türü: telefonun kadroya göre tür kalıbındaki cümle genel şartlara.
-    if level_types(general) and DUZEY not in general:
+    if level_types(general) and DUZEY not in general and plain_levels(posts):
         general.append(DUZEY)
         result["general_conditions"] = general
         done.append({"kural": "puan-duzeyi", "satir": None, "sonra": DUZEY})
