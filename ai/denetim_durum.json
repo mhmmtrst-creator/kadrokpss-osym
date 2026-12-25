@@ -40,6 +40,11 @@
    "sonuc": "reddedildi",
    "usd": 0.0763
   },
+  "9b37e171feb4524389e3|2026-12-25T06:33:26Z": {
+   "at": "2026-12-25T06:47:27Z",
+   "sonuc": "kabul",
+   "usd": 0.0923
+  },
   "e38adab225dbe726671c|2026-12-15T12:32:23Z": {
    "at": "2026-12-15T12:32:27Z",
    "sonuc": "kabul",
@@ -928,6 +933,12 @@
    "read_at": "2026-12-18T05:00:09Z",
    "sonuc": "kapali"
   },
+  "8f08ea91a092f69caed0": {
+   "at": "2026-12-25T06:47:21Z",
+   "flags": [],
+   "read_at": "2026-12-25T06:33:26Z",
+   "sonuc": "temiz"
+  },
   "90a45525ccebf459337c": {
    "at": "2026-12-22T07:32:48Z",
    "flags": [
@@ -983,6 +994,16 @@
    "flags": [],
    "read_at": "2026-11-27T16:35:22Z",
    "sonuc": "temiz"
+  },
+  "9b37e171feb4524389e3": {
+   "at": "2026-12-25T06:48:06Z",
+   "flags": [
+    "\"TEKNİSYEN\" kadrosunda ilandaki 1 ad telefonun sözlüğünde yok (Endüstriyel Otomasyon Teknolojileri Alanı): güvenli geri dönüş yok (geri dönüş kapalı (sozluk.GERI_DONUS)), okuma olduğu gibi bırakıldı: adı listede tutmayan bölümün mezunu \"Uygun Değil\" görebilir. Elle düzeltin ya da yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin.",
+    "\"DESTEK PERSONELİ\" satırına uyan aday (Lise · P94=90 · Erkek) uygulamada \"Düşük Eşleşme\" çıkıyor: Özel Bölüm Şartı: Bölümünüzü kontrol edin (ilan: İlandaki bölümler, aday: Lise (bölüm belirtilmemiş))",
+    "\"DESTEK PERSONELİ\" satırına uyan aday (Lise · P94=90 · Kadın) uygulamada \"Düşük Eşleşme\" çıkıyor: Özel Bölüm Şartı: Bölümünüzü kontrol edin (ilan: İlandaki bölümler, aday: Lise (bölüm belirtilmemiş))"
+   ],
+   "read_at": "2026-12-25T06:48:05Z",
+   "sonuc": "duzeltildi"
   },
   "9ba9c94eb09736577bc1": {
    "at": "2026-12-20T21:02:41Z",
@@ -1271,6 +1292,11 @@
    "read_at": "2026-12-18T05:00:09Z",
    "sonuc": "uyari"
   },
+  "ce0222b31e77a591d559": {
+   "at": "2026-12-25T06:47:20Z",
+   "read_at": "2026-12-25T06:47:18Z",
+   "sonuc": "atlandi"
+  },
   "ce72905c77c11e068e83": {
    "at": "2026-12-21T21:03:21Z",
    "read_at": "2026-12-21T21:03:19Z",
@@ -1509,6 +1535,12 @@
    "read_at": "2026-11-27T16:35:22Z",
    "sonuc": "atlandi"
   },
+  "f9574cf0c5635548691e": {
+   "at": "2026-12-25T06:48:06Z",
+   "flags": [],
+   "read_at": "2026-12-25T06:33:26Z",
+   "sonuc": "temiz"
+  },
   "f968a966c9229d1ce171": {
    "at": "2026-12-23T21:02:35Z",
    "read_at": "2026-12-23T21:02:33Z",
@@ -1568,11 +1600,12 @@
   "8a9a31083259255fd565": 1,
   "8e42b3b1f9203c6ec191": 1,
   "954c84fdc20880b3dfb7": 1,
+  "9b37e171feb4524389e3": 1,
   "e38adab225dbe726671c": 1,
   "ef0b99c3fe387d59a67b": 1
  },
  "schema": 1,
  "spent": {
-  "2026-12": 2.3675
+  "2026-12": 2.4598
  }
 }
