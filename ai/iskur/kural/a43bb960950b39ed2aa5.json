@@ -1,0 +1,219 @@
+{
+ "imza": "3dccc6bba240fa39",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:32:14Z",
+ "maliyet": 0.0915,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Son başvuru tarihi itibarıyla en az ilkokul mezunu olmak; daha üst öğrenim mezunları da başvurabilir.",
+    "kaynak": "En az öğrenim: İlkokul; en çok öğrenim: belirtilmemiş",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ILKOGRETIM",
+         "ORTAOGRETIM",
+         "ONLISANS",
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "yas",
+    "metin": "Son başvuru günü itibarıyla 18 yaşını tamamlamış olmak.",
+    "kaynak": "Başvuru tarihinin son günü itibarıyla 18 yaşını tamamlamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": 18,
+        "en_cok": null,
+        "gun": "son_gun",
+        "ek": "doldurmus",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "yas",
+    "metin": "Başvurunun ilk günü itibarıyla 40 yaşını doldurmamış olmak (22/12/1986 ve daha sonra doğmuş olmak).",
+    "kaynak": "Başvuru tarihinin ilk günü itibarıyla 40 yaşını doldurmamış olmak (22/12/1986 ve daha sonraki doğumlular başvuru yapabilecektir).",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1986-12-22"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ikamet",
+    "metin": "Adrese Dayalı Nüfus Kayıt Sistemindeki adresi, başvurduğu işyerinin bulunduğu ilde olmak (alım il düzeyinde yapılır).",
+    "kaynak": "işçi alımların il düzeyinde karşılanması yoluna gidilecektir. Başvurularda kişilerin Adrese Dayalı Nüfus Kayıt Sisteminde kayıtlı olan adresleri dikkate alınacaktır.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ikamet",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "isyeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Son başvuru günü itibarıyla Sağlık Bakanlığı merkez veya taşra teşkilatında sürekli işçi kadrosunda çalışıyor olmamak.",
+    "kaynak": "Başvuru tarihinin son günü itibarıyla, Sağlık Bakanlığı merkez ve taşra teşkilatında sürekli işçi kadrosunda görev yapanların, ilan edilen kadrolara müracaat yapmamaları gerekmektedir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kamu_gorevlisi_degil",
+        "degerler": [
+         "ISCI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "Sağlık Bakanlığı merkez ve taşra teşkilatında sürekli işçi kadrosunda görev yapanlar",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik, yaşlılık veya malullük aylığı almıyor olmak.",
+    "kaynak": "Herhangi bir sosyal güvenlik kurumundan emeklilik, yaşlılık veya malullük aylığı alanların, ilan edilen kadrolara müracaat yapmamaları gerekmektedir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Devlet memurluğu ve kamu işçiliği için kanun ve yönetmelikte aranan genel şartları taşımak; yabancı uyruklular başvuramaz.",
+    "kaynak": "48 inci maddesinin birinci fıkrasının (A) bendinin (1), (4), (6) ve (7) numaralı alt bentlerinde belirtilen şartlar",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Disiplin mevzuatı uyarınca kamu görevinden veya meslekten ihraç edilmemiş ve kamu haklarından mahrum olmamak.",
+    "kaynak": "ilgili disiplin mevzuatı uyarınca görevinden veya meslekten ihraç edilenler ile kamu haklarından mahrum olanların, ilan edilen kadrolara müracaat yapmamaları gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Görevini devamlı yapmasına engel olacak bedensel, akli veya ruhsal bir sağlık sorunu bulunmamak (belgesi atanmaya hak kazananlardan istenir).",
+    "kaynak": "Görevini devamlı yapmasına engel teşkil edecek bedenen, aklen ve ruhen sağlık problemi olmadığını belgelemek",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Arşiv araştırması sonucuna göre atanmasına engel bir durumu bulunmamak.",
+    "kaynak": "arşiv araştırması sonucuna göre atama işlemi yönünden bir engeli bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "İlan edilen kadrolardan yalnızca bir işyeri ve bir meslek için başvuru yapmak.",
+    "kaynak": "Adaylar, ilan edilen kadrolardan yalnızca bir işyeri ve bir mesleğe başvuru yapabilecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "İşyerinin ili, başvuru tarihleri ve kişi sayısı belgede yok; ikamet şartı işyerinin iline göre yazıldı. 40 yaş sınırında belgenin verdiği doğum tarihi (22/12/1986) esas alındı; başvurunun ilk günü görünmediği için yaşla tutarlılığı denetlenemedi. Askerlik şartı metinde açıkça yazılmamış, yalnızca 657 sayılı Kanunun 48/A-6 bendine atıf var; genel şart içinde bırakıldı. \"İstenilen diğer belgeler\" deniyor ama bu meslek için belge adı verilmemiş. Bölüm sınırı yok, listeyle fark yok."
+ }
+}

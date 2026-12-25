@@ -1,0 +1,285 @@
+{
+ "imza": "ad06aafb4ed18150",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:29:26Z",
+ "maliyet": 0.1259,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Meslek lisesinin veya meslek yüksekokulunun (önlisans) ilanda sayılan elektrik, elektronik, makine, mekatronik, motor, metal, otomasyon, raylı sistemler ve benzeri programlarından birinden mezun olmak. Bu programlardan mezun olup üst öğrenimi bitirenler de başvurabilir.",
+    "kaynak": "aşağıda belirtilen meslek lisesi veya meslek yüksekokulu programlarının herhangi birinden mezun olması gerekmektedir",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_turu",
+        "degerler": [
+         "MESLEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Elektrik",
+         "Elektronik",
+         "Elektrik - Elektronik",
+         "Makine Teknolojisi",
+         "Mekatronik",
+         "Motorlu Araçlar Teknolojisi",
+         "Motor",
+         "Endüstriyel Otomasyon Teknolojileri",
+         "Metal İşleri",
+         "Raylı Sistemler İşletme",
+         "Raylı Sistemler Mekatronik",
+         "Raylı Sistemler Elektrik-Elektronik",
+         "Raylı Sistemler Makine Teknolojisi",
+         "Raylı Sistem Araçları",
+         "Bilgisayar Programcılığı",
+         "Elektronik Teknolojisi",
+         "Makine",
+         "Metalurji",
+         "Otomotiv Teknolojisi",
+         "Kaynak Teknolojisi",
+         "Raylı Sistemler Elektrik ve Elektronik",
+         "Raylı Sistemler İşletmeciliği",
+         "Dijital Fabrika Teknolojileri",
+         "Kontrol ve Otomasyon Teknolojisi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Aranan meslek lisesi veya meslek yüksekokulu programından ilan tarihi itibarıyla mezun olmuş olmak.",
+    "kaynak": "İlan tarihi itibarıyla, aşağıda belirtilen meslek lisesi veya meslek yüksekokulu programlarının herhangi birinden mezun olması gerekmektedir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "yas",
+    "metin": "İlan tarihi itibarıyla 31 yaşından gün almamış olmak.",
+    "kaynak": "İlan tarihi itibarıyla 31 yaşından gün almamış olması gerekmektedir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 31,
+        "gun": "ilan",
+        "ek": "gun_almamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "cinsiyet",
+    "metin": "İşlerin tehlikeli ve çok tehlikeli sınıfta olması ve işin niteliği gereği yalnızca erkek adaylar başvurabilir.",
+    "kaynak": "işin niteliği gereği ilan edilen işgücü talebine sadece erkek adaylar başvuru yapabilecektir",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ikamet",
+    "metin": "İlan tarihinden önce İstanbul il sınırlarında ikamet ediyor olmak.",
+    "kaynak": "adayların başvuru yapabilmeleri için ilan tarihinden önce İstanbul il sınırlarında ikamet ediyor olması gerekmektedir",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ikamet",
+        "degerler": [
+         "İstanbul"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "ilan",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "askerlik",
+    "metin": "Askerlikle ilişiği bulunmamak: askerliğini yapmış, tecilli veya muaf olmak ve bunu terhis, tecil veya muafiyet belgesiyle gösterebilmek.",
+    "kaynak": "İşe başlatılacak adayın askerlikle ilişiğinin bulunmaması gerekmektedir. Askerlik durumunu gösteren terhis, tecil veya muafiyet belgelerinden herhangi birini",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "TCDD'nin ilan ettiği işgücü taleplerinden yalnızca birine başvurmak.",
+    "kaynak": "Başvuru yapacak adaylar, ilan edilen işgücü taleplerinden sadece birine müracaat edebilecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Güvenlik soruşturması ve arşiv araştırması yapılacaktır; sonucunun olumlu olması beklenir.",
+    "kaynak": "Başvuru yapan adayların güvenlik soruşturması ve arşiv araştırması yapılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Sağlık kurulu raporu almak ve işyeri hekimince çok tehlikeli sınıfta yer alan işlerde çalışmaya sağlık açısından uygun bulunmak.",
+    "kaynak": "adayın çok tehlikeli sınıfta yer alan işlerde çalışmasının sağlık açısından uygun görülmesi hâlinde işe başlama işlemleri gerçekleştirilecektir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Uyuşturucu ve uyarıcı madde testi sonucunun negatif olması.",
+    "kaynak": "uyuşturucu ve uyarıcı madde test sonucunun negatif olmaması hâlinde adayın işe başlama işlemleri sonlandırılacak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Vardiyalı düzende, 24 saat esasına göre gece ve gündüz çalışabilmek.",
+    "kaynak": "vardiyalı çalışma düzeninde, 24 saat esasına göre gece ve gündüz çalıştırılabilecektir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Kurada asıl aday olanların istenen belgeleri, TCDD'nin internet sitesinde duyurulacak tarihler arasında eksiksiz ve şahsen teslim etmesi gerekir.",
+    "kaynak": "duyurular bölümünde ilan edilecek tarihler arasında şahsen teslim edecektir",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Belge metni \"aşağıda belirtilen\" meslek lisesi ve meslek yüksekokulu programlarına gönderme yapıyor, ancak program listesi metinde yer almıyor; verilen bölüm listesi belgeyle karşılaştırılamadı. Listede hangi programın meslek lisesi, hangisinin meslek yüksekokulu için arandığı ayrılmamış; bu yüzden bütün adlar iki düzey için de kabul edildi. Örneğin Bilgisayar Programcılığı yalnızca önlisans için aranıyor olabilir; İŞKUR ilanından doğrulanmalı. İlan tarihi, başvuru tarihleri ve alınacak kişi sayısı metinde yok; yaş ve ikamet ilan tarihine göre hesaplanır. İkamet için \"ilan tarihinden önce\" deniyor; ilan günü veya sonrasında İstanbul'a taşınanlar şartı sağlamaz. KPSS puanı aranmıyor, seçim noter kurasıyla (14.01.2027). Ehliyet \"varsa\" isteniyor, şart değildir."
+ }
+}

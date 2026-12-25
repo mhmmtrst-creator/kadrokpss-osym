@@ -1,0 +1,300 @@
+{
+ "imza": "c02260315cae8a78",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:26:54Z",
+ "maliyet": 0.0502,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Lisans düzeyinde eğitim veren kurumların antrenörlük, beden eğitimi ve spor öğretmenliği, spor yöneticiliği, egzersiz ve spor bilimleri, rekreasyon ya da engellilerde spor eğitimi alanındaki kabul edilen programlarından birinden mezun olmak.",
+    "kaynak": "Lisans düzeyinde eğitim veren kurumların antrenörlük eğitimi, beden eğitimi ve spor öğretmenliği, spor yöneticiliği ... programlarının birinden mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS'den P3 puan türünde en az 65 puan almış olmak.",
+    "kaynak": "2026 yılı Kamu Personel Seçme Sınavından (KPSS) alım yapılacak kadroların karşısındaki puan türünden, belirtilen asgari KPSS puanını almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 65,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "yas",
+    "metin": "Sınavın yapıldığı 04/02/2027 tarihinde 30 yaşını doldurmamış olmak.",
+    "kaynak": "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 30,
+        "gun": "2027-02-04",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ehliyet",
+    "metin": "En az B sınıfı sürücü belgesine sahip olmak.",
+    "kaynak": "En az (B) sınıfı sürücü belgesine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "B"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "boy_kilo",
+    "metin": "Aç karnına, soyunuk ve çıplak ayakla ölçülmek üzere boyu erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre olmak.",
+    "kaynak": "soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "boy",
+        "degerler": [],
+        "en_az": 167,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "boy",
+        "degerler": [],
+        "en_az": 160,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "boy_kilo",
+    "metin": "Boyun 1 metreden fazla olan kısmı (santimetre) ile kilosu arasında 10 kilogramdan fazla eksik ya da fazla fark olmamak; ölçüm başvuru sırasında Belediyece yapılır.",
+    "kaynak": "boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kilo_farki",
+        "degerler": [],
+        "en_az": -10,
+        "en_cok": 10,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak ya da çağa gelmişse askerliğini yapmış, ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+    "kaynak": "askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş bulunmak ya da ... muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI",
+         "CAGI_GELMEMIS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Türk vatandaşı olmak.",
+    "kaynak": "Türk vatandaşı olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Kamu haklarından mahrum bulunmamak.",
+    "kaynak": "Kamu haklarından mahrum bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine ve Anayasal düzene karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye veya edimin ifasına fesat karıştırma, malvarlığı değerlerini aklama ya da kaçakçılık suçlarından mahkûm olmamak.",
+    "kaynak": "kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da ... kaçakçılık suçlarından mahkûm olmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+    "kaynak": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 40 ıncı ve 48 inci maddelerindeki memuriyete giriş genel şartlarını taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanununun 40 ıncı maddesi ile 48 inci maddesinin birinci fıkrasının (A) bendinde belirtilen",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 18/01/2027 - 20/01/2027 tarihleri arasında, istenen belgelerle ve boy-kilo ölçümü yapılmak üzere Bozköy Belediyesi Yazı İşleri Müdürlüğüne şahsen yapmak; posta veya diğer yollarla başvuru kabul edilmez.",
+    "kaynak": "Başvurular şahsen yapılacaktır. Posta veya diğer şekillerde yapılan başvurular kabul edilmeyecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro ve bölüm listesi belgeyle aynı. Yaş, sınavın ilk günü olan 04/02/2027 tarihine göre yazıldı. İlan başlığında \"ilk defa atanmak üzere\" deniyor, ancak hâlen veya daha önce memur olanların başvuramayacağına dair ayrı bir şart yazılmamış; bu yüzden kural yapılmadı. 657 sayılı Kanunun 40 ıncı maddesi yalnızca adıyla anılmış, 18 yaş şartı metinde açıkça yazılmamış. İptal veya düzeltme notu yok."
+ }
+}

@@ -1,0 +1,292 @@
+{
+ "imza": "1770eb3ed7d22525",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:26:54Z",
+ "maliyet": 0.0682,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim (lise ve dengi) mezunu olmak.",
+    "kaynak": "Ortaöğretim (Lise ve dengi) mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Yükseköğretim kurumlarının örgün eğitim programlarından (önlisans, lisans vb.) mezun olmamak; bu programlardan mezun olanlar başvuru yapamaz.",
+    "kaynak": "Yükseköğretim kurumlarının örgün eğitim programlarında aktif veya pasif öğrenci kaydı bulunan ya da bu programlardan mezun olan adaylar başvuru yapamaz",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ogrencilik",
+    "metin": "Yükseköğretim kurumlarının örgün eğitim programlarında öğrenci kaydı bulunmamak. Açık öğretim ve uzaktan öğretim programlarında aktif veya pasif kaydı bulunanlar başvurabilir.",
+    "kaynak": "Yükseköğretim kurumlarının örgün eğitim programlarında aktif veya pasif öğrenci kaydı bulunan ya da bu programlardan mezun olan adaylar başvuru yapamaz",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenci_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ogrencilik",
+    "metin": "Yükseköğretim kurumlarının örgün eğitim programlarında pasif öğrenci kaydı da (devam edilmeyen ama silinmemiş kayıt) bulunmamak.",
+    "kaynak": "örgün eğitim programlarında aktif veya pasif öğrenci kaydı bulunan",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS (B) grubu sınavına girmiş ve P94 puan türünden en az 70 puan almış olmak.",
+    "kaynak": "2026 yılı KPSS(P94)’ten en az 70 puan almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "yas",
+    "metin": "Son başvuru tarihi olan 28.12.2026 itibarıyla 35 yaşından gün almamış olmak.",
+    "kaynak": "Son başvuru tarihi itibariyle 35 yaşından gün almamış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 35,
+        "gun": "son_gun",
+        "ek": "gun_almamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "yas",
+    "metin": "18 yaşını doldurmuş olmak.",
+    "kaynak": "18 yaşını doldurmuş olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": 18,
+        "en_cok": null,
+        "gun": "",
+        "ek": "doldurmus",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "yas",
+    "metin": "18 yaşını doldurmamış olanlardan bir meslek veya sanat okulunu bitirenler, en az 15 yaşını doldurmuş olmak ve Türk Medeni Kanunu'nun 12. maddesine göre kazai rüşt kararı almak şartıyla atanabilir.",
+    "kaynak": "Bir meslek veya sanat okulunu bitirenler en az 15 yaşını doldurmuş olmak ve Türk Medeni Kanununun 12 nci maddesine göre kazai rüşt kararı almak şartıyla",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "cinsiyet",
+    "metin": "Kadın olmak.",
+    "kaynak": "CİNSİYET: Kadın",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "kaynak": "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Türk vatandaşı olmak ve kamu haklarından mahrum bulunmamak.",
+    "kaynak": "Türk Vatandaşı olmak, Kamu haklarından mahrum bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine ve Anayasal düzene karşı suçlar, zimmet, irtikap, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye veya edimin ifasına fesat karıştırma, suç gelirini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+    "kaynak": "kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Kamu görevinden çıkarılmamış olmak.",
+    "kaynak": "Kamu görevinden çıkarılmamış olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "Daha önce 4/B sözleşmeli çalışıp sözleşmesi kurumca feshedilmiş veya istisnalar dışında sözleşmesini tek taraflı feshetmiş olanlar için fesih tarihinden itibaren bir yıl geçmiş olmak.",
+    "kaynak": "fesih tarihinden itibaren bir yıl geçmedikçe kurumların sözleşmeli personel pozisyonlarında istihdam edilemezler",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ozel",
+    "metin": "Görevini devamlı yapmasına engel sağlık problemi bulunmamak; bu durum atanmaya hak kazanılınca tam teşekküllü bir sağlık kuruluşundan alınacak sağlık kurulu raporuyla belgelenir.",
+    "kaynak": "Görevini devamlı yapmasına engel teşkil edecek sağlık problemi bulunmadığını tam teşekküllü bir sağlık kuruluşundan alınacak sağlık kurulu raporu ile belgelendirmek",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "Destek personeli görevlerinin tamamını yapmak: temizlik, atık toplama, eşya ve yük taşıma, çevre düzenlemesi ve bahçe bakımı, çatı temizliği, yiyecek-içecek servisi, basit bakım ve onarım gibi işler.",
+    "kaynak": "Destek personeli pozisyonu için aşağıda belirtilen görevlerin tamamını yapmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "ozel",
+    "metin": "Pozisyon için aranan şartları son başvuru tarihi olan 28.12.2026 itibarıyla taşıyor olmak.",
+    "kaynak": "Sözleşmeli pozisyonun karşısında yer alan şartları ilanın son başvuru tarihi itibarıyla taşıyor olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "ozel",
+    "metin": "Yerleştirmeye hak kazananlar için yapılacak arşiv araştırmasının sonucu olumlu olmak.",
+    "kaynak": "Yerleştirmeye hak kazanan adaylar için “arşiv araştırması” yaptırılacak olup, sonucun olumlu olması halinde sözleşme yapılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "İlan yalnızca örgün yükseköğretim mezunlarını dışlıyor; açık/uzaktan öğretimde kayıtlı olanlar başvurabiliyor, bu programlardan mezun olanların durumu ise açıkça yazılmamış. Bu yüzden 'ust_olmaz' kullanılmadı, örgün mezuniyet yasağı 'kontrol' olarak yazıldı. 18 yaş şartının hangi gün itibarıyla arandığı açıkça belirtilmemiş; kazai rüşt istisnası ayrı bilgi olarak yazıldı. Başvurular son gün (28.12.2026) saat 13:00'te kapanıyor. Kadro listesi belgeyle uyumlu."
+ }
+}

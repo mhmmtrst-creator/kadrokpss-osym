@@ -6,6 +6,7 @@ import json
 import sys
 import unittest
 from pathlib import Path
+from types import SimpleNamespace
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -259,6 +260,73 @@ class NotARequirement(unittest.TestCase):
         self.assertEqual(one("Gerekli belgeler: hijyen eğitimi belgesine sahip olmak."), ([], []))
         taken, entries = one("İşe göndermede öncelik durumlarını gösterir belgeye sahip olmak.", "Belge: Hijyen eğitimi belgesi")
         self.assertEqual((taken, kinds(entries)), (["belge"], ["belge"]))
+
+
+class Level(unittest.TestCase):
+    """Üst öğrenim kodu (2026-12-25, kullanıcı: "biri önlisansa girdi mi artık P94 puanı işe yaramaz"): yalnız P94 / P93 isteyen
+    kadroya, ikinci okuma da kapalı diyorsa, KOD kapalıyken de yazılır; metni boştur (telefon ilanda olmayan bir sözü alıntılamasın)."""
+    CODE = {"tur": "ust_ogrenim_yok", "metin": ""}
+
+    def setUp(self):
+        import kural
+        from test_sozluk import DICT
+        self.kural = kural
+        self.seen(lambda i, p: True)
+        self.d = sozluk.Dictionary(DICT, sozluk.Vocab({"bolumler": {}, "lise_alanlari": [], "lise_dallari": {}, "belgeler": CERTS}))
+
+    def tr(self, rec, n=1):
+        return sozluk.translate(rec, self.d, now=f"t{n}", day="2026-12-25")
+
+    def seen(self, closed):
+        """closed(sıra, kadro): ikinci okumanın o kadro için söylediği; None: ikinci okuma yok."""
+        witness = closed and SimpleNamespace(usual_service=lambda asked: False, born=lambda i: set(), closed=closed)
+        p = mock.patch.object(self.kural, "witness", lambda rec, a=None: witness)
+        p.start()
+        self.addCleanup(p.stop)
+
+    def test_the_second_reading_has_to_agree(self):
+        rec = reading("a1", [lise("Vardiyalı çalışmak."), post("GÜVENLİK", education=["ORTAOGRETIM"], kpss_types=["P94"])])
+        new = self.tr(rec)
+        self.seen(lambda i, p: i == 1)
+        self.assertEqual([None, [self.CODE]], [p.get("kod") for p in self.tr(rec)["result"]["positions"]])
+        self.seen(None)
+        self.assertIsNone(self.tr(rec))
+        self.assertEqual(self.tr(new, 2)["result"], rec["result"])
+
+    def test_closed_posts_get_it_and_the_others_do_not(self):
+        posts = [lise("Vardiyalı çalışmak."), post("TEKNİKER", education=["ONLISANS"], kpss_types=["P93"]),
+                 lise("En az lise veya dengi okul mezunu olmak."), post("MÜHENDİS", education=["LISANS"], kpss_types=["P3"]), lise(kpss_types=[])]
+        rec = reading("a1", posts)
+        new = self.tr(rec)
+        rows = new["result"]["positions"]
+        self.assertEqual([(p.get("kodlu"), p.get("kod")) for p in rows], [(["ust_ogrenim_yok"], [self.CODE])] * 2 + [(None, None)] * 3)
+        self.assertEqual([p["other_conditions"] for p in rows], [p["other_conditions"] for p in rec["result"]["positions"]])
+        self.assertIsNone(self.tr(new, 2))
+        self.assertEqual(sozluk.restored(new)["result"], rec["result"])
+
+    def test_protected_readings_get_it_too(self):
+        for mark in ("korunsun", "denetim_tamam"):
+            rec = reading("a1", [lise("Artvin ilinde ikamet etmek.")], **{mark: True})
+            new = self.tr(rec)
+            self.assertEqual((new["result"]["positions"][0]["kod"], new["result"]["positions"][0]["other_conditions"]),
+                             ([self.CODE], ["Artvin ilinde ikamet etmek."]))
+            self.assertIsNone(self.tr(new, 2))
+
+    def test_with_the_code_language_on_the_ban_is_written_once(self):
+        ban = "Ön lisans ve lisans mezunları başvuramaz."
+        with mock.patch.object(kod, "KOD", True):
+            rows = self.tr(reading("a1", [lise(ban), lise("Kütahya ilinde ikamet ediyor olmak.")]))["result"]["positions"]
+        self.assertEqual([e["tur"] for e in rows[0]["kod"]].count("ust_ogrenim_yok"), 1)
+        self.assertEqual(rows[0]["kodlu"].count("ust_ogrenim_yok"), 1)
+        self.assertEqual((rows[1]["kodlu"], rows[1]["kod"][-1]), (["ikamet", "ust_ogrenim_yok"], self.CODE))
+
+    def test_switched_off_it_disappears(self):
+        rec = reading("a1", [lise("Vardiyalı çalışmak.")])
+        new = self.tr(rec)
+        with mock.patch.object(kod, "UST_OGRENIM", False):
+            self.assertIsNone(self.tr(rec))
+            self.assertEqual(self.tr(new, 2)["result"], rec["result"])
+
 
 
 if __name__ == "__main__":

@@ -1,0 +1,152 @@
+{
+ "imza": "0bba0f96194c1036",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:24:07Z",
+ "maliyet": 0.0558,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinin (A) fıkrasındaki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak, askerlikle ilgisi bulunmamak, görevini yapmasına engel akıl hastalığı olmamak gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesinin (A) fıkrasında sayılan şartları taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden veya bunlara denkliği yetkili makamlarca kabul edilen yurt içi ya da yurt dışı öğrenim kurumlarından birini bitirmiş olmak.",
+    "kaynak": "En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "Denk bir yurt içi veya yurt dışı öğretim kurumundan mezun olanların, öğrenimlerinin denkliğini gösteren belgeye sahip olması ve bunu başvuruda e-Devlet üzerinden yüklemesi gerekir.",
+    "kaynak": "denkliği olan adayların diploma veya mezuniyet belgesi yerine denklik gösterir belgelerini jpeg formatında e-Devlet üzerinden yüklemeleri gerekmektedir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "yas",
+    "metin": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü (01.01.2027) itibarıyla 35 yaşını doldurmamış olmak; yani 01.01.1992 tarihinden sonra doğmuş olmak.",
+    "kaynak": "ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 tarihinden sonra doğanlar)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-02"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 yılına ait KPSS'den P9 puan türünde en az 70 puan almış olmak.",
+    "kaynak": "2025-2026 yıllarına ait Kamu Personel Seçme Sınavı KPSSP(9) puan türünden en az 70 ve üzerinde KPSS puanı almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P9"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "kpss",
+    "metin": "KPSS P9 puanının, giriş (sözlü) sınavının yapıldığı dönemde (05.05.2027) geçerli olması gerekir.",
+    "kaynak": "Sınavın yapıldığı dönem itibarıyla geçerliliği bulunan KPSSP(9) puan türü",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 22-26 Mart 2027 tarihleri arasında, en geç 26 Mart 2027 saat 16.00'ya kadar e-Devlet veya Kariyer Kapısı üzerinden, istenen belgeleri eksiksiz yükleyerek tamamlamak; posta ile veya şahsen başvuru kabul edilmez.",
+    "kaynak": "Usulüne uygun ve/veya zamanında yapılmayan başvurular ile eksik veya hatalı sınav başvuru belgeleri kabul edilmeyecektir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Gerçeğe aykırı beyanda bulunmamış olmak ve atanma şartlarını taşıyıp kaybetmemiş olmak; aksi hâlde aday sınava alınmaz, sınavı veya ataması iptal edilir.",
+    "kaynak": "Gerçeğe aykırı beyanda bulunanlar, atanma şartlarını taşımayanlar ve/veya atanma şartlarını kaybedenler",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Fakülte listesi belgeyle aynı. Belge, bu fakültelere denkliği yetkili makamlarca kabul edilen yurt içi ve yurt dışı öğrenim kurumlarını da kabul ediyor; ad verilmediği için listeye eklenmedi, bu durumdaki adaylar denkliğini ayrıca kontrol etmeli. Yaş şartında belge \"01.01.1992 tarihinden sonra doğanlar\" dediği ve 01.01.1992 doğumlular 01.01.2027'de 35 yaşını doldurduğu için sınır 02.01.1992 ve sonrası olarak yazıldı. KPSS sıralamasında kadro sayısının dört katı (40) aday arasına girme kuralı sıralama usulü olduğundan şart yazılmadı. Askerlik şartı belgede ayrıca yazılmamış, yalnızca 657 sayılı Kanun'un 48. maddesine atıf var."
+ }
+}

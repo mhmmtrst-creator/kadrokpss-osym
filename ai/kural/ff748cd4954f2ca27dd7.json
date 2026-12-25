@@ -1,0 +1,99 @@
+{
+ "imza": "b72fc2976a861d3f",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:27:36Z",
+ "maliyet": 0.03,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları taşımak (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirtilen suçlardan mahkûm olmamak, görevini yapmasına engel sağlık sorunu bulunmamak gibi).",
+    "kaynak": "657 sayılı Devlet Memurları Kanun'un 48 inci maddesinde belirtilen şartları taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Üniversitelerin lisans düzeyindeki Muhasebe ve Finans Yönetimi veya Maliye bölümlerinden ya da bu bölümlere eş değerliği Yükseköğretim Kurulu (YÖK) tarafından kabul edilmiş bölümlerden mezun olmak.",
+    "kaynak": "Üniversitelerin lisans düzeyinde eğitim veren tabloda belirtilen bölümlerden veya bu bölümlere eş değerliği Yükseköğretim Kurulu (YÖK) tarafından kabul edilmiş bölümlerden mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "kpss",
+    "metin": "2026 yılında yapılan Kamu Personel Seçme Sınavı'nda (KPSS) P3 puan türünden en az 60 puan almış olmak.",
+    "kaynak": "2026 yılında yapılan Kamu Personel Seçme Sınavı'nın KPSSP3 puan türünden en az 60 (altmış) puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ozel",
+    "metin": "Atama için arşiv araştırması ve güvenlik soruşturması sonucunun olumlu olması gerekir.",
+    "kaynak": "7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu gereğince arşiv araştırması/güvenlik soruşturması sonucu olumlu olan adayların ataması yapılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Liste belgeyle uyumlu. Belge, YÖK'ün eş değer kabul ettiği bölümleri de kabul ediyor ancak bu bölümlerin adını vermiyor; eş değer bölüm mezunları denkliği ayrıca kontrol etmeli. Belgede yaş, askerlik, cinsiyet veya ehliyet şartı ayrıca yazılmamış."
+ }
+}

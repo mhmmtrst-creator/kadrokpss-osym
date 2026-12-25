@@ -10,7 +10,8 @@ Okumadaki her kadroya iki alan eklenir (mağazadaki eski sürümler bilmediği a
   "kodlu": Mac'in bu kadroda ÜSTLENDİĞİ şart türleri. Telefon o türü bu kadro için cümleden okumaz, yalnızca koda bakar.
   "kod":   şartlar. Her biri {"tur", "metin" (ilandaki cümle), türün kendi alanları}:
     ikamet            {"iller": ["Artvin"], "ilce": "Hopa ilçesi" (yalnızca gösterilir)}
-    ust_ogrenim_yok   kadronun düzeyinin üstünde mezun olan başvuramaz
+    ust_ogrenim_yok   kadronun düzeyinin üstünde mezun olan başvuramaz. KOD kapalıyken de yazılır (UST_OGRENIM): yalnız P94 isteyen lise
+                      ve yalnız P93 isteyen ön lisans kadrosu; "metin" boştur, telefon ilanda olmayan bir sözü alıntılamaz.
     kpss_yok          KPSS puanı aranmıyor
     belge             {"kimlik": [telefonun belge kimlikleri: biri yeter], "ad"}; kimlik boşsa telefon "ilandan kontrol edin" der
     boy               {"en_az", "en_cok" (cm), "cinsiyet": "ERKEK"/"KADIN"/None, "kilo": hesaplanamayan kilo şartı da var}
@@ -32,6 +33,9 @@ import kapi
 import sozluk
 
 KOD = False  # telefon tarafı (uygulama güncellemesi) doğrulanıp kullanıcıya söylenmeden kodlar yayımlanmaz
+# Üst öğrenim kodu (2026-12-25, kalip.py 13. kural): KOD'dan bağımsız yazılır. Kod dilini tanıyan bütün sürümler (Android
+# 1.4.9, iPhone 1.1.6 ve sonrası) bu tek türü koddan alır, satırın geri kalanını cümlelerden eskisi gibi okur. Kapatmak: False.
+UST_OGRENIM = True
 SURUM = 1
 MAX_TEXT = 300
 
@@ -219,14 +223,25 @@ def coder(certs: list, warning: str = None):
     return write
 
 
-def apply(result: dict, certs: list, warning: str = None) -> int:
-    """Kodları kadrolara yazar (kodu olmayan kadrodan eski kod silinir); kod taşıyan kadro sayısı. KOD kapalıyken yalnızca siler."""
-    posts = [p for p in result.get("positions") or [] if isinstance(p, dict)]
+def with_level(p: dict, taken: list, entries: list, i: int = 0, witness=None) -> tuple:
+    """(kodlu, kod) + üst öğrenim kodu: puan türü kadroyu üst mezuna kapatıyorsa (kalip.closed_to_higher), ikinci okuma da aynı şeyi
+    söylüyorsa (kural.witness; i: kadronun sırası) ve o tür zaten üstlenilmemişse. Metni boştur: kural ilanın cümlesi değil, puan
+    türünün düzeyidir."""
+    if not UST_OGRENIM or "ust_ogrenim_yok" in taken or not witness or not kalip.closed_to_higher(p) or not witness.closed(i, p):
+        return taken, entries
+    return list(taken) + ["ust_ogrenim_yok"], list(entries) + [{"tur": "ust_ogrenim_yok", "metin": ""}]
+
+
+def apply(result: dict, certs: list, warning: str = None, witness=None) -> int:
+    """Kodları kadrolara yazar (kodu olmayan kadrodan eski kod silinir); kod taşıyan kadro sayısı. KOD kapalıyken yalnızca üst
+    öğrenim kodu (with_level) yazılır, gerisi silinir."""
+    posts = [(i, p) for i, p in enumerate(result.get("positions") or []) if isinstance(p, dict)]
     out = codes(result, certs, warning) if KOD else [([], [])] * len(posts)
     n = 0
-    for p, (taken, entries) in zip(posts, out):
+    for (i, p), (taken, entries) in zip(posts, out):
         p.pop("kodlu", None)
         p.pop("kod", None)
+        taken, entries = with_level(p, taken, entries, i, witness)
         if taken or entries:
             p["kodlu"], p["kod"] = taken, entries
             n += 1

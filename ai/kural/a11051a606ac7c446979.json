@@ -1,0 +1,263 @@
+{
+ "imza": "8402a9495aaa0eb0",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:25:23Z",
+ "maliyet": 0.076,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıllık eğitim veren hukuk, siyasal bilgiler, iktisat, işletme veya iktisadi ve idari bilimler fakültelerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmiş yükseköğretim kurumlarından mezun olmak.",
+    "kaynak": "En az dört yıllık yükseköğretim veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıllık eğitim veren mühendislik bölümlerinden kabul edilen on iki bölümden birinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmiş yükseköğretim kurumlarından mezun olmak.",
+    "kaynak": "20 (yirmi)'si ise mühendislik fakültelerinin aşağıda isimlerine yer verilen bölümlerinden mezun adaylar arasından seçilecektir",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 yılında yapılan KPSS'de P17, P18, P22, P23, P27, P28, P47 veya P48 puan türlerinin herhangi birinden 80 ve üzeri puan almış olmak.",
+    "kaynak": "KPSSP17, KPSSP18, KPSSP22, KPSSP23, KPSSP27, KPSSP28, KPSSP47 ve KPSSP48 puan türlerinin herhangi birinden 80 ve üzeri puan almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P17",
+         "P18",
+         "P22",
+         "P23",
+         "P27",
+         "P28",
+         "P47",
+         "P48"
+        ],
+        "en_az": 80,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 yılında yapılan KPSS'de P1, P2 veya P3 puan türlerinin herhangi birinden 80 ve üzeri puan almış olmak.",
+    "kaynak": "KPSSP1, KPSSP2 ve KPSSP3 puan türlerinin herhangi birinden 80 ve üzeri puan almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P1",
+         "P2",
+         "P3"
+        ],
+        "en_az": 80,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "yas",
+    "metin": "1 Ocak 2027 itibarıyla 35 yaşını doldurmamış olmak; yani 01.01.1992 tarihinde veya bu tarihten sonra doğmuş olmak.",
+    "kaynak": "35 yaşını doldurmamış olmak. (01.01.1992 tarihinde veya bu tarihten sonra doğmuş olmak.)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "askerlik",
+    "metin": "Erkek adayların askerlikle ilişiği olmamak (askerliğini yapmış, muaf veya tecilli olmak).",
+    "kaynak": "Erkek adaylar için askerlikle ilişiği olmamak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Daha önce Vergi Müfettiş Yardımcılığı Giriş Sınavı'na hiç katılmamış veya en fazla iki kez katılmış olmak.",
+    "kaynak": "Daha önce Vergi Müfettiş Yardımcılığı Giriş Sınavı'na katılmamış veya en fazla iki kez katılmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesindeki devlet memuru olma genel şartlarını taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinde yazılı nitelikleri haiz olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Sağlıkla ilgili olarak görevini devamlı yapmaya engel bir durumu olmamak.",
+    "kaynak": "Sağlıkla ilgili olarak görevini devamlı yapmaya engel bir durumu olmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Vergi Müfettişliği mesleğinin gerektirdiği nitelikleri ve Vergi Denetim Kurulu Yönetmeliği'ndeki şartları taşımak.",
+    "kaynak": "Vergi Müfettişliği mesleğinin gerektirdiği nitelikleri haiz bulunmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 1 Mart 2027 saat 09.00 ile 12 Mart 2027 saat 17.30 arasında e-Devlet veya Kariyer Kapısı üzerinden, istenen belgeleri yükleyerek yapmış olmak.",
+    "kaynak": "giriş sınavı duyurusunda belirtilen şartlara uygun olarak süresi içinde yapmış olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro ve bölüm listesi belgeyle uyumlu. Belge, sayılan fakülte ve bölümlere denkliği YÖK'çe kabul edilmiş yükseköğretim kurumlarının mezunlarını da kabul ediyor; bu ibare program adı vermediği için kurala yazılmadı. KPSS sıralaması (fakülte grubunda ilk 400, mühendislik grubunda ilk 100 aday) sıralama kuralı olduğu için şart olarak yazılmadı. Yaş şartında belgenin verdiği doğum tarihi (01.01.1992 ve sonrası) esas alındı. İptal veya düzeltme duyurusu yok."
+ }
+}

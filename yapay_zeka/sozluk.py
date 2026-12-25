@@ -245,7 +245,7 @@ def _merge(xs: list, ys: list) -> list:
 def restore(p: dict) -> dict:
     """Satırın ilandaki hali: önceki çevirinin izleri silinir (çeviri her zaman ilan yazımından başlar). Girdi değişmez."""
     q = copy.deepcopy(p)
-    for f in ("departments", "department_kpss", "education", "kpss_types", "other_conditions"):
+    for f in ("departments", "department_kpss", "education", "kpss_types", "other_conditions", "age_rule"):
         if f + "_ilan" in q:
             q[f] = q.pop(f + "_ilan")
     q.pop("sozluk", None)
@@ -501,15 +501,18 @@ def translate(rec: dict, d: Dictionary, now: str = None, day: str = None):
     for i, p in enumerate(posts):
         if isinstance(p, dict):
             posts[i] = with_twins(p, table)
-    # Kalıp çevirisi (kalip.py): sözlükten geçmiş satırların ve genel şartların cümleleri. Korunan okumaya dokunulmaz.
+    # Kalıp çevirisi (kalip.py): sözlükten geçmiş satırların ve genel şartların cümleleri. Korunan okumanın cümlelerine
+    # dokunulmaz, yalnızca olağan askerlik şartının genel cümlesi eklenir (12. kural).
     general_read = copy.deepcopy(new["result"].get("general_conditions"))
-    rules = [] if keep else kalip.apply(new["result"], d.vocab.cert_keys, BELGE_GERI)
+    import kural  # burada: kural.py bu dosyayı içe aktarır
+    seen_twice = kural.witness(rec)
+    rules = kalip.apply_protected(new["result"], seen_twice) if keep else kalip.apply(new["result"], d.vocab.cert_keys, BELGE_GERI, seen_twice)
     for i in sorted({x["satir"] for x in rules if x["satir"] is not None}):
         posts[i]["sozluk"] = dict(posts[i].get("sozluk") or {}, kalip=sorted({x["kural"] for x in rules if x["satir"] == i}))
-    # Kod dili (kod.py): kadroların şartları telefonun karşılaştıracağı kodlarla da yazılır (kod.KOD kapalıyken hiçbir şey
-    # yazılmaz). Mağazadaki eski sürümler bu alanları atlar; cümleler onlar için yerinde kalır.
+    # Kod dili (kod.py): kadroların şartları telefonun karşılaştıracağı kodlarla da yazılır (kod.KOD kapalıyken yalnızca üst
+    # öğrenim kodu, kod.UST_OGRENIM; korunan okumada da: kod hiçbir cümleyi değiştirmez). Mağazadaki eski sürümler bu alanları atlar.
     import kod  # burada: kod.py bu dosyayı içe aktarır
-    kod.apply(new["result"], d.vocab.certs, BELGE_GERI)
+    kod.apply(new["result"], d.vocab.certs, BELGE_GERI, seen_twice)
     general_rules = sorted({x["kural"] for x in rules if x["satir"] is None})
     marked = [p.get("sozluk") for p in posts if isinstance(p, dict) and p.get("sozluk")]
     new.pop("sozluk", None)
@@ -531,7 +534,9 @@ def translate(rec: dict, d: Dictionary, now: str = None, day: str = None):
         if shaped:
             new["sozluk"]["kalip"] = shaped
         if general_rules:
-            new["sozluk"].update(genel=general_rules, genel_ilan=general_read, genel_iz=trace(new["result"].get("general_conditions")))
+            # Genel şartı hiç olmayan okumada yedek boş listedir: yedeksiz kalırsa ikinci tur eklenen cümleyi ilanın sanır.
+            new["sozluk"].update(genel=general_rules, genel_ilan=general_read if isinstance(general_read, list) else [],
+                                 genel_iz=trace(new["result"].get("general_conditions")))
     same = new["result"]["positions"] == rec["result"]["positions"] and \
         new["result"].get("general_conditions") == rec["result"].get("general_conditions") and \
         {k: v for k, v in (new.get("sozluk") or {}).items() if k != "tarih"} == {k: v for k, v in (rec.get("sozluk") or {}).items() if k != "tarih"}

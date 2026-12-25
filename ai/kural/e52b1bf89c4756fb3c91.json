@@ -1,0 +1,449 @@
+{
+ "imza": "01b8b6e43b44b73b",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:25:19Z",
+ "maliyet": 0.0681,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Büro yönetimi, sekreterlik, yönetici asistanlığı veya ofis teknolojileri alanındaki kabul edilen ön lisans programlarının birinden mezun olmak.",
+    "kaynak": "Ofis Teknolojileri ve Yönetimi, Büro Hizmetleri ve Yönetici Asistanlığı ön lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Çalışma Ekonomisi ve Endüstri İlişkileri, Ekonometri, İktisat, İşletme, Maliye, Siyaset Bilimi ve Kamu Yönetimi veya Uluslararası İlişkiler lisans programlarının birinden mezun olmak.",
+    "kaynak": "Siyaset Bilimi ve Kamu Yönetimi, Uluslararası İlişkiler lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim (lise ve dengi) mezunu olmak.",
+    "kaynak": "Ortaöğretim (Lise ve dengi) mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ogrencilik",
+    "metin": "Yükseköğretim kurumlarında örgün öğretim öğrencisi olarak kaydı bulunmamak.",
+    "kaynak": "Yükseköğretim Kurumlarında örgün öğretim öğrencisi olarak aktif ve/veya pasif kaydı bulunmamak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenci_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ogrencilik",
+    "metin": "Yükseköğretim kurumlarında örgün öğretimde pasif öğrenci kaydı da (devam edilmeyen, silinmemiş kayıt) bulunmamak.",
+    "kaynak": "örgün öğretim öğrencisi olarak aktif ve/veya pasif kaydı bulunmamak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "cinsiyet",
+    "metin": "Erkek olmak.",
+    "kaynak": "DESTEK PERSONELİ DP01 Erkek 6",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "cinsiyet",
+    "metin": "Kadın olmak.",
+    "kaynak": "DESTEK PERSONELİ DP02 Kadın 2",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "deneyim",
+    "metin": "Temizlik alanında en az 1 yıl mesleki tecrübeye sahip olmak.",
+    "kaynak": "temizlik alanında en az 1 (bir) yıl mesleki tecrübeye sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "temizlik"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "temizlik"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "deneyim",
+    "metin": "Temizlik tecrübesini e-Devlet üzerinden alınacak barkodlu SGK Tescil ve Hizmet Dökümü ile belgelendirmek.",
+    "kaynak": "bu durumu e-Devlet üzerinden alınacak barkodlu SGK Tescil ve Hizmet Dökümü ile belgelendirmek",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "kpss",
+    "metin": "2026 KPSS (B) Grubu P93 puan türünden en az 60 puan almış olmak.",
+    "kaynak": "Ön lisans mezunları için 2026 KPSS (B) Grubu KPSSP93 puanı esas alınacaktır.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "kpss",
+    "metin": "2026 KPSS (B) Grubu P3 puan türünden en az 60 puan almış olmak.",
+    "kaynak": "Lisans mezunları için 2026 KPSS (B) Grubu KPSSP3 puanı esas alınacaktır.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "kpss",
+    "metin": "2026 KPSS (B) Grubu P94 puan türünden en az 60 puan almış olmak.",
+    "kaynak": "Ortaöğretim mezunları için 2026 KPSS (B) Grubu KPSSP94 puanı esas alınacaktır.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almamak.",
+    "kaynak": "Adayların herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almamaları gerekmektedir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesindeki devlet memurluğuna alınma genel şartlarını taşımak.",
+    "kaynak": "657 sayılı Kanunun 48 inci maddesinde belirtilen genel şartlar aranır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ozel",
+    "metin": "KHK ile kamu görevinden çıkarılmamış veya kamu görevine iadesi reddedilmemiş olmak.",
+    "kaynak": "Çeşitli KHK ile kamu görevinden çıkarılanlar ve kamu görevine iadesi reddedilenler başvuruda bulunamaz.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "Daha önce 4/B'li çalışıp sözleşmesi kurumca feshedilen, istisnalar dışında sözleşmesini kendisi fesheden veya yenilemeyen adaylar için fesih ya da bitiş tarihinden itibaren 1 yıl geçmiş olmak.",
+    "kaynak": "sözleşmenin bitiminden itibaren bir yıl geçmedikçe kurumların sözleşmeli personel pozisyonlarında istihdam edilemezler",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "ozel",
+    "metin": "Temizlik işini yapmaya engel herhangi bir sağlık sorunu bulunmamak.",
+    "kaynak": "Temizlik işini yapmalarına engel herhangi bir sağlık sorunu bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "ozel",
+    "metin": "Üniversite yönetiminin belirleyeceği yerlerde ve gerektiğinde vardiyalı olarak çalışabilmek.",
+    "kaynak": "üniversite yönetiminin belirleyeceği yerlerde ve gerektiğinde vardiyalı olarak görev yapacaklardır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "ozel",
+    "metin": "Bu ilandaki pozisyonlardan yalnızca birine başvurmak.",
+    "kaynak": "Adaylar yalnızca bir kadro pozisyonuna başvurabileceklerdir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "ozel",
+    "metin": "Yerleşmeye hak kazananlar için yapılacak arşiv araştırmasının sonucu olumlu olmak.",
+    "kaynak": "yapılacak olan arşiv araştırması sonucunun olumlu olması halinde kendileriyle sözleşme yapılacaktır",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     4,
+     5,
+     10,
+     13,
+     14,
+     15,
+     16,
+     19,
+     20
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     2,
+     4,
+     5,
+     11,
+     13,
+     14,
+     15,
+     16,
+     19,
+     20
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede DP01 ve DP02 için cinsiyet gösterilmemiş; belgede DP01 Erkek, DP02 Kadın. Bölüm listeleri belgeyle aynı. Belgede yaş ve askerlik şartı ayrıca yazılmamış, yalnızca 657 sayılı Kanunun 48. maddesine atıf var. Pasif öğrenci kaydı ayrı bir kontrol şartı olarak yazıldı."
+ }
+}

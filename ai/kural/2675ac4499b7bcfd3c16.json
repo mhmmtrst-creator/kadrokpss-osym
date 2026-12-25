@@ -1,0 +1,204 @@
+{
+ "imza": "e4d9f352890c23dd",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:25:19Z",
+ "maliyet": 0.0329,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Büro yönetimi, büro hizmetleri, sekreterlik ve yönetici asistanlığı alanındaki kabul edilen ön lisans programlarının birinden mezun olmak.",
+    "kaynak": "Büro Hizmetleri ve Yönetici Asistanlığı ön lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS (B) grubu sınavından P93 puan türünde en az 60 puan almış olmak.",
+    "kaynak": "2026 KPSS(P93); İlanda belirtilen KPSS puan türünde en az 60 puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "yas",
+    "metin": "Son başvuru tarihi olan 07.01.2027 itibarıyla 30 yaşını doldurmamış olmak (08.01.1997 ve sonraki tarihlerde doğmuş olmak).",
+    "kaynak": "İlanın son başvuru tarihi itibarıyla 30 yaşını doldurmamış olmak (08.01.1997 ve sonraki tarihlerde doğmuş olanlar başvuru yapabilir).",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1997-01-08"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerlikle ilişiği bulunmamak (askerliğini yapmış, tecilli ya da muaf olmak).",
+    "kaynak": "Erkek adaylar için askerlikle ilişkisi bulunmamak. (askerliğini yapmış, tecilli ya da muaf olmak).",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "kaynak": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48'inci maddesindeki genel memuriyet şartlarını taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanununun 48'inci maddesinde belirtilen şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Daha önce 4/B sözleşmesi kurumca feshedilmiş veya istisnalar dışında sözleşmesini kendisi tek taraflı feshetmiş olanlar için fesih tarihinden itibaren bir yıl geçmiş olmak.",
+    "kaynak": "fesih tarihinden itibaren bir yıl geçmedikçe kurumların sözleşmeli personel pozisyonlarında istihdam edilemezler.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Kamu görevinden herhangi bir nedenle çıkarılmamış olmak.",
+    "kaynak": "Kamu görevinden herhangi bir nedenle çıkarılmamış olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Yerleştirme için 7315 sayılı Kanun gereğince yapılacak arşiv araştırmasının sonucu olumlu olmak.",
+    "kaynak": "7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu hükümleri gereğince arşiv araştırması yapılacak ve sonucuna göre yerleştirme işlemi yapılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "belge",
+    "metin": "Mezuniyet bilgisi sisteme otomatik gelmeyen adayların mezuniyet belgesini, denkliği olan adayların denklik belgesini başvuru süresi içinde (24.12.2026-07.01.2027) Kariyer Kapısı'na yüklemesi gerekir.",
+    "kaynak": "istenilen belgelerin başvuru aşamasında sisteme yüklenmesinden başvuruda bulunan adaylar sorumludur.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Liste ile belge uyumlu; tek kadro var ve bölüm listesi aynı. En az 60 KPSS puanı şartı genel koşullarda değil, \"Önemli Notlar\" 3. maddede yazılı. Yaş şartı için belgede verilen doğum tarihi (08.01.1997 ve sonrası) esas alındı."
+ }
+}

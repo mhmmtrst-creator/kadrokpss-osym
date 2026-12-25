@@ -1,0 +1,515 @@
+{
+ "imza": "415f9f91d164b009",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:25:23Z",
+ "maliyet": 0.0845,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları ve 2547 sayılı Yükseköğretim Kanunu ile ilgili yönetmelikteki şartları taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesi, 2547 sayılı Yükseköğretim Kanunu ve bu kanuna dayalı olarak çıkartılan ilgili Yönetmelik",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "Samsun Üniversitesi Akademik Yükseltme ve Atama Ölçütleri Yönergesi'ndeki başvuru şartlarını (asgari koşulları) sağlamak.",
+    "kaynak": "Üniversitemiz Akademik Yükseltme ve Atama Ölçütleri Yönergesine göre başvuru şartlarını taşımadığı tespit edilen adayların başvuruları kabul edilmeyecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ozel",
+    "metin": "İlandaki kadrolardan yalnızca birine başvurmak; birden çok kadroya başvuranların tüm başvuruları geçersiz sayılır.",
+    "kaynak": "Adaylar kadro ilanlarından sadece birine başvuru yapabilir. Birden çok kadro ilanına başvuru yaptığı tespit edilen adayların tüm başvuruları geçersiz sayılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "akademik",
+    "metin": "Doktora veya doçentlik unvanı yurt dışından alınmışsa denkliğinin Üniversitelerarası Kurul tarafından onaylanmış olması.",
+    "kaynak": "Doktora ve Doçent ünvanı yurtdışından alınmış ise denkliğinin Üniversitelerarası Kurul tarafından onaylandığını gösterir belgenin eklenmesi gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "dil",
+    "metin": "Başvuruda yabancı dil belgesi sunmak (ilanda dil veya en az puan yazılmamıştır).",
+    "kaynak": "Yabancı dil belgesi",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "Doçent unvanını almamış olmak; doçent unvanı olanlar Dr. Öğretim Üyesi kadrolarına başvuramaz.",
+    "kaynak": "Doçent ünvanını almış adaylar Dr. Öğretim Üyesi kadrolarına başvuramaz.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "Bilgisayar Mühendisliği veya Yazılım Mühendisliği alanında doktora yapmış olmak.",
+    "kaynak": "Bilgisayar Mühendisliği veya Yazılım Mühendisliği alanında doktora yapmış olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "Yazılım tanımlı ağlarda (SDN) dağıtık hizmet engelleme (DDoS) saldırılarının makine öğrenmesi ve derin öğrenme yöntemleriyle tespiti konularında SCI veya SCI-Expanded kapsamındaki dergilerde yayımlanmış çalışmaları olmak.",
+    "kaynak": "yazılım tanımlı ağlarda (SDN) dağıtık hizmet engelleme (DDoS) saldırılarının makine öğrenmesi ve derin öğrenme yöntemleriyle tespiti konularında SCI veya SCI-Expanded kapsamındaki dergilerde yayımlanmış çalışmaları olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Hesaplamalı Bilimler alanında doktora yapmış olmak.",
+    "kaynak": "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Hesaplamalı Bilimler alanında doktora yapmış olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Hesaplamalı Bilimler"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "akademik",
+    "metin": "Nesnelerin İnterneti (IoT) ve siber-fiziksel sistemlerde güvenlik, risk ve zafiyet analizi ile saldırı yolu tespiti konularında SCI veya SCI-Expanded kapsamındaki dergilerde yayımlanmış çalışmaları olmak.",
+    "kaynak": "siber-fiziksel sistemlerde güvenlik, risk ve zafiyet analizi ile saldırı yolu tespiti konularında SCI veya SCI-Expanded kapsamındaki dergilerde yayımlanmış çalışmaları olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "Doktora derecesini İşletme, Uluslararası Ticaret veya Uluslararası Ticaret ve İşletmecilik alanlarının birinden almış olmak.",
+    "kaynak": "Doktora derecesini İşletme, Uluslararası Ticaret veya Uluslararası Ticaret ve İşletmecilik alanlarının birinden almış olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İşletme",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve İşletmecilik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "akademik",
+    "metin": "Uluslararası ticaret ve işletmecilik konularında çalışmalar yapmış olmak.",
+    "kaynak": "uluslararası ticaret ve işletmecilik konularında çalışmalar yapmış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "TÜBİTAK destekli bilimsel araştırma projesinde yürütücü olarak görev almış olmak.",
+    "kaynak": "Ayrıca TÜBİTAK destekli bilimsel araştırma projesinde yürütücü olarak görev almış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "akademik",
+    "metin": "Üroloji Anabilim Dalındaki Dr. Öğretim Üyesi kadrosu için tıpta uzmanlık veya doktora derecesine sahip olmak.",
+    "kaynak": "Tıp Fakültesi Cerrahi Tıp Bilimleri Üroloji Dr. Öğr. Üyesi",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK",
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Üreter yaralanması ve aşırı aktif mesane konularında SCI ve SCI-Expanded kapsamlı dergilerde yayımlanmış çalışmaları olmak.",
+    "kaynak": "Üreter yaralanması ve aşırı aktif mesane konularında SCI ve SCI-Expended kapsamlı dergilerde yayınlanmış çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "belge",
+    "metin": "Avrupa Üroloji Kurulu tarafından verilen Fellow of the European Board of Urology (FEBU) unvanına sahip olmak.",
+    "kaynak": "Avrupa Üroloji Kurulu tarafından verilen Fellow of the European Board of Urology (FEBU) ünvanına sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Fellow of the European Board of Urology (FEBU) ünvanı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Aile Hekimliği alanında almış olmak.",
+    "kaynak": "Doçentlik ünvanını Aile Hekimliği alanında almış olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Aile Hekimliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "Evde sağlık hizmetleri ve palyatif bakım konularında SCI veya SCI-Expanded kapsamlı dergilerde yayımlanmış çalışmaları olmak.",
+    "kaynak": "evde sağlık hizmetleri ve palyatif bakım konularında SCI veya SCI-Expanded kapsamlı dergilerde yayımlanmış çalışmaları olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "akademik",
+    "metin": "Geleneksel ve tamamlayıcı tıp uygulamaları ve akılcı ilaç kullanımı konularında SCI veya SCI-Expanded kapsamındaki dergilerde yayımlanmış çalışmaları olmak.",
+    "kaynak": "geleneksel ve tamamlayıcı tıp uygulamaları ve akılcı ilaç kullanımı konularında SCI veya SCI-Expanded kapsamındaki dergilerde yayımlanmış çalışmaları olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlık derecesine sahip olmak (kadro, Pediyatrik Endokrinoloji yan dal uzmanı istemektedir).",
+    "kaynak": "Pediyatrik Endokrinoloji yandal uzmanı olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "akademik",
+    "metin": "Uzmanlığın Pediyatrik Endokrinoloji yan dalında olması.",
+    "kaynak": "Pediyatrik Endokrinoloji yandal uzmanı olup",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 22,
+    "baslik": "akademik",
+    "metin": "Çocukluk çağında hiperprolaktinemi ile prolaktinomaların tanı, izlem ve tedavisi konularında çalışmalar yapmış olmak.",
+    "kaynak": "çocukluk çağında hiperprolaktinemi ile prolaktinomaların tanı, izlem ve tedavisi konularında çalışmalar yapmış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 23,
+    "baslik": "akademik",
+    "metin": "Tıp Tarihi ve Etik, Deontoloji veya Sağlık alanında doktora yapmış olmak.",
+    "kaynak": "Tıp Tarihi ve Etik, Deontoloji veya Sağlık alanında doktora yapmış olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Tıp Tarihi ve Etik",
+         "Deontoloji",
+         "Sağlık"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "akademik",
+    "metin": "Sağlıkta yapay zekâ ve sağlık okuryazarlığı konularında SSCI veya SCI-Expanded dergilerde yayımlanmış çalışmaları olmak.",
+    "kaynak": "sağlıkta yapay zekâ, sağlık okuryazarlığı konularında SSCI veya SCI-Expanded dergilerde yayımlanmış çalışmaları olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     9,
+     10
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     17,
+     18
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     17,
+     19
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     20,
+     21,
+     22
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     23,
+     24
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro listesi belgeyle uyuşuyor (8 kadro). 2026-10/4 (Üroloji) için ilanda öğrenim şartı açıkça yazılmamış; tıpta uzmanlık veya doktora şartı unvan ve anabilim dalından çıkarıldı, alanın Üroloji olması ayrıca doğrulanmalı. 2026-10/8'de \"Sağlık alanında doktora\" ifadesi geniş; hangi doktora programlarını kapsadığı belirsiz. Yabancı dil belgesi isteniyor, ancak dil ve en az puan yazılmamış. Başvuru süresi ilanda Resmî Gazete'de yayımdan itibaren 15 gün olarak geçiyor; tarih belgede yok."
+ }
+}

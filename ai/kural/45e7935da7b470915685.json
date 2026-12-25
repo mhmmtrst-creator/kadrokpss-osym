@@ -1,0 +1,171 @@
+{
+ "imza": "17e7b3db49401b14",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:25:23Z",
+ "maliyet": 0.051,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, memuriyete engel mahkûmiyeti bulunmamak gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinde yer alan genel şartları taşıması",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıllık lisans eğitimi veren iktisat, siyasal bilgiler, işletme, iktisadi ve idari bilimler fakültelerinden ya da bunlara denkliği YÖK tarafından kabul edilen yurt içi veya yurt dışındaki öğretim kurumlarından birini bitirmiş olmak.",
+    "kaynak": "En az dört yıllık lisans eğitimi veren iktisat, siyasal bilgiler, işletme, iktisadi ve idarî bilimler fakültelerinden ya da bunlara denkliği",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 yıllarında yapılan KPSS'de P48 puan türünden 80 ve üzerinde puan almış olmak.",
+    "kaynak": "2025 veya 2026 yıllarında yapılan Kamu Personel Seçme Sınavı (KPSS) sonuçları esas alınmak kaydıyla KPSSP48 puan türünden 80 (seksen) ve üzerinde",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P48"
+        ],
+        "en_az": 80,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "yas",
+    "metin": "1 Ocak 2027 itibarıyla 35 yaşını doldurmamış olmak (01/01/1992 tarihinde veya bu tarihten sonra doğmuş olmak).",
+    "kaynak": "35 (otuz beş) yaşını doldurmamış olması (01/01/1992 tarihinde veya bu tarihten sonra doğmuş olmak)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Hazine ve Maliye Müfettiş Yardımcılığı giriş sınavına daha önce hiç katılmamış veya en fazla iki kez katılmış olmak.",
+    "kaynak": "Daha önce giriş sınavına katılmamış veya en fazla iki kez katılmış olması",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "Sağlıkla ilgili olarak görevini devamlı yapmaya engel bir durumu olmamak.",
+    "kaynak": "Sağlıkla ilgili olarak görevini devamlı yapmaya engel bir durumunun olmaması",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerlikle ilişiği olmamak (askerliğini yapmış, muaf ya da tecilli olmak).",
+    "kaynak": "Erkek adaylar için askerlikle ilişiğinin olmaması",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 4 Ocak 2027 saat 08.30 ile 15 Ocak 2027 saat 23.59 arasında Kariyer Kapısı Platformu (e-Devlet) üzerinden, istenen belgeleri yükleyerek eksiksiz tamamlamış olmak.",
+    "kaynak": "Süresi içinde belirtilen şartlara uygun olarak başvurmuş olması",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro listesi belgeyle uyumlu. Belge, sayılan fakültelere denkliği YÖK tarafından kabul edilen yurt içi veya yurt dışı öğretim kurumlarının mezunlarını da kabul ediyor; bu kısım bölüm listesinde ad olarak yer almıyor, bu durumdaki adaylar denklik belgesiyle başvurabilir. En yüksek puanlı ilk 120 aday arasına girme kuralı sıralama olduğu için şart olarak yazılmadı."
+ }
+}

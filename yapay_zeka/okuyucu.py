@@ -1754,6 +1754,8 @@ def read_and_publish(a) -> None:
     try:
         run(client, state, listings, a.bekle, portal=not a.sayfa)
         dictionary_pass(state)
+        if not a.sayfa:
+            rule_pass(client, state, listings)
     except Exception as e:  # the message never carries the key
         print("Okuma yarıda kaldı:", KEY.sub("[ANAHTAR]", f"{type(e).__name__}: {e}")[:300])
         health(state, False, f"okuma yarıda kaldı: {type(e).__name__}: {e}")
@@ -1776,6 +1778,20 @@ def dictionary_pass(state: dict) -> list:
     if changed:
         save_state(state)
         print(f"Sözlük: {len(changed)} okuma telefonun kelimelerine çevrildi")
+    return changed
+
+
+def rule_pass(client, state: dict, listings: list) -> bool:
+    """Kural dili (kural_is.py, 2026-12-25): ilanın şartları ikinci, bağımsız okumayla kural olarak yazılır ve okumaya bağlanır;
+    kural.KURAL kapalıyken hiçbir şey yapmaz. Hatası okumayı ve yüklemeyi durdurmaz. Okuma dosyası değiştiyse True."""
+    try:
+        import kural_is
+        changed = kural_is.step(client, listings, state["listings"])
+    except Exception as e:  # noqa: BLE001
+        print(f"Kural işi çalışmadı: {KEY.sub('[ANAHTAR]', clean(f'{type(e).__name__}: {e}'))[:160]}")
+        return False
+    if changed:
+        save_state(state)
     return changed
 
 

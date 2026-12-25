@@ -13,6 +13,8 @@ okumasının anahtarı kept()'in "okuma" sözlüğünde durur; sayfa yeniden ind
 Okuyucunun kendi durumu (prev) bu ilanları görmez: without() listeyi okurken ayırır, into() yazarken ekler. e-Şube'deki sayfası
 okunmuş ama kendi okuması henüz yapılmamış ilanın e-Şube kaydı ve e-Şube'de görülmüş numaralar ayrı dosyada durur (kept():
 ai/iskur/ek-sayfa.json): sayfa bir kez indirilir, e-Şube'nin kaldırdığı ilan geri gelmez.
+Kural dili (2026-12-25): ekin okumasının kuralları ai/iskur/kural/<anahtar>.json'daki yanıttan bağlanır (uygunluk.with_answer). Yanıtı
+olmayan ek eski yolundan okunur: yeni ek eklenince yanıtı da okutulur.
 """
 from __future__ import annotations
 
@@ -135,7 +137,8 @@ def into(doc: dict, now: dt.datetime, side=None) -> dict:
             used.add(e["reading"])
     out = dict(doc, jobs=jobs)
     if used:
-        out["readings"] = {**(doc.get("readings") or {}), **{k: ek["readings"][k] for k in used}}
+        import uygunluk
+        out["readings"] = {**(doc.get("readings") or {}), **{k: uygunluk.with_answer(ek["readings"][k], k) for k in used}}
     return out
 
 

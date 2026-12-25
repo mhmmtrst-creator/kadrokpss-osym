@@ -1,0 +1,1721 @@
+{
+ "imza": "a2c1edb4761229a2",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:25:25Z",
+ "maliyet": 0.1763,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesindeki genel memuriyet şartlarını taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinde belirtilen şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "yas",
+    "metin": "Sınavın yapıldığı yılın ocak ayının birinci günü (01.01.2027) itibarıyla 35 yaşını doldurmamış olmak.",
+    "kaynak": "Araştırma görevlisi kadrosuna başvurabilmek için sınavın yapıldığı yılın ocak ayının birinci günü itibariyle otuz beş yaşını doldurmamış olmak gerekmektedir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 35,
+        "gun": "2027-01-01",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "dil",
+    "metin": "YDS'den veya eşdeğerliği kabul edilen bir yabancı dil sınavından en az 80 puan almış olmak.",
+    "kaynak": "Yabancı Dil Puanı 80; Yabancı dil sınavı sonuç belgesi (YDS veya eşdeğerliği kabul edilen bir sınavdan muadili puanı gösteren belge)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 80,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS veya eşdeğerliği kabul edilen sınav",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "dil",
+    "metin": "YDS'den veya eşdeğerliği kabul edilen bir yabancı dil sınavından en az 75 puan almış olmak.",
+    "kaynak": "Yabancı Dil Puanı 75; Yabancı dil sınavı sonuç belgesi (YDS veya eşdeğerliği kabul edilen bir sınavdan muadili puanı gösteren belge)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 75,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS veya eşdeğerliği kabul edilen sınav",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "akademik",
+    "metin": "ALES sayısal puan türünde en az 70 puan almış olmak veya yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış ya da çalışıyor olmak (ALES muafiyeti dilekçeyle istenir, puan 70 sayılır).",
+    "kaynak": "SAY:70; Yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlar ALES muafiyetinden yararlanmayı talep edebilir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "ALES sayısal puan türünde en az 75 puan almış olmak veya yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış ya da çalışıyor olmak (ALES muafiyeti dilekçeyle istenir, puan 70 sayılır).",
+    "kaynak": "SAY:75; Yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlar ALES muafiyetinden yararlanmayı talep edebilir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 75,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "ALES sayısal puan türünde en az 80 puan almış olmak veya yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış ya da çalışıyor olmak (ALES muafiyeti dilekçeyle istenir, puan 70 sayılır).",
+    "kaynak": "SAY:80; Yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlar ALES muafiyetinden yararlanmayı talep edebilir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 80,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "ALES eşit ağırlık puan türünde en az 70 puan almış olmak veya yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış ya da çalışıyor olmak (ALES muafiyeti dilekçeyle istenir, puan 70 sayılır).",
+    "kaynak": "EA:70; Yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlar ALES muafiyetinden yararlanmayı talep edebilir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "ALES sonuç belgesinin geçerli olması gerekir; belge, sonuçların açıklandığı tarihten itibaren 5 yıl geçerlidir.",
+    "kaynak": "ALES sonuç belgesi (Sonuçların açıklanma tarihinden itibaren 5 yıl geçerlidir).",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Adaylar ilan edilen kadrolardan yalnızca birine başvurabilir.",
+    "kaynak": "Adaylar ilan edilen kadrolardan yalnızca birine başvuruda bulunabilir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ogrenim",
+    "metin": "Diplomasını yurt dışından alanların denklik belgesine sahip olması gerekir.",
+    "kaynak": "Diploma örnekleri ve yurt dışından alınan diplomalar için denklik belgesi",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Başvuru, eksiksiz belgelerle en geç 29.12.2026 tarihine kadar ilgili bölüme şahsen veya posta yoluyla yapılmalıdır; postadaki gecikmeler kabul edilmez.",
+    "kaynak": "Süresi içinde yapılmayan başvurular, eksik belgeli dosyalar ve posta ile yapılacak başvurularda postadaki gecikmeler nedeniyle son başvuru tarihinden sonra ulaşan başvurular kabul edilmeyecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ogrenim",
+    "metin": "En az lisans mezunu olmak (lisans bölümü için sınırlama yoktur; lisansüstü öğrencisi olma şartı ayrıca aranır).",
+    "kaynak": "Anabilim Dalı tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "ogrenim",
+    "metin": "Kimya Bölümü veya Kimya Öğretmenliği Bölümü lisans mezunu olmak.",
+    "kaynak": "Kimya Bölümü veya Kimya Öğretmenliği Bölümü lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Kimya",
+         "Kimya Öğretmenliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yapay Zeka Mühendisliği veya Elektrik-Elektronik Mühendisliği Bölümü lisans mezunu olmak.",
+    "kaynak": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yapay Zeka Mühendisliği veya Elektrik-Elektronik Mühendisliği Bölümü lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "ogrenim",
+    "metin": "Endüstri Mühendisliği Bölümü lisans mezunu olmak.",
+    "kaynak": "Endüstri Mühendisliği Bölümü lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Endüstri Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "ogrenim",
+    "metin": "Havacılık ve Uzay Mühendisliği Bölümü lisans mezunu olmak.",
+    "kaynak": "Havacılık ve Uzay Mühendisliği Bölümü lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Havacılık ve Uzay Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "ogrenim",
+    "metin": "İnşaat Mühendisliği Bölümü lisans mezunu olmak.",
+    "kaynak": "İnşaat Mühendisliği Bölümü lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "İnşaat Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "baslik": "ogrenim",
+    "metin": "Makina Mühendisliği Bölümü lisans mezunu olmak.",
+    "kaynak": "Makina Mühendisliği Bölümü lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Makina Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "ogrenim",
+    "metin": "Metalurji ve Malzeme Mühendisliği Bölümü lisans mezunu olmak.",
+    "kaynak": "Metalurji ve Malzeme Mühendisliği Bölümü lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Metalurji ve Malzeme Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "ogrenim",
+    "metin": "Kimya Mühendisliği Bölümü lisans mezunu olmak.",
+    "kaynak": "Kimya Mühendisliği Bölümü lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Kimya Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "ogrenim",
+    "metin": "Endüstriyel Tasarım veya Endüstri Ürünleri Tasarımı Bölümü lisans mezunu olmak.",
+    "kaynak": "Endüstriyel Tasarım veya Endüstri Ürünleri Tasarımı Bölümü lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Endüstriyel Tasarım",
+         "Endüstri Ürünleri Tasarımı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "baslik": "akademik",
+    "metin": "Biyoloji Anabilim Dalında tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "kaynak": "Biyoloji Anabilim Dalı tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Biyoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Biyoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "akademik",
+    "metin": "Kimya Anabilim Dalında tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "kaynak": "Kimya Anabilim Dalı tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kimya"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kimya"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "baslik": "akademik",
+    "metin": "Matematik Anabilim Dalında tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "kaynak": "Matematik Anabilim Dalı tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Matematik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Matematik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "akademik",
+    "metin": "Bilgisayar Mühendisliği, Robotik veya Yapay Zeka Mühendisliği Anabilim Dalında tezli yüksek lisans öğrencisi ya da Bilgisayar Mühendisliği veya Robotik Anabilim Dalında doktora öğrencisi olmak.",
+    "kaynak": "Bilgisayar Mühendisliği, Robotik, Yapay Zeka Mühendisliği Anabilim Dalı tezli yüksek lisans veya Bilgisayar Mühendisliği, Robotik Anabilim Dalı doktora öğrencisi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Robotik",
+         "Yapay Zeka Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Robotik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "baslik": "akademik",
+    "metin": "Elektrik-Elektronik Mühendisliği Anabilim Dalında tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "kaynak": "Elektrik-Elektronik Mühendisliği Anabilim Dalı tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Elektrik-Elektronik Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Elektrik-Elektronik Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "akademik",
+    "metin": "Endüstri Mühendisliği veya Yöneylem Araştırması Anabilim Dalında tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "kaynak": "Endüstri Mühendisliği veya Yöneylem Araştırması Anabilim Dalı tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Endüstri Mühendisliği",
+         "Yöneylem Araştırması"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Endüstri Mühendisliği",
+         "Yöneylem Araştırması"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "baslik": "akademik",
+    "metin": "Havacılık ve Uzay Mühendisliği Anabilim Dalında tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "kaynak": "Havacılık ve Uzay Mühendisliği Anabilim Dalı tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Havacılık ve Uzay Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Havacılık ve Uzay Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "baslik": "akademik",
+    "metin": "İnşaat Mühendisliği Anabilim Dalında (Yapı Mühendisliği Alanı) tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "kaynak": "İnşaat Mühendisliği Anabilim Dalı Yapı Mühendisliği Alanı tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İnşaat Mühendisliği",
+         "Yapı Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İnşaat Mühendisliği",
+         "Yapı Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "akademik",
+    "metin": "İnşaat Mühendisliği Anabilim Dalındaki tezli yüksek lisans veya doktora öğreniminin Yapı Mühendisliği alanında olması gerekir.",
+    "kaynak": "İnşaat Mühendisliği Anabilim Dalı Yapı Mühendisliği Alanı tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 32,
+    "baslik": "akademik",
+    "metin": "İnşaat Mühendisliği Anabilim Dalında (Geoteknik Mühendisliği Alanı) tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "kaynak": "İnşaat Mühendisliği Anabilim Dalı Geoteknik Mühendisliği Alanı tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İnşaat Mühendisliği",
+         "Geoteknik Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İnşaat Mühendisliği",
+         "Geoteknik Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "baslik": "akademik",
+    "metin": "İnşaat Mühendisliği Anabilim Dalındaki tezli yüksek lisans veya doktora öğreniminin Geoteknik Mühendisliği alanında olması gerekir.",
+    "kaynak": "İnşaat Mühendisliği Anabilim Dalı Geoteknik Mühendisliği Alanı tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 34,
+    "baslik": "akademik",
+    "metin": "Makina Mühendisliği Anabilim Dalında tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "kaynak": "Makina Mühendisliği Anabilim Dalı tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Makina Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Makina Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 35,
+    "baslik": "akademik",
+    "metin": "Metalurji ve Malzeme Mühendisliği Anabilim Dalında tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "kaynak": "Metalurji ve Malzeme Mühendisliği Anabilim Dalı tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Metalurji ve Malzeme Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Metalurji ve Malzeme Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "baslik": "akademik",
+    "metin": "Kimya Mühendisliği Anabilim Dalında tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "kaynak": "Kimya Mühendisliği Anabilim Dalı tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kimya Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kimya Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 37,
+    "baslik": "akademik",
+    "metin": "Endüstriyel Tasarım veya Endüstri Ürünleri Tasarımı Anabilim Dalında tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "kaynak": "Endüstriyel Tasarım veya Endüstri Ürünleri Tasarımı Anabilim Dalı tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Endüstriyel Tasarım",
+         "Endüstri Ürünleri Tasarımı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Endüstriyel Tasarım",
+         "Endüstri Ürünleri Tasarımı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     9,
+     10,
+     11,
+     12,
+     13,
+     23
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     9,
+     10,
+     11,
+     12,
+     14,
+     24
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     4,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     25
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     7,
+     9,
+     10,
+     11,
+     12,
+     15,
+     26
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     4,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     27
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     4,
+     7,
+     9,
+     10,
+     11,
+     12,
+     16,
+     28
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     7,
+     9,
+     10,
+     11,
+     12,
+     17,
+     29
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     9,
+     10,
+     11,
+     12,
+     18,
+     30,
+     31
+    ]
+   },
+   {
+    "no": 8,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     9,
+     10,
+     11,
+     12,
+     18,
+     32,
+     33
+    ]
+   },
+   {
+    "no": 9,
+    "sartlar": [
+     1,
+     2,
+     4,
+     7,
+     9,
+     10,
+     11,
+     12,
+     19,
+     34
+    ]
+   },
+   {
+    "no": 10,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     9,
+     10,
+     11,
+     12,
+     20,
+     35
+    ]
+   },
+   {
+    "no": 11,
+    "sartlar": [
+     1,
+     2,
+     4,
+     6,
+     9,
+     10,
+     11,
+     12,
+     21,
+     36
+    ]
+   },
+   {
+    "no": 12,
+    "sartlar": [
+     1,
+     2,
+     4,
+     8,
+     9,
+     10,
+     11,
+     12,
+     22,
+     37
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro listesi belgeyle uyumlu (13 kadro, 30 kişi); listede bölüm bilgisi yoktu, lisans bölümleri belgeden yazıldı. ALES muafiyetinde puan 70 sayılıyor; en az 75 veya 80 isteyen kadrolarda (II-3, II-4, II-5, II-6, II-7, II-10, II-12) muafların kabul edilip edilmeyeceği belgede açık değil, muafiyet yolu genel hükme göre yazıldı. II-1, II-3 ve II-5 için lisans bölümü belirtilmemiş; lisans mezuniyeti lisansüstü öğrenciliğinden çıkarıldı. Yabancı dilin hangi dil olduğu yazılmamış. Askerlik ayrı bir şart olarak yazılmamış, yalnızca istenen belgelerde erkekler için terhis veya tecil belgesi geçiyor. II-8 ve II-9'da alan (Yapı, Geoteknik) ayrıca kontrol şartı olarak yazıldı."
+ }
+}

@@ -1,0 +1,330 @@
+{
+ "imza": "d41858abae672651",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:24:07Z",
+ "maliyet": 0.0922,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Fakülte veya 4 yıllık yüksekokul mezunu olmak (her bölüm kabul edilir).",
+    "kaynak": "e) Fakülte veya 4 yıllık yüksekokul mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "kpss",
+    "metin": "6 Eylül 2026 tarihli KPSS'den, P3 puan türünde en az 70 puan almış olmak.",
+    "kaynak": "KPSSP3 puan türünden en az 70 puan. KPSS Puanının Geçerlilik Yılı: 6 Eylül 2026 tarihli Kamu Personeli Seçme Sınavı.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "yas",
+    "metin": "18 yaşını tamamlamış olmak.",
+    "kaynak": "c) 18 yaşını tamamlamış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": 18,
+        "en_cok": null,
+        "gun": "",
+        "ek": "doldurmus",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "yas",
+    "metin": "03/05/2001 ve sonrasında doğmuş olmak (kursun başlayacağı 03/05/2027 tarihinde 27 yaşından gün almamış olmak).",
+    "kaynak": "03/05/2027 tarihi itibariyle, 27 yaşından gün almamış olmak (03/05/2001 ve sonrasında doğmuş olmak.)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "2001-05-03"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak ya da askerliğini yapmış, erteletmiş veya yedek sınıfa geçirilmiş olmak.",
+    "kaynak": "askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş bulunmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI",
+         "CAGI_GELMEMIS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "dil",
+    "metin": "İngilizce yabancı dil sınavından en az C düzeyinde (YDS'de en az 70) puan veya ÖSYM'nin eşdeğer saydığı bir sınavdan buna denk puan almış olmak.",
+    "kaynak": "İngilizce Yabancı Dil Sınavından en az ‘C’ düzeyinde puan aldığını belgelemek (ÖSYM Başkanlığı tarafından yayımlanan eşdeğerlik tablosunda belirlenen",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS veya ÖSYM'nin eşdeğerliğini kabul ettiği sınavlar",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "dil",
+    "metin": "İngilizce sınav belgesinin son başvuru tarihi olan 06.01.2027 itibarıyla son beş yıl içinde alınmış olması (06.01.2022 tarihinden sonraki belgeler geçerlidir).",
+    "kaynak": "Son başvuru tarihi itibarıyla, son beş yıl içerisinde (06.01.2022 tarihinden sonraki belgeler geçerlidir.)",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "belge",
+    "metin": "Hava trafik kontrolör lisansına sahip olmak.",
+    "kaynak": "a) Geçerli bir hava trafik kontrolör lisansına sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Hava trafik kontrolör lisansı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "belge",
+    "metin": "Hava trafik kontrolör lisansının geçerli (SHY 65-01 Hava Trafik Kontrol Hizmetleri Personeli Lisans ve Derecelendirme Yönetmeliği'ne uygun) olması.",
+    "kaynak": "Geçerli bir hava trafik kontrolör lisansına sahip olmak (Bknz.: “SHY 65-01 Hava Trafik Kontrol Hizmetleri Personeli Lisans ve Derecelendirme Yönetmeliği”)",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Daha önce disiplin, başarısızlık veya idari nedenlerle hava trafik kontrol kursuyla ya da DHMİ Genel Müdürlüğüyle ilişiği kesilmemiş olmak.",
+    "kaynak": "b) Daha önce disiplin, başarısızlık ve idari yönden kursla veya Genel Müdürlükle ilişiği kesilmemek.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Türk vatandaşı olmak.",
+    "kaynak": "a) Türk Vatandaşı olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Kamu haklarından mahrum bulunmamak.",
+    "kaynak": "b) Kamu haklarından mahrum bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Taksirli suçlar hariç, ağır hapis cezasından veya affa uğramış olsa bile Devletin şahsiyetine karşı suçlardan, zimmet, rüşvet, hırsızlık, dolandırıcılık, sahtecilik gibi yüz kızartıcı suçlardan, kaçakçılık, ihaleye fesat karıştırma veya Devlet sırlarını açığa vurmadan hükümlü bulunmamak.",
+    "kaynak": "d) Taksirli suçlar hariç olmak üzere, ağır hapis veyahut affa uğramış olsalar bile Devletin şahsiyetine karşı işlenen suçlarla, zimmet, ihtilas, irtikap, rüşvet",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "Sözlü sınav aşamasında, yetkili bir hastaneden Havacılık Sağlık Talimatı'na (SHT-MED) göre düzenlenen Sınıf 3 Sağlık Sertifikası almak.",
+    "kaynak": "Havacılık Sağlık Talimatı (SHT-MED) hükümlerine göre yetkili hastane tarafından düzenlenecek Sınıf 3 Sağlık Sertifikası almak (Sözlü Sınav aşamasında",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ozel",
+    "metin": "Sesli iletişimde yanlış anlamalara veya aksamalara yol açabilecek belirgin aksan veya lehçe, peltek konuşma, gizli kekemelik ve aşırı heyecan sahibi olmamak; bu durum sınav komisyonunca tespit edilir.",
+    "kaynak": "yanlış anlamalara ve aksamalara yol açabilecek belirgin bir aksan veya lehçe, dilde pelteklik, gizli kekemelik ve aşırı heyecan sahibi olmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "399 sayılı KHK'ye tabi sözleşmeli personel olarak görev yapan veya yapmış olanların, mevzuattaki istisnalar dışında, bulundukları pozisyonda 06.01.2027 itibarıyla 3 yıllık hizmet süresini tamamlamış olması.",
+    "kaynak": "belirtilen istisnalar hariç olmak üzere bulunduğu pozisyondan son başvuru tarihi itibarıyla üç (3) yıllık hizmet süresini tamamlamadıkça başvuruları geçersiz sayılarak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "kpss",
+    "metin": "Merkezi yerleştirmeyle B grubu bir kadro veya pozisyona yerleştirilmiş olanlar, o yerleştirmede kullanılan KPSS puanıyla başvuramaz.",
+    "kaynak": "merkezi yerleştirme sonucu B grubuna ait herhangi bir kadro veya pozisyona yerleştirilen adaylar, yerleştirmelerine esas alınan puanla başvuruda bulunamazlar",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 30.12.2026 ile 06.01.2027 saat 17.00 arasında Kariyer Kapısı üzerinden, istenen belgeleri eksiksiz yükleyerek yapmak; şahsen veya postayla başvuru kabul edilmez.",
+    "kaynak": "süresi içinde (06.01.2027 günü saat 17.00’a kadar) yapılmayan başvurular dikkate alınmayacaktır. Adayların talep edilen bütün belgeleri sisteme eksiksiz yüklemeleri gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede kişi sayıları yok ve görev yerleri eksik: belgede Asistan için 10 yerde 11, Stajyer için 13 yerde 19 pozisyon var. Dil şartı belgede yalnızca 'en az C düzeyi' olarak yazılı; YDS karşılığı 70 puan olarak alındı. YÖKDİL'in kabul edilip edilmediği belgede açıkça yazmıyor, yalnızca ÖSYM eşdeğerlik tablosuna atıf var. 18 yaş şartının hangi gün itibarıyla aranacağı belirtilmemiş. Asistan kadrosu için üst yaş sınırı yazılmamış."
+ }
+}

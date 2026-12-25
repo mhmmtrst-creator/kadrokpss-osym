@@ -1,0 +1,303 @@
+{
+ "imza": "1ce3c1a18c040d30",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:25:25Z",
+ "maliyet": 0.0532,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (vatandaşlık, kamu haklarından mahrum olmamak, mahkûmiyet bulunmaması gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesindeki şartları sağlamaları gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "2547 sayılı Kanun ve ilgili yönetmeliklerdeki öğretim üyeliği şartları ile ODTÜ'nün Öğretim Üyesi Atama ve Yükseltme Kriterleri'ndeki asgari kriterleri sağlamak.",
+    "kaynak": "Üniversitemiz \"Öğretim Üyesi Atama ve Yükseltme Kriterleri\"nde belirtilen minimum kriterleri",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "dil",
+    "metin": "İngilizceden YDS, ÜDS, KPDS veya YÖKDİL'den en az 85 puan ya da eşdeğerliği kabul edilen uluslararası bir sınavdan bunun karşılığı puan almış olmak.",
+    "kaynak": "(YDS), (ÜDS), (KPDS), veya (YÖKDİL) Sınavından en az 85 puan veya eşdeğerliği kabul edilen uluslararası sınavlardan karşılığı olan puana sahip olmaları",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS, ÜDS, KPDS, YÖKDİL veya eşdeğerliği kabul edilen uluslararası sınavlar",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "dil",
+    "metin": "İngilizce sınav sonucunun geçerlilik süresi üç yıldır; sonuç bu süre içinde alınmış olmalıdır. Belgesinde üç yıldan kısa geçerlilik süresi yazan merkezi sınavlarda belgedeki süre esas alınır.",
+    "kaynak": "İngilizce sınavlarının sonuçlarının geçerlilik süresi üç yıldır. Üç yıldan kısa süre geçerliliği olan merkezi sınav belgeleri hakkında ise belgede belirtilen geçerlilik süresi esas alınacaktır.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "dil",
+    "metin": "İngilizce sınav puanı şartı, ODTÜ'de ilk kez öğretim üyesi olarak görev alacak adaylar içindir; ODTÜ öğretim üyesi kadrosu için bu dil şartını daha önce sağlamış olanlardan yeniden istenmez.",
+    "kaynak": "Üniversitemizde ilk kez öğretim üyesi olarak görev alacak adayların (daha önce aşağıda belirtilen koşulları sağlamış olanlar hariç)",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "dil",
+    "metin": "Eğitim ve araştırma yapacak ve yaptıracak düzeyde İngilizceye hâkim olmak.",
+    "kaynak": "adayların, eğitim, araştırma yapacak ve yaptıracak düzeyde İngilizce'ye hakim olmaları gerekli olup",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Bu ilandaki kadrolardan yalnızca birine başvurulabilir.",
+    "kaynak": "Adaylar, ilan edilen kadrolardan sadece bir kadroya başvuru yapabilecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "İngiliz Dili Eğitimi veya Uygulamalı Dil Bilimi alanında doçent ya da profesör unvanına sahip olmak.",
+    "kaynak": "İngiliz Dili Eğitimi Anabilim Dalı, Profesör, 1, İngiliz Dili Eğitimi, Uygulamalı Dil Bilimi",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İngiliz Dili Eğitimi",
+         "Uygulamalı Dil Bilimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "Profesör kadrosu için 2547 sayılı Kanun gereği, doçentlik unvanını aldıktan sonra en az 5 yıl ilgili bilim alanında çalışmış olmak.",
+    "kaynak": "Adayların; 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "akademik",
+    "metin": "Eğitim Programları ve Öğretim alanında doçent unvanına sahip olmak.",
+    "kaynak": "Eğitim Programları ve Öğretim Anabilim Dalı, Doçent, 1, Eğitim Programları ve Öğretim",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Eğitim Programları ve Öğretim"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "Fizik Eğitimi alanında doçent unvanına sahip olmak.",
+    "kaynak": "Matematik ve Fen Bilimleri Eğitimi Bölümü Fizik Eğitimi Anabilim Dalı, Doçent, 1, Fizik Eğitimi",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Fizik Eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "akademik",
+    "metin": "Şehir Planlama, Kentsel Tasarım veya Şehir ve Bölge Planlama Eğitimi alanında doçent unvanına sahip olmak.",
+    "kaynak": "Şehir ve Bölge Planlama Bölümü, Doçent, 1, Şehir Planlama, Kentsel Tasarım, Şehir ve Bölge Planlama Eğitimi",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Şehir Planlama",
+         "Kentsel Tasarım",
+         "Şehir ve Bölge Planlama Eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     11
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     12
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro listesi belgeyle uyumlu. Tablodaki \"Alan\" sütununun hangi dereceye ait olduğu yazılmamış; doçentlik alanı olarak yorumlandı ve virgülle ayrılan alanlar seçenek sayıldı. Profesörlük için doçentlikten sonra 5 yıl çalışma şartı ilanda açıkça yazmıyor, atıf yapılan 2547 sayılı Kanun'dan alındı. ODTÜ'de dil şartını daha önce sağlamış olanlar 85 puan şartından muaf; bu muafiyet ölçüyle ifade edilemediği için bu adaylar dil kuralında yanlışlıkla uygunsuz görünebilir. ODTÜ atama kriterlerinin ayrıntısı ilanda yok."
+ }
+}

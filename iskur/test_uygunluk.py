@@ -5,6 +5,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import oku  # noqa: E402
@@ -286,6 +287,93 @@ class Kpss(unittest.TestCase):
             self.assertEqual(doc["readings"][j["reading"]]["result"]["positions"][0]["kpss_types"], ["P94"])
 
 
+def measure(alan, *v, **k):
+    return {"alan": alan, "degerler": list(v), "en_az": None, "en_cok": None, "gun": "", "ek": "", "isler": [], "kodlar": [], **k}
+
+
+def rule_answer(rec, *said):
+    """Kural okumasının yanıtı: said = (başlık, metin, ölçüler…), hepsi tek kadroya bağlı."""
+    import kural
+    return {"imza": kural.fingerprint(rec), "yanit": {
+        "sartlar": [{"id": i, "baslik": b, "metin": t, "kaynak": "", "sinif": "karsilastir", "yollar": [{"hepsi": list(ms)}]} for i, (b, t, *ms) in enumerate(said, 1)],
+        "kadrolar": [{"no": 0, "sartlar": list(range(1, len(said) + 1))}], "eksik_kadro": [], "notlar": ""}}
+
+
+class LaterRules(unittest.TestCase):
+    """Kuralları okumayan telefonlar için yayımlanırken gelen iki kural (2026-12-25): olağan askerlik şartı ve yalnız P94 / P93 isteyen
+    kadro. İkisi de kural okuması aynı şeyi söylüyorsa çalışır."""
+    USUAL = ("askerlik", "Askerlikle ilişiği bulunmamak.", measure("askerlik", "YAPTI", "MUAF", "TECILLI"))
+    AGE = ("yas", "40 yaşından gün almamış olmak.", measure("yas", en_cok=40, ek="gun_almamis"))
+
+    def setUp(self):
+        u._tools()
+        import kural
+        p = mock.patch.object(kural, "KURAL", True)
+        p.start()
+        self.addCleanup(p.stop)
+
+    def published(self, j, *said, service=(), **result):
+        """Ham okuma saklanmış, kural yanıtı gelmiş gibi yayımlanır: (yayımlanan okuma, saklanan dosyadaki okuma)."""
+        r = raw(j)
+        r["result"].update({k: v for k, v in result.items() if k != "row"})
+        row = r["result"]["positions"][0]
+        row.update(result.get("row") or {})
+        with tempfile.TemporaryDirectory() as t:
+            t, k = Path(t), u.key(u.document(j))
+            (t / f"{k}.json").write_text(json.dumps(dict(r, id=k), ensure_ascii=False), encoding="utf-8")
+            rec = u.with_check(u.with_kpss(json.loads(json.dumps(dict(r, id=k))), j), j)
+            types = rec["result"]["positions"][0]["kpss_types"]
+            said = said or (("ogrenim", "Mezun olmak.", measure("ogrenim", *row["education"]), measure("bolum", ek="her")),)
+            answer = rule_answer(rec, *said, self.AGE, *([("kpss", "KPSS puanı olmak.", measure("kpss", *types))] if types else []), *service)
+            (t / "kural").mkdir()
+            (t / "kural" / f"{k}.json").write_text(json.dumps(answer, ensure_ascii=False), encoding="utf-8")
+            doc = {"v": 1, "jobs": [dict(j, kind="GENERAL")]}
+            with mock.patch.object(u, "KURALLAR", t / "kural"):
+                u.apply(doc, None, full=False, today=TODAY, reader=None, gate=lambda r, d: {}, store=t, log=lambda *_: None)
+            out = doc["readings"][k]["result"]
+            self.assertTrue(out["kurallar"]["sartlar"])
+            return out, json.loads((t / f"{k}.json").read_text(encoding="utf-8"))["result"]
+
+    def test_the_usual_service_rule(self):
+        _, kod, _, sozluk = u._tools()
+        own = "Askerlikle ilişiği bulunmamak; terhis, tecil veya muafiyet belgelerinden birini ibraz edebilmek."
+        texts = dict(general_conditions=["Askerlikle ilişiği bulunmamak."], row={"other_conditions": ["18 yaşını tamamlamış olmak.", own]})
+        out, kept = self.published(job(1), service=[self.USUAL], **texts)
+        self.assertEqual(out["general_conditions"], ["Askerlikle ilişiği bulunmamak.", own, sozluk.kalip.ASKER + sozluk.kalip.ASKER_BELGE])
+        self.assertEqual(out["positions"][0]["other_conditions"], ["18 yaşını tamamlamış olmak."])
+        self.assertEqual(kept["general_conditions"], ["Askerlikle ilişiği bulunmamak."])                 # saklanan okuma değişmez
+        self.assertEqual(kept["positions"][0]["other_conditions"], ["18 yaşını tamamlamış olmak.", own])
+        self.assertNotIn("kod", out["positions"][0])
+        # Kural okuması askerliği görmediyse ya da tecilliyi kabul etmiyorsa okuma olduğu gibi kalır.
+        for service in ([], [("askerlik", "Askerliğini yapmış olmak.", measure("askerlik", "YAPTI", "MUAF"))]):
+            out, kept = self.published(job(1), service=service, **texts)
+            self.assertEqual([out[k] for k in ("general_conditions",)] + [out["positions"][0]["other_conditions"]],
+                             [kept["general_conditions"], kept["positions"][0]["other_conditions"]])
+
+    def test_a_post_for_one_level_is_closed_to_higher_graduates(self):
+        code = {"tur": "ust_ogrenim_yok", "metin": ""}
+        two_year = job(1, method="KPSS", minEducation=None, maxEducation=None)
+        out, kept = self.published(two_year, row={"education": ["ONLISANS"]})
+        p = out["positions"][0]
+        self.assertEqual((p["kpss_types"], p["kodlu"], p["kod"]), (["P93"], ["ust_ogrenim_yok"], [code]))
+        self.assertNotIn("kod", kept["positions"][0])
+        # Kural okuması "en az ön lisans" diyorsa kadro üst mezuna açıktır.
+        out, _ = self.published(two_year, ("ogrenim", "En az ön lisans mezunu olmak.", measure("ogrenim", "ONLISANS"), measure("bolum", ek="her")), row={"education": ["ONLISANS"]})
+        self.assertNotIn("kod", out["positions"][0])
+        # Kodu olan okumada ikinci kez yazılmaz; kura ilanında puan türü yok, kod da yok.
+        out, _ = self.published(job(1, method="KPSS"), row={"kpss_types": ["P94"], "kodlu": ["ust_ogrenim_yok"], "kod": [dict(code, metin="En fazla lise mezunu olmak.")]})
+        self.assertEqual(out["positions"][0]["kod"], [dict(code, metin="En fazla lise mezunu olmak.")])
+        self.assertNotIn("kod", self.published(job(1))[0]["positions"][0])
+
+    def test_at_least_lise_without_an_upper_limit_stays_open(self):
+        """e-Şube "en az ortaöğretim" deyip üst sınır koymuyor, türü biz düzeyden yazıyoruz: kadro üst mezuna açık kalır."""
+        out, _ = self.published(job(1, method="KPSS", minEducation="Ortaöğretim (Lise ve Dengi)", maxEducation=None))
+        p = out["positions"][0]
+        self.assertEqual(p["kpss_types"], ["P94"])
+        self.assertEqual(p["other_conditions"][0], "En az ortaöğretim (lise ve dengi) mezunu olmak.")
+        self.assertNotIn("kod", p)
+
+
 B3_TERMS = ("1- Ortaöğretim (lise) mezunu olmak. 2- Ön lisans ve lisans mezunları başvuramaz. "
             "3- Bilgisayar işletmenliği sertifikasına sahip olmak.")
 B3_NOTES = ("Belgede çelişki var: öğrenim aralığı önlisans-lisans ve bölüm önlisans (Büro Yönetimi ve Yönetici Asistanlığı) olarak "
@@ -430,6 +518,111 @@ class Off(unittest.TestCase):
         self.assertNotIn("readings", doc)
         self.assertEqual(set(oku.out_job(j)) & set(u.EXTRA), set())
         self.assertEqual(json.loads(oku.dumps_list(doc))["jobs"][0].get("kind"), None)
+
+
+class RulesOfAnExtra(unittest.TestCase):
+    """Resmî ilandan eklenen ilanlar (ek.py) listeye apply'dan sonra girer; kuralları da orada bağlanır (Sağlık Bakanlığı, 2026-12-25)."""
+
+    def test_bound_from_the_kept_answer(self):
+        _, kod, _, sozluk = u._tools()
+        import kural
+        rec = dict(raw(job(1)), id="k1")
+        rec["result"]["general_conditions"] = ["657 sayılı Kanunun 48 inci maddesinin birinci fıkrasının (A) bendinin (1) ve (6) numaralı alt bentlerindeki şartları taşımak."]
+        answer = rule_answer(rec, ("ogrenim", "Lise mezunu olmak.", measure("ogrenim", "ORTAOGRETIM"), measure("bolum", ek="her")), LaterRules.AGE)
+        now = dt.datetime(2026, 12, 25, 12, tzinfo=dt.timezone.utc)
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(ek, "KLASOR", Path(t)), mock.patch.object(ek, "EK", True), \
+                mock.patch.object(u, "KURALLAR", Path(t) / "kural"):
+            (Path(t) / "a.json").write_text(json.dumps({"basla": "2026-12-22", "bitir": "2026-12-28", "jobs": [dict(job(1), reading="k1")], "readings": {"k1": rec}}), encoding="utf-8")
+            published = lambda: ek.into({"jobs": []}, now)["readings"]["k1"]
+            with mock.patch.object(kural, "KURAL", True):
+                self.assertEqual(rec, published())                    # yanıtı yok
+                (Path(t) / "kural").mkdir()
+                path = Path(t) / "kural" / "k1.json"
+                for bad in ("{bozuk", json.dumps({"imza": answer["imza"], "okunamadi": "x"}), json.dumps(dict(answer, imza="başka"))):
+                    path.write_text(bad, encoding="utf-8")
+                    self.assertEqual(rec, published(), bad)
+                path.write_text(json.dumps(answer), encoding="utf-8")
+                out = published()["result"]
+                self.assertEqual([0, 1], out["positions"][0]["kural"])
+                self.assertEqual(rec["result"]["general_conditions"] + [sozluk.kalip.ASKER], out["general_conditions"])
+            with mock.patch.object(kural, "KURAL", False):
+                self.assertEqual(rec, published())
+
+
+class Rules(unittest.TestCase):
+    """Kural dili İŞKUR'da (2026-12-23)."""
+
+    def setUp(self):
+        u._tools()
+        import kural
+        self.kural, self.was = kural, kural.KURAL
+        kural.KURAL = True
+
+    def tearDown(self):
+        self.kural.KURAL = self.was
+
+    def answer(self, j, rec, age=40):
+        return rule_answer(rec, ("ogrenim", "Lise mezunu olmak.", measure("ogrenim", "ORTAOGRETIM", ek="ust_olmaz"), measure("bolum", ek="her")),
+                           ("yas", f"{age} yaşından gün almamış olmak.", measure("yas", en_cok=age, ek="gun_almamis")))
+
+    def doc(self, *jobs):
+        for j in jobs:
+            j.setdefault("kind", "GENERAL")
+        return {"jobs": [dict(j, reading="k1") for j in jobs], "readings": {"k1": dict(raw(jobs[0]), id="k1")}}
+
+    def run_rules(self, doc, reader, store):
+        return u.with_rules(doc, reader=reader, store=Path(store), log=lambda *_: None)
+
+    def test_one_reading_is_ruled_once_and_kept(self):
+        asked = []
+        def reader(j, rec):
+            asked.append(j["id"])
+            return self.answer(j, rec)
+        with tempfile.TemporaryDirectory() as t:
+            for _ in range(2):
+                doc = self.doc(job(1, kind="GENERAL"), job(2, il="ADANA", kind="GENERAL"))
+                self.run_rules(doc, reader, t)
+                r = doc["readings"]["k1"]["result"]
+                self.assertEqual([0, 1], r["positions"][0]["kural"])
+                self.assertEqual(2, len(r["kurallar"]["sartlar"]))
+        self.assertEqual(["1"], asked)
+
+    def test_a_job_published_with_the_official_notice_is_not_read_again(self):
+        """Resmî ilan ekinin üstün olduğu ilanın kendi okuması listede görünmez, parası ödenmez (ek.py)."""
+        asked = []
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(ek, "load", lambda now: {"jobs": {}, "readings": {}, "ustun": {"1"}}):
+            self.run_rules(self.doc(job(1, kind="GENERAL")), lambda j, rec: asked.append(j["id"]) or self.answer(j, rec), t)
+        self.assertEqual([], asked)
+
+    def test_a_different_limit_leaves_the_reading_as_it_is(self):
+        with tempfile.TemporaryDirectory() as t:
+            doc = self.doc(job(1, kind="GENERAL"))
+            before = json.dumps(doc, sort_keys=True)
+            self.run_rules(doc, lambda j, rec: self.answer(j, rec, age=35), t)
+            self.assertEqual(before, json.dumps(doc, sort_keys=True))
+
+    def test_disabled_jobs_and_unusable_answers_are_left_to_the_old_path(self):
+        asked = []
+        def broken(j, rec):
+            asked.append(j["id"])
+            raise ValueError("yanıt yarım")
+        with tempfile.TemporaryDirectory() as t:
+            self.run_rules(self.doc(job(1, kind="DISABLED")), broken, t)
+            self.assertEqual([], asked)
+            for _ in range(3):
+                doc = self.doc(job(1, kind="GENERAL"))
+                self.run_rules(doc, broken, t)
+                self.assertNotIn("kurallar", doc["readings"]["k1"]["result"])
+        self.assertEqual(["1"], asked)      # parası ödenmiş bozuk yanıt her çalıştırmada yeniden sorulmaz
+
+    def test_switched_off_nothing_is_read_or_written(self):
+        self.kural.KURAL = False
+        with tempfile.TemporaryDirectory() as t:
+            doc = self.doc(job(1, kind="GENERAL"))
+            before = json.dumps(doc, sort_keys=True)
+            self.assertEqual(0, u.with_rules(doc, store=Path(t)))
+            self.assertEqual(before, json.dumps(doc, sort_keys=True))
+            self.assertEqual([], list(Path(t).iterdir()))
 
 
 if __name__ == "__main__":

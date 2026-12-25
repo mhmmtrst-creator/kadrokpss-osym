@@ -1,0 +1,94 @@
+{
+ "imza": "3dccc6bba240fa39",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T15:47:02Z",
+ "maliyet": 0.0252,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "En az ilköğretim, en çok ortaöğretim (lise ve dengi) mezunu olmak; önlisans, lisans ve daha üst öğrenim mezunları başvuramaz.",
+    "kaynak": "En az öğrenim: İlköğretim; en çok öğrenim: Ortaöğretim (Lise ve Dengi)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ILKOGRETIM",
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ust_olmaz",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "yas",
+    "metin": "18 yaşını tamamlamış olmak.",
+    "kaynak": "18 yaşını tamamlamış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": 18,
+        "en_cok": null,
+        "gun": "",
+        "ek": "doldurmus",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "yas",
+    "metin": "40 yaşından gün almamış olmak.",
+    "kaynak": "40 yaşından gün almamış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 40,
+        "gun": "",
+        "ek": "gun_almamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Belgede yaşın hangi tarihe göre hesaplanacağı yazmıyor. Başvuru tarihleri, işyeri ili, kişi sayısı ve ikamet şartı da belgede yok. Özel şartlar yalnızca 1. maddeden oluşuyor; metnin devamı eksik olabilir. Seçim noter kurasıyla yapılıyor, KPSS puanı aranmıyor. Listedeki kadro belgeyle uyumlu."
+ }
+}

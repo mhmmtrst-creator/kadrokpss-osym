@@ -25,7 +25,10 @@ OKUMA = ROOT / "ai" / "iskur" / "okuma"
 
 UYGUNLUK = True         # açıldı 2026-12-19 (kullanıcı: "Evet, aç"). False: liste eskisi gibi yazılır, ek istek ve okuma harcaması olmaz
 CELISKI = True          # 2026-12-20 (sahte ilan B3): kendi içinde çelişkili ilanın satırına "kontrol" kodu. False: liste bugünkü gibi
+KURALLAR = ROOT / "ai" / "iskur" / "kural"  # kural dilinin yanıtları (yapay_zeka/kural.py; anahtarı da orada: KURAL)
 MAX_READS = 12          # bir çalıştırmada en çok bu kadar yeni okuma
+MAX_RULES = 4           # bir çalıştırmada en çok bu kadar kural okuması
+RULE_SECONDS = 150      # bir kural okuması için kalması gereken süre
 READ_SECONDS = 45       # bir okuma için kalması gereken süre
 EXTRA = ("kind", "reading", "kodlu", "kod")
 KINDS = (("9", "GENERAL"), ("10", "DISABLED"), ("13", "EX_CONVICT"), ("15", "TMY"))
@@ -159,7 +162,13 @@ def with_kpss(rec: dict, j: dict) -> dict:
     if not types or len(types) != len(posts[0].get("education") or []):
         return rec
     rec = json.loads(json.dumps(rec))
-    rec["result"]["positions"][0]["kpss_types"] = types
+    p = rec["result"]["positions"][0]
+    p["kpss_types"] = types
+    # Türü ilan değil öğrenim düzeyi söylüyor. e-Şube "en az ortaöğretim" deyip üst sınır koymuyorsa kadro üst mezuna açıktır:
+    # cümlesi yazılmazsa yalnız P94 isteyen kadro sayılıp kapanırdı (kalip.closed_to_higher).
+    lo = LEVEL.get(j.get("minEducation") or "")
+    if lo in (1, 2) and not j.get("maxEducation") and not any("en az" in low(s) for s in p.get("other_conditions") or [] if isinstance(s, str)):
+        p["other_conditions"] = [f"En az {NAME[lo]} mezunu olmak."] + list(p.get("other_conditions") or [])
     return rec
 
 
@@ -272,6 +281,25 @@ def with_check(rec: dict, j: dict) -> dict:
     return rec
 
 
+def with_later_rules(rec: dict, answer: dict) -> dict:
+    """Kuralları bağlanan okumaya, onları okumayan telefonlar için iki kalıp kuralı (kalip.py 12 ve 13, 2026-12-25): olağan askerlik
+    şartı "Yapmadım" diyen erkeği düşürmez; yalnız P94 / P93 isteyen kadro üst öğrenim mezununa kapalıdır (kod dili; tür ancak
+    with_kpss'ten sonra bellidir). İkisi de yalnızca kural okuması (answer) aynı şeyi söylüyorsa çalışır."""
+    _, kod, _, sozluk = _tools()
+    import kural
+    kalip, seen = sozluk.kalip, kural.witness(rec, answer)
+    if not seen:
+        return rec
+    out = json.loads(json.dumps(rec))
+    if kalip.KALIP and seen.usual_service(kalip.asks_service(out["result"])):
+        kalip.service_rule(out["result"])
+    for i, p in enumerate(out["result"]["positions"]):
+        taken, entries = kod.with_level(p, p.get("kodlu") or [], p.get("kod") or [], i, seen)
+        if taken != (p.get("kodlu") or []):
+            p["kodlu"], p["kod"] = taken, entries
+    return out if out != rec else rec
+
+
 def _tools():
     yz = str(ROOT / "yapay_zeka")
     if yz not in sys.path:
@@ -313,6 +341,110 @@ class Reader:
         result = o.restore_nulls(json.loads(next(x.text for x in msg.content if x.type == "text")))
         return {"schema": o.SCHEMA_VERSION, "id": key(doc), "institution": INSTITUTION, "title": j.get("occupation") or "", "range": "",
                 "read_at": o.now_iso(), "model": o.MODEL, "result": result, "reading": o.READING_VERSION}
+
+
+class RuleReader:
+    """Kural dilinin İŞKUR okuması (2026-12-23, kullanıcının isteği: "işkur akademi memur hepsi için"): aynı ilan metni kural.py'nin
+    talimatıyla ikinci kez okunur. Harcama kural işinin kendi aylık sınırındadır (kural_is.py)."""
+
+    def __init__(self):
+        _tools()
+        import kural, kural_is, okuyucu  # noqa: E401
+        self.k, self.s, self.o, self.client = kural, kural_is, okuyucu, None
+
+    def __call__(self, j: dict, rec: dict) -> dict:
+        state = self.s.load_state()
+        month = self.o.month()
+        if state["spent"].get(month, 0.0) >= self.s.MONTHLY_LIMIT_USD:
+            raise Budget("kural işinin bu ayki harcama sınırı doldu")
+        if self.client is None:
+            import anthropic
+            m = self.o.KEY.search((Path.home() / ".kadrokpss" / "anthropic_api_key.txt").read_text(encoding="utf-8", errors="replace"))
+            if not m:
+                raise IOError("anahtar okunamadı")
+            self.client = anthropic.Anthropic(api_key=m.group(0), max_retries=1, timeout=RULE_SECONDS - 10.0)
+        p = self.k.request_params(rec, [{"type": "text", "text": document(j)}])
+        p["max_tokens"] = 16000
+        msg = self.client.messages.create(**p)
+        paid = self.s.cost(msg.model, msg.usage) / self.o.BATCH_DISCOUNT  # toplu iş değil: tam fiyat
+        state = self.s.load_state()
+        state["spent"][month] = round(state["spent"].get(month, 0.0) + paid, 4)
+        self.s.save_state(state)
+        if msg.stop_reason != "end_turn":
+            raise ValueError(f"yanıt yarım: {msg.stop_reason}")
+        return {"imza": self.k.fingerprint(rec), "model": msg.model, "okundu": self.o.now_iso(), "maliyet": round(paid, 4),
+                "yanit": json.loads(next(x.text for x in msg.content if x.type == "text"))}
+
+
+def ruled(rec: dict, answer: dict | None) -> dict:
+    """Okumanın kurallı kopyası; yanıt yoksa, başka bir kadro satırı içinse ya da ilk okumadan ayrılıyorsa okumanın kendisi."""
+    _tools()
+    import kural, kural_is, sozluk  # noqa: E401
+    d, _why = sozluk.load()
+    return kural_is.bound(rec, answer, d, sozluk.twins())[0]
+
+
+def with_answer(rec: dict, k: str, store: Path | None = None) -> dict:
+    """Okumaya ai/iskur/kural'daki yanıtı bağlar: ek.py'nin elle denetlenmiş okumaları listeye apply'dan sonra girer. Hiçbir şey
+    okutmaz; kapalıysa, yanıt yoksa ya da bağlanamazsa okumanın kendisi döner."""
+    _tools()
+    import kural
+    path = (store or KURALLAR) / f"{k}.json"
+    if not kural.KURAL or not path.exists():
+        return rec
+    try:
+        a = json.loads(path.read_text(encoding="utf-8"))
+        return with_later_rules(ruled(rec, a), a) if a.get("yanit") else rec
+    except Exception as e:  # noqa: BLE001 - kuralı yazılamayan ilan bugünkü gibi yayımlanır
+        if type(e).__name__ == "TimeUp":  # oku.py'nin süre alarmı: çalıştırma biter
+            raise
+        return rec
+
+
+def with_rules(doc: dict, *, left=lambda: 1e9, reader=None, store: Path | None = None, log=print) -> int:
+    """doc["readings"] okumalarına kuralları bağlar; kuralı olmayanı MAX_RULES kadar okutur. Kapalıyken hiçbir şey yapmaz.
+    Yayındaki listeyi hiçbir hata durdurmaz: kuralı yazılamayan ilan bugünkü gibi okunur."""
+    _tools()
+    import kural
+    if not kural.KURAL:
+        return 0
+    store = store or KURALLAR
+    import ek
+    held = ek.load(dt.datetime.now(dt.timezone.utc))["ustun"]   # ekin şartlarıyla yayımlanan ilanın kendi okuması listede görünmez
+    first: dict = {}
+    for j in sorted(doc["jobs"], key=lambda x: (x.get("deadline") or "9999", x["id"])):
+        # Engelli ilanı EKPSS ile eski yolundan okunur (telefon da öyle yapar).
+        if j.get("reading") in doc["readings"] and j.get("kind") != "DISABLED" and j["id"] not in held:
+            first.setdefault(j["reading"], j)
+    made = 0
+    for k, j in first.items():
+        rec = doc["readings"][k]
+        if clash(rec, j):       # çelişkili ilan "kontrol" koduyla eski yolundan okunur
+            continue
+        path = store / f"{k}.json"
+        try:
+            a = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+            if a is None or a.get("imza") != kural.fingerprint(rec):
+                if made >= MAX_RULES or left() < RULE_SECONDS:
+                    continue
+                made += 1
+                reader = reader or RuleReader()
+                store.mkdir(parents=True, exist_ok=True)
+                try:
+                    a = reader(j, rec)
+                except ValueError as e:     # yanıt geldi (parası ödendi) ama kullanılamıyor: her çalıştırmada yeniden sorulmaz
+                    a = {"imza": kural.fingerprint(rec), "okunamadi": str(e)[:120]}
+                path.write_text(json.dumps(a, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            if a.get("yanit"):
+                doc["readings"][k] = with_later_rules(ruled(rec, a), a)
+        except Budget as e:
+            log(f"uygunluk: {e}")
+            made = MAX_RULES
+        except Exception as e:  # noqa: BLE001 - kural yazılamadıysa ilan kuralsız kalır, sonraki çalıştırmada yeniden denenir
+            if type(e).__name__ == "TimeUp":  # oku.py'nin süre alarmı: çalıştırma biter
+                raise
+            log(f"uygunluk: {k} kuralı yazılamadı ({type(e).__name__})")
+    return made
 
 
 def finish(rec: dict, j: dict, today: dt.date, gate=None) -> dict | None:
@@ -424,6 +556,7 @@ def apply(doc: dict, prev: dict | None, *, full: bool, site=None, left=lambda: 1
         readings[k] = with_check(with_kpss(rec, j), j)
         j["reading"] = k
     doc["readings"] = readings
+    with_rules(doc, left=left, log=log)
     return {"okunan": made, "bekleyen": waiting, "tur": sum(1 for j in doc["jobs"] if j.get("kind"))}
 
 

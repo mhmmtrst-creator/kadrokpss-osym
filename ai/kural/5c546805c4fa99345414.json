@@ -1,0 +1,290 @@
+{
+ "imza": "6b2adbb4bac1f389",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:25:21Z",
+ "maliyet": 0.0562,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Fakültelerin lisans düzeyindeki elektrik mühendisliği programından mezun olmak.",
+    "kaynak": "Lisans düzeyinde eğitim veren fakültelerin elektrik mühendisliği programından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Fakültelerin lisans düzeyindeki makine mühendisliği programından mezun olmak.",
+    "kaynak": "Lisans düzeyinde eğitim veren fakültelerin makine mühendisliği programından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "Fakültelerin lisans düzeyindeki inşaat mühendisliği programından mezun olmak.",
+    "kaynak": "Lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS (B) grubu sınavından P3 puan türünde en az 70 puan almış olmak.",
+    "kaynak": "2026 yılı Kamu Personeli Seçme Sınavından (KPSS (B) grubu) alım yapılacak kadroların karşısındaki puan türünden, belirtilen asgari KPSS puanını almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ehliyet",
+    "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+    "kaynak": "2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tabloların nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "B"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak ya da askerlik çağına gelmişse muvazzaf askerlik hizmetini yapmış, ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+    "kaynak": "askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş bulunmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI",
+         "CAGI_GELMEMIS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Türk vatandaşı olmak.",
+    "kaynak": "Türk vatandaşı olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Kamu haklarından mahrum bulunmamak.",
+    "kaynak": "Kamu haklarından mahrum bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak; affa uğramış olsa bile devletin güvenliğine ve Anayasal düzene karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye veya edimin ifasına fesat karıştırma, suç gelirini aklama ya da kaçakçılıktan mahkûm olmamak.",
+    "kaynak": "kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+    "kaynak": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "İlan edilen kadrolardan yalnızca birine başvurmak; birden fazla kadroya başvuranların başvuruları geçersiz sayılır.",
+    "kaynak": "Her aday eğitim durumuna göre ilan edilen yalnızca bir kadroya başvuru yapabilecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 01/02/2027 – 05/02/2027 tarihleri arasında e-Devlet veya Kariyer Kapısı üzerinden, istenen belgelerle birlikte eksiksiz yapmak; şahsen, kargo veya posta ile başvuru kabul edilmez.",
+    "kaynak": "Başvurular, 01/02/2027 – 05/02/2027 tarihleri arasında e-Devlet Kapısı Tekirdağ Büyükşehir Belediyesi – Kariyer Kapısı Kamu İşe Alım hizmeti",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Liste ile belge arasında kadro, adet ve bölüm bakımından fark yok. Belgede yaş şartı yazılı değil. Elektrik mühendisliği kadrosunda yalnızca \"elektrik mühendisliği\" yazıyor; elektrik-elektronik mühendisliği ayrıca belirtilmemiş, bu bölüm mezunları kuruma sormalı. Askerlikte genel şart çağı gelmemiş olanları da kabul ediyor; 4/h maddesi ise askerlikle ilişiği olmadığını belgeleyemeyenlerin başvurusunun kabul edilmeyeceğini söylüyor."
+ }
+}

@@ -1,0 +1,440 @@
+{
+ "imza": "5c8d2ed8eb5499fa",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:26:09Z",
+ "maliyet": 0.0711,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Eczacılık Fakültesi mezunu olmak.",
+    "kaynak": "Eczacılık Fakültesi mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Eczacılık Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "Öğretim görevlisi kadrosu için en az tezli yüksek lisans derecesi gerekir; lisans ve yüksek lisans derecesini birlikte veren Eczacılık Fakültesi mezunları bu şartı sağlar.",
+    "kaynak": "Öğretim Görevlisi (Ders Verecek)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Eczacılık Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "akademik",
+    "metin": "Sülfanilamitli hidrozonopirazolonların antibakteriyel etkileri konusunda çalışması olmak.",
+    "kaynak": "Sülfanilamitli hidrozonopirazolonların antibakteriyel etkileri konusunda çalışması olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "deneyim",
+    "metin": "Alanında (eczacılık) en az 1 yıllık iş deneyimine sahip olmak ve bunu belgelendirmek.",
+    "kaynak": "Belgelendirmek koşulu ile alanında en az 1 yıllık iş deneyimine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Eczacılık alanında iş deneyimi"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "saglik"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "akademik",
+    "metin": "ALES'ten sayısal puan türünde en az 70 puan almış olmak.",
+    "kaynak": "ALES PUANI 70, ALES PUAN TÜRÜ SAY",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ogrenim",
+    "metin": "Veterinerlik veya Biyoloji bölümü lisans mezunu olmak.",
+    "kaynak": "Veterinerlik veya Biyoloji bölümü lisans mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Veterinerlik",
+         "Biyoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "Biyoloji Anabilim Dalında tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Biyoloji Anabilim Dalında tezli yüksek lisans yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Biyoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "Moleküler Biyoloji ve Biyokimya alanında, SCI indekslerinde yer alan in vivo esaslı çalışmaları olmak.",
+    "kaynak": "Moleküler Biyoloji ve Biyokimya alanında SCI indekslerinde in vivo esaslı çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "deneyim",
+    "metin": "Alanında (veterinerlik, biyoloji) en az 5 yıl iş deneyimine sahip olmak ve bunu belgelendirmek.",
+    "kaynak": "Belgelendirmek koşulu ile alanında en az 5 yıl iş deneyime sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Veterinerlik veya biyoloji alanında iş deneyimi"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "saglik",
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "ogrenim",
+    "metin": "Acil Yardım ve Afet Yönetimi, Kamu Yönetimi veya Yönetim Bilişim Sistemleri lisans mezunu olmak.",
+    "kaynak": "Acil Yardım ve Afet Yönetimi, Kamu Yönetimi veya Yönetim Bilişim Sistemleri lisans mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Acil Yardım ve Afet Yönetimi",
+         "Kamu Yönetimi",
+         "Yönetim Bilişim Sistemleri"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "Öğretim görevlisi kadrosu için en az tezli yüksek lisans derecesine sahip olmak (yönetmelik gereği; alan belirtilmemiştir).",
+    "kaynak": "Öğretim Görevlisi (Ders Verecek)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "deneyim",
+    "metin": "Kamu kurumlarında veya özel sektörde güvenlik hizmetleri, risk yönetimi ve güvenlik sistemleri alanlarında en az 4 yıl mesleki tecrübeye sahip olmak ve bunu belgelendirmek.",
+    "kaynak": "kamu kurumlarında veya özel sektörde güvenlik hizmetleri, risk yönetimi ve güvenlik sistemleri alanlarında en az 4 yıl mesleki tecrübeye",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Güvenlik hizmetleri, risk yönetimi ve güvenlik sistemleri"
+        ],
+        "en_az": 1440,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "guvenlik"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "deneyim",
+    "metin": "4 yıllık mesleki tecrübe lisans mezuniyetinden sonra kazanılmış olmalı ve güvenlik hizmetleri, risk yönetimi ve güvenlik sistemleri alanlarının hepsini kapsamalıdır.",
+    "kaynak": "belgelendirmek koşulu ile lisans mezuniyet sonrasında",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında ders verme deneyimine sahip olmak.",
+    "kaynak": "ve Yükseköğretim kurumlarında ders verme deneyimine sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "ALES'ten sayısal, sözel veya eşit ağırlık puan türlerinden birinde en az 70 puan almış olmak.",
+    "kaynak": "ALES PUANI 70, ALES PUAN TÜRÜ SAY/SÖZ/EA",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL",
+         "SOZEL",
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     6,
+     7,
+     8,
+     9,
+     5
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Belge bir düzeltme ilanıdır: 14.12.2026 tarihli ve 33460 sayılı Resmî Gazete'deki ilanın 10, 12 ve 17 sıra no'lu kadroları değiştirilmiştir. Asıl ilanın genel şartları ve açıklamaları bu belgede yoktur, asıl ilandan kontrol edilmelidir. ALES muafiyeti (doktora mezunları, öğretim elemanı olarak çalışmış olanlar vb.) belgede yazmadığı için kurala eklenmedi; yönetmelik gereği uygulanabilir. 10 ve 17 no'lu kadrolarda tezli yüksek lisans şartı belgede yazmaz, yönetmeliğe dayanarak yazıldı. Yabancı dil puanı üç kadroda da istenmemiştir (–). 12 no'lu kadroda 'Veterinerlik' ile Veteriner Fakültesi mezunlarının kastedildiği anlaşılıyor; 10 ve 12 no'lu kadrolarda deneyimin 'alanı' açıkça tanımlanmamıştır. Başvuru tarihleri belgede yer almıyor. Verilen listede bölüm bilgisi yoktu, bölümler belgeden yazıldı."
+ }
+}

@@ -1,0 +1,1289 @@
+{
+ "imza": "1b0f7cfda1f9a902",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-22T01:16:00+03:00",
+ "maliyet": 0.1953,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "Devlet memurluğuna girişteki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmama, belirli suçlardan mahkûm olmama, askerlikle ilişiği bulunmama gibi) taşımak gerekir.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinin birinci fıkrasının (A) bendinde yer alan (3) numaralı alt bendi dışındaki alt bentlerinde belirtilen genel şartları taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Öğrenim şartının son başvuru tarihi olan 11/01/2027 itibarıyla sağlanmış olması gerekir.",
+    "kaynak": "son başvuru tarihi itibarıyla başvurulan pozisyon için özel şartlarda belirtilen öğrenim şartını sağlamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "Yurt dışındaki yükseköğretim kurumlarından mezun olanların diploma veya geçici mezuniyet belgesinin denkliği YÖK tarafından tanınmış olmalıdır.",
+    "kaynak": "Yurt dışındaki yükseköğretim kurumlarından mezun olmaları durumunda denkliği Yükseköğretim Kurulu (YÖK) tarafından tanınmış diploma veya geçici mezuniyet belgesine sahip olmaları",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "yas",
+    "metin": "Son başvuru tarihi olan 11/01/2027 itibarıyla 35 yaşını doldurmamış olmak gerekir.",
+    "kaynak": "Tüm unvanlar için son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmaları gerekmektedir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 35,
+        "gun": "son_gun",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ogrenim",
+    "metin": "Lisans düzeyinde Mimarlık programından mezun olmak gerekir.",
+    "kaynak": "Yükseköğretim kurumlarının lisans düzeyinde eğitim veren Mimarlık programından ... mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ogrenim",
+    "metin": "Lisans düzeyinde Şehir ve Bölge Planlama programından mezun olmak gerekir.",
+    "kaynak": "Yükseköğretim kurumlarının lisans düzeyinde eğitim veren Şehir ve Bölge Planlama programından ... mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ogrenim",
+    "metin": "Lisans düzeyinde İnşaat Mühendisliği programından mezun olmak gerekir.",
+    "kaynak": "Yükseköğretim kurumlarının lisans düzeyinde eğitim veren İnşaat Mühendisliği programından ... mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "ogrenim",
+    "metin": "Lisans düzeyinde Makine Mühendisliği programından mezun olmak gerekir.",
+    "kaynak": "Yükseköğretim kurumlarının lisans düzeyinde eğitim veren Makine Mühendisliği programından ... mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "ogrenim",
+    "metin": "Lisans düzeyinde eğitim veren Hukuk Fakültesinden mezun olmak gerekir.",
+    "kaynak": "Yükseköğretim kurumlarının lisans düzeyinde eğitim veren Hukuk Fakültelerinden ... mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "ogrenim",
+    "metin": "Ön lisans düzeyinde Büro Yönetimi ve Yönetici Asistanlığı programından mezun olmak gerekir.",
+    "kaynak": "Yükseköğretim kurumlarının ön lisans düzeyinde eğitim veren Büro Yönetimi ve Yönetici Asistanlığı programından ... mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "ogrenim",
+    "metin": "Lise veya dengi okul mezunu olmak gerekir.",
+    "kaynak": "Lise ve dengi okul mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "ogrenim",
+    "metin": "Ön lisans düzeyinde Özel Güvenlik ve Koruma programından mezun olmak gerekir.",
+    "kaynak": "Yükseköğretim kurumlarının ön lisans düzeyinde eğitim veren Özel Güvenlik ve Koruma programından ... mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS (B Grubu) P3 puan türünden en az 70 puan almış olmak gerekir.",
+    "kaynak": "2026 yılında yapılan Kamu Personeli Seçme Sınavının P3 puan türünden en az 70 puan almak kaydıyla",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS (B Grubu) P93 puan türünden en az 70 puan almış olmak gerekir.",
+    "kaynak": "2026 yılında yapılan Kamu Personeli Seçme Sınavının KPSS (B) Grubu için KPSS P93 puan türünden en az 70 puan almak kaydıyla",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS (B Grubu) P94 puan türünden en az 60 puan almış olmak gerekir.",
+    "kaynak": "2026 yılında yapılan Kamu Personeli Seçme Sınavının KPSS (B) Grubu KPSS P94 puan türünden en az 60 puan almak kaydıyla",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS (B Grubu) P93 puan türünden en az 60 puan almış olmak gerekir.",
+    "kaynak": "2026 yılında yapılan Kamu Personeli Seçme Sınavının KPSS (B) Grubu KPSS P93 puan türünden en az 60 puan almak kaydıyla",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "deneyim",
+    "metin": "Mimarlık alanında, Mimar (2161.01) meslek koduyla en az 3 yıl (fiilî 1.080 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+    "kaynak": "mimarlık alanında en az üç yıllık (Fiilî 1.080 gün) mesleki deneyime sahip olduğunu e-Devlet üzerinden Mimar (2161.01) meslek kodunu gösterir",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Mimar"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": [
+         "2161.01"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "deneyim",
+    "metin": "Mimarlık alanında, Mimar (2161.01) meslek koduyla en az 5 yıl (fiilî 1.800 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+    "kaynak": "mimarlık alanında en az beş yıllık (Fiilî 1.800 gün) mesleki deneyime sahip olduğunu e-Devlet üzerinden alınan Mimar (2161.01) meslek kodunu gösterir",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Mimar"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": [
+         "2161.01"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "baslik": "deneyim",
+    "metin": "Şehir ve bölge planlama alanında, Şehir (Kent) Plancısı (2164.01) meslek koduyla en az 3 yıl (fiilî 1.080 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+    "kaynak": "şehir ve bölge planlama alanında en az üç yıllık (Fiilî 1.080 gün) mesleki deneyime sahip olduğunu ... Şehir (Kent) Plancısı (2164.01)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Şehir (Kent) Plancısı"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": [
+         "2164.01"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "deneyim",
+    "metin": "Şehir ve bölge planlama alanında, Şehir (Kent) Plancısı (2164.01) meslek koduyla en az 5 yıl (fiilî 1.800 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+    "kaynak": "şehir ve bölge planlama alanında en az beş yıllık (Fiilî 1.800 gün) mesleki deneyime sahip olduğunu ... Şehir (Kent) Plancısı (2164.01)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Şehir (Kent) Plancısı"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": [
+         "2164.01"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "deneyim",
+    "metin": "İnşaat mühendisliği alanında, 2142.04, 2142.02 veya 2142.08 meslek kodlarıyla en az 3 yıl (fiilî 1.080 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+    "kaynak": "inşaat mühendisliği alanında en az üç yıllık (Fiilî 1.080 gün) mesleki deneyime sahip olduğunu e-Devlet üzerinden alınan İnşaat Mühendisi (2142.04)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "İnşaat Mühendisi",
+         "İnşaat Mühendisi-Bina",
+         "İnşaat Mühendisi-Sıhhi Tesisler"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "insaat",
+         "diger"
+        ],
+        "kodlar": [
+         "2142.04",
+         "2142.02",
+         "2142.08"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "deneyim",
+    "metin": "Makine mühendisliği alanında, 2144.06, 2144.18, 2144.01 veya 2144.08 meslek kodlarıyla en az 5 yıl (fiilî 1.800 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+    "kaynak": "makine mühendisliği alanında en az beş yıllık (Fiilî 1.800 gün) mesleki deneyime sahip olduğunu e-Devlet üzerinden alınan Makine Mühendisi (2144.06)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Makine Mühendisi",
+         "Makine Yüksek Mühendisi",
+         "Makine ve İmalat Mühendisi",
+         "Makine ve Teçhizat Mühendisi"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": [
+         "2144.06",
+         "2144.18",
+         "2144.01",
+         "2144.08"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "baslik": "deneyim",
+    "metin": "Avukatlık alanında, Avukat (2611.02) meslek koduyla en az 3 yıl (fiilî 1.080 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+    "kaynak": "avukatlık alanında en az üç yıllık (Fiilî 1.080 gün) mesleki deneyime sahip olduğunu e-Devlet üzerinden alınan Avukat (2611.02) meslek kodunu gösterir",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Avukat"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": [
+         "2611.02"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "deneyim",
+    "metin": "Aşçılık ve yemek hizmetleri alanında, aşçı, aşçıbaşı veya aşçı yardımcısı gibi kabul edilen meslek kodlarıyla en az 3 yıl (fiilî 1.080 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+    "kaynak": "Aşçılık ve yemek hizmetleri alanında en az üç yıllık (Fiilî 1.080 gün) mesleki deneyime sahip olduğunu e-Devlet üzerinden alınan Aşçı (5120.10)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Aşçı",
+         "Aşçı (Özel Hizmet)",
+         "Aşçı (Yöresel Mutfak)",
+         "Aşçıbaşı",
+         "Aşçıbaşı Yardımcısı",
+         "Aşçı Yardımcısı",
+         "Diğer Aşçılar",
+         "Tabldot Aşçısı",
+         "Sıcak Mutfak Aşçısı",
+         "Soğuk Mutfak Aşçısı"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "asci"
+        ],
+        "kodlar": [
+         "5120.10",
+         "5120.03",
+         "5120.13",
+         "3434.01",
+         "3434.05",
+         "5120.22",
+         "5120.04",
+         "5120.08",
+         "5120.06",
+         "5120.07"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "baslik": "deneyim",
+    "metin": "Yardımcı hizmetler, temizlik veya yemekhane servisi alanında, kabul edilen meslek kodlarıyla en az 3 yıl (fiilî 1.080 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+    "kaynak": "Yardımcı hizmetler, temizlik veya yemekhane servisi alanında en az üç yıllık (Fiilî 1.080 gün) mesleki deneyime sahip olduğunu",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Destek Personeli (Yardımcı Hizmetler)",
+         "Hizmetli (Kamu Kuruluşları)",
+         "Temizlik Görevlisi",
+         "Genel Alan Temizleme Görevlisi/Meydancı",
+         "Beden İşçisi (Temizlik)",
+         "Beden İşçisi (Genel)",
+         "Yemek Dağıtım Elemanı (Kepçeci)",
+         "Yemekhane İşçisi",
+         "Yemekhane Servis İşçisi",
+         "Aşçı Yamağı (Çırağı)"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "temizlik",
+         "garson",
+         "asci"
+        ],
+        "kodlar": [
+         "9112.01",
+         "9112.04",
+         "9112.06",
+         "9112.12",
+         "9622.01",
+         "9622.02",
+         "9412.05",
+         "9412.10",
+         "9412.09",
+         "9412.01"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "deneyim",
+    "metin": "Koruma ve güvenlik hizmetleri alanında, kabul edilen güvenlik meslek kodlarıyla en az 3 yıl (fiilî 1.080 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+    "kaynak": "Koruma ve güvenlik hizmetleri alanında en az üç yıllık (Fiilî 1.080 gün) mesleki deneyime sahip olduğunu",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Özel Güvenlik Görevlisi (Silahlı)",
+         "Özel Güvenlik Görevlisi (Silahsız)",
+         "Özel Güvenlik ve Koruma Meslek Elemanı",
+         "Koruyucu Güvenlik Memuru",
+         "Diğer Koruyucu Güvenlik Elemanları",
+         "Güvenlik Amiri/Sorumlusu"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "guvenlik"
+        ],
+        "kodlar": [
+         "5414.09",
+         "5414.11",
+         "5414.12",
+         "5412.02",
+         "5419.03",
+         "5414.17"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "baslik": "deneyim",
+    "metin": "İstenen mesleki deneyim süresinin tamamı mezuniyet tarihinden sonra kazanılmış olmalıdır; mezuniyetten önceki çalışmalar sayılmaz.",
+    "kaynak": "Mezuniyet tarihinden sonra",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 28,
+    "baslik": "belge",
+    "metin": "Avukatlık ruhsatnamesine sahip olmak gerekir.",
+    "kaynak": "Avukatlık ruhsatnamesine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Avukatlık ruhsatnamesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "baslik": "belge",
+    "metin": "Millî Eğitim Bakanlığı onaylı aşçılık sertifikası, 3308 sayılı Kanuna göre alınmış aşçılık ustalık belgesi veya Mesleki Yeterlilik Kurumu (MYK) onaylı aşçılık belgesinden birine sahip olmak gerekir.",
+    "kaynak": "Millî Eğitim Bakanlığı onaylı Aşçılık Sertifikasına, 3308 sayılı Mesleki Eğitim Kanunu’na göre alınmış Aşçılık Ustalık Belgesine veya Mesleki Yeterlilik Kurumu (MYK) onaylı Aşçılık Belgesine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Millî Eğitim Bakanlığı onaylı Aşçılık Sertifikası",
+         "Aşçılık Ustalık Belgesi",
+         "Mesleki Yeterlilik Kurumu (MYK) onaylı Aşçılık Belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "baslik": "belge",
+    "metin": "Millî Eğitim Bakanlığı (MEB) onaylı Hijyen Eğitimi Belgesine sahip olmak gerekir.",
+    "kaynak": "Millî Eğitim Bakanlığı (MEB) onaylı ve e-Devlet üzerinden sorgulanabilir Hijyen Eğitimi Belgesine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Millî Eğitim Bakanlığı (MEB) onaylı Hijyen Eğitimi Belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "belge",
+    "metin": "Hijyen Eğitimi Belgesinin e-Devlet üzerinden sorgulanabilir olması gerekir.",
+    "kaynak": "e-Devlet üzerinden sorgulanabilir Hijyen Eğitimi Belgesine sahip olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 32,
+    "baslik": "belge",
+    "metin": "Silahlı veya silahsız Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak gerekir.",
+    "kaynak": "silahlı/silahsız \"Özel Güvenlik Görevlisi Kimlik Kartına” sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Silahlı özel güvenlik görevlisi kimlik kartı",
+         "Silahsız özel güvenlik görevlisi kimlik kartı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "baslik": "belge",
+    "metin": "Özel Güvenlik Görevlisi Kimlik Kartının geçerlilik süresi son başvuru tarihi olan 11/01/2027 itibarıyla dolmamış olmalıdır.",
+    "kaynak": "son başvuru tarihi itibarıyla geçerlilik süresi dolmamış",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 34,
+    "baslik": "ozel",
+    "metin": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun'un özel güvenlik görevlileri için aradığı koşulları (vatandaşlık, belirli suçlardan mahkûm olmama, göreve engel sağlık sorunu bulunmama gibi) taşımak gerekir.",
+    "kaynak": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanunu’nun 10’uncu maddesinde belirtilen koşulları taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 35,
+    "baslik": "ehliyet",
+    "metin": "Son başvuru tarihi olan 11/01/2027 itibarıyla en az 3 yıllık D sınıfı sürücü belgesine sahip olmak gerekir.",
+    "kaynak": "Son başvuru tarihi itibarıyla en az üç yıllık D sınıfı sürücü belgesine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "D"
+        ],
+        "en_az": 3,
+        "en_cok": null,
+        "gun": "son_gun",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "baslik": "cinsiyet",
+    "metin": "Bu pozisyona yalnızca erkek adaylar başvurabilir.",
+    "kaynak": "Erkek olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 37,
+    "baslik": "cinsiyet",
+    "metin": "Bu pozisyona yalnızca kadın adaylar başvurabilir.",
+    "kaynak": "Kadın olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 38,
+    "baslik": "boy_kilo",
+    "metin": "Boyun en az 170 cm olması gerekir.",
+    "kaynak": "170 cm'den kısa boylu olmamak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "boy",
+        "degerler": [],
+        "en_az": 170,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 39,
+    "baslik": "boy_kilo",
+    "metin": "Boyun en az 160 cm olması gerekir.",
+    "kaynak": "160 cm'den kısa boylu olmamak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "boy",
+        "degerler": [],
+        "en_az": 160,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 40,
+    "baslik": "boy_kilo",
+    "metin": "Kilo, boyun santimetre cinsinden son iki rakamının en çok 13 kg altında ve en çok 15 kg üstünde olmalıdır (örneğin 170 cm için 57-85 kg, 160 cm için 47-75 kg).",
+    "kaynak": "boy uzunluğunun santimetre cinsinden son iki rakamı esas alınarak hesaplanan kilo değerinin 13 kilogram eksiği ile 15 kilogram fazlası arasında olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kilo_farki",
+        "degerler": [],
+        "en_az": -13,
+        "en_cok": 15,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 41,
+    "baslik": "ozel",
+    "metin": "Arazi ve şantiye şartlarında çalışmaya engel bir durumu bulunmamak gerekir.",
+    "kaynak": "Arazi ve şantiye şartlarında çalışmaya engel hali bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 42,
+    "baslik": "ozel",
+    "metin": "Görevini yapmasına engel olabilecek hastalık ve benzeri bir durumu bulunmamak gerekir.",
+    "kaynak": "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 43,
+    "baslik": "ozel",
+    "metin": "Her türlü temizlik, taşıma ve servis hizmetini yapmasına engel olabilecek hastalık ve benzeri bir durumu bulunmamak gerekir.",
+    "kaynak": "Her türlü temizlik, taşıma ve servis hizmetlerini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 44,
+    "baslik": "ozel",
+    "metin": "Vardiyalı çalışma sisteminde görev yapmasına engel bir durumu bulunmamak gerekir.",
+    "kaynak": "Vardiyalı çalışma sisteminde görev yapmasına engel durumu bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     13,
+     17,
+     27,
+     41,
+     42
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     18,
+     27,
+     41,
+     42
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     13,
+     19,
+     27,
+     41,
+     42
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     20,
+     27,
+     41,
+     42
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     13,
+     21,
+     27,
+     41,
+     42
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     8,
+     22,
+     27,
+     41,
+     42
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     9,
+     13,
+     23,
+     27,
+     28,
+     42
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     14,
+     42
+    ]
+   },
+   {
+    "no": 8,
+    "sartlar": [
+     1,
+     2,
+     4,
+     11,
+     15,
+     35,
+     42,
+     44
+    ]
+   },
+   {
+    "no": 9,
+    "sartlar": [
+     1,
+     2,
+     4,
+     11,
+     15,
+     24,
+     29,
+     30,
+     31,
+     42
+    ]
+   },
+   {
+    "no": 10,
+    "sartlar": [
+     1,
+     2,
+     4,
+     11,
+     15,
+     25,
+     30,
+     31,
+     43
+    ]
+   },
+   {
+    "no": 11,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     12,
+     16,
+     26,
+     27,
+     32,
+     33,
+     34,
+     36,
+     38,
+     40,
+     42,
+     44
+    ]
+   },
+   {
+    "no": 12,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     12,
+     16,
+     26,
+     27,
+     32,
+     33,
+     34,
+     37,
+     39,
+     40,
+     42,
+     44
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro listesi ve bölümler belgeyle uyumlu; toplam 15 kişi. Mimar (2), Şehir Plancısı (2) ve Makine Mühendisi için KPSS aranmıyor. Birden çok meslek kodu \"ve\" ile sıralanmış; herhangi birinin yeterli olduğu kabul edildi. Aşçı ve temizlik görevlisi kadrolarında deneyim için \"mezuniyetten sonra\" ifadesi yok. Askerlik ve 18 yaş şartı belgede ayrıca yazılmamış, yalnızca 657 sayılı Kanun'un 48. maddesine atıf var. Belgede iptal veya düzeltme notu yok."
+ }
+}

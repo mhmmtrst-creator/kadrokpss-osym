@@ -1,0 +1,332 @@
+{
+ "imza": "3d86fba0633d6f3e",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:25:19Z",
+ "maliyet": 0.0626,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Herhangi bir önlisans programından mezun olmak.",
+    "kaynak": "Herhangi bir önlisans programından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "kpss",
+    "metin": "2026 KPSS (B) grubu sınavına girmiş ve P93 puan türünden en az 60 puan almış olmak.",
+    "kaynak": "2026 KPSS/P93 puan türünden 60 ve üzeri puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "cinsiyet",
+    "metin": "Erkek olmak.",
+    "kaynak": "CİNSİYETİ: ERKEK",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "yas",
+    "metin": "01.01.1992 ile 01.01.2002 tarihleri arasında doğmuş olmak.",
+    "kaynak": "01.01.1992-01.01.2002 tarihleri arasında doğmuş olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01",
+         "2002-01-01"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "arasi",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "yas",
+    "metin": "18 yaşını doldurmuş olmak.",
+    "kaynak": "18 yaşını doldurmuş olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": 18,
+        "en_cok": null,
+        "gun": "",
+        "ek": "doldurmus",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "belge",
+    "metin": "Silahlı veya silahsız özel güvenlik görevlisi kimlik kartına sahip olmak.",
+    "kaynak": "silahlı/silahsız özel güvenlik görevlisi kimlik kartına sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Silahlı özel güvenlik görevlisi kimlik kartı",
+         "Silahsız özel güvenlik görevlisi kimlik kartı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "belge",
+    "metin": "Özel güvenlik görevlisi kimlik kartının geçerlilik süresi, son başvuru tarihi olan 06.01.2027 itibarıyla dolmamış olmalıdır.",
+    "kaynak": "Son başvuru tarihi itibarıyla geçerlilik süresi dolmamış",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "belge",
+    "metin": "5188 sayılı Kanun'un 14. maddesinde belirtilen özel güvenlik temel eğitimini başarıyla tamamlamış olmak.",
+    "kaynak": "14 üncü maddede belirtilen özel güvenlik temel eğitimini başarıyla tamamlamış olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ogrenim",
+    "metin": "5188 sayılı Kanun gereği silahsız görev için en az sekiz yıllık ilköğretim veya ortaokul, silahlı görev için en az lise veya dengi okul mezunu olmak; önlisans mezunları bu şartı sağlar.",
+    "kaynak": "Silahsız olarak görev yapacaklar için en az sekiz yıllık ilköğretim veya ortaokul; silahlı olarak görev yapacaklar için en az lise veya dengi okul mezunu olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "kaynak": "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "ogrencilik",
+    "metin": "Herhangi bir yükseköğretim kurumunda örgün eğitime devam eden öğrenci olmamak.",
+    "kaynak": "Adayların herhangi bir Yükseköğretim kurumunda örgün eğitime devam ediyor (Öğrenci) olmaması.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenci_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinin (A) bendindeki genel memuriyet şartlarını taşımak.",
+    "kaynak": "657 Sayılı Devlet Memurları Kanununun 48. maddesinin (A) bendinde belirtilen şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Türkiye Cumhuriyeti vatandaşı olmak.",
+    "kaynak": "Türkiye Cumhuriyeti vatandaşı olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak; affa uğramış olsa bile devlet güvenliği, anayasal düzen, özel hayat, cinsel dokunulmazlık, uyuşturucu, zimmet, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, kaçakçılık, fuhuş ve benzeri suçlardan mahkûm olmamak ve bu suçlardan hakkında hükmün açıklanmasının geri bırakılması kararı bulunmamak.",
+    "kaynak": "Kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına mahkûm olmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ozel",
+    "metin": "Devletin güvenliğine, anayasal düzene, özel hayata ve cinsel dokunulmazlığa karşı suçlar ile uyuşturucu veya uyarıcı madde suçlarından dolayı hakkında devam eden bir kovuşturma bulunmamak.",
+    "kaynak": "uyuşturucu veya uyarıcı madde suçlarından dolayı hakkında devam etmekte olan bir kovuşturma bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "Görevin yapılmasına engel olabilecek vücut ve akıl hastalığı ile engeli bulunmamak.",
+    "kaynak": "Görevin yapılmasına engel olabilecek vücut ve akıl hastalığı ile engelli bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "ozel",
+    "metin": "Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmış olmak.",
+    "kaynak": "Güvenlik soruşturması olumlu olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "ozel",
+    "metin": "Üniversite hastanesinde 24 saat esasına göre, gece dahil vardiyalı ve nöbet usulü, iç ve dış mekânda çalışmaya engel durumu olmamak ve bu çalışma şartlarını kabul etmek.",
+    "kaynak": "24 saat esasına göre Üniversitemiz hastanesinde çalıştırılacak olup, vardiyalı ve iç/dış mekânda çalışmasına engel durumu olmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "ozel",
+    "metin": "Daha önce 4/B sözleşmeli çalışıp sözleşmesi kurumca feshedilen, istisnalar dışında sözleşmesini tek taraflı fesheden veya yenilemeyenler için fesih ya da bitiş tarihinden itibaren 1 yıl geçmiş olmak.",
+    "kaynak": "sözleşmenin bitiminden itibaren 1 (bir) yıl geçmedikçe kurumların sözleşmeli personel pozisyonlarında istihdam edilemezler.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Liste ile belge uyumlu: tek kadro, 2 kişi, herhangi bir önlisans programı. Askerlik şartı belgede açıkça yazılmamış, yalnızca 657 sayılı Kanun'un 48/A maddesine atıf var; bu yüzden ayrı şart yazılmadı. 18 yaş şartının hangi güne göre hesaplanacağı belirtilmemiş; doğum tarihi aralığı bu şartı zaten sağlıyor. İlan yayım tarihi belgede 12/23/2026 biçiminde yazılmış, 23.12.2026 olarak anlaşıldı."
+ }
+}

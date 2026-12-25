@@ -1,0 +1,346 @@
+{
+ "imza": "80e0bc1dee172103",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:25:25Z",
+ "maliyet": 0.0667,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Fakültelerin Psikoloji bölümünden lisans mezunu olmak.",
+    "kaynak": "Fakültelerin Psikoloji Bölümü Lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "Klinik Psikoloji alanında yüksek lisans yapmış olmak.",
+    "kaynak": "Klinik Psikoloji Alanında Yüksek Lisans yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Klinik Psikoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS'den P3 puan türünde en az 60 puan almış olmak.",
+    "kaynak": "2026 yılı Kamu Personeli Seçme Sınavından (P3) en az 60 puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının (lise) Hasta ve Yaşlı Hizmetleri alanından veya bu alanın dallarından mezun olmak.",
+    "kaynak": "Ortaöğretim kurumlarının Hasta ve Yaşlı Hizmetleri alanı ve dallarından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Hasta ve Yaşlı Hizmetleri Alanı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS'den P94 puan türünde en az 60 puan almış olmak.",
+    "kaynak": "2026 yılı KPSS sınavından (P94) en az 60 puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "yas",
+    "metin": "Son başvuru tarihi olan 28.12.2026 itibarıyla 35 yaşını doldurmamış olmak.",
+    "kaynak": "Son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 35,
+        "gun": "son_gun",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "İhtiyaç hâlinde vardiyalı çalışma düzenine uyum sağlamak.",
+    "kaynak": "İhtiyaç halinde vardiyalı çalışma düzenine uyum sağlamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerliğini yapmış, askerlikten muaf veya tecilli olmak.",
+    "kaynak": "Erkek adaylar için askerliğini yapmış, muaf veya tecilli olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "kaynak": "Adayların herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almamaları gerekmektedir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu'nun 48' inci maddesinde belirtilen şartları taşımak zorunludur.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "7315 sayılı Kanun uyarınca yaptırılacak arşiv araştırmasının sonucu olumlu olmak.",
+    "kaynak": "7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca yaptırılacak olan arşiv araştırması sonucu olumlu olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Görevini sürekli yapmasına engel olabilecek hastalığı, zihinsel veya fiziksel engeli bulunmamak; bunu gösteren sağlık belgesi yerleştirmeden sonra istenir.",
+    "kaynak": "görevleri sürekli yapmasına mani olabilecek hastalık ve benzeri engeli bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Nöbet usulü çalışmaya engel bir durumu bulunmamak.",
+    "kaynak": "Nöbet usulü çalışmaya engel bir durumunun bulunmaması.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "Kanun hükmünde kararname (KHK) ile kamu görevinden çıkarılmamış olmak.",
+    "kaynak": "Çeşitli KHK ile kamu görevinden çıkarılanlar başvuruda bulunamazlar.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ozel",
+    "metin": "Daha önce sözleşmeli personelken sözleşmesi kurumunca feshedilen veya sözleşmesini dönem içinde tek taraflı fesheden adaylar için fesih tarihinden itibaren bir yıl geçmiş olmak.",
+    "kaynak": "fesih tarihinden itibaren bir yıl geçmedikçe kamu kurum ve kuruluşlarının sözleşmeli personel pozisyonlarında yeniden istihdam edilemez.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "Bu ilandaki pozisyonlardan yalnızca birine başvurmak; birden fazla pozisyona başvuranların başvuruları iptal edilir.",
+    "kaynak": "Adaylar aynı ilan dönemi içerisinde özel şartlarını taşıdığı sadece bir ilana (pozisyona) başvurabilecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro listesi belgeyle uyumlu. Psikolog için yüksek lisansın tezli ya da tezsiz olması belirtilmemiş, ikisi de kabul edildi. Belgeler bölümünde erkek adaylardan yalnızca terhis veya muafiyet belgesi anılıyor; 1.4. maddede tecilli olanlar da kabul edildiğinden kural buna göre yazıldı. İlan tarihinden sonra alınan sertifikaların geçersiz olduğu yazıyor, ancak hiçbir kadroda sertifika istenmiyor. Yaş sınırı yalnızca Destek Personeli için var. Her iki kadro da kadın ve erkek adaylara açık."
+ }
+}

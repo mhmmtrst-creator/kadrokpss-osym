@@ -1,0 +1,1579 @@
+{
+ "imza": "1c8bd4ed5150d416",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:24:07Z",
+ "maliyet": 0.1962,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak gibi) taşımak.",
+    "kaynak": "657 Sayılı Devlet Memurları Kanunu’nun 48.maddesindeki genel ve ilanda belirtilen diğer koşulları taşıyan",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "2547 sayılı Kanun, Öğretim Üyeliğine Yükselme ve Atama Yönetmeliği ile üniversitenin Öğretim Üyeliği Kadrolarına Başvuru İçin Gerekli Koşullar ve Uygulama Esasları Yönergesi'ndeki puan ve diğer koşulları sağlamak.",
+    "kaynak": "Üniversitemiz Öğretim Üyeliği Kadrolarına Başvuru İçin Gerekli Koşullar ve Uygulama Esasları Yönergesi hükümlerine göre Öğretim Üyesi alınacaktır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "akademik",
+    "metin": "Üniversitenin yönergesindeki puan ve diğer şartları sağlamayanlar da bu kadroya başvurabilir; şartları sağlayan aday yoksa, 2547 sayılı Kanun ve yönetmelikteki asgari koşulları taşıyan bu adaylar değerlendirmeye alınır.",
+    "kaynak": "puan ve diğer şartları sağlamayan adayların da kadro ilanına başvurabileceğini, puan ve diğer şartları sağlayan aday bulunmaması halinde bu adayların başvurusunun değerlendirmeye alınacağını",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "akademik",
+    "metin": "Doktora diplomasını veya unvanını yabancı ülkeden alanların, bunların eşdeğerliğini Üniversitelerarası Kurul'a onaylatmış olması gerekir.",
+    "kaynak": "Yabancı ülkelerden alınan doktora diploması ile unvanların Üniversitelerarası Kurul tarafından eşdeğerliliğinin onaylanmış olması gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "dil",
+    "metin": "Yabancı dil sınav puanını gösterir belgeye sahip olmak; ilanda dil adı veya en az puan yazmıyor.",
+    "kaynak": "Yabancı Dil Sınav Puanını gösterir belgeyi",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanına (Doçentlik Başarı Belgesine) sahip olmak.",
+    "kaynak": "Profesör ve Doçent kadrolarına başvuruda bulunacak adaylar ... Doçentlik Başarı Belgesini",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "Doçent unvanını Toprak Bilimi alanında almış olmak.",
+    "kaynak": "Doçent unvanını Toprak Bilimi alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Toprak Bilimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "Doçent unvanını Atatürk İlkeleri ve Cumhuriyet Tarihi alanında almış olmak.",
+    "kaynak": "Doçent unvanını Atatürk İlkeleri ve Cumhuriyet Tarihi alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Atatürk İlkeleri ve Cumhuriyet Tarihi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "Doçent unvanını Ortopedi ve Travmatoloji alanında almış olmak.",
+    "kaynak": "Doçent unvanını Ortopedi ve Travmatoloji alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Ortopedi ve Travmatoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "akademik",
+    "metin": "Doçent unvanını Tıbbi Mikrobiyoloji alanında almış olmak.",
+    "kaynak": "Doçent unvanını Tıbbi Mikrobiyoloji alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Tıbbi Mikrobiyoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "Doçent unvanını Alman Dili ve Edebiyatı alanında almış olmak.",
+    "kaynak": "Doçent unvanını Alman Dili ve Edebiyatı alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Alman Dili ve Edebiyatı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "akademik",
+    "metin": "Doçent unvanını Anesteziyoloji ve Reanimasyon alanında almış olmak.",
+    "kaynak": "Doçent unvanını Anesteziyoloji ve Reanimasyon alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Anesteziyoloji ve Reanimasyon"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "Doçent unvanını Üroloji alanında almış olmak.",
+    "kaynak": "Doçent unvanını Üroloji alanında almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Üroloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "akademik",
+    "metin": "Doçent unvanını İç Hastalıkları alanında almış olmak.",
+    "kaynak": "Doçent unvanını İç Hastalıkları alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İç Hastalıkları"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Doçent unvanını Hadis alanında almış olmak.",
+    "kaynak": "Doçent unvanını Hadis alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Hadis"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "akademik",
+    "metin": "Doçent unvanını Muhasebe alanında almış olmak.",
+    "kaynak": "Doçent unvanını Muhasebe alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Muhasebe"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "akademik",
+    "metin": "Doçent unvanını Çevre Bilimleri ve Mühendisliği alanında almış olmak.",
+    "kaynak": "Doçent unvanını Çevre Bilimleri ve Mühendisliği alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çevre Bilimleri ve Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "Doçent unvanını İnşaat Mühendisliği veya Biyosistem Mühendisliği alanlarının birinden almış olmak.",
+    "kaynak": "Doçent unvanını İnşaat Mühendisliği veya Biyosistem Mühendisliği alanlarının birinden almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İnşaat Mühendisliği",
+         "Biyosistem Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "baslik": "ogrenim",
+    "metin": "Tıp Fakültesi mezunu olmak.",
+    "kaynak": "Tıp Fakültesi mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Tıp Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "akademik",
+    "metin": "Tıbbi Mikrobiyoloji alanında tıpta uzmanlık eğitimi almış olmak.",
+    "kaynak": "Tibbi Mikrobiyoloji alanında tıpta uzmanlık eğitimi almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Tıbbi Mikrobiyoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "akademik",
+    "metin": "Enfeksiyon Hastalıkları uzmanı olmak.",
+    "kaynak": "Enfeksiyon Hastalıkları Uzmanı olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Enfeksiyon Hastalıkları"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "belge",
+    "metin": "Yoğun Bakım yan dal uzmanlık belgesine sahip olmak.",
+    "kaynak": "Yoğun Bakım Yandal Uzmanlık belgesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Yoğun Bakım Yandal Uzmanlık belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "baslik": "akademik",
+    "metin": "Nükleer Tıp uzmanı olmak.",
+    "kaynak": "Nükleer Tıp Uzmanı olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Nükleer Tıp"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "akademik",
+    "metin": "Doktora eğitimini Tarım Ekonomisi alanında tamamlamış olmak.",
+    "kaynak": "Doktora eğitimini Tarım Ekonomisi alanında tamamlamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Tarım Ekonomisi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "baslik": "akademik",
+    "metin": "Kadın Hastalıkları ve Doğum uzmanı olmak.",
+    "kaynak": "Kadın Hastalıkları ve Doğum uzmanı olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kadın Hastalıkları ve Doğum"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "akademik",
+    "metin": "Beyin ve Sinir Cerrahisi uzmanı olmak.",
+    "kaynak": "Beyin ve Sinir Cerrahisi uzmanı olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Beyin ve Sinir Cerrahisi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "baslik": "akademik",
+    "metin": "Genel Cerrahi uzmanı olmak.",
+    "kaynak": "Genel Cerrahi uzmanı olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Genel Cerrahi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "akademik",
+    "metin": "Tıbbi Patoloji uzmanı olmak.",
+    "kaynak": "Tıbbi Patoloji uzmanı olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Tıbbi Patoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "baslik": "akademik",
+    "metin": "Üroloji uzmanı olmak.",
+    "kaynak": "Üroloji uzmanı olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Üroloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "baslik": "akademik",
+    "metin": "Nöroloji uzmanı olmak.",
+    "kaynak": "Nöroloji uzmanı olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Nöroloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "akademik",
+    "metin": "Kardiyoloji uzmanı olmak.",
+    "kaynak": "Kardiyoloji uzmanı olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kardiyoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "baslik": "akademik",
+    "metin": "Çocuk Gastroenteroloji yan dal uzmanı olmak.",
+    "kaynak": "Çocuk Gastroenteroloji Yan Dal Uzmanı olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Çocuk Gastroenteroloji Yan Dal Uzmanlık belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "baslik": "belge",
+    "metin": "Robotik kolorektal cerrahi eğitimi almış olmak.",
+    "kaynak": "Robotik kolorektal cerrahi eğitimi almış olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Robotik kolorektal cerrahi eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 34,
+    "baslik": "akademik",
+    "metin": "Toprak fiziği, arazi sınıflandırması ve coğrafi bilgi sistemleri konularında çalışmaları olmak.",
+    "kaynak": "Toprak Fiziği, arazi sınıflandırması ve coğrafi bilgi sistemleri konularında çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 35,
+    "baslik": "akademik",
+    "metin": "20. yüzyıl Balkan tarihi ile ilgili sözlü tarih ve Trakya'da Milli Mücadele tarihi çalışmaları yapmış olmak.",
+    "kaynak": "20. Yüzyıl Balkan tarihi ile ilgili sözlü tarih ve Trakya’da Milli Mücadele Tarihi çalışmaları yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 36,
+    "baslik": "akademik",
+    "metin": "Ortopedi ve Travmatoloji alanında hayvan deneyleri çalışması ile derin öğrenme ve yapay zekâ temelli çalışmaları olmak.",
+    "kaynak": "Ortopedi ve Travmatoloji alanında hayvan deneyleri çalışması, derin öğrenme ve yapay zeka temelli çalışmaları olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 37,
+    "baslik": "akademik",
+    "metin": "Tendon snapping ve reverse sural flep konularında çalışmaları olmak.",
+    "kaynak": "Tendon snapping ve reverse sural flep konularında çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 38,
+    "baslik": "akademik",
+    "metin": "Zoonotik enfeksiyonlar konusunda çalışmaları olmak.",
+    "kaynak": "Zoonotik enfeksiyonlar konusunda çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 39,
+    "baslik": "akademik",
+    "metin": "COVID-19 hastalığı ve aşıları ile ilgili çalışmaları olmak.",
+    "kaynak": "COVID-19 hastalığı ve aşıları ile ilgili çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 40,
+    "baslik": "akademik",
+    "metin": "Genitopelvik ağrı ve penetrasyon bozukluğu ile bozulmuş yeme davranışı ilişkisinin araştırılması konularında çalışma yapmış olmak.",
+    "kaynak": "Genitopelvik Ağrı ve Penetrasyon Bozukluğu ve Bozulmuş Yeme Davranışı ilişkisinin araştırılması konularında çalışma yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 41,
+    "baslik": "akademik",
+    "metin": "Çeviribilim, 19. ve 20. yüzyıl Alman edebiyatı, Alman kültür tarihi ile Türk-Alman ilişkileri ve göç alanlarında çalışmaları bulunmak.",
+    "kaynak": "Çeviribilim, 19. Ve 20. Yüzyıl Alman Edebiyatı, Alman kültür tairihi ile Türk-Alman ilişkileri ve göç alanlarında çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 42,
+    "baslik": "akademik",
+    "metin": "Alman edebiyatında toplumsal cinsiyet araştırmaları alanında çalışmalar yapmış olmak.",
+    "kaynak": "Alman Edebiyatında Toplumsal Cinsiyet araştırmaları alanında çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 43,
+    "baslik": "akademik",
+    "metin": "Trakeostomi işleminde rejyonel anestezinin etkileri ile ilgili çalışma yapmış olmak.",
+    "kaynak": "Trakeostomi İşleminde Rejyonel Anestezinin Etkileri ile ilgili çalışma yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 44,
+    "baslik": "akademik",
+    "metin": "Mesane ağrı sendromu, prematür ejekülasyon ve erektil disfonksiyon ile ilgili çalışmaları olmak.",
+    "kaynak": "Mesane Ağrı Sendromu, Prematür Ejekülasyon ve Erektil Disfonksiyon ile ilgili çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 45,
+    "baslik": "akademik",
+    "metin": "Yoğun bakım hastalarında ekokardiografi, diyafram ve toraks ultrasonografisi konusunda çalışmaları olmak.",
+    "kaynak": "Yoğun bakım hastalarında ekokardiografi, diyafram ve toraks ultrasonografisi konusunda çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 46,
+    "baslik": "akademik",
+    "metin": "Osmanlı hadis şerhleri üzerine tahkik ve hadislerin dil-belâgat yönünden incelenmesi üzerine çalışmalar yapmış olmak.",
+    "kaynak": "Osmanlı hadis şerhleri üzerine tahkik ve hadislerin dil-belâgat yönünden incelenmesi üzerine çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 47,
+    "baslik": "akademik",
+    "metin": "Osmanlı hadis kaynakları üzerine tahkik ve uydurma rivayetler konularında çalışmaları olmak.",
+    "kaynak": "Osmanlı Hadis Kaynakları üzerine tahkik ve uydurma rivayetler konularında çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 48,
+    "baslik": "akademik",
+    "metin": "Uluslararası Finansal Raporlama Standartları ve Vergi Usul Kanunu uygulamaları ile sürdürülebilirlik raporlaması konularında çalışmalar yapmış olmak.",
+    "kaynak": "Uluslararası Finansal Raporlama Standartları ve Vergi Usul Kanunu Uygulamaları ile Sürdürülebilirlik Raporlaması konularında çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 49,
+    "baslik": "akademik",
+    "metin": "Su kaynakları yönetimi, arıtma ve çevre kimyası konularında çalışmaları bulunmak.",
+    "kaynak": "Su kaynakları yönetimi, arıtma ve çevre kimyası konularında çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 50,
+    "baslik": "akademik",
+    "metin": "Su kaynakları yönetimi, iklim değişikliği ve modelleme konularında çalışmaları bulunmak.",
+    "kaynak": "Su kaynakları yönetimi, iklim değişikliği ve modelleme konularında çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 51,
+    "baslik": "akademik",
+    "metin": "Tarımsal risk yönetimi ve tüketici davranışları konularında çalışmaları olmak.",
+    "kaynak": "Tarımsal risk yönetimi ve tüketici davranışları konularında çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 52,
+    "baslik": "akademik",
+    "metin": "Epizyotomi, normal vajinal doğum ve sezaryen operasyonu hakkında çalışması olmak.",
+    "kaynak": "Epizyotomi, Normal Vajinal Doğum ve Sezeryan Operasyonu hakkında çalışması olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 53,
+    "baslik": "akademik",
+    "metin": "Spinal ve kraniyal alanda travma için deneysel çalışmalar yapmış olmak.",
+    "kaynak": "Spinal ve Kraniyal alanda travma için deneysel çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 54,
+    "baslik": "akademik",
+    "metin": "Minimal invaziv paratiroidektomi sonrası süpresif hipoparatiroidizm konusunda çalışmalar yapmış olmak.",
+    "kaynak": "minimal invaziv paratiroidektomi sonrası süpresif hipoparatiroidizm konusunda çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 55,
+    "baslik": "akademik",
+    "metin": "Mesane ağrı sendromu, ürodinamik değerlendirme ve Peyronie cerrahisi ile ilgili çalışmaları olmak.",
+    "kaynak": "Mesane Ağrı Sendromu, Ürodinamik değerlendirme ve Peyronie Cerrahisi ile ilgili çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 56,
+    "baslik": "akademik",
+    "metin": "Klinik nörofizyoloji (EEG - EMG) alanında çalışmaları olmak.",
+    "kaynak": "Klinik Nörofizyoloji (EEG - EMG) alanında çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 57,
+    "baslik": "akademik",
+    "metin": "Transradial koroner anjiyografi ve infektif endokardit hastalarında iskemik stroke ile ilgili çalışmaları olmak.",
+    "kaynak": "Transradial Koroner Anjiyografi ve İnfektif Endokardit Hastalarda İskemik Stroke ile ilgili çalışmaları olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 58,
+    "baslik": "akademik",
+    "metin": "Çölyak hastalığı konusunda uluslararası çalışmaları olmak.",
+    "kaynak": "Çölyak hastalığı konusunda uluslararası çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     34
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     8,
+     35
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     9,
+     36
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     9,
+     37
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     10,
+     19,
+     20,
+     38
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     21,
+     39
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     40
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     11,
+     41
+    ]
+   },
+   {
+    "no": 8,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     11,
+     42
+    ]
+   },
+   {
+    "no": 9,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     12,
+     43
+    ]
+   },
+   {
+    "no": 10,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     13,
+     44
+    ]
+   },
+   {
+    "no": 11,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     14,
+     22,
+     45
+    ]
+   },
+   {
+    "no": 12,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     23
+    ]
+   },
+   {
+    "no": 13,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     15,
+     46
+    ]
+   },
+   {
+    "no": 14,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     15,
+     47
+    ]
+   },
+   {
+    "no": 15,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     16,
+     48
+    ]
+   },
+   {
+    "no": 16,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     17,
+     49
+    ]
+   },
+   {
+    "no": 17,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     18,
+     50
+    ]
+   },
+   {
+    "no": 18,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     24,
+     51
+    ]
+   },
+   {
+    "no": 19,
+    "sartlar": [
+     1,
+     3,
+     4,
+     5,
+     25,
+     52
+    ]
+   },
+   {
+    "no": 20,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     26,
+     53
+    ]
+   },
+   {
+    "no": 21,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     27,
+     33,
+     54
+    ]
+   },
+   {
+    "no": 22,
+    "sartlar": [
+     1,
+     3,
+     4,
+     5,
+     28
+    ]
+   },
+   {
+    "no": 23,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     28
+    ]
+   },
+   {
+    "no": 24,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     29,
+     55
+    ]
+   },
+   {
+    "no": 25,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     30,
+     56
+    ]
+   },
+   {
+    "no": 26,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     31,
+     57
+    ]
+   },
+   {
+    "no": 27,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     32,
+     58
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listedeki 28 kadro belgeyle uyuşuyor. Kadın Hastalıkları ve Doğum ile iki Tıbbi Patoloji kadrosunun ilki belgede yıldızlı; listede yıldız yok, belge sırasına göre 19 ve 22 yıldızlı sayıldı. 5, 6 ve 12 no'lu kadrolarda açıklamada doçentlik yazmıyor; genel bölümde istenen Doçentlik Başarı Belgesine dayanıldı, alanı belirtilmemiş. 6 no'lu kadroda uzmanlık alanı da yazılmamış. Uzmanlık alanları, ayrı ölçü olmadığından DOKTORA düzeyindeki alan olarak yazıldı. Robotik kolorektal cerrahi eğitimi için belge açıkça istenmiyor. En az yabancı dil puanı ve profesörlük için doçentlik sonrası çalışma süresi belgede yazmıyor; 2547 sayılı Kanun ve üniversitenin yönergesinden kontrol edilmeli. Başvuru tarihleri belgede yer almıyor."
+ }
+}

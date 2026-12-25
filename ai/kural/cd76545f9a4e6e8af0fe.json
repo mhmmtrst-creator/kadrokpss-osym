@@ -1,0 +1,397 @@
+{
+ "imza": "5eb4ec6a0cb4738f",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-22T01:16:00+03:00",
+ "maliyet": 0.1017,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "Türk vatandaşı olmak ve 657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesindeki genel şartları taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde belirtilen genel şartlar ... Türk Vatandaşı olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "yas",
+    "metin": "Son başvuru tarihi (30.12.2026) itibarıyla 18 yaşını tamamlamış olmak.",
+    "kaynak": "Son başvuru tarihi itibarıyla 18 (on sekiz) yaşını tamamlamış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": 18,
+        "en_cok": null,
+        "gun": "son_gun",
+        "ek": "doldurmus",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ozel",
+    "metin": "Kamu haklarından mahrum bulunmamak.",
+    "kaynak": "Kamu haklarından mahrum bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "ozel",
+    "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak; affa uğramış olsa bile devletin güvenliğine karşı suçlar, zimmet, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, kaçakçılık gibi suçlardan mahkûm olmamak.",
+    "kaynak": "kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile ... suçlarından mahkûm olmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için: askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak veya askerlik çağına gelmişse askerliğini yapmış, ertelemiş ya da yedek sınıfa geçirilmiş olmak.",
+    "kaynak": "askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak veya askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış, ertelemiş ya da yedek sınıfa geçirilmiş olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI",
+         "CAGI_GELMEMIS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "Görevini sürekli yapmasına engel olabilecek bedensel veya ruhsal sağlık sorunu bulunmamak.",
+    "kaynak": "Görevini sürekli yapmasına engel olabilecek bedensel veya ruhsal sağlık sorunu bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Daha önce sözleşmeli personel (4/B) olarak çalışıp sözleşmesi feshedilen, sözleşmesini tek taraflı fesheden veya yenilemeyenler için, mevzuattaki istisnalar dışında, son başvuru tarihi itibarıyla bir yıllık bekleme süresini doldurmuş olmak.",
+    "kaynak": "bir yıl geçmedikçe kamu kurum ve kuruluşlarının sözleşmeli personel pozisyonlarında yeniden istihdam edilemez.’’ hükmüne aykırı durumu olmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "kaynak": "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Atanmaya hak kazananlar hakkında yapılacak arşiv araştırmasının olumlu sonuçlanması.",
+    "kaynak": "7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu kapsamında arşiv araştırması yapılacak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "İlgili mevzuat uyarınca kamu görevinden çıkarılmış olmamak.",
+    "kaynak": "İlgili mevzuat uyarınca kamu görevinden çıkarılmış olanlardan başvuru alınmayacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Yalnızca bir il ve bir pozisyon için başvuru yapmak; birden fazla il için yapılan başvurular kabul edilmez.",
+    "kaynak": "yalnızca bir il ve bir pozisyon için başvuruda bulunabilecektir. Birden fazla il için yapılan başvurular kabul edilmeyecek",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ogrenim",
+    "metin": "Kültür varlıklarını koruma, onarım, restorasyon ve konservasyon alanındaki kabul edilen ön lisans veya lisans bölümlerinden birinden ya da bunlara denkliği YÖK'çe kabul edilen yurt dışındaki öğretim kurumlarından mezun olmak.",
+    "kaynak": "ilgili ön lisans ve lisans programlarının ... Eser Koruma ile Mimari Restorasyon bölümlerinin herhangi birinden ... mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS",
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "deneyim",
+    "metin": "Restorasyon ve konservasyon projelerinde toplam en az bir yıl restoratör olarak ya da Kültür Varlıkları ve Müzeler Genel Müdürlüğü izinli arkeolojik kazılarda toplam en az 120 gün restoratör olarak çalışmış olmak ve bunu belgelemek.",
+    "kaynak": "toplamda en az bir yıl süreyle restoratör olarak çalıştığını gösteren ... toplamda en az 120 (yüz yirmi) gün süreyle restoratör olarak çalıştığını gösterir belge",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Restorasyon ve konservasyon projelerinde/çalışmalarında restoratör"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "KVMGM izinli arkeolojik kazı çalışmasında restoratör"
+        ],
+        "en_az": 120,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "deneyim",
+    "metin": "Deneyimini arkeolojik kazı çalışmasıyla gösterenler için: Kültür Varlıkları ve Müzeler Genel Müdürlüğü izniyle yapılan en az iki kazı sezonunda, her sezonda takvim yılı içinde en az 60 gün restoratör olarak çalışmış olmak ve bunu kazı başkanı veya müze müdürünün imzalı yazısıyla belgelemek.",
+    "kaynak": "KVMGM izni ile gerçekleştirilen en az iki (kazı sezonu) arkeolojik kazı çalışmasında, her bir kazı sezonunda takvim yılı içerisinde en az 60 (altmış) gün",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "deneyim",
+    "metin": "Koruma ve onarım alanındaki deneyim hesabında staj süresi sayılmaz; proje deneyimi SGK hizmet dökümü ile idare, firma veya yüklenicinin düzenlediği çalışma belgesiyle gösterilmelidir.",
+    "kaynak": "uygulama deneyimi olduğunu gösterir nitelikte hazırlanmış deneyim belgesi (staj süresi hariç) ibraz etmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "Her türlü iklim, arazi ve çalışma şartlarında görevini devamlı yapmasına engel bedensel veya ruhsal sağlık sorunu bulunmamak.",
+    "kaynak": "Her türlü iklim, arazi ve çalışma şartlarında görevini devamlı yapmasına engel teşkil edecek bedensel veya ruhsal sağlık sorunu bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "ogrenim",
+    "metin": "Kültür varlıklarını koruma, onarım, restorasyon ve konservasyon alanındaki kabul edilen ön lisans, lisans veya yüksek lisans bölümlerinden birinden ya da bunlara denkliği YÖK'çe kabul edilen yurt dışındaki öğretim kurumlarından mezun olmak.",
+    "kaynak": "ilgili ön lisans, lisans veya yüksek lisans programlarının ... Eser Koruma ile Mimari Restorasyon bölümlerinin herhangi birinden ... mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS",
+         "LISANS",
+         "YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "belge",
+    "metin": "Kağıt koruma ve onarımı alanında şunlardan en az birini belgelemek: en az üç ay restoratör olarak çalışma, kamu kurumunun ilgili biriminde staj, bu alanda yüksek lisans veya doktora tezi, en az üç özgün kağıt eserin onarımını bizzat yaptığını gösteren onaylı uygulama belgesi ya da ciltçilik kursu başarı belgesi.",
+    "kaynak": "Kağıt koruma ve onarımı alanındaki bilgi, eğitim veya deneyimini aşağıda belirtilen belgelerden en az biri ile belgelendirmek",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Kağıt koruma ve onarımı alanında yürütülen restorasyon çalışmalarında restoratör"
+        ],
+        "en_az": 90,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Kamu kurum veya kuruluşlarının kağıt koruma ve onarımı birimlerinde staj belgesi",
+         "Kağıt koruma ve onarımı alanında yüksek lisans veya doktora tez belgesi",
+         "En az üç özgün kağıt eserin koruma ve onarımını gösteren onaylı restorasyon uygulama belgesi",
+         "Bakanlık, üniversite, belediye veya kamu yararına çalışan dernek ve vakıflarca düzenlenmiş ciltçilik kursu başarı belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "baslik": "deneyim",
+    "metin": "Kağıt koruma ve onarımı alanındaki şartı en az üç aylık restoratörlük çalışmasıyla karşılayanlar için: çalışma belgesinin ilgili kamu kurum veya kuruluşunca düzenlenmiş olması.",
+    "kaynak": "en az üç ay restoratör olarak çalıştığını gösteren, ilgili kamu kurum veya kuruluşunca düzenlenmiş çalışma belgesi",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "ozel",
+    "metin": "Her türlü iklim ve çalışma şartlarında görevini devamlı yapmasına engel bedensel veya ruhsal sağlık sorunu bulunmamak.",
+    "kaynak": "Her türlü iklim ve çalışma şartlarında görevini devamlı yapmasına engel teşkil edecek bedensel veya ruhsal sağlık sorunu bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro listesi ve bölümler belgeyle aynı. Belgede KPSS, üst yaş sınırı, cinsiyet ve ehliyet şartı yok; alım mesleki uygulamalı sınavla yapılıyor. Restoratör-1'de yalnızca ön lisans ve lisans, Restoratör-2'de ayrıca yüksek lisans programları sayılmış. Restoratör-1'de 120 günlük kazı deneyimi yolu iki sezon ve sezon başına 60 gün koşuluna bağlı; bu kısım ayrıca kontrol şartı olarak yazıldı. Restoratör-2'de üç aylık çalışma belgesini kamu kurumu düzenlemeli; çalışmanın kamuda geçmesinin şart olup olmadığı açık değil. Restoratör-2'nin sağlık şartında 'arazi' sözü yalnızca parantez içindeki rapor açıklamasında geçiyor. Belgede sınav tarihi verilmemiş."
+ }
+}

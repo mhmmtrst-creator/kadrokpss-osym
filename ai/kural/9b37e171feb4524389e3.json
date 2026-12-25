@@ -1,0 +1,765 @@
+{
+ "imza": "5395f022511364a6",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:24:07Z",
+ "maliyet": 0.1166,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Fakültelerin Makine Mühendisliği, Makine ve İmalat Mühendisliği veya Makine ve Malzeme Mühendisliği lisans bölümlerinin birinden mezun olmak.",
+    "kaynak": "Fakültelerin Makine Mühendisliği, Makine ve İmalat Mühendisliği, Makine ve Malzeme Mühendisliği lisans Bölümlerin birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Fakültelerin Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği lisans bölümlerinin birinden mezun olmak.",
+    "kaynak": "Fakültelerin Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği lisans bölümlerin birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "Herhangi bir önlisans programından mezun olmak.",
+    "kaynak": "Herhangi bir önlisans proğramından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarından (lise ve dengi) mezun olmak.",
+    "kaynak": "Ortaöğretim Kurumlarından (Lise ve dengi) mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının (lise) Elektrik-Elektronik Teknolojisi Alanı ve dallarından veya Endüstriyel Otomasyon Teknolojileri Alanından mezun olmak.",
+    "kaynak": "Ortaöğretim Kurumlarının Elektrik-Elektronik Teknolojisi Alanı ve Dallarından, Endüstriyel Otomasyon Teknolojileri Alanı mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Elektrik-Elektronik Teknolojisi Alanı",
+         "Endüstriyel Otomasyon Teknolojileri Alanı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS (B) grubu sınavından P3 puan türünde en az 70 puan almış olmak.",
+    "kaynak": "2026 yılı Kamu Personeli Seçme Sınavından (P3) en az 70 puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS (B) grubu sınavından P93 puan türünde en az 70 puan almış olmak.",
+    "kaynak": "2026 KPSS P93 puan türünden en az 70 (yetmiş) puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS (B) grubu sınavından P94 puan türünde en az 60 puan almış olmak.",
+    "kaynak": "2026 KPSS (P94) puanı en az 60 (altmış) puan ve üzeri olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "cinsiyet",
+    "metin": "Bu kadroya yalnızca erkek adaylar başvurabilir.",
+    "kaynak": "CİNSİYET: ERKEK",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "cinsiyet",
+    "metin": "Bu kadroya yalnızca kadın adaylar başvurabilir.",
+    "kaynak": "CİNSİYET: KADIN",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "yas",
+    "metin": "1 Ocak 2000 tarihinden önce doğmuş olmak.",
+    "kaynak": "1 Ocak 2000 öncesi doğumlu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1999-12-31"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_once",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "belge",
+    "metin": "Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak.",
+    "kaynak": "Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Özel Güvenlik Görevlisi Kimlik Kartı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "belge",
+    "metin": "Özel Güvenlik Görevlisi Kimlik Kartının geçerlilik süresi, son başvuru tarihi olan 11.01.2027 itibarıyla en az 6 ay daha devam ediyor olmalıdır.",
+    "kaynak": "Özel Güvenlik Görevlisi Kimlik kartının geçerlilik süresinin, son başvuru tarihi itibarıyla en az 6 (altı) ay devam ediyor olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "belge",
+    "metin": "İstenen belge veya sertifikaya ilanın Resmî Gazete'de yayımlandığı tarihten önce sahip olmak; üzerinde düzenleme veya eğitim tarihi bulunmayan belgeler kabul edilmez.",
+    "kaynak": "İlan Şartlarında belirtilen belge ve/veya sertifikalara ilanın Resmi Gazete 'de yayımlandığı tarihinden önce sahip olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "boy_kilo",
+    "metin": "170 cm'den kısa boylu olmamak.",
+    "kaynak": "170 cm'den kısa boylu olmamak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "boy",
+        "degerler": [],
+        "en_az": 170,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "boy_kilo",
+    "metin": "Kilo, boyun santimetre cinsinden son iki rakamından en çok 15 fazla, en çok 10 eksik olmalıdır (örneğin 170 cm boyundaki aday 60-85 kg arasında olmalıdır).",
+    "kaynak": "boy uzunluğunun santimetre cinsinden son iki rakamı ile kilosu arasındaki fark 15'ten fazla, 10'dan az olmamak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kilo_farki",
+        "degerler": [],
+        "en_az": -10,
+        "en_cok": 15,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "boy_kilo",
+    "metin": "Boy uzunluğunu ve beden kitle endeksini gösteren, başvuru süresi içinde (25.12.2026-11.01.2027) sağlık kurumundan alınmış belgenin aslını sunmak.",
+    "kaynak": "Başvuru süresi içinde sağlık kurumlarından alınmış boy uzunluğu ve beden kitle endeksini gösterir belgenin aslı.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "ozel",
+    "metin": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun'un 10'uncu maddesinde sayılan özel güvenlik görevlisi olma şartlarını taşımak.",
+    "kaynak": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun'un 10'uncu maddesinde sayılan şartlara haiz olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "ozel",
+    "metin": "Üniversitenin merkez kampüsü ve ilçe yerleşkeleri dahil tüm birimlerinde, 24 saat esasına göre vardiyalı ve iç/dış mekânda çalışmaya engel durumu bulunmamak.",
+    "kaynak": "Üniversitemiz tüm birimlerinde 24 saat esasına göre vardiyalı ve iç/dış mekanda çalışmasına engel durumu bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "ozel",
+    "metin": "Özel Güvenlik Görevlileri Sağlık Şartları Yönetmeliği uyarınca güvenlik görevini yapmaya engel sağlık sorunu bulunmamak; sağlık kurulu raporu atanmaya hak kazanılırsa istenir.",
+    "kaynak": "Özel Güvenlik Görevlileri Sağlık Şartları Yönetmeliği uyarınca güvenlik görevini yapmaya engel sağlık sorunu bulunmadığını sağlık kurulu raporuyla belgelendirmek.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 21,
+    "baslik": "ozel",
+    "metin": "7/24 saat esasına göre vardiyalı olarak kapalı ve açık alanlarda çalışmaya engel olabilecek sağlık sorunu ve benzeri engeli bulunmamak.",
+    "kaynak": "Yapılacak görev gereği 7/24 saat esasına göre vardiyalı olarak kapalı ve açık alanlarda çalışmasına engel olabilecek sağlık sorunu ve benzeri engelleri bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 22,
+    "baslik": "ozel",
+    "metin": "Temizlik ve hizmetli görevlerini devamlı yapmaya engel hastalığı veya engeli bulunmamak; atanmaya hak kazananlardan solunum, cilt ve ortopedik rahatsızlığı olmadığını gösteren sağlık raporu istenir.",
+    "kaynak": "Temizlik görevini devamlı yapmasına engel olabilecek hastalık ve benzeri engelleri bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 23,
+    "baslik": "ozel",
+    "metin": "Hizmetli kadrosuna ait tüm görevleri (temizlik, taşıma, çevre düzenlemesi, yiyecek ve içecek servisi gibi) yerine getirmeyi kabul etmek.",
+    "kaynak": "Hizmetli kadrosuna ait tüm görevlerini yerine getirmek.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 24,
+    "baslik": "ozel",
+    "metin": "Görev gereği mesai saatleri dışında ve hafta sonları çalışmaya engel bir durumu olmamak.",
+    "kaynak": "Yapılacak görev gereği mesai saatleri dışında ve hafta sonları çalışmaya engel herhangi bir durumu olmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 25,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak ya da askerliğini yapmış, erteletmiş veya yedek sınıfa geçirilmiş olmak.",
+    "kaynak": "askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş bulunmak, askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI",
+         "CAGI_GELMEMIS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "ogrencilik",
+    "metin": "Yükseköğretim kurumlarında örgün eğitime devam ediyor olmamak.",
+    "kaynak": "Yükseköğretim kurumlarında örgün eğitime devam ediyor olmamak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenci_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "kaynak": "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "ozel",
+    "metin": "Türkiye Cumhuriyeti vatandaşı olmak.",
+    "kaynak": "Türkiye Cumhuriyeti vatandaşı olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 29,
+    "baslik": "ozel",
+    "metin": "Kamu haklarından mahrum bulunmamak.",
+    "kaynak": "Kamu haklarından mahrum bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 30,
+    "baslik": "ozel",
+    "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, zimmet, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, kaçakçılık gibi suçlardan mahkûm olmamak.",
+    "kaynak": "kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 31,
+    "baslik": "ozel",
+    "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+    "kaynak": "657 sayılı Kanunun 53. maddesi hükümleri saklı kalmak kaydıyla görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 32,
+    "baslik": "ogrenim",
+    "metin": "Eşdeğer bir programdan veya yurt dışından mezun olanların, yetkili makamlarca onaylanmış eşdeğerlik ya da denklik belgesine sahip olması ve bunu başvuruda yüklemesi gerekir.",
+    "kaynak": "Yurtdışında eğitim görenlerin mezuniyet belgelerinin denkliği ilgili makamlarca onaylanmış olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 33,
+    "baslik": "ozel",
+    "metin": "Güvenlik soruşturması ve/veya arşiv araştırması olumlu olmak.",
+    "kaynak": "Güvenlik soruşturması ve/veya arşiv araştırması olumlu olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 34,
+    "baslik": "ozel",
+    "metin": "Kanun hükmünde kararname (KHK) ile kamu görevinden çıkarılmamış olmak.",
+    "kaynak": "KHK ile kamu görevinden çıkarılmamış olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 35,
+    "baslik": "ozel",
+    "metin": "Daha önce 4/B sözleşmesi kurumca feshedilen veya sözleşmesini istisnalar dışında tek taraflı fesheden adayların, fesih tarihinden itibaren bir yıl beklemiş olması gerekir.",
+    "kaynak": "fesih tarihinden itibaren bir yıl geçmedikçe kurumların sözleşmeli personel pozisyonlarında istihdam edilemezler.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 36,
+    "baslik": "ozel",
+    "metin": "Yalnızca tek bir unvan için, ilan numarası belirterek başvurmak; birden fazla ilan numarasına başvuranların bütün başvuruları geçersiz sayılır.",
+    "kaynak": "Adaylar sadece tek bir unvan için ilan numarası belirterek başvuru yapacaklardır.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     6,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     2,
+     6,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     3,
+     7,
+     9,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     4,
+     8,
+     9,
+     11,
+     21,
+     22,
+     23,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     4,
+     8,
+     10,
+     11,
+     21,
+     22,
+     23,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     5,
+     8,
+     9,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Liste ile belge uyuşuyor (6 kadro, 16 kişi). \"1 Ocak 2000 öncesi doğumlu\" ifadesi 31.12.1999 ve öncesi olarak yazıldı; 1 Ocak 2000 doğumluların durumu kuruma sorulmalı. T-1'de iki lise alanı arasında \"veya\" yazmıyor, iki alan seçenek olarak alındı. Özel güvenlik kartının silahlı ya da silahsız olacağı belirtilmemiş. İlanın Resmî Gazete'de yayım tarihi belgede yazmıyor; kartın bu tarihten önce alınmış olması gerekiyor. Belgede iptal veya düzeltme duyurusu yok."
+ }
+}

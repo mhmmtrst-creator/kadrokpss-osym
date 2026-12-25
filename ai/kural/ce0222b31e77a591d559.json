@@ -1,0 +1,360 @@
+{
+ "imza": "ec0dc96f6b6e5fe5",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:14:32Z",
+ "maliyet": 0.0524,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu’nun 48. maddesinde belirtilen genel şartlar",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "askerlik",
+    "metin": "Erkek adayların askerliğini yapmış, askerlikten muaf ya da tecilli olması gerekir.",
+    "kaynak": "Erkek adaylar için askerlikle ilgili terhis, tecilli veya muaf olduğunu belirten belge.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "En az lisans mezunu olmak (lisans bölümü için bir sınırlama yazılmamıştır).",
+    "kaynak": "Lisans / Lisansüstü diploması fotokopisi, Resmi transkript (Lisans)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "akademik",
+    "metin": "ALES'ten sayısal puan türünde en az 70 puan almış olmak.",
+    "kaynak": "ALES 70 - SAY",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "akademik",
+    "metin": "ALES'ten eşit ağırlık puan türünde en az 80 puan almış olmak.",
+    "kaynak": "ALES 80 - EA",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 80,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "ALES sonucunun geçerli olması gerekir; ALES sonuçları açıklanma tarihinden itibaren 5 yıl geçerlidir.",
+    "kaynak": "ALES sonuç belgesi fotokopisi (Sonuçların açıklanma tarihinden itibaren 5 yıl geçerlidir.)",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "dil",
+    "metin": "YDS'den en az 80 puan ya da eşdeğerliği kabul edilen bir yabancı dil sınavından bunun karşılığı puan almış olmak.",
+    "kaynak": "YDS / EŞDEĞERİ 80; YDS veya eşdeğerliliği kabul edilen bir sınavdan alınan muadili puanı gösteren belge",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 80,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS veya eşdeğeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "dil",
+    "metin": "YDS'den en az 85 puan ya da eşdeğerliği kabul edilen bir yabancı dil sınavından bunun karşılığı puan almış olmak.",
+    "kaynak": "YDS / EŞDEĞERİ 85; YDS veya eşdeğerliliği kabul edilen bir sınavdan alınan muadili puanı gösteren belge",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS veya eşdeğeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "Deprem Mühendisliği Ana Bilim Dalında tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "kaynak": "Deprem Mühendisliği Ana Bilim Dalında tezli yüksek lisans veya doktora yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Deprem Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Deprem Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "akademik",
+    "metin": "Yönetim Bilişim Sistemleri, Veri Bilimi / Yapay Zeka veya Hesaplamalı Bilimler alanlarından birinde tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "kaynak": "Yönetim Bilişim Sistemleri, Veri Bilimi / Yapay Zeka, Hesaplamalı Bilimler alanlarından birinde tezli yüksek lisans veya doktora yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Yönetim Bilişim Sistemleri",
+         "Veri Bilimi",
+         "Yapay Zeka",
+         "Hesaplamalı Bilimler"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Yönetim Bilişim Sistemleri",
+         "Veri Bilimi",
+         "Yapay Zeka",
+         "Hesaplamalı Bilimler"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Başvuru belgelerini eksiksiz olarak en geç 08.01.2027 tarihine kadar ilgili birime şahsen veya posta ile ulaştırmak; postadaki gecikmeler dikkate alınmaz.",
+    "kaynak": "Süresi içinde yapılmayan ve eksik belgeli başvurular dikkate alınmayacak olup, posta ile yapılan başvuruların son başvuru tarihine kadar ilgili birimlere ulaşmış olması gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     9,
+     11
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     8,
+     10,
+     11
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro listesi belgeyle uyumlu. Belgede lisans bölümü sınırı yok; lisans şartı istenen diploma ve transkriptten çıkarıldı. 'Veri Bilimi / Yapay Zeka' ifadesi iki ayrı alan olarak yazıldı; tek bir programın adı da olabilir. Yabancı dilin hangi dil olduğu belirtilmemiş. İlan, ilgili Yönetmeliğe atıf yapıyor ancak ALES muafiyetini yazmıyor; bu yüzden muafiyet kurala eklenmedi. Yaş şartı yazılmamış."
+ }
+}

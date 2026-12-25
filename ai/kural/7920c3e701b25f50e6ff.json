@@ -1,0 +1,383 @@
+{
+ "imza": "c018fc4424ed679f",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-22T01:16:00+03:00",
+ "maliyet": 0.085,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "En az lise veya dengi okul mezunu olmak.",
+    "kaynak": "En az lise ve dengi okul mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM",
+         "ONLISANS",
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "yas",
+    "metin": "Sınav tarihi itibarıyla 18 yaşını tamamlamış olmak.",
+    "kaynak": "Sınav tarihi itibarıyla 18 yaşını tamamlamış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": 18,
+        "en_cok": null,
+        "gun": "sinav",
+        "ek": "doldurmus",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "yas",
+    "metin": "Sınav tarihi itibarıyla 45 yaşını doldurmamış olmak.",
+    "kaynak": "Sınav tarihi itibarıyla 18 yaşını tamamlamış 45 yaşını doldurmamış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 45,
+        "gun": "sinav",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "yas",
+    "metin": "65 yaşını doldurmamış olmak; 65 yaşını dolduranların ataması yapılmaz.",
+    "kaynak": "65 yaşını doldurmuş olanlar yerleştirilmeleri yapılmış dahi olsa atamaları yapılmayacaktır",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 65,
+        "gun": "",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "belge",
+    "metin": "En az Usta Gemici belgesine sahip olmak.",
+    "kaynak": "En az Usta Gemici belgesine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Usta Gemici belgesi",
+         "Usta Gemici üstü gemi adamı yeterlik belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ehliyet",
+    "metin": "En az B sınıfı sürücü belgesine sahip olmak.",
+    "kaynak": "En az B sınıfı sürücü belgesine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "B"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "belge",
+    "metin": "Telsiz Cihazlarını Kullanma Yeterlilik Belgesine sahip olmak.",
+    "kaynak": "Telsiz Cihazlarını Kullanma Yeterlilik Belgesine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Telsiz Cihazlarını Kullanma Yeterlilik Belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "belge",
+    "metin": "5 temel deniz emniyeti eğitimini içeren STCW uzmanlık belgelerine sahip olmak.",
+    "kaynak": "5 temel deniz emniyeti eğitimlerini içeren STCW uzmanlık belgelerine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "5 temel deniz emniyeti eğitimlerini içeren STCW uzmanlık belgeleri"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "belge",
+    "metin": "Gemi Adamı Sağlık Raporuna sahip olmak.",
+    "kaynak": "Gemi Adamı Sağlık Raporuna sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Gemi Adamı Sağlık Raporu"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "belge",
+    "metin": "İstenen bütün belgelerin (usta gemici, telsiz, STCW, sağlık raporu, sürücü belgesi) güncel ve geçerlilik süresi dolmamış olması gerekir.",
+    "kaynak": "Tüm belgeleri güncel ve geçerli olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "kaynak": "Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı alanlar",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Halen kamuda sözleşmeli olarak aynı pozisyonda (gemi adamı) çalışmıyor olmak; Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların Ek 1. maddesindeki istisnalar saklıdır.",
+    "kaynak": "istisnalar hariç olmak üzere sözleşmeli pozisyonlarda çalışanların bu kılavuzda ilan edilen aynı pozisyonlara yerleştirilmiş olsa dahi atamaları yapılmayacaktır",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kamu_gorevlisi_degil",
+        "degerler": [
+         "SOZLESMELI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "aynı pozisyonda çalışanlar",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Kamuda sözleşmeli çalışırken sözleşmesi kurumca feshedilen veya sözleşmesini tek taraflı fesheden adayın, istisnalar dışında, fesih tarihinden itibaren bir yılı doldurmuş olması gerekir.",
+    "kaynak": "fesih tarihinden itibaren bir yıl geçmedikçe kamu kurum ve kuruluşlarının sözleşmeli personel pozisyonlarında yeniden istihdam edilemez",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "657 sayılı Kanunun genel şartlarını taşımak: kamu haklarından mahrum olmamak, memuriyete engel mahkûmiyeti bulunmamak, askerlik durumu ve sağlık yönünden engeli olmamak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinin birinci fıkrasının (A) bendinin (4), (5), (6) ve (7) numaralı alt bentlerinde belirtilen koşulları taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ozel",
+    "metin": "Türk vatandaşı olmak (Bulgaristan’dan mecburi göç eden Türk soylular dahil); KKTC uyruklular, 2527 sayılı Kanun kapsamındakiler, mavi kartlılar ve yabancı uyruklular başvuramaz.",
+    "kaynak": "başvuracak adayların Türk Vatandaşı (Bulgaristan’dan Türkiye’ye mecburi göç eden Türk soyundan olanlar dahil) olmaları gerekmektedir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "Kanun Hükmünde Kararname (KHK) ile kamu görevinden çıkarılmamış olmak.",
+    "kaynak": "Kanun Hükmünde Kararname (KHK) ile kamu görevinden çıkarılanlar yerleştirme için başvuru yapmamalıdır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "ozel",
+    "metin": "Güvenlik soruşturması ve arşiv araştırması sonucunun olumlu olması gerekir.",
+    "kaynak": "güvenlik soruşturması ve arşiv araştırması yapılacaktır. (Söz konusu sonucun olumlu olması halinde ilgililerin atamaları yapılacaktır)",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "ozel",
+    "metin": "Seyahate engel bir durumu olmamak.",
+    "kaynak": "Seyahate engel bir durumu olmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "ozel",
+    "metin": "Görevini yapmasına engel olabilecek hastalık ve benzeri bir durumu bulunmamak.",
+    "kaynak": "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "ozel",
+    "metin": "Yalnızca bir birim ve pozisyona başvurmak; birden fazla başvuru yapanın hiçbir başvurusu kabul edilmez.",
+    "kaynak": "Adaylar ilan edilen pozisyonlardan sadece 1 (bir) tercihte bulunabilecek olup",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Özel Nitelikler Tablosu ayrı bir PDF bağlantısında; belgede yok, özel şartlar Kariyer Kapısı alt ilan metninden alındı. Uygulamalı sınavın tarihi belgede verilmemiş, yaş sınırları sınav gününe göre yazıldı. \"En az Usta Gemici\" ifadesi nedeniyle üst yeterlik belgeleri de kabul edildi; üst belgelerin adları belgede sayılmıyor. Aynı pozisyonda çalışan sözleşmeliler için Ek 1. madde istisnalarının içeriği belgede yazmıyor. Listede kişi sayısı boş; belgede Bursa 1, Giresun 1, toplam 2 kişi. Askerlik şartı yalnızca 657 sayılı Kanuna atıfla geçiyor, ayrı kural yazılmadı. Profesyonel dalgıç belgesi ve iş tecrübesi yalnızca tercih sebebi olduğu için şart yazılmadı."
+ }
+}

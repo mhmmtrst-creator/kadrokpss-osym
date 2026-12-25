@@ -1,0 +1,685 @@
+{
+ "imza": "471c1f096c28bb46",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:24:07Z",
+ "maliyet": 0.1189,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "Türk vatandaşı olmak ve 657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesindeki genel şartlar; Türk Vatandaşı olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "yas",
+    "metin": "Son başvuru tarihi (08.01.2027) itibarıyla 18 yaşını tamamlamış olmak.",
+    "kaynak": "Son başvuru tarihi itibariyle 18 yaşını tamamlamış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": 18,
+        "en_cok": null,
+        "gun": "son_gun",
+        "ek": "doldurmus",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ozel",
+    "metin": "Kamu haklarından mahrum bulunmamak.",
+    "kaynak": "Kamu haklarından mahrum bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "ozel",
+    "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine ve anayasal düzene karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye veya edimin ifasına fesat karıştırma, aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+    "kaynak": "kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Herhangi bir kamu kurum ve kuruluşunda 4/B sözleşmeli personel pozisyonunda çalışmıyor olmak.",
+    "kaynak": "Herhangi bir kamu kurum ve kuruluşunda 4/B sözleşmeli personel pozisyonunda çalışmıyor olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kamu_gorevlisi_degil",
+        "degerler": [
+         "SOZLESMELI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "Daha önce sözleşmeli personel iken sözleşmesinin feshi nedeniyle görevinden ayrılanlar için, mevzuattaki istisnalar dışında, fesih tarihinin üzerinden 1 yıl geçmiş olmak.",
+    "kaynak": "sözleşmenin feshi sebebiyle görevinden ayrılanların sözleşme fesih tarihinin üzerinden 1 yıl geçmiş olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak; muvazzaf askerliğini yapmış, erteletmiş (tecilli) veya yedek sınıfa geçirilmiş olmak.",
+    "kaynak": "askerlikle ilgisi bulunmamak, muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+    "kaynak": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "kaynak": "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "ogrenim",
+    "metin": "Öğrenimi, aranan öğrenim durumuna denklik yoluyla sayılan adayların denklik belgesini başvuru sırasında sisteme yüklemesi gerekir.",
+    "kaynak": "denkliği olan adayların, denklik gösterir belgelerini başvuru sırasında",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Kamu görevinden herhangi bir nedenle ihraç edilmemiş olmak.",
+    "kaynak": "Kamu görevinden herhangi bir nedenden dolayı ihraç edilenlerden başvuru alınmayacaklardır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Atanmaya hak kazananlar hakkında yapılacak arşiv araştırmasının olumlu sonuçlanması gerekir.",
+    "kaynak": "arşiv araştırması yapılacaktır, (Söz konusu arşiv araştırmasının olumlu gelmesi halinde ilgililerin atamaları yapılacaktır.)",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Yalnızca bir pozisyona başvurulabilir; birden fazla pozisyona yapılan başvurular kabul edilmez.",
+    "kaynak": "Birden fazla pozisyon için yapılan başvurular kabul edilmeyecektir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "Başvurduğu ilin merkez ve ilçelerindeki Bakanlığa ait tüm hizmet birimlerinde çalıştırılabileceğini kabul etmek.",
+    "kaynak": "Başvuru yaptığı ilin merkez ve ilçelerindeki Bakanlığa ait tüm hizmet birimlerinde çalıştırılabileceklerini kabul etmiş olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ogrenim",
+    "metin": "İktisat, İşletme, Maliye, Muhasebe, Çalışma Ekonomisi ve Endüstri İlişkileri, Kamu Yönetimi veya Siyaset Bilimi ve Kamu Yönetimi lisans bölümlerinden ya da denkliği YÖK tarafından kabul edilen yurt dışındaki öğretim kurumlarından mezun olmak.",
+    "kaynak": "lisans düzeyinde eğitim veren İktisat, İşletme, Maliye, Muhasebe, Çalışma Ekonomisi ve Endüstri İlişkileri, Kamu Yönetimi veya Siyaset Bilimi ve Kamu Yönetimi bölümlerinden",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "kpss",
+    "metin": "2026 yılında yapılan KPSS (B) grubu sınavında P3 puan türünden en az 70 puan almış olmak.",
+    "kaynak": "2026 yılında yapılan, Kamu Personeli Seçme Sınavının KPSS (B) Grubu için KPSSP3 puan türünden en az 70",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "ogrenim",
+    "metin": "Son başvuru tarihi olan 08.01.2027 itibarıyla aranan bölümden mezun olmuş olmak.",
+    "kaynak": "Adayların, son başvuru tarihi itibarıyla, ilanda belirtilen öğrenim ve bölüm mezunu olmaları gerekmektedir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "ozel",
+    "metin": "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak.",
+    "kaynak": "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "ozel",
+    "metin": "Seyahat etmesine engel olabilecek hastalık ve benzeri durumu bulunmamak.",
+    "kaynak": "Seyahat etmesine engel olabilecek hastalık ve benzeri durumu bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "ozel",
+    "metin": "Gece ve gündüz, iç ve dış mekânda vardiyalı sistemde çalışmaya engel durumu olmamak.",
+    "kaynak": "Gece ve gündüz, iç ve dış mekânda vardiyalı sistemde çalışmaya engel durumu olmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 21,
+    "baslik": "ogrenim",
+    "metin": "Lise ve dengi okul mezunu olmak.",
+    "kaynak": "Lise ve dengi okul mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "kpss",
+    "metin": "2026 yılında yapılan KPSS (B) grubu sınavında P94 puan türünden en az 60 puan almış olmak.",
+    "kaynak": "2026 yılında yapılan, Kamu Personeli Seçme Sınavının KPSS (B) Grubu için KPSSP94 puan türünden en az 60",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "baslik": "cinsiyet",
+    "metin": "Erkek olmak.",
+    "kaynak": "Erkek olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "ozel",
+    "metin": "Temizlik görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak.",
+    "kaynak": "Temizlik görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 25,
+    "baslik": "deneyim",
+    "metin": "Destek Personeli (yardımcı hizmetler) (9112.01), Temizlik Görevlisi (9112.06) veya Beden İşçisi (Temizlik) (9622.01) meslek kodlarında fiilen en az 90 gün çalışmış olmak ve bunu e-Devlet'ten alınan barkodlu SGK hizmet dökümüyle belgelemek.",
+    "kaynak": "En az fiilen 90 gün \"9112.01 Destek Personeli (yardımcı hizmetler)\", \"9112.06 Temizlik Görevlisi\" veya \"9622.01 Beden İşçisi (Temizlik)\" meslek kodlarında çalıştığını",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Destek Personeli (yardımcı hizmetler)",
+         "Temizlik Görevlisi",
+         "Beden İşçisi (Temizlik)"
+        ],
+        "en_az": 90,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "temizlik"
+        ],
+        "kodlar": [
+         "9112.01",
+         "9112.06",
+         "9622.01"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "ozel",
+    "metin": "Şoförlük görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak.",
+    "kaynak": "Şoförlük görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 27,
+    "baslik": "ozel",
+    "metin": "Vardiyalı çalışmaya engel durumu bulunmamak.",
+    "kaynak": "Vardiyalı çalışmaya engel durumu bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 28,
+    "baslik": "ehliyet",
+    "metin": "01.01.2023 tarihinden önce alınmış, en az D1 sınıfı sürücü belgesine sahip olmak.",
+    "kaynak": "En az D1 sınıfında 01.01.2023 tarihi öncesinde alınmış geçerli sürücü belgesine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "D1"
+        ],
+        "en_az": 4,
+        "en_cok": null,
+        "gun": "2026-12-31",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "baslik": "ehliyet",
+    "metin": "Sürücü belgesinin geçerli olması gerekir.",
+    "kaynak": "geçerli sürücü belgesine sahip olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 30,
+    "baslik": "deneyim",
+    "metin": "Makam Şoförü (8322.06) veya Şoför (Yolcu Taşıma) (8331.02) meslek kodlarında fiilen en az 90 gün çalışmış olmak ve bunu e-Devlet'ten alınan barkodlu SGK hizmet dökümüyle belgelemek.",
+    "kaynak": "En az fiilen 90 gün 8322.06 Makam Şoförü, 8331.02 Şoför (Yolcu Taşıma) meslek kodlarında çalıştığını",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Makam Şoförü",
+         "Şoför (Yolcu Taşıma)"
+        ],
+        "en_az": 90,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "sofor"
+        ],
+        "kodlar": [
+         "8322.06",
+         "8331.02"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "ogrenim",
+    "metin": "Kimya Mühendisliği lisans bölümünden ya da denkliği YÖK tarafından kabul edilen yurt dışındaki öğretim kurumlarından mezun olmak.",
+    "kaynak": "lisans düzeyinde eğitim veren Kimya Mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilen",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "baslik": "ozel",
+    "metin": "Arazi ve şantiye şartlarında çalışmaya engel olabilecek sağlık sorunu bulunmamak.",
+    "kaynak": "Arazi ve şantiye şartlarında çalışmaya engel olabilecek sağlık sorunu bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 33,
+    "baslik": "ozel",
+    "metin": "Atıksu Arıtma Tesislerinde Çalışan Teknik Personele İlişkin Tebliğ kapsamında \"Teknik Sorumlu\" olarak görev yapabilecek niteliklere sahip olmak.",
+    "kaynak": "Atıksu Arıtma Tesislerinde Çalışan Teknik Personele İlişkin Tebliğ kapsamında \"Teknik Sorumlu\" olarak görev yapabilecek niteliklere sahip olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 34,
+    "baslik": "ozel",
+    "metin": "Atıksu arıtımı, su ve atıksu karakterizasyonu, fiziksel, kimyasal ve biyolojik arıtma prosesleri, arıtma teknolojileri ve/veya çevreye duyarlı malzemeler konularında bilimsel çalışmalarda bulunmuş olmak ve bunu belgelemek.",
+    "kaynak": "arıtma teknolojileri ve/veya çevreye duyarlı malzemeler konularında bilimsel çalışmalarda bulunmak ve bunu belgelemek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 35,
+    "baslik": "deneyim",
+    "metin": "Endüstriyel tesis ve/veya evsel atık su arıtma tesisi, katı atık bertaraf tesisi ve benzeri alanlarda en az 1 yıl mesleki deneyim sahibi olmak ve bunu belgelemek.",
+    "kaynak": "endüstriyel tesis ve/veya evsel atık su arıtma tesisleri, katı atık bertaraf tesisi vb. alanlarda en az 1 yıl mesleki deneyim sahibi olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Endüstriyel tesislerde mesleki deneyim",
+         "Evsel atık su arıtma tesislerinde mesleki deneyim",
+         "Katı atık bertaraf tesisinde mesleki deneyim"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "uretim",
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "baslik": "deneyim",
+    "metin": "En az 1 yıllık mesleki deneyimin, sürekli (7 gün/24 saat) üretimde veya faaliyette bulunulan tesislerde kazanılmış olması gerekir.",
+    "kaynak": "Sürekli (7gün/24saat) üretimde/faaliyette bulunulan endüstriyel tesis ve/veya evsel atık su arıtma tesisleri",
+    "sinif": "kontrol",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     19,
+     21,
+     22,
+     23,
+     26,
+     27,
+     28,
+     29,
+     30
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     18,
+     19,
+     20,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Destek Personeli Erkek kadrosunun kişi sayısı listede boş; belgede toplam 3 (Ankara 2, İstanbul 1). Şoför ehliyetinde belge \"01.01.2023 öncesinde alınmış\" diyor; bu, 31.12.2026 günü en az 4 yıllık olma biçiminde yazıldı (en geç 31.12.2022'de alınmış demektir). Şoför deneyiminde iki meslek kodu virgülle ayrılmış, \"veya\" yazılmamış; herhangi biri yeterli sayıldı. Mühendis deneyiminde meslek kodu verilmemiş, \"vb. alanlar\" ifadesi açık uçlu. Mühendis için sözlü sınav tarihi belgede yok. Belgede iptal veya düzeltme notu görülmedi."
+ }
+}

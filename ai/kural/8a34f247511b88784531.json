@@ -1,0 +1,732 @@
+{
+ "imza": "f2188cac709bae20",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-22T01:16:00+03:00",
+ "maliyet": 0.1195,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak gibi) taşımak.",
+    "kaynak": "657 sayılı Kanunun 48 inci maddesinde belirtilen genel şartlara haiz bulunmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "yas",
+    "metin": "Başvuru tarihi itibarıyla 18 yaşını tamamlamış olmak.",
+    "kaynak": "Başvuru tarihi itibariyle 18 yaşını tamamlamış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": 18,
+        "en_cok": null,
+        "gun": "son_gun",
+        "ek": "doldurmus",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "yas",
+    "metin": "Son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak.",
+    "kaynak": "Son başvuru tarihi itibarıyla 35 (otuz beş) yaşını doldurmamış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 35,
+        "gun": "son_gun",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik, yaşlılık veya malullük aylığı almaya hak kazanmamış olmak.",
+    "kaynak": "Herhangi bir sosyal güvenlik kurumundan emeklilik, yaşlılık veya malullük aylığı almaya hak kazanmamış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Güvenlik soruşturması ve arşiv araştırması sonucu olumlu olmak.",
+    "kaynak": "Güvenlik soruşturması ve arşiv araştırması sonucu olumlu olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "Daha önce 4/B sözleşmeli çalışıp sözleşmesi kurumca feshedilen, sözleşmesini tek taraflı fesheden veya yenilemeyenler için, istisnalar dışında, bir yıllık bekleme süresini doldurmuş olmak.",
+    "kaynak": "sözleşmeyi yenilememeleri hâlinde sözleşmenin bitiminden itibaren bir yıl geçmedikçe kurumların sözleşmeli personel pozisyonlarında istihdam edilemezler",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Kamu görevinden herhangi bir nedenle ihraç edilmemiş olmak.",
+    "kaynak": "Kamu görevinden herhangi bir nedenden dolayı ihraç edilenler başvuruda bulunamazlar.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ogrencilik",
+    "metin": "Başvurunun son günü itibarıyla bir yükseköğretim kurumunda örgün eğitime kayıtlı öğrenci olmamak.",
+    "kaynak": "Başvurunun son günü itibarıyla bir yükseköğretim kurumunda örgün eğitime kayıtlı öğrenci olmamak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenci_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "7/24 saat esasına göre vardiyalı çalışmaya engel durumu olmamak.",
+    "kaynak": "7/24 saat esasına göre vardiyalı olarak çalışmasına engel durumu olmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Yalnızca bir il ve bir pozisyon unvanına başvurmak; birden fazla başvuru yapılırsa başvuruların hepsi geçersiz sayılır.",
+    "kaynak": "Birden fazla İl veya ünvana başvuru yapıldığı takdirde her iki başvuru da geçersiz sayılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "cinsiyet",
+    "metin": "Kadın olmak.",
+    "kaynak": "Cinsiyet: Kadın",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "ogrenim",
+    "metin": "Son başvuru tarihi itibarıyla yükseköğretim kurumlarının Özel Güvenlik ve Koruma ön lisans programından mezun olmak.",
+    "kaynak": "Yükseköğretim kurumlarının Özel Güvenlik ve Koruma ön lisans programından mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS (B) Grubu sınavında KPSSP93 puan türünden en az 60 puan almış olmak.",
+    "kaynak": "2026 yılında yapılan Kamu Personeli Seçme Sınavının KPSS (B) Grubu için KPSSP93 puan türünden en az 60 ve daha yukarı puan almak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "belge",
+    "metin": "Özel güvenlik görevlisi kimlik kartına sahip olmak.",
+    "kaynak": "geçerlilik süresi dolmamış özel güvenlik görevlisi kimlik kartına sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Özel güvenlik görevlisi kimlik kartı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "belge",
+    "metin": "Özel güvenlik görevlisi kimlik kartının geçerlilik süresi son başvuru tarihi itibarıyla dolmamış olmak.",
+    "kaynak": "Son başvuru tarihi itibarıyla geçerlilik süresi dolmamış özel güvenlik görevlisi kimlik kartına sahip olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun'un 10. maddesindeki özel güvenlik görevlisi olma şartlarını taşımak.",
+    "kaynak": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun'un 10 uncu maddesinde yer alan şartları taşıyor olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "deneyim",
+    "metin": "Güvenlik hizmetinde fiilen en az 1 yıl çalıştığını, 5414 meslek kodunu gösteren barkodlu SGK hizmet dökümüyle belgelemek.",
+    "kaynak": "En az fiilen 1 yıl güvenlik hizmetinde çalıştığını belgelemek [e-Devletten alınacak 5414 meslek kodunu gösterir barkodlu SGK Hizmet dökümü]",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "güvenlik hizmeti"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "guvenlik"
+        ],
+        "kodlar": [
+         "5414"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "boy_kilo",
+    "metin": "Boyu 160 cm'den kısa olmamak.",
+    "kaynak": "Boy uzunluğu 160 cm'den kısa olmamak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "boy",
+        "degerler": [],
+        "en_az": 160,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "baslik": "boy_kilo",
+    "metin": "Kilosu, boyunun cm cinsinden son iki rakamından en fazla 15 kg fazla, en fazla 13 kg az olmak (örneğin 165 cm boy için 52-80 kg).",
+    "kaynak": "boy uzunluğunun cm cinsinden son 2 rakamı ile kilosu arasındaki fark 15'den fazla, 13'den az olmamak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kilo_farki",
+        "degerler": [],
+        "en_az": -13,
+        "en_cok": 15,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "ozel",
+    "metin": "Atanmaya hak kazanınca \"Silahsız Özel Güvenlik Görevlisi Olarak Çalışır\" ibareli sağlık kurulu raporu alabilecek sağlık durumunda olmak.",
+    "kaynak": "\"Silahsız Özel Güvenlik Görevlisi Olarak Çalışır\" ibareli sağlık kurulu raporu istenecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 21,
+    "baslik": "ozel",
+    "metin": "Vücudunda görünecek şekilde dövmesi bulunmamak.",
+    "kaynak": "Vücutta görünecek şekilde dövmesi bulunmamak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 22,
+    "baslik": "cinsiyet",
+    "metin": "Erkek olmak.",
+    "kaynak": "Cinsiyet: Erkek",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "baslik": "ogrenim",
+    "metin": "Son başvuru tarihi itibarıyla lise veya dengi okul mezunu olmak.",
+    "kaynak": "Lise ve dengi okul mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS (B) Grubu sınavında KPSSP94 puan türünden en az 60 puan almış olmak.",
+    "kaynak": "2026 yılında yapılan Kamu Personeli Seçme Sınavının KPSS (B) Grubu için KPSSP94 puan türünden asgari 60 ve daha yukarı puan almak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "baslik": "belge",
+    "metin": "Hijyen Belgesine sahip olmak.",
+    "kaynak": "Üniversite veya Milli Eğitim Bakanlığı onaylı \"Hijyen Belgesi\"ne sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Hijyen Belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "belge",
+    "metin": "Hijyen Belgesi üniversite veya Milli Eğitim Bakanlığı onaylı olmak.",
+    "kaynak": "Üniversite veya Milli Eğitim Bakanlığı onaylı \"Hijyen Belgesi\"ne sahip olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 27,
+    "baslik": "deneyim",
+    "metin": "Temizlik hizmetinde fiilen en az 1 yıl çalıştığını, 9112.06, 9112.09 veya 9112.13 meslek kodlarından birini gösteren barkodlu SGK hizmet dökümüyle belgelemek.",
+    "kaynak": "En az fiilen 1 yıl temizlik hizmetinde çalıştığını belgelemek [e-Devletten alınacak 9112.06, 9112.09 veya 9112.13 meslek kodlarından herhangi birini gösterir",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "temizlik hizmeti"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "temizlik"
+        ],
+        "kodlar": [
+         "9112.06",
+         "9112.09",
+         "9112.13"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "ozel",
+    "metin": "Hizmet binalarında ve sahnelerde temizlik hizmetini yapmaya engel bir rahatsızlığı ya da engeli bulunmamak.",
+    "kaynak": "adaylarda belirtilen hizmeti gerçekleştirmeye engel teşkil edecek bir rahatsızlığı ya da engeli bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 29,
+    "baslik": "ehliyet",
+    "metin": "D sınıfı sürücü belgesine sahip olmak.",
+    "kaynak": "Geçerlilik süresi dolmamış D sınıfı sürücü belgesine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "D"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "baslik": "ehliyet",
+    "metin": "D sınıfı sürücü belgesinin geçerlilik süresi dolmamış olmak.",
+    "kaynak": "Geçerlilik süresi dolmamış D sınıfı sürücü belgesine sahip olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 31,
+    "baslik": "belge",
+    "metin": "SRC 2 ve SRC 4 belgelerinin ikisine de sahip olmak.",
+    "kaynak": "SRC 2 ve SRC 4 belgelerine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "src",
+        "degerler": [
+         "SRC2"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "src",
+        "degerler": [
+         "SRC4"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "baslik": "belge",
+    "metin": "Psikoteknik belgesine sahip olmak.",
+    "kaynak": "Geçerli (5 yılı dolmamış) PSİKOTEKNİK belgesine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "psikoteknik",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "baslik": "belge",
+    "metin": "Psikoteknik belgesi geçerli olmak, yani 5 yılı dolmamış olmak.",
+    "kaynak": "Geçerli (5 yılı dolmamış) PSİKOTEKNİK belgesine sahip olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 34,
+    "baslik": "deneyim",
+    "metin": "Yük veya taşıma hizmetinde fiilen en az 2 yıl çalıştığını, 8331 (Şoför-Yolcu Taşıma) veya 8332 (Şoför-Yük Taşıma) meslek kodlarını gösteren barkodlu SGK hizmet dökümüyle belgelemek.",
+    "kaynak": "En az fiilen 2 yıl yük veya taşıma hizmetinde çalıştığını belgelemek [e-Devletten alınacak 8331 (Şoför-Yolcu Taşıma ) veya 8332 (Şoför-Yük Taşıma)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "yük veya taşıma hizmeti",
+         "Şoför-Yolcu Taşıma",
+         "Şoför-Yük Taşıma"
+        ],
+        "en_az": 720,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "sofor"
+        ],
+        "kodlar": [
+         "8331",
+         "8332"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 35,
+    "baslik": "ozel",
+    "metin": "Görevini devamlı yapmasına engel olabilecek bir hastalığı bulunmamak; sağlık kurulu raporu atanmaya hak kazanınca istenir.",
+    "kaynak": "Görevini devamlı yapmasına engel olabilecek herhangi bir hastalığı bulunmadığını gösterir sağlık kurulu raporuna sahip olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     22,
+     23,
+     24,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro listesi belgeyle uyumlu. 18 yaş şartı \"başvuru tarihi itibariyle\" yazılmış; kişinin başvurduğu gün bilinmediğinden son başvuru günü esas alındı, daha erken başvuran o gün 18 yaşını tamamlamış olmalı. Boy-kilo cümlesinin ifadesi belirsiz; kural belgedeki örneğe göre (165 cm için 52-80 kg) yazıldı. Güvenlik (5414) ve şoför (8331, 8332) meslek kodları belgede alt kod olmadan verilmiş. Emeklilik şartı aylık almayı değil, aylığa hak kazanmamış olmayı arıyor. Belgede askerlik için ayrı bir şart yazılmamış, yalnızca 657 m.48'e atıf var. Belgede iptal veya düzeltme duyurusu yok."
+ }
+}

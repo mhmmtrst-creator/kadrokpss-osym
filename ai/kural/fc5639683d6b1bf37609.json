@@ -1,0 +1,207 @@
+{
+ "imza": "7c6ccadb1d61eb55",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-22T01:16:00+03:00",
+ "maliyet": 0.0918,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "Türkiye Cumhuriyeti vatandaşı veya Mavi Kart sahibi olmak.",
+    "kaynak": "Türkiye Cumhuriyeti vatandaşı olmak veya Mavi Kart sahibi olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ozel",
+    "metin": "Kamu haklarından mahrum bulunmamak.",
+    "kaynak": "Kamu haklarından mahrum bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ozel",
+    "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak; affa uğramış olsa bile devletin güvenliğine ve Anayasal düzene karşı suçlar ile zimmet, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, kaçakçılık gibi suçlardan mahkûm olmamak.",
+    "kaynak": "kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "askerlik",
+    "metin": "Erkek adayların son başvuru tarihi (25.12.2026) itibarıyla askerlikle ilgisi bulunmamalı, askerliğini yapmış, erteletmiş veya yedek sınıfa geçirilmiş olmalıdır; Mavi Kartlı adaylar bu şarttan muaftır.",
+    "kaynak": "Erkek adaylar için son başvuru tarihi itibarıyla; askerlikle ilgisi bulunmamak, muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+    "kaynak": "görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "ogrenim",
+    "metin": "Yurt içindeki veya yurt dışındaki üniversitelerin lisans düzeyinde eğitim veren herhangi bir bölümünden mezun olmak.",
+    "kaynak": "Yurt içi veya yurt dışındaki üniversitelerin lisans düzeyinde eğitim veren bölümlerinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "yas",
+    "metin": "01.01.1991 tarihinde veya bu tarihten sonra doğmuş olmak.",
+    "kaynak": "01.01.1991 tarihinde ve bu tarihten sonra doğmuş olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1991-01-01"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "deneyim",
+    "metin": "Şunlardan biri gerekir: ABD, Kanada, Avustralya veya 15 Avrupa ülkesinden birinde lise, lisans ya da lisansüstü öğrenim görüp orada vatandaşlarımıza yönelik kuruluşlarda çalışmak; yurt dışı Türkler, soydaş ve akraba topluluklarla ilgili kuruluşlarda en az 2 yıl deneyim; medya-iletişim, istatistik, veri analizi, stratejik yönetim ve planlama alanlarında en az 3 yıl deneyim.",
+    "kaynak": "Başkanlığın görev ve faaliyet alanları dâhilinde en az 2 yıl çalışma tecrübesine sahip olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "dil",
+    "metin": "Almanca, Arapça, Arnavutça, Boşnakça, Bulgarca, Danca, Felemenkçe, Fince, Fransızca, İngilizce, İspanyolca, İsveççe, Norveççe, Rusça, Sırpça veya Yunancadan birinde YDS'den en az B düzeyi (80 puan) ya da dengi belge almış olmak; veya bu dilin resmi dil olduğu ülkede o dilde eğitim veren kurumdan en az lisans veya doktora diploması almış olmak.",
+    "kaynak": "(YDS) en az (B) düzeyinde puan almak ya da buna denk kabul edilen yabancı dil bilgisine sahip olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "dil",
+    "metin": "Dil şartını sınav belgesiyle karşılayanların belgesi, ilk başvuru tarihi olan 02.12.2026 itibarıyla 5 yıldan eski olmamalıdır.",
+    "kaynak": "Yabancı dil belgesinin geçerlilik süresi 5 yıl olup, sürelerin hesaplanmasında bu ilan kapsamındaki ilk başvuru tarihi esas alınacaktır.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Kamu kurum ve kuruluşlarında 4/B sözleşmeli personel pozisyonunda fiilen çalışmıyor olmak.",
+    "kaynak": "Kamu kurum ve kuruluşlarında 4/B sözleşmeli personel pozisyonlarında; a) Fiilen çalışmıyor olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kamu_gorevlisi_degil",
+        "degerler": [
+         "SOZLESMELI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Daha önce 4/B'li çalışırken sözleşmesi feshedilen, sözleşmesini tek taraflı fesheden veya yenilemeyenler bir yıllık bekleme süresini tamamlamış olmalıdır; mevzuatta istisna tutulan tek taraflı fesih halleri bu süreye tabi değildir.",
+    "kaynak": "sözleşmeyi yenilememeleri hâlinde sözleşmenin bitiminden itibaren bir yıllık bekleme süresini tamamlamış olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro listesi belgeyle uyumlu; KPSS şartı yok. Deneyim şartı kontrol bırakıldı: üç seçenekten ilki (yurt dışında öğrenim ve o ülkede faaliyet) hiçbir ölçüyle karşılanmıyor, yalnız 2 ve 3 yıllık yollar yazılsa bu adaylar yanlış elenirdi. Sayılan ülkeler: ABD, Birleşik Krallık, Almanya, Avusturya, Avustralya, Belçika, Danimarka, Finlandiya, Fransa, Hollanda, İspanya, İsveç, İsviçre, İtalya, Kanada, Lihtenştayn, Lüksemburg, Norveç. Dil şartı da aynı nedenle kontrol: sınav yerine ilgili ülkeden alınmış diploma da kabul ediliyor. Belge yalnız YDS (B) düzeyi diyor; 80 puan karşılığı belgede yazmıyor, YDS düzey aralığından alındı. Mavi Kartlıların askerlik muafiyeti ölçüyle ifade edilemiyor, yalnız metinde duruyor. Belgede iptal veya düzeltme duyurusu yok."
+ }
+}

@@ -1,0 +1,1471 @@
+{
+ "imza": "c21c70bdc95daa2f",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:14:32Z",
+ "maliyet": 0.2022,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları taşımak (Türk vatandaşı olmak, kamu haklarından mahrum bulunmamak, engel mahkûmiyeti olmamak gibi).",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesi hükümleri uyarınca aşağıda belirtilen kadrolara öğretim elemanı alınacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ozel",
+    "metin": "Bütün şartlara ilanın Resmî Gazete'de yayımlandığı tarihte (ilk başvuru tarihi 14/12/2026) sahip olmak; bu tarihten sonra alınan belgeler kabul edilmez.",
+    "kaynak": "İlanın yayımlandığı tarihten sonra edinilen belge ile başvuru yapılması halinde adayların başvuruları dikkate alınmayacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ozel",
+    "metin": "Üniversitenin ilan ettiği kadrolardan yalnızca birine başvurmak; birden fazla kadroya başvuranların başvuruları değerlendirilmez.",
+    "kaynak": "Adaylar Üniversitemizce ilan edilen kadrolardan sadece bir kadroya başvuru yapabilir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "ogrenim",
+    "metin": "Diplomasını yurt dışından alanların, Yükseköğretim Kurulu Başkanlığınca onaylı denklik belgesine sahip olması gerekir.",
+    "kaynak": "Yurt dışından alınan diplomaların Yükseköğretim Kurulu Başkanlığınca onaylı denklik belgesinin",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "akademik",
+    "metin": "ALES sonucunun geçerli olması gerekir; ALES belgesi sonuçların açıklandığı tarihten itibaren beş yıl geçerlidir.",
+    "kaynak": "ALES belgesi sonuçların açıklandığı tarihten itibaren beş yıl geçerlidir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "ALES sözel puan türünden en az 70 almış olmak. Doktora, sanatta yeterlik veya tıpta, diş hekimliğinde, eczacılıkta, veteriner hekimlikte uzmanlık eğitimini tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış ya da çalışanlarda ALES aranmaz.",
+    "kaynak": "ALES PUANI 70, SÖZEL; yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SOZEL"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Eczacılıkta uzmanlık belgesi",
+         "Veteriner hekimlikte uzmanlık belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "ALES sayısal puan türünden en az 70 almış olmak. Doktora, sanatta yeterlik veya tıpta, diş hekimliğinde, eczacılıkta, veteriner hekimlikte uzmanlık eğitimini tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış ya da çalışanlarda ALES aranmaz.",
+    "kaynak": "ALES PUANI 70, SAY; yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Eczacılıkta uzmanlık belgesi",
+         "Veteriner hekimlikte uzmanlık belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "ALES eşit ağırlık puan türünden en az 70 almış olmak. Doktora, sanatta yeterlik veya tıpta, diş hekimliğinde, eczacılıkta, veteriner hekimlikte uzmanlık eğitimini tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış ya da çalışanlarda ALES aranmaz.",
+    "kaynak": "ALES PUANI 70, EA; yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Eczacılıkta uzmanlık belgesi",
+         "Veteriner hekimlikte uzmanlık belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "ALES eşit ağırlık, sayısal veya sözel puan türlerinin birinden en az 70 almış olmak. Doktora, sanatta yeterlik veya tıpta, diş hekimliğinde, eczacılıkta, veteriner hekimlikte uzmanlık eğitimini tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış ya da çalışanlarda ALES aranmaz.",
+    "kaynak": "ALES PUANI 70, EA SAY SÖZ; yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "ESIT_AGIRLIK",
+         "SAYISAL",
+         "SOZEL"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Eczacılıkta uzmanlık belgesi",
+         "Veteriner hekimlikte uzmanlık belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "dil",
+    "metin": "Yabancı dil sınavından en az 50 puan almış olmak.",
+    "kaynak": "YABANCI DİL PUANI 50",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 50,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "dil",
+    "metin": "Yabancı dil sınavından en az 85 puan almış olmak.",
+    "kaynak": "YABANCI DİL PUANI 85",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "dil",
+    "metin": "Yabancı dil sınavından en az 70 puan almış olmak.",
+    "kaynak": "YABANCI DİL PUANI 70",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "ogrenim",
+    "metin": "En az lisans mezunu olmak; lisans bölümü için bir sınırlama yoktur, lisansüstü eğitim ayrıca aranır.",
+    "kaynak": "tezli yüksek lisans yapmış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "akademik",
+    "metin": "Grafik Tasarım Anasanat Dalında tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Grafik Tasarım Anasanat Dalında tezli yüksek lisans yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Grafik Tasarım"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Grafik, Grafik Tasarım veya Sanat ve Tasarım Anasanat Dallarının birinde doktora veya sanatta yeterlik yapmış olmak.",
+    "kaynak": "Grafik, Grafik Tasarım veya Sanat ve Tasarım Anasanat Dallarının birinde doktora veya sanatta yeterlik yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Grafik",
+         "Grafik Tasarım",
+         "Sanat ve Tasarım"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "deneyim",
+    "metin": "Grafik tasarım alanında en az 5 yıl ders verme deneyimine sahip olmak ve bunu belgelendirmek.",
+    "kaynak": "grafik tasarım alanında en az 5 (beş) yıl ders verme deneyimine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Grafik tasarım alanında ders verme"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "deneyim",
+    "metin": "Grafik tasarım alanındaki 5 yıllık ders verme deneyiminin lisans mezuniyetinden sonra ve yükseköğretim kurumlarında kazanılmış olması gerekir.",
+    "kaynak": "Belgelendirmek kaydıyla lisans sonrası yükseköğretim kurumlarında grafik tasarım alanında en az 5 (beş) yıl ders verme deneyimine sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "Geleneksel Türk Sanatları Anasanat Dalında tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Geleneksel Türk Sanatları Anasanat Dalında tezli yüksek lisans yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Geleneksel Türk Sanatları"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "baslik": "deneyim",
+    "metin": "Ebru alanında 2 yıl ders verme deneyimine sahip olmak.",
+    "kaynak": "Ebru alanında Yükseköğretim Kurumunda 2 yıl ders verme deneyimine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Ebru alanında ders verme"
+        ],
+        "en_az": 720,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "deneyim",
+    "metin": "Ebru alanındaki 2 yıllık ders verme deneyiminin yüksek lisans mezuniyetinden sonra ve bir yükseköğretim kurumunda kazanılmış olması gerekir.",
+    "kaynak": "Yüksek lisans mezuniyeti sonrasında Ebru alanında Yükseköğretim Kurumunda 2 yıl ders verme deneyimine sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 21,
+    "baslik": "belge",
+    "metin": "Ebru branşında Kültür ve Turizm Bakanlığı Sanatçı Tanıtma Kartı sahibi olmak.",
+    "kaynak": "Ebru branşında Kültür ve Turizm Bakanlığı Sanatçı Tanıtma Kartı sahibi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Ebru branşında Kültür ve Turizm Bakanlığı Sanatçı Tanıtma Kartı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "akademik",
+    "metin": "Ebru alanında akademik ve sanatsal çalışmalar yapmış olmak.",
+    "kaynak": "Ebru alanında akademik ve sanatsal çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 23,
+    "baslik": "ogrenim",
+    "metin": "Veteriner Fakültesi mezunu olmak; bu kadroda Tıp Fakültesi mezunu olma şartı aranmaz.",
+    "kaynak": "***Veteriner Fakültesi mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Veteriner Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "akademik",
+    "metin": "Öğretim görevlisi kadrosu için en az tezli yüksek lisans mezunu olmak; lisans ve yüksek lisans derecesini birlikte veren Veteriner Fakültesinden mezun olanlar bu şartı karşılar.",
+    "kaynak": "Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Veteriner Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "baslik": "belge",
+    "metin": "Deney hayvanları kullanım sertifikasına sahip olmak.",
+    "kaynak": "Deney hayvanları kullanım sertifikasına sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Deney hayvanları kullanım sertifikası"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "deneyim",
+    "metin": "En az 10 yıl veteriner hekimlik deneyimine sahip olmak.",
+    "kaynak": "En az 10 (on) yıl veteriner hekimlik deneyimine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Veteriner hekimlik"
+        ],
+        "en_az": 3600,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "saglik",
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "baslik": "akademik",
+    "metin": "Toksikoloji alanında deneysel çalışmalar yapmış olmak.",
+    "kaynak": "Toksikoloji alanında deneysel çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 28,
+    "baslik": "ogrenim",
+    "metin": "Fizik, Fizik Mühendisliği veya Nükleer Enerji Mühendisliği lisans programlarından mezun olmak; bu kadroda Tıp Fakültesi mezunu olma şartı aranmaz.",
+    "kaynak": "Fizik, Fizik Mühendisliği veya Nükleer Enerji Mühendisliği lisans programlarından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Fizik",
+         "Fizik Mühendisliği",
+         "Nükleer Enerji Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "baslik": "akademik",
+    "metin": "Radyoterapi Fiziği, Diagnostik Radyoloji Fiziği veya Nükleer Tıp Fiziği alanlarından birinde (ya da YÖK yazısıyla bunlara eşdeğer olduğu belgelenen bir alanda) tezli yüksek lisans veya doktora yapmış olmak.",
+    "kaynak": "Radyoterapi Fiziği, Diagnostik Radyoloji Fiziği veya Nükleer Tıp Fiziği alanlarından birinde lisansüstü eğitim yapmış olmak (yüksek lisans eğitimlerinin tezli olması şarttır)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Radyoterapi Fiziği",
+         "Diagnostik Radyoloji Fiziği",
+         "Nükleer Tıp Fiziği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Radyoterapi Fiziği",
+         "Diagnostik Radyoloji Fiziği",
+         "Nükleer Tıp Fiziği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Lisansüstü eğitimin Radyoterapi Fiziği, Diagnostik Radyoloji Fiziği veya Nükleer Tıp Fiziğine eşdeğer olduğuna ilişkin YÖK yazısı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "baslik": "belge",
+    "metin": "Lisansüstü eğitiminin Radyoterapi Fiziği, Diagnostik Radyoloji Fiziği veya Nükleer Tıp Fiziğine eşdeğer olduğuna ilişkin Yükseköğretim Kurulu yazısına sahip olmak ya da Sağlık Bakanlığınca Sağlık Fizikçisi olarak tescil edilmiş olmak (tescil başvuru tarihinde tamamlanmış olmalıdır).",
+    "kaynak": "Yükseköğretim Kurulu tarafından düzenlenmiş yazıya sahip olmak ya da Sağlık Bakanlığı tarafından Sağlık Fizikçisi olarak tescil edilmiş olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Lisansüstü eğitimin Radyoterapi Fiziği, Diagnostik Radyoloji Fiziği veya Nükleer Tıp Fiziğine eşdeğer olduğuna ilişkin YÖK yazısı",
+         "Sağlık Bakanlığı Sağlık Fizikçisi tescil belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "ozel",
+    "metin": "Üniversite hastanesinde gece ve gündüz, hafta içi ve hafta sonu vardiyalı çalışmaya engel bir durumu bulunmamak.",
+    "kaynak": "# Üniversitemiz hastanesinde gece ve gündüz, hafta içi ve hafta sonu vardiyalı çalışma sisteminde görev yapmasına engel bir durumu bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 32,
+    "baslik": "ogrenim",
+    "metin": "Mimarlık bölümü lisans mezunu olmak.",
+    "kaynak": "Mimarlık bölümü lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Mimarlık"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "baslik": "akademik",
+    "metin": "Mimarlık alanında tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Mimarlık alanında tezli yüksek lisans ve doktora yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Mimarlık"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 34,
+    "baslik": "akademik",
+    "metin": "Mimarlık alanında doktora yapmış olmak.",
+    "kaynak": "Mimarlık alanında tezli yüksek lisans ve doktora yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Mimarlık"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 35,
+    "baslik": "belge",
+    "metin": "Hem \"Proje Tasarımı ve Uygulama\" hem de \"Proje Yönetimi\" alanında sertifika sahibi olmak.",
+    "kaynak": "\"Proje Tasarımı ve Uygulama\" ve \"Proje Yönetimi\" alanlarında sertifika sahibi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Proje Tasarımı ve Uygulama sertifikası"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Proje Yönetimi sertifikası"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "baslik": "deneyim",
+    "metin": "Alanında (mimarlık) en az 3 yıl deneyim sahibi olmak.",
+    "kaynak": "Alanında lisans sonrası en az 3 (üç) yıl deneyim sahibi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Mimarlık alanında çalışma"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "insaat",
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 37,
+    "baslik": "deneyim",
+    "metin": "Alanındaki en az 3 yıllık deneyimin lisans mezuniyetinden sonra kazanılmış olması gerekir.",
+    "kaynak": "Alanında lisans sonrası en az 3 (üç) yıl deneyim sahibi olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 38,
+    "baslik": "deneyim",
+    "metin": "Projelerde görev almış olmak ve bunu belgelendirmek.",
+    "kaynak": "Belgelendirmek kaydıyla projelerde görev almış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 39,
+    "baslik": "ogrenim",
+    "metin": "Uluslararası Ticaret ve Lojistik Bölümü lisans mezunu olmak.",
+    "kaynak": "Uluslararası Ticaret ve Lojistik Bölümü lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Uluslararası Ticaret ve Lojistik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 40,
+    "baslik": "akademik",
+    "metin": "Uluslararası Ticaret ve Lojistik Anabilim Dalında tezli yüksek lisans veya doktora yapıyor olmak.",
+    "kaynak": "Uluslararası Ticaret ve Lojistik Anabilim Dalında tezli yüksek lisans veya doktora yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Uluslararası Ticaret ve Lojistik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Uluslararası Ticaret ve Lojistik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 41,
+    "baslik": "ogrenim",
+    "metin": "İlahiyat Fakültesi lisans mezunu olmak.",
+    "kaynak": "İlahiyat Fakültesi lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "İlahiyat Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 42,
+    "baslik": "akademik",
+    "metin": "Felsefe ve Din Bilimleri (Mantık) alanında doktora yapıyor olmak.",
+    "kaynak": "Felsefe ve Din Bilimleri (Mantık) alanında doktora yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Felsefe ve Din Bilimleri (Mantık)"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     13,
+     18,
+     19,
+     20,
+     21,
+     22
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     10,
+     23,
+     24,
+     25,
+     26,
+     27
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     10,
+     28,
+     29,
+     30,
+     31
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     9,
+     11,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     10,
+     39,
+     40
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     12,
+     41,
+     42
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede hiçbir kadronun bölüm bilgisi yoktu; bölümler belgeden yazıldı. 4443 ve 4444 için lisans bölümü belirtilmemiş. 4445 ve 4446'da *** işareti nedeniyle Tıp Fakültesi mezuniyeti aranmaz. 4446'da YÖK eşdeğerlik yazısı / Sağlık Fizikçisi tescili cümlesi belirsiz: lisansüstü alanı farklı adla geçen ama tescilli adayların kabul edilip edilmeyeceği açık değil, üniversiteye sorulmalı. 4445'te tezli yüksek lisans şartı ilanda yazmıyor, yönetmelikten alındı; Veteriner Fakültesi mezunları bunu karşılar. Yabancı dil ve kabul edilen sınavlar belirtilmemiş. 4447'de \"alanında\" deneyim mimarlık olarak yorumlandı. Yaş ve askerlik için ilanda ayrı bir şart yazılı değil."
+ }
+}

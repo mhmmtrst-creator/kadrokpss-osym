@@ -39,6 +39,30 @@ telefon şartı görmüyor (yanlış "Kısmen" / "Tam Uygun") ya da KPSS'siz kad
      kadroya bağlıyorsa ("lisans pozisyonları için …") dokunulmaz. Kadrolardan biri birden çok düzeyliyse, puan türü düzeyiyle
      tutmuyorsa ya da kendi şartı "en az lise mezunu olmak" / "üst öğrenimi bitirenler de başvurabilir" diyorsa da cümle
      eklenmez: o kadrolarda telefon adayın düzeyine göre türü arar (kullanıcı: "en az lise mezunu gibi durumlar karışmasın").
+ 11. Doğum günüyle yazılmış en az yaş (2026-12-25, Şırnak Üniversitesi destek personeli): telefon "… sonrası doğumlu" sözünü
+     tanıyor, "1 Ocak 2000 öncesi doğumlu olmak" sözünü tanımıyordu; 2000 ve sonrası doğumluya "Tam Uygun" çıkıyordu. Aynı
+     şart telefonun tanıdığı sözle kadronun age_rule'una yazılır: "31.12.2026 tarihi itibarıyla en az 27 yaşında olmak
+     (1 Ocak 2000 öncesi doğumlu olmak)": 31.12.1999 doğumlu geçer, 01.01.2000 doğumlu geçmez (Android 1.5.0 ve iPhone 1.1.7
+     motoruyla denendi; iPhone 1.1.6 kadronun en az yaşını okumuyor, onda bir şey değişmez). 30 yaştan büyük en az yaşta telefon
+     "okunamadı, kontrol edin" der. Başka bir üst yaş sınırı olan, yaş günü ayrıca verilen ya da son başvuru günü okunamamış
+     ilana dokunulmaz ("18 yaşını doldurmuş olmak" engel değildir; ama yaş sözü doğum günüyle aynı cümledeyse telefon yaşı
+     zaten okur: "18 yaşını tamamlamış olmak (27 Kasım 2008 ve daha önce doğanlar başvurabilir)" cümlesine dokunulmaz).
+     İlanın cümlesi yerinde kalır, eski age_rule age_rule_ilan'da.
+ 12. Olağan askerlik şartı (2026-12-25, kullanıcı: "ben profilde yapmadım yapınca uygun tüm ilanlar gidiyor"): mağazadaki
+     telefonlar genel şartlarda "askerlik" sözünü ya da 657 sayılı Kanunun 48. maddesini görünce "Yapmadım" diyen erkeği 10 puan
+     düşürüp "Kısmen" yapıyor. Olağan şart (yapmış, ertelemiş, çağına gelmemiş ya da muaf; "askerlikle ilişiği bulunmamak")
+     askerliğini yapmamış adayı dışarıda bırakmaz; kullanıcının kuralı: "Yapmadım" Uygun kalır. Genel şartların sonuna telefonun
+     tanıdığı cümle (ASKER) eklenir: RequirementExtractor.militaryNotAsked onu görünce askerlik uyarısı vermez. Kadronun kendi
+     olağan askerlik cümlesi (yalnızca ondan ibaretse) genel şartlara taşınır: telefon kadronun cümlesini ayrıca arıyor.
+     YALNIZCA askerlikle ilgili her cümle olağan şartsa yapılır (usual_service, tanınanlar listesi): "askerliğini yapmış olmak",
+     "terhis ya da muaf" isteyen ya da tanınmayan bir cümle varsa hiçbir şeye dokunulmaz, telefon bugünkü gibi karar verir.
+     Kadronun kendi "askerliğini yapmış olmak" cümlesi yerinde kalır, telefon onu yine uygular (militaryRule). Korunan okumada
+     yalnızca bu kural çalışır (apply_protected): elle yazılmış öteki cümlelere dokunmaz.
+ 13. Üst öğrenim (2026-12-25, kullanıcı: "biri önlisansa girdi mi artık P94 puanı işe yaramaz"): yalnız P94 (P122) isteyen lise
+     kadrosu ile yalnız P93 (P123) isteyen ön lisans kadrosu üst öğrenim mezununa kapalıdır (closed_to_higher). Cümle eklenmez:
+     telefon eklenen cümleyi "İlandaki ifade" diye gösterirdi. Kod diliyle söylenir (kod.py UST_OGRENIM): "ust_ogrenim_yok", metinsiz.
+ 11, 12 ve 13. kurallar cümlenin ne dediğini bir kalıptan anlar ve daha görülmemiş bir yazımda yanılabilir. Bu yüzden yalnızca kural
+ dilinin ikinci, bağımsız okuması da aynı şeyi söylüyorsa çalışırlar (kural.witness); ikinci okuma yoksa hiçbir şey değişmez.
 Yalnızca telefonun BUGÜN tanımadığı yazıma dokunulur (telefonun kalıpları aşağıda birebir yazılıdır: RequirementExtractor.kt
 residenceRule, noHigherRule, kpssFree; ExtractionAudit.kt unknownDocumentPhrase); tanıdığı cümle olduğu gibi kalır.
 
@@ -49,12 +73,18 @@ okuma ilandaki haline döner. Elle yazılmış / onaylanmış okumaya (korunsun,
 okuma sonradan elle korunursa çevirisi geri alınır: elle koruyan, cümleleri telefonun kalıbıyla kendisi yazmalıdır.
 Okuyucunun talimatı değişmez. Denemeler ve ölçümler: inceleme/sahte-ilan-denemesi-2026-12-19 (özel depo).
 """
+import datetime
 import re
 
 KALIP = True
 UST = "Üst öğrenim mezunu olmamak."
 KPSSSIZ = "KPSS şartı aranmaz."
 DUZEY = "Başvurulan kadronun öğrenim düzeyine ait puan türü esas alınır."
+ASKER = ("Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına "
+         "gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz.")
+# İlan askerliği adıyla anıyorsa eklenir: telefon rehberdeki "Askerlik durum belgesi" satırını bu sözden çıkarır, satır kaybolmaz.
+# Cümlede "e-Devlet" geçmez: telefon o sözü başvuru yolu sanıp "Başvuru e-Devlet üzerinden yapılıyor" der (2026-12-25 taraması).
+ASKER_BELGE = " Askerlik durum belgesi istenir."
 L = r"[^\W\d_]"  # Kotlin'in \p{L}'si
 
 
@@ -149,14 +179,8 @@ def plain_levels(posts) -> bool:
         edu = {"LISANS" if e in ("YUKSEK_LISANS", "DOKTORA") else e for e in p.get("education") or [] if isinstance(e, str)}
         if len(levels) > 1 or len(edu) > 1 or (edu and edu != levels):
             return False
-        for c in p.get("other_conditions") or []:
-            low = re.sub(r"\s+", " ", lower(c)) if isinstance(c, str) else ""
-            if P_ALSO_HIGHER.search(low):
-                return False
-            for part in re.split(r"[.;]", low):
-                m = P_AT_LEAST.search(part)
-                if m and "için" not in part[:m.start()]:
-                    return False
+        if opens_to_higher(p):
+            return False
     return True
 
 
@@ -383,15 +407,202 @@ def no_legal_licence(sentence: str) -> str:
     return "".join(out + [sentence[at:]])
 
 
+# 11. kural: doğum günüyle yazılmış en az yaş ("1 Ocak 2000 öncesi doğumlu olmak", "01.01.2000 tarihinden önce doğmuş olmak",
+# "1999 yılı ve öncesi doğumlu"). Telefonun kendi kalıbı "en az NN yaşında" ve "GG.AA.YYYY tarihi itibarıyla" (ageRules, ageAtDate).
+MONTHS = ("ocak", "şubat", "mart", "nisan", "mayıs", "haziran", "temmuz", "ağustos", "eylül", "ekim", "kasım", "aralık")
+BORN_BEFORE = re.compile(
+    rf"(?:(?<![\d./])(\d{{1,2}})\s*[./]\s*(\d{{1,2}})\s*[./]\s*(\d{{4}})|(?<![\d./])(\d{{1,2}})\s+({'|'.join(MONTHS)})\s+(\d{{4}})|(?<![\d./])(\d{{4}}))"
+    rf"(?:['’]?\s*[dt][ae]n|\s+yılı{L}*|\s+tarih{L}*)?\s+((?:ve|veya|ya\s+da)\s+)?(?:daha\s+)?(?:bu\s+tarihten\s+)?(?:daha\s+)?önce{L}*\s+doğ(?:umlu|muş|an)")
+BORN_NOT = re.compile(r"sonra|aras[ıi]|tercih|öncelik|olmama|hariç|muaf|aranma|başvurama|geçersiz")
+AGE_MIN = re.compile(rf"(?:en\s+az\s+)?(?:\d{{2}}|on\s*(?:beş|altı|yedi|sekiz|dokuz)|yirmi)\)?\s*(?:\([^)]{{0,25}}\)\s*)?yaş{L}*\s*(?:doldurmuş|tamamlamış|bitirmiş)")
+AGE_SAYS = re.compile(r"yaş(?:ını|ından|ında)|yaş\s+(?:üst|alt|sınır|şart|ara|ve\s)|\d\)?\s*yaş(?!l)|doğumlu|doğmuş|doğan(?:lar)?(?!\w)")
+
+
+def says_age(sentence) -> bool:
+    """Cümle, "18 yaşını doldurmuş olmak" gibi bir en az yaş dışında bir yaş ya da doğum şartı söylüyor mu."""
+    return isinstance(sentence, str) and bool(AGE_SAYS.search(AGE_MIN.sub(" ", lower(sentence))))
+
+
+def last_birthday(sentence):
+    """"<gün> öncesi doğumlu olmak" cümlesinin kabul ettiği en geç doğum günü; öyle bir cümle değilse None."""
+    if not isinstance(sentence, str):
+        return None
+    l = re.sub(r"\s+", " ", lower(sentence))
+    found = list(BORN_BEFORE.finditer(l))
+    if len(found) != 1 or BORN_NOT.search(l) or AGE_MIN.search(l):
+        return None
+    g = found[0].groups()
+    try:
+        if g[6]:
+            return datetime.date(int(g[6]) - (0 if g[7] else 1), 12, 31)
+        last = datetime.date(int(g[2]), int(g[1]), int(g[0])) if g[0] else datetime.date(int(g[5]), MONTHS.index(g[4]) + 1, int(g[3]))
+    except ValueError:
+        return None
+    return last - datetime.timedelta(days=0 if g[7] else 1)
+
+
+def born_before(sentence, end):
+    """last_birthday'in telefonun tanıdığı en az yaş hali. end: son başvuru günü (YYYY-AA-GG): yaş, o günü geçmeyen son yıl
+    dönümünde sayılır, yani tam o doğum gününü ayırır."""
+    last = last_birthday(sentence)
+    if last is None or not isinstance(end, str):
+        return None
+    try:
+        until = datetime.date.fromisoformat(end[:10])
+        at = last.replace(year=until.year)
+        if at > until:
+            at = last.replace(year=until.year - 1)
+    except ValueError:
+        return None
+    n = at.year - last.year
+    return f"{at:%d.%m.%Y} tarihi itibarıyla en az {n} yaşında olmak ({sentence.strip().rstrip('.')})" if 16 <= n <= 60 else None
+
+
+# 12. kural: telefonun askerlik kalıpları (EligibilityAnalyzer.militaryService, RequirementExtractor.militaryNotAsked / law48).
+P_ASKER = re.compile(r"askerl")
+P_ASKER_DONE = re.compile(r"yapmış|tamamlamış|terhis|yapıyor\s+olmak")
+P_ASKER_ASKED = re.compile(r"olmak|olmalı|sayılmak|tutulmak|bulunmamak")
+P_ASKER_GROUP = re.compile(r"olanlar|başvuranlar")
+P_ASKER_LATER = re.compile(r"tecil|ertele|yedek\s+sınıf|çağına\s+gelmemiş")
+P_ASKER_FREE = re.compile(r"askerlik\s+(?:hizmetini\s+)?(?:yapma|yapmış\s+olma)\s+şartı\s+aran(?:ma|maz)")
+P_LAW48 = re.compile(r"657\s*sayılı[^.]{0,80}?48")
+# Olağan şartın kısa yazımı: "askerlikle ilişiği / ilgisi / ilişkisi bulunmamak".
+ASKER_TIE = re.compile(rf"askerli[kğ]{L}*\s+(?:ile\s+|yönünden\s+|bakımından\s+|açısından\s+)?(?:herhangi\s+bir\s+)?(?:ilişi[kğ]|ilişki|ilgi){L}*\s+(?:bulunma|olma|kalma)")
+# Askerlik şartı olmayan sözler: suç adı, TSK'nın saygınlığı, 3713'e göre yaralanan askerler, ilanın kendi "askerlik şartı aranmaz"ı.
+ASKER_ASIDE = re.compile(rf"askerlikten\s+soğut|askerliğin\s+(?:şeref|saygınlı)|3713\s+sayılı|askerlik\s+şartı[^.;]{{0,80}}aranma[zy]")
+
+
+# "En az 2 yıl tecilli olmak", "31.12.2027 tarihine kadar tecilli olmak": tecili olmayan aday giremez, olağan şart değildir.
+ASKER_TERM = re.compile(
+    r"(?:\d+|bir|iki|üç|dört|beş|altı|yedi|sekiz|dokuz|on|on\s*bir|on\s*iki|on\s*sekiz|yirmi|yirmi\s*dört)\)?\s*(?:yıl|sene|ay)(?:l[ıi]k)?(?!\w)|"
+    r"\d{4}\S*\s+(?:tarihine\s+|yılına\s+|sonuna\s+)?kadar\s+(?:en\s+az\s+)?(?:tecil|ertele)|(?:tecil|ertele)[^.;]{0,40}\d{4}[^.;]{0,20}\s(?:kadar|sonra)|"
+    r"süre(?:yle|li)\s+(?:tecil|ertele)")
+
+
+def service(sentence: str):
+    """EligibilityAnalyzer.militaryService: cümlenin kabul ettiği askerlik hali: "hepsi", "yapmış ya da muaf", "yapmış"; askerlik
+    kuralı değilse None."""
+    l = lower(sentence)
+    if not P_ASKER.search(l) or not P_ASKER_DONE.search(l) or not P_ASKER_ASKED.search(l) or P_ASKER_GROUP.search(l):
+        return None
+    return "hepsi" if P_ASKER_LATER.search(l) else ("yapmış ya da muaf" if "muaf" in l else "yapmış")
+
+
+def usual_service(sentence: str) -> bool:
+    """Cümledeki askerlik şartı olağan şart mı: üç hali de alıyor ya da "askerlikle ilişiği bulunmamak" diyor (ayrıca "yapmış" ya da
+    "terhis" istemeden)."""
+    l = re.sub(r"\s+", " ", lower(sentence))
+    if ASKER_TERM.search(l):
+        return False
+    if service(sentence) == "hepsi":
+        return True
+    return bool(ASKER_TIE.search(l)) and (not P_ASKER_DONE.search(l) or bool(P_ASKER_LATER.search(l)))
+
+
+# Kadronun genel şartlara taşınacak cümlesi baştan sona askerliktir: başka bir şart taşıyan cümleye dokunulmaz.
+ASKER_ONLY = re.compile(
+    rf"^(?:-\s*)?(?:(?:erkek|işe\s+başlatılacak)\s+aday{L}*(?:\s+için)?[,:]?\s+)?(?:son\s+başvuru\s+tarihi\s+itibar[ıi]\s*yla[,:]?\s+)?"
+    rf"askerli[kğ]{L}*\s*:?\s*(?:ile\s+)?(?:(?:ilişi[kğ]|ilişki|ilgi){L}*\s+(?:bulunma|olma|kalma){L}*|(?:hizmetini\s+)?yapmış)"
+    rf"(?:[\s,;:()/]|yapmış|tamamlamış|terhis|tecil{L}*|ertele{L}*|ettirmiş|muaf{L}*|bedelli|askerlik|askerliğini|hizmetini|yedek|sınıfa|geçirilmiş|çağına|gelmemiş|gelmiş|ise|"
+    rf"belge{L}*|bir{L}*|ibraz|edebilmek|etmek|olmak|olması|olmalı{L}*|olduğunu|gösterir|veya|ya|da|ve|yahut)*[.]?$")
+
+
+# İlan askerlik şartı aranmadığını kendisi söylüyor ama telefonun kalıbıyla değil: "Askerlik ve KPSS şartı aranmaz" (İŞKUR d7432bc8).
+# Yalnızca herkes için söylenmişse ("… mavi kartlılar için aranmaz" değil).
+ASKER_NONE = re.compile(r"askerlik\s+(?:(ve|veya|ile)\s+(kpss)\s+)?(?:şartı|koşulu)\s+(?:aranmaz|aranmayacaktır|aranmamaktadır|yoktur)")
+
+
+def service_free(sentence: str):
+    """"Askerlik (ve KPSS) şartı aranmaz" cümlesinin telefonun tanıdığı hali ("askerlik yapma şartı aranmaz"); değilse None."""
+    l = lower(sentence)
+    m = ASKER_NONE.search(l)
+    if not m or len(l) != len(sentence) or P_ASKER_FREE.search(l) or "için" in l or "hariç" in l:
+        return None
+    word = sentence[m.start():m.start() + len("askerlik")]
+    return sentence[:m.start()] + f"{word} yapma şartı aranmaz" + (f" {m.group(1)} KPSS şartı aranmaz" if m.group(2) else "") + sentence[m.end():]
+
+
+def asks_service(result: dict) -> bool:
+    """Okuma askerlik şartını adıyla yazıyor mu (yalnız "657 / 48" diyen ilan yazmaz; suç adı ve "şart aranmaz" sayılmaz)."""
+    texts = list(result.get("general_conditions") or [])
+    for p in result.get("positions") or []:
+        texts += (p.get("other_conditions") or []) if isinstance(p, dict) else []
+    low = [lower(s) for s in texts if isinstance(s, str)]
+    return any(P_ASKER.search(l) and not any(x.search(l) for x in (ASKER_ASIDE, ASKER_NONE, P_ASKER_FREE)) for l in low)
+
+
+def service_rule(result: dict) -> list:
+    """12. kural, okuma sonucunun üzerinde (result yerinde değişir)."""
+    general = result.get("general_conditions") if isinstance(result.get("general_conditions"), list) else []
+    rows = [(i, p) for i, p in enumerate(result.get("positions") or []) if isinstance(p, dict)]
+    done = []
+    for where, items in [(None, general)] + [(i, p.get("other_conditions")) for i, p in rows]:
+        for k, s in enumerate(items if isinstance(items, list) else []):
+            out = service_free(s) if isinstance(s, str) else None
+            if out:
+                items[k] = out
+                done.append({"kural": "askerlik", "satir": where, "once": s, "sonra": out})
+    said = [s for s in general if isinstance(s, str) and P_ASKER.search(lower(s))]
+    if any(P_ASKER_FREE.search(lower(s)) for s in said) or any(not usual_service(s) and not ASKER_ASIDE.search(lower(s)) for s in said):
+        return done
+    for i, p in rows:
+        own = [s for s in p.get("other_conditions") or [] if isinstance(s, str) and P_ASKER.search(lower(s))]
+        seen = [s for s in own if "askerlik" in lower(s)]  # telefon satırda bu sözü arıyor; "askerliğini yapmış, tecilli …" görülmez
+        if not seen or not all(usual_service(s) for s in own) or not all(ASKER_ONLY.search(re.sub(r"\s+", " ", lower(s)).strip()) for s in seen):
+            continue
+        p["other_conditions"] = [s for s in p["other_conditions"] if s not in seen]
+        for s in seen:
+            if s not in general:
+                general.append(s)
+        result["general_conditions"] = general
+        done.append({"kural": "askerlik", "satir": i, "once": seen[0]})
+    text = lower("\n".join(s.rstrip(".") + "." for s in general if isinstance(s, str)))
+    if rows and ("askerlik" in text or P_LAW48.search(text)) and not P_ASKER_FREE.search(text):
+        out = ASKER + (ASKER_BELGE if "askerlik" in text else "")
+        general.append(out)
+        result["general_conditions"] = general
+        done.append({"kural": "askerlik", "satir": None, "sonra": out})
+    return done
+
+
+# 13. kural: EligibilityAnalyzer.belowLevel (yeni motor), kod diliyle.
+LEVEL_NO = {"ILKOGRETIM": 0, "ORTAOGRETIM": 1, "ONLISANS": 2}
+
+
+def opens_to_higher(p: dict) -> bool:
+    """Kadronun kendi şartı "en az lise mezunu" (EligibilityAnalyzer.atLeast; "… için en az lise" sayılmaz) ya da "üst öğrenimi
+    bitirenler de başvurabilir" (higherToo) diyor mu."""
+    for c in p.get("other_conditions") or []:
+        low = re.sub(r"\s+", " ", lower(c)) if isinstance(c, str) else ""
+        if P_ALSO_HIGHER.search(low):
+            return True
+        for part in re.split(r"[.;]", low):
+            m = P_AT_LEAST.search(part)
+            if m and "için" not in part[:m.start()]:
+                return True
+    return False
+
+
+def closed_to_higher(p: dict) -> bool:
+    """Kadro yalnızca lise ve/veya ön lisans düzeyinin puan türlerini (P94, P122, P93, P123) istiyor, düzeyi de en çok ön lisans ve
+    kendi şartı üst mezuna açmıyor: üst öğrenim mezunu başvuramaz. Puan türü düzeyin üstündeyse (yanlış okunmuş olabilir) hayır."""
+    types = [t for t in p.get("kpss_types") or [] if isinstance(t, str)] if isinstance(p.get("kpss_types"), list) else []
+    edu = [e for e in p.get("education") or [] if isinstance(e, str)] if isinstance(p.get("education"), list) else []
+    if not types or not edu or any(t not in TYPE_LEVEL for t in types) or any(e not in LEVEL_NO for e in edu) or p.get("department_kpss"):
+        return False
+    return max(LEVEL_NO[TYPE_LEVEL[t]] for t in types) <= max(LEVEL_NO[e] for e in edu) and not opens_to_higher(p)
+
+
 def own_list(p: dict) -> list:
     if not isinstance(p.get("other_conditions"), list):
         p["other_conditions"] = []
     return p["other_conditions"]
 
 
-def apply(result: dict, keys, warning: str) -> list:
-    """1-4. ve 6-9. kurallar, okuma sonucunun (ilan yazımından başlayan, sözlükten geçmiş) üzerinde; result yerinde değişir.
+def apply(result: dict, keys, warning: str, witness=None) -> list:
+    """1-4. ve 6-12. kurallar, okuma sonucunun (ilan yazımından başlayan, sözlükten geçmiş) üzerinde; result yerinde değişir.
     Değişen kadronun önceki cümleleri other_conditions_ilan'a yazılır (varsa dokunulmaz: o zaten ilandaki halidir).
+    witness: ikinci okumanın tanığı (kural.witness); 11. ve 12. kural onsuz çalışmaz.
     Yapılanların listesi: {"kural", "satir" (kadronun sırası; genel şartlarda None), …}."""
     if not KALIP or not isinstance(result, dict) or not isinstance(result.get("positions"), list):
         return []
@@ -505,7 +716,39 @@ def apply(result: dict, keys, warning: str) -> list:
         general.append(DUZEY)
         result["general_conditions"] = general
         done.append({"kural": "puan-duzeyi", "satir": None, "sonra": DUZEY})
+    # 11. Doğum günüyle yazılmış en az yaş: kadronun kendi cümlesi, yoksa kadro adı anmayan genel şart; kadronun age_rule'una.
+    end = result.get("apply_end")
+    everyones = [s for s in general if born_before(s, end) and "için" not in lower(s) and not named_posts(s, posts)]
+    if witness and not result.get("age_ref_date") and not any(says_age(s) for s in general if s not in everyones):
+        for i, p in rows:
+            rule, own = p.get("age_rule"), [s for s in p.get("other_conditions") or [] if isinstance(s, str)]
+            why = [rule] if rule else [s for s in own if born_before(s, end)] or everyones
+            out = born_before(why[0], end) if len(set(why)) == 1 else None
+            if out and witness.born(i) == {last_birthday(why[0]).isoformat()} and not p.get("age_years") and not p.get("age_ref_date") and not any(says_age(s) for s in own if s not in why):
+                p["age_rule"], p["age_rule_ilan"] = out, rule
+                done.append({"kural": "dogum-oncesi", "satir": i, "once": why[0], "sonra": out})
+    # 12. Olağan askerlik şartı: telefonun "askerlik şartı aranmaz" kalıbındaki cümle genel şartlara.
+    if witness and witness.usual_service(asks_service(result)):
+        done += service_rule(result)
+    keep_wording(rows, before, done)
+    return done
+
+
+def keep_wording(rows: list, before: dict, done: list) -> None:
+    """Değişen satırın ilandaki cümleleri other_conditions_ilan'da saklanır."""
     for i, p in rows:
         if any(x["satir"] == i for x in done) and p.get("other_conditions") != before[i]:
             p.setdefault("other_conditions_ilan", before[i])
+
+
+def apply_protected(result: dict, witness=None) -> list:
+    """Korunan (korunsun, denetim_tamam) okumada yalnızca 12. kural çalışır: yalnız askerlik kararını değiştirir, elle yazılmış öteki
+    cümlelere dokunmaz."""
+    if not KALIP or not isinstance(result, dict) or not isinstance(result.get("positions"), list) or \
+            not witness or not witness.usual_service(asks_service(result)):
+        return []
+    rows = [(i, p) for i, p in enumerate(result["positions"]) if isinstance(p, dict)]
+    before = {i: list(p.get("other_conditions") or []) for i, p in rows}
+    done = service_rule(result)
+    keep_wording(rows, before, done)
     return done

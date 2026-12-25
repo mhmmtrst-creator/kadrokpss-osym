@@ -1,0 +1,242 @@
+"""Kural dilinin işi (22 Aralık 2026): açık ilanların şartlarını kural.py'nin talimatıyla ikinci kez okutur ve okumaya bağlar.
+
+KURAL = False iken hiçbir şey yapmaz: istek göndermez, dosya yazmaz. Okuyucu onu kendi işinden sonra çağırır
+(okuyucu.rule_pass, read_and_publish'in son adımı).
+
+Üç adım, her biri kendi başına: collect (biten toplu işin yanıtı ai/kural/<id>.json'a olduğu gibi yazılır), submit (yeni ya da kadro
+listesi değişen ilan gönderilir), bind (yanıt telefonun biçimine çevrilip okumaya yazılır). bind her çalıştırmada baştan derler:
+sözlük, belge listesi ya da derleme düzelince ilan yeniden okutulmaz. Kadro listesi değişen okumadan eski kurallar silinir
+(kural.fingerprint). Durum ve harcama okuyucununkinden ayrıdır: buradaki bir hata ilk okumayı durdurmaz.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import time
+
+import kural
+import okuyucu
+import sozluk
+
+DIR = okuyucu.OUT / "kural"
+STATE = DIR / "durum.json"
+MONTHLY_LIMIT_USD = 40.0        # bu işin kendi aylık sınırı (okuyucunun sınırı ayrıca geçerli)
+PER_RUN = 10                    # bir çalıştırmada en çok bu kadar ilan gönderilir
+BIND_PER_RUN = 25               # bir çalıştırmada en çok bu kadar okuma yeni read_at alır: telefonlar hepsini birden indirmesin
+ATTEMPTS = 2
+DOWNLOADS = 12                  # belgesi indirilemeyen ilan bu kadar çalıştırmada denenir (para harcanmaz; portal kısa süre kapanabilir)
+PAUSE = 1.5                     # belge indirmeleri arasındaki saniye: portal arka arkaya isteklerde bağlantıyı kesiyor
+WAIT = 600                      # yeni gönderilen iş en çok bu kadar saniye beklenir: yeni ilan telefonlara kurallarıyla birlikte çıksın
+POLL = 20
+BYTES = 22_000_000              # belgelerin base64 öncesi toplamı (okuyucu.submit ile aynı)
+# $ / milyon token (girdi, çıktı, önbellek okuma, önbellek yazma); toplu işte yarısı.
+PRICES = {"claude-opus-5": (4.0, 20.0, 0.20, 5.0), "claude-sonnet-5": (2.0, 10.0, 0.10, 2.5)}
+
+
+def cost(model: str, u) -> float:
+    price = next((v for k, v in PRICES.items() if str(model).startswith(k)), max(PRICES.values()))
+    used = (u.input_tokens or 0, u.output_tokens or 0, u.cache_read_input_tokens or 0, u.cache_creation_input_tokens or 0)
+    return sum(a * b for a, b in zip(used, price)) / 1e6 * okuyucu.BATCH_DISCOUNT
+
+
+def load_state() -> dict:
+    s = okuyucu.read_state_file(STATE, {}) if STATE.exists() else {}
+    for k, v in (("pending", []), ("attempts", {}), ("spent", {})):
+        s.setdefault(k, v)
+    return s
+
+
+def save_state(s: dict) -> None:
+    okuyucu.write_atomic(STATE, json.dumps(s, ensure_ascii=False, indent=1, sort_keys=True))
+
+
+def answer(lid: str) -> dict | None:
+    try:
+        return json.loads((DIR / f"{lid}.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+
+
+def posts(rec: dict) -> list:
+    return (rec.get("akademik") or {}).get("rows") or rec["result"].get("positions") or []
+
+
+def stripped(rec: dict) -> dict:
+    """Okumanın kuralsız hali (kopya)."""
+    rec = json.loads(json.dumps(rec))
+    for box in (rec["result"], rec.get("akademik") or {}):
+        box.pop("kurallar", None)
+        for p in (box.get("positions") or []) + (box.get("rows") or []):
+            if isinstance(p, dict):
+                p.pop("kural", None)
+    return rec
+
+
+def why_not(rec: dict | None, lid: str, s: dict) -> str:
+    """İlan neden gönderilmez; gönderilecekse boş."""
+    if not rec or not isinstance(rec.get("result"), dict) or not posts(rec):
+        return "okuması ya da kadrosu yok"
+    if rec.get("korunsun"):
+        return "elle yazılmış okuma"
+    now = okuyucu.tr_now().date()
+    days = okuyucu.round_days(rec.get("range") or "", now)
+    if days and days[1] < now:
+        return "başvurusu bitmiş"
+    if any(lid in p["ids"] for p in s["pending"]):
+        return "sırada"
+    print_ = kural.fingerprint(rec)
+    a = answer(lid)
+    if a and a.get("imza") == print_:
+        return "kuralları var"
+    if s["attempts"].get(f"{lid}:{print_}", 0) >= ATTEMPTS:
+        return "okunamadı"
+    return ""
+
+
+def submit(client, listings: list, metas: dict, s: dict, dry: bool = False) -> list:
+    todo = [l for l in listings if not why_not(okuyucu.stored(l["id"]), l["id"], s)]
+    if dry or not todo:
+        return [l["id"] for l in todo]
+    month = okuyucu.month()
+    if s["spent"].get(month, 0.0) >= MONTHLY_LIMIT_USD:
+        print(f"Kural: bu ayın sınırı doldu ({s['spent'][month]:.2f} $ / {MONTHLY_LIMIT_USD} $)")
+        return []
+    o = okuyucu.opener()
+    o.open(okuyucu.BASE, timeout=60).read()  # oturum çerezi
+    requests, prints = [], {}
+    for l in todo[:PER_RUN]:
+        rec = okuyucu.stored(l["id"])
+        time.sleep(PAUSE)
+        try:
+            content = kural.documents(o, l, metas.get(l["id"]) or {})
+            if sum(len(str(c.get("source", {}).get("data", ""))) for c in content) * 3 // 4 > BYTES:
+                raise ValueError("belgeler çok büyük")
+        except Exception as e:  # noqa: BLE001 - bir ilanın hatası ötekileri durdurmaz
+            key = f"{l['id']}:{kural.fingerprint(rec)}"
+            s["attempts"][key] = s["attempts"].get(key, 0) + ATTEMPTS / (1 if isinstance(e, ValueError) else DOWNLOADS)
+            print(f"Kural: belge alınamadı: {l['institution']} - {okuyucu.clean(str(e))[:120]}")
+            continue
+        requests.append({"custom_id": l["id"], "params": kural.request_params(rec, content)})
+        prints[l["id"]] = kural.fingerprint(rec)
+    if requests:
+        b = client.messages.batches.create(requests=requests)
+        s["pending"].append({"batch": b.id, "ids": list(prints), "imza": prints, "sent": okuyucu.now_iso()})
+        save_state(s)       # gönderilen iş hemen yazılır: kaydedilmezse sonraki çalıştırma aynı ilanlara yeniden para öder
+        print(f"Kural: {len(requests)} ilan gönderildi")
+    return list(prints)
+
+
+def collect(client, s: dict) -> int:
+    got = 0
+    for p in list(s["pending"]):
+        if client.messages.batches.retrieve(p["batch"]).processing_status != "ended":
+            continue
+        for r in client.messages.batches.results(p["batch"]):
+            lid = r.custom_id
+            if lid in p.setdefault("toplanan", []):
+                continue
+            p["toplanan"].append(lid)
+            key, why, paid = f"{lid}:{p['imza'].get(lid)}", r.result.type, 0.0
+            if r.result.type == "succeeded":
+                msg = r.result.message
+                paid = cost(msg.model, msg.usage)
+                s["spent"][okuyucu.month()] = round(s["spent"].get(okuyucu.month(), 0.0) + paid, 4)
+                why = "" if msg.stop_reason == "end_turn" else msg.stop_reason
+                try:
+                    raw = None if why else json.loads(next(x.text for x in msg.content if x.type == "text"))
+                    if raw is not None and not (isinstance(raw.get("sartlar"), list) and isinstance(raw.get("kadrolar"), list)):
+                        raise ValueError("şemaya uymayan yanıt")
+                except (StopIteration, ValueError, AttributeError) as e:
+                    why = f"yanıt bozuk: {e}"
+            if why:
+                s["attempts"][key] = s["attempts"].get(key, 0) + (1 if r.result.type == "succeeded" else 0)
+                print(f"Kural: okunamadı ({why}): {lid}")
+            else:
+                okuyucu.write_atomic(DIR / f"{lid}.json", json.dumps(
+                    {"imza": p["imza"].get(lid), "model": msg.model, "okundu": okuyucu.now_iso(), "maliyet": round(paid, 4), "yanit": raw}, ensure_ascii=False, indent=1))
+                got += 1
+            save_state(s)
+        s["pending"].remove(p)
+        save_state(s)
+    return got
+
+
+def bound(rec: dict, a: dict | None, d=None, table: dict = None) -> tuple:
+    """(okumanın olması gereken hali, uyarılar). Yanıt yoksa ya da başka bir kadro listesi içinse kuralsız hali."""
+    bare = stripped(rec)
+    if not kural.KURAL or not a or rec.get("korunsun") or a.get("imza") != kural.fingerprint(bare):
+        return bare, []
+    clean, w1 = kural.check(a["yanit"], len(posts(bare)))
+    new, w2 = kural.compiled(bare, clean, d, table)
+    box = new["akademik"] if (new.get("akademik") or {}).get("rows") else new["result"]
+    # Hiçbir kadroya kural bağlanmadıysa okuma olduğu gibi kalır.
+    return (new if box["kurallar"]["sartlar"] else bare), w1 + w2
+
+
+def bind(d=None, table: dict = None, dry: bool = False) -> tuple:
+    """Bütün okumalar: (değişenlerin kimlikleri, {kimlik: uyarılar}). Değişen okuma yeni read_at alır; telefon onu öyle indirir."""
+    changed, told = [], {}
+    for f in sorted(okuyucu.RESULTS.glob("*.json")) if okuyucu.RESULTS.exists() else []:
+        try:
+            rec = json.loads(f.read_text(encoding="utf-8"))
+            if not isinstance(rec, dict) or not isinstance(rec.get("result"), dict):
+                continue
+            new, warn = bound(rec, answer(f.stem), d, table)
+            # Kurallarla birlikte tanık da geldi ya da gitti: cümle çevirisi (kalip.py 11-13) aynı yazımda yenilenir, telefon okumayı bir kez indirir.
+            new = d and sozluk.translate(new, d) or new
+        except Exception as e:  # noqa: BLE001 - bir okumanın hatası ötekileri durdurmaz, o okuma olduğu gibi kalır
+            told[f.stem] = [f"derlenemedi: {type(e).__name__}: {e}"[:200]]
+            continue
+        if warn:
+            told[f.stem] = warn
+        if new == rec or len(changed) >= BIND_PER_RUN:
+            continue
+        changed.append(f.stem)
+        if not dry:
+            new["okuyucu_read_at"] = rec.get("okuyucu_read_at") or rec.get("read_at")
+            new["read_at"] = okuyucu.now_iso()
+            okuyucu.write_atomic(f, json.dumps(new, ensure_ascii=False, indent=1))
+    return changed, told
+
+
+def step(client, listings: list, metas: dict) -> bool:
+    """Okuyucunun her çalıştırmasındaki iş; okuma dosyası değiştiyse True (ai/liste.json yeniden yazılmalı). Hata yükseltmez."""
+    if not kural.KURAL:
+        return False
+    try:
+        s = load_state()
+        try:
+            collect(client, s)
+            sent, until = submit(client, listings, metas, s), time.time() + WAIT
+            while sent and s["pending"] and time.time() < until:
+                time.sleep(POLL)
+                collect(client, s)
+        except Exception as e:  # noqa: BLE001 - Claude'a ulaşılamasa da eldeki yanıtlar bağlanır
+            print(f"Kural: Claude'a ulaşılamadı: {okuyucu.KEY.sub('[ANAHTAR]', f'{type(e).__name__}: {e}')[:200]}")
+        save_state(s)
+        d, why = sozluk.load()
+        if d is None:
+            raise ValueError(why)
+        changed, told = bind(d, sozluk.twins())
+        okuyucu.write_atomic(DIR / "uyarilar.json", json.dumps(told, ensure_ascii=False, indent=1, sort_keys=True))
+        if changed:
+            print(f"Kural: {len(changed)} okumanın kuralları yazıldı, {len(told)} okumada uyarı var")
+        return bool(changed)
+    except Exception as e:  # noqa: BLE001 - kural işi ilk okumayı ve yüklemeyi durdurmaz
+        print(f"Kural işi yarıda kaldı: {okuyucu.KEY.sub('[ANAHTAR]', f'{type(e).__name__}: {e}')[:200]}")
+        return False
+
+
+def main() -> None:
+    argparse.ArgumentParser(description="Hangi ilanın kurala ihtiyacı olduğunu yazar; istek göndermez, dosya yazmaz.").parse_args()
+    s, say = load_state(), {}
+    for f in sorted(okuyucu.RESULTS.glob("*.json")):
+        why = why_not(okuyucu.stored(f.stem), f.stem, s) or "gönderilecek"
+        say.setdefault(why, []).append(f.stem[:8])
+    for k, v in sorted(say.items(), key=lambda x: -len(x[1])):
+        print(f"{len(v):4d} {k}")
+
+
+if __name__ == "__main__":
+    main()

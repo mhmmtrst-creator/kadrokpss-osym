@@ -1,0 +1,284 @@
+{
+ "imza": "80ede3cb249a80d1",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:31:46Z",
+ "maliyet": 0.0994,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "En az lisans mezunu olmak (lisans, yüksek lisans veya doktora mezunları başvurabilir).",
+    "kaynak": "En az öğrenim: Lisans; en çok öğrenim: Doktora",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Denizcilik alanında lisans düzeyinde eğitim veren yükseköğretim kurumlarından birinden mezun olmak.",
+    "kaynak": "Denizcilik alanında lisans düzeyinde eğitim veren yükseköğretim kurumlarından birinden mezun olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "kpss",
+    "metin": "KPSS puanı bulunmak (adaylar KPSS puan sıralamasına göre belirlenir; ilanda puan türü ve en düşük puan yazılmamıştır).",
+    "kaynak": "Seçim yöntemi: KPSS puan sıralaması",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "belge",
+    "metin": "Uzakyol Kaptanı yeterlilik belgesine sahip olmak.",
+    "kaynak": "Uzakyol Kaptanı yeterlilik belgesine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Uzakyol Kaptanı yeterlilik belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "deneyim",
+    "metin": "En az bir yıl deniz hizmeti tecrübesine sahip olmak.",
+    "kaynak": "en az bir yıl deniz hizmeti tecrübesine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "deniz hizmeti"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "dil",
+    "metin": "İngilizce için mülakata kadar ibraz edilmek üzere YDS'den en az 60 puan veya ÖSYM'ce denk kabul edilen belge ya da GASM Denizcilik İngilizcesi sınavından en az 75 puan almış olmak veya kılavuz kaptan yeterliliğiyle bir kılavuzluk teşkilatında fiilen kılavuz kaptan olarak çalışıyor olmak.",
+    "kaynak": "(YDS) en az 60 puan almak veya ... denk kabul edilen ... GASM tarafından düzenlenen Denizcilik İngilizcesi sınavından en az 75 veya kılavuz kaptan yeterliliği",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS veya ÖSYM tarafından denk kabul edilen sınavlar",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "GASM Denizcilik İngilizcesi sınavından en az 75 puan"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Kılavuz kaptan yeterlilik belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "kılavuzluk teşkilatında kılavuz kaptan"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "dil",
+    "metin": "İngilizce şartını sınav puanı yerine kılavuz kaptan yeterliliğiyle karşılayanlar, hâlen bir kılavuzluk teşkilatında fiilen kılavuz kaptan olarak çalışıyor olmalıdır.",
+    "kaynak": "fiili olarak herhangi bir kılavuzluk teşkilatında kılavuz kaptan olarak çalışıyor olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emekliye ayrılmış olmamak.",
+    "kaynak": "Herhangi bir sosyal güvenlik Kurumundan emekliye ayrılmış olmamak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Türk vatandaşı olmak.",
+    "kaynak": "Türk vatandaşı olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Medeni hakları kullanma ehliyetine sahip olmak.",
+    "kaynak": "Medeni hakları kullanma ehliyetine sahip olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Kasten işlenen bir suçtan iki yıl veya daha fazla hapis cezası almamış olmak; devletin güvenliğine ve Anayasal düzene karşı suçlar, casusluk, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat, aklama, kaçakçılık gibi suçlardan mahkûm olmamak.",
+    "kaynak": "kasten işlenen bir suçtan dolayı iki yıl veya daha fazla süreyle hapis cezasına ... kaçakçılık suçlarından mahkûm olmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "İşe girmeye hak kazananların güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması gerekir.",
+    "kaynak": "güvenlik soruşturması ve arşiv araştırmasının olumlu gelmesi halinde işbaşı yaptırılacaktır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "İstanbul veya Çanakkale ilinde, kuruluşun öngördüğü yerde çalışmayı kabul etmek.",
+    "kaynak": "İSTANBUL veya ÇANAKKALE ilinde istihdam edilecektir ... Kuruluşun öngördüğü yerde çalışmaya muvafakat vermiş sayılır",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Belge bölüm adı saymıyor, yalnız 'denizcilik alanında lisans' diyor; bu yüzden bölüm şartı 'kontrol' yazıldı. KPSS puan türü, yılı ve taban puanı belgede yok (lisans için genelde P3 kullanılır, belge bunu yazmıyor). Dil şartının cümlesi bozuk; YDS/denk belge, GASM sınavı ve fiilen kılavuz kaptanlık üç ayrı seçenek olarak okundu. Mülakata kadar ibraz süresi dil belgesine ait sayıldı. Belgede yaş, askerlik, ikamet şartı, başvuru tarihi ve kişi sayısı yok."
+ }
+}

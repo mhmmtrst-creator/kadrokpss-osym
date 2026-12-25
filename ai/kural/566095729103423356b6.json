@@ -1,0 +1,295 @@
+{
+ "imza": "ab9618b2701ede60",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-22T01:16:00+03:00",
+ "maliyet": 0.0896,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "Türk vatandaşı olmak.",
+    "kaynak": "Türk vatandaşı olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ozel",
+    "metin": "Kamu haklarından mahrum bulunmamak.",
+    "kaynak": "Kamu haklarından mahrum bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ozel",
+    "metin": "Affa uğramış olsa bile Devletin şahsiyetine karşı suçlardan, zimmet, rüşvet, hırsızlık, dolandırıcılık, sahtecilik gibi yüz kızartıcı suçlardan, kaçakçılık, ihaleye fesat karıştırma veya Devlet sırlarını açığa vurma suçlarından hükümlü bulunmamak.",
+    "kaynak": "Affa uğramış olsalar bile Devletin şahsiyetine karşı işlenen suçlarla, zimmet, ihtilas, irtikâp, rüşvet, hırsızlık, dolandırıcılık",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "ozel",
+    "metin": "Güvenlik soruşturması ve/veya arşiv araştırması yapılmış olmak.",
+    "kaynak": "Güvenlik soruşturması ve/veya arşiv araştırması yapılmış olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak ve az tehlikeli işyerlerinde çalışanlar için gerekli işe giriş sağlık raporuna sahip olmak.",
+    "kaynak": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak, az tehlikeli işyerlerinde (bürolar, ofisler ve restoranlar) çalışanlar için gerekli işe giriş sağlık raporuna sahip olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "askerlik",
+    "metin": "Erkek adayların askerlikle ilgisi bulunmamalı; askerlik çağına gelmişlerse askerliğini yapmış, muaf, ertelenmiş veya yedek sınıfa geçirilmiş olmalıdır.",
+    "kaynak": "Askerlikle ilgisi bulunmamak, askerlik çağına gelmişse muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI",
+         "CAGI_GELMEMIS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ogrenim",
+    "metin": "Uzman kadrosu için kabul edilen istatistik, ekonomi, işletme, maliye ve sosyoloji alanlarındaki lisans bölümlerinden birinden mezun olmak.",
+    "kaynak": "Tablo-2 ’de belirtilen lisans düzeyindeki bölümlerinden mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "ogrenim",
+    "metin": "Büro görevlisi kadrosu için kabul edilen iletişim, medya, grafik, görsel sanatlar, reklamcılık, sinema ve fotoğraf alanlarındaki lisans bölümlerinden birinden mezun olmak.",
+    "kaynak": "Tablo-3 ’de belirtilen lisans düzeyindeki bölümlerinden mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "ogrenim",
+    "metin": "Diplomasını yurt dışındaki bir yükseköğretim kurumundan alanların denkliği YÖK tarafından kabul edilmiş olmalıdır.",
+    "kaynak": "bunlara denkliği Yüksek Öğretim Kurulunca (YÖK) kabul edilen yurt dışındaki yükseköğretim kurumlarının",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "kpss",
+    "metin": "KPSS P3 puan türünden en az 80 puan almış olmak.",
+    "kaynak": "80 puandan az olmamak üzere Tablo-2’de türü belirtilen KPSS puanına sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 80,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "kpss",
+    "metin": "KPSS P3 puan türünden en az 70 puan almış olmak.",
+    "kaynak": "70 puandan az olmamak üzere Tablo-3’de türü belirtilen KPSS puanına sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "kpss",
+    "metin": "KPSS puanı son başvuru tarihi olan 11.01.2027 itibarıyla geçerli olmalıdır.",
+    "kaynak": "son başvuru tarihi itibarıyla geçerliliği bulunan",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "dil",
+    "metin": "İngilizce dilinde YDS veya e-YDS'den en az 70 puan ya da ÖSYM'nin buna denk kabul ettiği uluslararası bir sınavdan eşdeğer puan almış olmak; YÖKDİL kabul edilmez.",
+    "kaynak": "YDS veya e-YDS- İngilizce dilinden son başvuru tarihi itibarıyla son 5 (beş) yıl içerisinde en az 70 (yetmiş) puan almış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS, e-YDS veya ÖSYM'ce denk kabul edilen uluslararası sınavlar",
+        "isler": [],
+        "kodlar": [
+         "yokdil_haric"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "dil",
+    "metin": "YDS veya e-YDS puanı, son başvuru tarihi olan 11.01.2027 itibarıyla son 5 yıl içinde alınmış olmalı; denk sınav belgesi kullanılıyorsa geçerlilik süresi dolmamış ve sınav ÖSYM'nin güncel eşdeğerlik listesinde yer alıyor olmalıdır.",
+    "kaynak": "son başvuru tarihi itibarıyla son 5 (beş) yıl içerisinde ... buna denk kabul edilen geçerlilik süresi dolmamış, uluslararası geçerliliği bulunan belgeye sahip olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ozel",
+    "metin": "Başvuruyu ve zorunlu belgeleri 25.12.2026-11.01.2027 tarihleri arasında elektronik ortamda (e-Devlet veya Kariyer Kapısı) eksiksiz vermek.",
+    "kaynak": "Son müracaat tarih ve saatinden sonra yapılan başvurular, eksik bilgi ve belgeyle yapılan başvurular ve ilgisiz başvurular kesinlikle geçersiz sayılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     11,
+     12,
+     15
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro ve bölüm listeleri belgeyle aynı. İlan başlığında 'sürekli işçi' yazıyor; belgede bu ifade yok, Uzman ve Destek Personeli için belirsiz süreli iş akdi yapılacağı belirtiliyor. KPSS yılı yazılmamış, yalnızca son başvuru tarihinde geçerli olması isteniyor. Askerlikte 'muaf' durumu genel şartlarda değil, sunulacak belgeler tablosunda geçiyor. Belgede yaş sınırı yok. Uzman ve destek personeli için sayılan deneyim ve beceriler tercih nedeni olduğundan şart yazılmadı. İptal veya düzeltme duyurusu yok; Ajans takvimi değiştirme ve süreci iptal etme hakkını saklı tutuyor."
+ }
+}

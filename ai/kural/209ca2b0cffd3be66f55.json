@@ -1,0 +1,153 @@
+{
+ "imza": "ca5eed7a25c67702",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:27:36Z",
+ "maliyet": 0.0538,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıllık yükseköğrenim (lisans) mezunu olmak.",
+    "kaynak": "En az dört yıllık dini yükseköğrenim mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Mezun olunan en az dört yıllık programın dini yükseköğrenim (dini öğretim veren fakülte) olması gerekir; ilan kabul edilen fakülte ve bölümleri tek tek saymamıştır.",
+    "kaynak": "En az dört yıllık dini yükseköğrenim mezunu olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 yılında yapılan KPSS'nin P3 puan türünden en az 70 puan almış olmak.",
+    "kaynak": "2025 veya 2026 yıllarında yapılan Kamu Personel Seçme Sınavı’nın (KPSS) P3 puan türünden en az 70 (yetmiş) puan almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "yas",
+    "metin": "Sınavın yapılacağı yılın ilk günü itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 tarihinde veya sonrasında doğmuş olmak).",
+    "kaynak": "35 (otuz beş) yaşını doldurmamış olmak (01.01.1992 tarihi ve sonrasında doğmuş olmak)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Daha önce yapılmış Din İşleri Yüksek Kurulu uzman yardımcılığı yarışma sınavlarında iki defa başarısız olmamış olmak.",
+    "kaynak": "Daha önce yapılmış Din İşleri Yüksek Kurulu uzman yardımcılığı yarışma sınavlarında iki defa başarısız olmamak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "Devlet memuru olmak için 657 sayılı Kanun'un 48. maddesinin (A) bendinde aranan genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak, askerlik ve sağlık şartları gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinin (A) bendindeki genel şartları taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Diyanet personelinde aranan \"Ortak Nitelik\" şartını taşımak: itikat, ibadet, tavır ve hareketlerinin İslam törelerine uygun olduğu çevresinde bilinir olmak.",
+    "kaynak": "Diyanet İşleri Başkanlığı Atama ve Yer Değiştirme Yönetmeliği’nin 5’inci maddesinin (B) bendinde belirtilen “Ortak Nitelik” şartını taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Atanabilmek için arşiv araştırması ve güvenlik soruşturması sonucunun olumlu olması gerekir.",
+    "kaynak": "arşiv araştırması/güvenlik soruşturması sonucu olumlu olan adayların ataması yapılacaktır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 18.12.2026 - 28.12.2026 (saat 16.30'a kadar) tarihleri arasında sinav.diyanet.gov.tr üzerinden yapmak ve 750 TL sınav ücretini bu süre içinde ödemek gerekir; ödenmeyen başvurular kabul edilmez.",
+    "kaynak": "Sınav ücretini başvuru tarihleri içerisinde ödemeyen adayların başvuruları kabul edilmeyecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede bölüm yok; belge de bölüm adı vermeden yalnızca \"en az dört yıllık dini yükseköğrenim\" diyor. Hangi fakültelerin kabul edildiği belgede yazmadığı için bu kısım kontrol olarak yazıldı. \"Ortak Nitelik\" şartının içeriği belgede açıklanmıyor; metindeki açıklama ilgili yönetmeliğin bilinen ifadesine dayanıyor, doğrulanmalı. 657 sayılı Kanun'un 48/A şartlarının örnekleri de belgede sayılmıyor. Yaş için belgedeki açık doğum tarihi (01.01.1992 ve sonrası) esas alındı."
+ }
+}

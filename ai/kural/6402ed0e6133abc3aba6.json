@@ -1,0 +1,195 @@
+{
+ "imza": "7363bddfc7993c6f",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:24:07Z",
+ "maliyet": 0.0634,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesinin (A) fıkrasındaki genel memurluk şartlarını taşımak (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak, askerlikle ilişiği bulunmamak, göreve engel sağlık sorunu olmamak gibi).",
+    "kaynak": "657 sayılı Devlet Memurları Kanununun 48’inci maddesinin (A) fıkrasında sayılan şartları taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Siyasal Bilgiler, İktisat, İşletme veya İktisadi ve İdari Bilimler Fakültesinden ya da denkliği Yükseköğretim Kurulunca kabul edilen yurt içi veya yurt dışı bir öğrenim kurumundan lisans mezunu olmak.",
+    "kaynak": "SİYASAL BİLGİLER, İKTİSAT, İŞLETME, İKTİSADİ VE İDARİ BİLİMLER FAKÜLTELERİ",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "Hukuk Fakültesinden ya da denkliği Yükseköğretim Kurulunca kabul edilen yurt içi veya yurt dışı bir öğrenim kurumundan lisans mezunu olmak.",
+    "kaynak": "HUKUK FAKÜLTESİ",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "yas",
+    "metin": "1 Ocak 2027 itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 tarihinden sonra doğmuş olmak).",
+    "kaynak": "yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 tarihinden sonra doğanlar)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-02"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 yılı KPSS'den P33 puan türünde en az 70 puan almış olmak.",
+    "kaynak": "2025 – 2026 yıllarına ait “Kamu Personel Seçme Sınavından istenilen puan türünden en az 70 ve üzerinde KPSS puanı almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P33"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 yılı KPSS'den P4 puan türünde en az 70 puan almış olmak.",
+    "kaynak": "2025 – 2026 yıllarına ait “Kamu Personel Seçme Sınavından istenilen puan türünden en az 70 ve üzerinde KPSS puanı almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P4"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 26 Mart – 2 Nisan 2027 tarihleri arasında, son gün saat 16.00'ya kadar e-Devlet üzerinden eksiksiz tamamlamak ve istenen belgeleri sisteme yüklemek; posta ile veya şahsen başvuru kabul edilmez.",
+    "kaynak": "Usulüne uygun ve/veya zamanında yapılmayan başvurular ile eksik veya hatalı sınav başvuru belgeleri kabul edilmeyecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     7
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     3,
+     4,
+     6,
+     7
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Başlıkta 10 kadro yazıyor; belgede toplam 20 kadro var (15 P33, 5 Hukuk P4). Listedeki iller eksik: 0 numaralı kadroda ayrıca Denizli, Diyarbakır, Erzurum, Eskişehir, Gaziantep, İstanbul, İzmir, Kayseri, Kocaeli, Konya, Manisa; 1 numaralı kadroda ayrıca Şanlıurfa var. Belge \"01.01.1992 tarihinden sonra doğanlar\" dediği için 01.01.1992 doğumlular kapsam dışı sayıldı (o gün 35 yaşını dolduruyorlar). Askerlik şartı belgede ayrıca yazılmamış, yalnızca 657 sayılı Kanunun 48/A maddesine atıf var."
+ }
+}

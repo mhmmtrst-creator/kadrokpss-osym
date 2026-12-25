@@ -1,0 +1,694 @@
+{
+ "imza": "952d7d39a4378a11",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:25:25Z",
+ "maliyet": 0.1274,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinin (A) bendindeki genel şartları taşımak (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak, askerlik ve sağlık yönünden engeli bulunmamak gibi).",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu’nun 48. maddesinin (A) bendinde belirtilen şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ozel",
+    "metin": "Kanun Hükmünde Kararnameler ile kamu görevinden çıkarılmamış olmak.",
+    "kaynak": "Çeşitli Kanun Hükmünde Kararnameler ile kamu görevinden çıkarılmamış olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "kaynak": "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ozel",
+    "metin": "Daha önce 4/B sözleşmeli çalışıp sözleşmesi kurumca feshedilen, sözleşmesini tek taraflı fesheden veya yenilemeyenler için, istisnalar dışında, bir yıllık bekleme süresi dolmuş olmalıdır.",
+    "kaynak": "sözleşmenin bitiminden itibaren bir yıl geçmedikçe kurumların sözleşmeli personel pozisyonlarında istihdam edilemezler.\" hükmüne aykırılık teşkil etmemek.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "ogrenim",
+    "metin": "Diplomasını yurt dışından alanların, diplomasının denkliğinin Yükseköğretim Kurulu Başkanlığınca onaylandığını gösteren belgeye sahip olması gerekir.",
+    "kaynak": "Yurtdışından alınmış diplomaların Yükseköğretim Kurulu Başkanlığınca denkliğinin onaylandığına dair belgeye sahip olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "Başvurulan pozisyonda görev yapmaya engel bir sağlık sorunu bulunmamak; yerleştirmeye hak kazananlardan sağlık kurulu raporu istenir.",
+    "kaynak": "görevini yapmaya engel teşkil etmediğini gösteren sağlık kurulu raporu. Raporda başvurulan pozisyonda çalışmasına engelin bulunmadığı belirtilecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Sözleşme yapmaya hak kazananlar hakkında yapılacak arşiv araştırmasının olumlu sonuçlanması gerekir.",
+    "kaynak": "Sözleşme yapmaya hak kazanan adaylar hakkında arşiv araştırması yapılacak olup, söz konusu sonucun olumlu olması halinde adaylar sözleşme yapmaya davet edilecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "İlandaki pozisyonlardan yalnızca birine başvurulabilir; birden fazla pozisyona başvuranların tüm başvuruları geçersiz sayılır.",
+    "kaynak": "Adaylar ilan edilen pozisyonlardan sadece birine başvurabilecek olup birden fazla pozisyona başvuru yapılması halinde tüm başvuruları geçersiz sayılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim (lise ve dengi) kurumlarının herhangi birinden mezun olmak.",
+    "kaynak": "Ortaöğretim kurumlarından (lise ve dengi) mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS sınavından P94 puan türünde en az 60 puan almış olmak.",
+    "kaynak": "2026 yılı KPSS sınavından (P94) en az 60 puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "cinsiyet",
+    "metin": "Erkek olmak.",
+    "kaynak": "CİNSİYET: Erkek",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "yas",
+    "metin": "01.01.1991 ve sonrasında doğmuş olmak.",
+    "kaynak": "01.01.1991 ve sonrasında doğmuş olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1991-01-01"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "ogrencilik",
+    "metin": "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak.",
+    "kaynak": "Yükseköğretim Kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenci_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "Vardiyalı sistemde, 24 saat esasına göre çalışmaya engel bir durumu, vücut veya akıl hastalığı bulunmamak.",
+    "kaynak": "Vardiyalı sistemde çalışmasına engel bir durumu bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ogrenim",
+    "metin": "Perfüzyon lisans programından mezun olmak.",
+    "kaynak": "Perfüzyon lisans programından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS sınavından P3 puan türünde en az 60 puan almış olmak.",
+    "kaynak": "2026 yılı KPSS sınavından (P3) en az 60 puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar, yazılım, bilişim sistemleri veya yapay zekâ mühendisliği alanında kabul edilen lisans programlarının birinden mezun olmak.",
+    "kaynak": "Bilgisayar ve Yazılım Mühendisliği, Yapay Zekâ Mühendisliği lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "ogrenim",
+    "metin": "Özel Güvenlik ve Koruma, Savunma ve Güvenlik, Güvenlik, Kamu Güvenlik ve Asayişin Sağlanması veya Güvenlik ve Koruma ön lisans programlarının birinden mezun olmak.",
+    "kaynak": "Özel Güvenlik ve Koruma, Savunma ve Güvenlik, Güvenlik, Kamu Güvenlik ve Asayişin Sağlanması veya Güvenlik ve Koruma ön lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS sınavından P93 puan türünde en az 60 puan almış olmak.",
+    "kaynak": "2026 yılı KPSS sınavından (P93) en az 60 puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "boy_kilo",
+    "metin": "Boyu 175 cm'den kısa olmamak.",
+    "kaynak": "boyunun 175 cm’den kısa olmaması",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "boy",
+        "degerler": [],
+        "en_az": 175,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "boy_kilo",
+    "metin": "Kilosu, boyunun santimetre cinsinden son iki rakamından en çok 13 fazla, en çok 17 eksik olmak (örneğin 180 cm boyundaki aday 63 ile 93 kilo arasında olmalıdır).",
+    "kaynak": "boy uzunluğunun santimetre cinsinden son iki rakamı ile kilosu arasındaki fark 13’ten fazla, 17’den az olmadığını belgelendirmek.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kilo_farki",
+        "degerler": [],
+        "en_az": -17,
+        "en_cok": 13,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "boy_kilo",
+    "metin": "Boy ve kilonun, bir sağlık kuruluşundan alınacak güncel tarihli raporla belgelendirilmesi gerekir.",
+    "kaynak": "Sağlık kuruluşlarından alınacak (güncel tarihli) raporla",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 23,
+    "baslik": "belge",
+    "metin": "Silahlı veya silahsız özel güvenlik görevlisi kimlik kartına sahip olmak.",
+    "kaynak": "silahlı/silahsız özel güvenlik görevlisi kimlik kartına sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Silahlı özel güvenlik görevlisi kimlik kartı",
+         "Silahsız özel güvenlik görevlisi kimlik kartı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "belge",
+    "metin": "Özel güvenlik temel eğitimini başarıyla tamamlamış olmak ve özel güvenlik kimlik kartının geçerlilik süresinin son başvuru tarihi olan 29.12.2026 itibarıyla dolmamış olması gerekir.",
+    "kaynak": "Özel güvenlik temel eğitimini başarıyla tamamlamış ve son başvuru tarihi itibarıyla geçerlilik süresi dolmamış",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 25,
+    "baslik": "belge",
+    "metin": "İstenen belgenin, ilanın Resmî Gazete'de yayımlandığı tarihten (ilan yayım tarihi 14.12.2026) önce alınmış olması gerekir; sonra alınan belge ve sertifikalar kabul edilmez.",
+    "kaynak": "ilanın Resmi Gazete’de yayımlanma tarihinden önce sağlanmış olması gerekmektedir. İlan tarihinden sonra alınan belge ve sertifikalar değerlendirmeye alınmayacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 26,
+    "baslik": "ozel",
+    "metin": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun'un 10. maddesinde özel güvenlik görevlileri için aranan şartları taşımak.",
+    "kaynak": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanunun 10 uncu maddesinde yer alan şartları taşıyor olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 27,
+    "baslik": "ozel",
+    "metin": "7/24 saat esasına göre vardiyalı olarak kapalı ve açık alanlarda çalışmaya engel bir durumu olmamak.",
+    "kaynak": "7/24 saat esasına göre vardiyalı olarak kapalı ve açık alanlarda çalışmasına engel durumu olmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 28,
+    "baslik": "ogrenim",
+    "metin": "İnşaat, İnşaat Teknikerliği veya İnşaat Teknolojisi ön lisans programlarının birinden mezun olmak.",
+    "kaynak": "İnşaat, İnşaat Teknikerliği, İnşaat Teknolojisi ön lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "baslik": "ogrenim",
+    "metin": "Acil Bakım Teknikerliği, Acil Yardım Teknikerliği, Ambulans ve Acil Bakım Teknikerliği, Paramedik, Acil Yardım, Ambulans ve Acil Bakım veya İlk ve Acil Yardım ön lisans programlarının birinden mezun olmak.",
+    "kaynak": "Paramedik, Acil Yardım, Ambulans ve Acil Bakım, İlk ve Acil Yardım ön lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Acil Bakım Teknikerliği",
+         "Acil Yardım Teknikerliği",
+         "Ambulans ve Acil Bakım Teknikerliği",
+         "Paramedik",
+         "Acil Yardım",
+         "Ambulans ve Acil Bakım",
+         "İlk ve Acil Yardım"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     16,
+     17
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     11,
+     12,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     19,
+     28
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     14,
+     19,
+     29
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "1) Kadro 6: Listede \"Acil Yardım, Ambulans ve Acil Bakım\" tek bölüm yazılmış; belgede virgülle ayrılan iki program (Acil Yardım; Ambulans ve Acil Bakım) olarak okundu, tam liste yazıldı. 2) Askerlik ayrı bir şart olarak yazılmamış; ancak başvuru evrakında erkeklerden \"terhis veya askerlikten muaf olduğunu gösterir belge\" isteniyor. 657 m.48 tecilliyi kabul ettiği hâlde evrak listesinde tecil belgesi anılmıyor; tecilli adayların kuruma sorması yerinde olur. 3) Kadro 0 ve 1: Üst öğrenim mezunlarının başvuramayacağı açıkça yazmıyor; ortaöğretim düzeyinde P94 puanı isteniyor. 4) Belgede iptal veya düzeltme duyurusu yok."
+ }
+}

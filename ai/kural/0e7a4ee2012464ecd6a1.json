@@ -1,0 +1,955 @@
+{
+ "imza": "a5f61f3b65d53c7a",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:25:23Z",
+ "maliyet": 0.2913,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesindeki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, mahkûmiyet ve görevi engelleyen sağlık sorunu bulunmamak gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinde sayılan genel şartları haiz olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Fakültelerin dört yıllık mühendislik bölümlerinden, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin bilgisayar ve teknoloji üzerine eğitim veren bölümlerinden, istatistik, matematik veya fizik bölümünden ya da YÖK'çe denkliği kabul edilmiş yurt dışındaki bir kurumdan mezun olmak.",
+    "kaynak": "dört yıllık eğitim veren fakültelerin mühendislik bölümlerinden, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "deneyim",
+    "metin": "Yazılım, yazılım tasarımı ve geliştirilmesi ile bu sürecin yönetimi veya büyük ölçekli ağ sistemlerinin kurulumu ve yönetimi konusunda en az 3 yıl mesleki tecrübeye sahip olmak.",
+    "kaynak": "Yazılım, yazılım tasarımı ve geliştirilmesi ile bu sürecin yönetimi konusunda veya büyük ölçekli ağ sistemlerinin kurulumu ve yönetimi konusunda en az 3 (üç) yıl",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yazılım, yazılım tasarımı ve geliştirilmesi ile bu sürecin yönetimi",
+         "Büyük ölçekli ağ sistemlerinin kurulumu ve yönetimi"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "bilisim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "deneyim",
+    "metin": "Mesleki tecrübede, bilişim personeli olarak kamuda kadrolu veya sözleşmeli statüde ya da özel sektörde sosyal güvenlik primi ödenerek işçi statüsünde geçtiği belgelenen süreler sayılır.",
+    "kaynak": "özel kesimde sosyal güvenlik kurumlarına prim ödenmek suretiyle işçi statüsünde bilişim personeli olarak geçtiği belgelenen hizmet süreleri dikkate alınır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "belge",
+    "metin": "Bilgisayar çevre birimlerinin donanımı ve kurulan ağ yönetimi güvenliği hakkında bilgi sahibi olmak ve güncel programlama dillerinden en az ikisini bildiğini belgelemek (onaylı transkript, sertifika vb.).",
+    "kaynak": "ağ yönetimi güvenliği hakkında bilgi sahibi olması kaydıyla güncel programlama dillerinden en az ikisini bildiğini belgelemek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerlik çağına gelmemiş olmak ya da askerlik hizmetini yapmış, ertelenmiş veya yedek sınıfına geçirilmiş olmak.",
+    "kaynak": "Erkek adaylar için muvazzaf askerlik çağına gelmemiş veya askerlik çağına gelmiş ise askerlik hizmetini yapmış veya ertelenmiş veya yedek sınıfına geçirilmiş olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI",
+         "CAGI_GELMEMIS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Sınavda başarılı olan adaylar hakkında güvenlik soruşturması ve arşiv araştırması yapılır.",
+    "kaynak": "Sınavda başarılı olan adaylar hakkında",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "İlan edilen pozisyonlardan yalnız birine başvurmak; birden fazla başvuru yapılırsa başvurular geçersiz sayılır.",
+    "kaynak": "Adaylar, ilan edilen gruplardan yalnız birine müracaat edebilecektir. Birden fazla başvuru yapıldığı takdirde her iki başvuru da geçersiz sayılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 17 Aralık 2026 saat 10:00 ile 27 Aralık 2026 saat 23:59 arasında Kariyer Kapısı üzerinden, istenen belgeleri yükleyerek yapmak.",
+    "kaynak": "17 Aralık 2026 tarihi saat 10:00’dan 27 Aralık 2026 tarihi saat 23:59’a kadar çevrimiçi olarak yapılacaktır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Analitik düşünme, sorun çözme, teknik dokümantasyon, disiplinler arası iletişim ve takım çalışması becerilerine sahip olmak.",
+    "kaynak": "Analitik düşünme, sorun çözme, teknik dokümantasyon, disiplinler arası iletişim ve takım çalışması becerilerine sahip olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Teknik ekiplerin iş planlaması, görev dağılımı, teknik standartların belirlenmesi ve süreç yönetimi konularında yetkin olmak.",
+    "kaynak": "Teknik ekiplerin iş planlaması, görev dağılımı, teknik standartların belirlenmesi ve süreç yönetimi konularında yetkin olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "deneyim",
+    "metin": "Büyük ölçekli veri merkezleri ve bulut ortamlarında (AWS, Azure, GCP vb.) Linux/Unix sunucu yönetimi, VMware sanallaştırma, ağ yönlendirme, DNS, yük dengeleme ve depolama kaynaklarının yönetiminde tecrübeli olmak.",
+    "kaynak": "Linux/Unix sunucu yönetimi, VMware vSphere/vCenter/ESXi sanallaştırma, ağ yönlendirme, DNS, yük dengeleme ve depolama kaynaklarının yönetimi konularında tecrübeli olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "deneyim",
+    "metin": "Docker ve Kubernetes (cluster kurulumu, yüksek erişilebilirlik, güvenlik, kaynak optimizasyonu) teknolojilerinde ileri düzeyde bilgi ve tecrübe sahibi olmak.",
+    "kaynak": "Docker ve Kubernetes (Cluster kurulumu, yüksek erişilebilirlik, güvenlik, kaynak optimizasyonu) teknolojilerinde ileri düzeyde bilgi ve tecrübe sahibi olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "Ön uç, arka uç ve veri tabanı bileşenlerinin derleme, test ve dağıtımını otomatikleştiren CI/CD işlem hatlarını (GitLab, GitHub Actions, Jenkins vb.) tasarlayıp yönetebilmek.",
+    "kaynak": "süreçlerini otomatikleştiren CI/CD işlem hatlarını (GitLab, GitHub Actions, Jenkins vb.) tasarlayıp yönetebilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ozel",
+    "metin": "Terraform, Ansible veya ARM Templates ile altyapı otomasyonu sağlayabilmek; Bash, PowerShell veya Python ile sistem otomasyonu geliştirebilmek.",
+    "kaynak": "Terraform, Ansible veya ARM Templates ile altyapı otomasyonu sağlama; Bash, PowerShell veya Python ile sistem otomasyonu geliştirebilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "DevSecOps yaklaşımıyla konteyner imajı güvenlik taraması, zafiyet yönetimi ve güvenlik kontrollerini CI/CD süreçlerine entegre edebilmek.",
+    "kaynak": "konteyner imajı güvenlik taraması, zafiyet yönetimi ve güvenlik kontrollerini CI/CD süreçlerine entegre edebilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "ozel",
+    "metin": "Prometheus, Grafana, ELK Stack, OpenSearch veya Zabbix ile merkezi izleme, log yönetimi, alarm mekanizmaları, kapasite planlaması ve kök neden analizi yürütebilmek.",
+    "kaynak": "Prometheus, Grafana, ELK Stack, OpenSearch veya Zabbix ile merkezi izleme, log yönetimi, alarm mekanizmaları, kapasite planlaması ve kök neden analizi (RCA) yürütebilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "ozel",
+    "metin": "Nginx, Apache, HAProxy yapılandırmasına, mikroservis mimarilerine, API Gateway ve Service Mesh (Istio vb.) çözümlerine hâkim olmak.",
+    "kaynak": "Nginx, Apache, HAProxy yapılandırması; mikroservis mimarileri, API Gateway ve Service Mesh (Istio vb.) çözümlerine hakim olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "ozel",
+    "metin": "Yüksek erişilebilirlik, felaket kurtarma ve yedekleme/geri yükleme süreçlerini tasarlayabilmek; platform modernizasyonu ve kesintisiz geçiş süreçlerini yönetebilmek.",
+    "kaynak": "yedekleme/geri yükleme süreçlerini tasarlamak; platform modernizasyonu ve kesintisiz (zero/minimum downtime) geçiş süreçlerini yönetebilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "ozel",
+    "metin": "Analitik düşünme, detay odaklılık, problem çözme, hata ayıklama ve teknik raporlama becerilerine sahip olmak.",
+    "kaynak": "Analitik düşünme, detay odaklılık, problem çözme, hata ayıklama (debugging) ve teknik raporlama becerilerine sahip olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 21,
+    "baslik": "ozel",
+    "metin": "Yazılım Geliştirme Yaşam Döngüsü (SDLC) ve Çevik (Agile) metodolojilerde test süreçlerinin planlanması, yönetimi ve sürekli iyileştirilmesi konusunda yetkin olmak.",
+    "kaynak": "Çevik (Agile) metodolojilerde test süreçlerinin planlanması, yönetimi ve sürekli iyileştirilmesi konusunda yetkin olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 22,
+    "baslik": "deneyim",
+    "metin": "Test ekiplerinin iş planlaması, görev dağılımı ve teknik standartlarının belirlenmesi ile yazılım geliştirme, veri tabanı ve operasyon ekipleriyle koordinasyon sağlama konusunda tecrübeli olmak.",
+    "kaynak": "yazılım geliştirme, veri tabanı ve operasyon ekipleriyle koordinasyon sağlama konusunda tecrübeli olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 23,
+    "baslik": "ozel",
+    "metin": "Ön uç, arka uç ve veri tabanı bileşenleri için risk temelli test stratejileri, planları, senaryoları ve prosedürleri hazırlayabilmek; sürüm öncesi kabul süreçlerini yürütüp üretime geçiş için kalite onayı verebilmek.",
+    "kaynak": "risk temelli test stratejileri, test planları, senaryoları ve prosedürleri hazırlamak; sürüm öncesi kabul süreçlerini yürütüp üretim ortamına geçiş için kalite onayı vermek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 24,
+    "baslik": "ozel",
+    "metin": "Fonksiyonel, regresyon, entegrasyon ve kullanıcı kabul testlerini yürütebilmek; gereksinim doğrulama ve sistem kararlılığını değerlendirebilmek.",
+    "kaynak": "Fonksiyonel, regresyon, entegrasyon ve kullanıcı kabul testlerini yürütmek; gereksinim doğrulama ve sistem kararlılığını değerlendirmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 25,
+    "baslik": "ozel",
+    "metin": "Selenium, Cypress vb. araçlarla otomatik test senaryoları ve test mimarileri oluşturabilmek; otomatik testleri CI/CD işlem hatlarına entegre edebilmek.",
+    "kaynak": "Selenium, Cypress vb. araçlarla otomatik test senaryoları ve test mimarileri (Test Frameworks) oluşturmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 26,
+    "baslik": "deneyim",
+    "metin": "Postman, SoapUI vb. araçlarla API testleri yapabilmek; veri tabanı testleri, veri bütünlüğü/tutarlılığı kontrolleri ve veri geçişi doğrulama süreçlerinde tecrübeli olmak.",
+    "kaynak": "veri tabanı testleri, veri bütünlüğü/tutarlılığı kontrolleri ve veri geçişi (Data Migration) doğrulama süreçlerinde tecrübeli olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 27,
+    "baslik": "ozel",
+    "metin": "Uygulamaların hız, yanıt süresi ve ölçeklenebilirliğini ölçen performans/yük testlerini yürütebilmek; OWASP standartlarına uygun temel uygulama güvenliği kontrollerini sağlayabilmek.",
+    "kaynak": "performans/yük testlerini yürütmek; OWASP standartlarına uygun temel uygulama güvenliği kontrollerini sağlayabilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 28,
+    "baslik": "ozel",
+    "metin": "Yazılım hatalarını tespit edip dokümante edebilmek ve takip edebilmek; test süreçlerini KPI, test kapsamı, hata yoğunluğu ve otomasyon oranı gibi metriklerle raporlayabilmek.",
+    "kaynak": "test süreçlerini KPI, test kapsamı (test coverage), hata yoğunluğu ve otomasyon oranı gibi ölçülebilir metriklerle raporlayabilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 29,
+    "baslik": "ozel",
+    "metin": "Analitik düşünme, sorun çözme, hata ayıklama, teknik dokümantasyon ve analist, test, altyapı ve güvenlik ekipleriyle koordinasyon/takım çalışması becerilerine sahip olmak.",
+    "kaynak": "Analitik düşünme, sorun çözme, hata ayıklama (debugging), teknik dokümantasyon ve disiplinler arası",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 30,
+    "baslik": "ozel",
+    "metin": "Yazılım Geliştirme Yaşam Döngüsü (SDLC), temiz kod, tasarım desenleri ve Çevik (Agile - Scrum, Kanban) süreçlere hâkim olmak.",
+    "kaynak": "temiz kod (Clean Code), tasarım desenleri (Design Patterns) ve Çevik (Agile - Scrum, Kanban) süreçlere hakim olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 31,
+    "baslik": "ozel",
+    "metin": "Java veya .NET (veya modern servis mimarileri) ile ölçeklenebilir uygulamalar, RESTful API ve mikroservisler geliştirebilmek; asenkron iletişim, mesaj kuyrukları ve önbellekleme mekanizmalarını uygulayabilmek.",
+    "kaynak": "Java veya .NET (veya modern servis mimarileri) ile ölçeklenebilir uygulamalar, RESTful API ve mikroservis bileşenleri geliştirmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 32,
+    "baslik": "deneyim",
+    "metin": "Modern web teknolojileriyle kullanıcı dostu, erişilebilir, duyarlı ve güvenli arayüzler geliştirebilmek; bileşen tabanlı mimariler ve durum (state) yönetimi konularında tecrübeli olmak.",
+    "kaynak": "bileşen tabanlı mimariler ve durum (state) yönetimi konularında tecrübeli olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 33,
+    "baslik": "ozel",
+    "metin": "İlişkisel ve/veya ilişkisel olmayan veri tabanlarında şema tasarımı, sorgu optimizasyonu, indeksleme, transaction yönetimi ve veri bütünlüğünü sağlayabilmek.",
+    "kaynak": "şema tasarımı, sorgu optimizasyonu, indeksleme, transaction yönetimi ve veri bütünlüğünü sağlayabilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 34,
+    "baslik": "ozel",
+    "metin": "Harici sistemler, kurumsal servisler ve kimlik doğrulama/yetkilendirme standartlarıyla (OAuth2, OIDC, JWT vb.) güvenli entegrasyonlar kurabilmek; OWASP temel güvenlik prensiplerini uygulayabilmek.",
+    "kaynak": "(OAuth2, OIDC, JWT vb.) güvenli entegrasyonlar kurmak; OWASP temel güvenlik prensiplerini uygulayabilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 35,
+    "baslik": "ozel",
+    "metin": "Git iş akışlarını etkin kullanabilmek; birim/entegrasyon testleri yazabilmek; CI/CD ve konteyner (Docker vb.) ortamlarına uyumlu kod üretebilmek.",
+    "kaynak": "Git iş akışlarını etkin kullanmak; birim/entegrasyon testleri yazmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 36,
+    "baslik": "ozel",
+    "metin": "Üretim ortamındaki performans darboğazlarını tespit edip optimize edebilmek; loglama/izleme çıktıları üzerinden kök neden analizi ve kalıcı iyileştirmeler yapabilmek.",
+    "kaynak": "Üretim ortamındaki performans darboğazlarını tespit edip optimize etmek; loglama/izleme çıktıları üzerinden kök neden analizi (RCA) ve kalıcı iyileştirmeler yapabilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 37,
+    "baslik": "ozel",
+    "metin": "Analitik düşünme, karmaşık problem çözme, teknik dokümantasyon ve ekolog, CBS analisti, veri mühendisi ve saha ekipleriyle koordinasyon/takım çalışması becerilerine sahip olmak.",
+    "kaynak": "Analitik düşünme, karmaşık problem çözme, teknik dokümantasyon ve disiplinler arası",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 38,
+    "baslik": "ozel",
+    "metin": "Sorumlu Yapay Zekâ ilkelerine, açıklanabilir yapay zekâ (XAI) konseptine, algoritmik önyargı azaltma, veri gizliliği, model şeffaflığı ve denetlenebilirlik standartlarına hâkim olmak.",
+    "kaynak": "algoritmik önyargı azaltma, veri gizliliği, model şeffaflığı ve denetlenebilirlik standartlarına hakim olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 39,
+    "baslik": "ozel",
+    "metin": "Python, SQL, Pandas, NumPy ve Jupyter ile veri analizi, veri işleme ve istatistiksel modelleme yapabilmek; Git versiyon kontrol sistemini etkin kullanabilmek.",
+    "kaynak": "Python, SQL, Pandas, NumPy, Jupyter ortamlarda veri analizi, veri işleme, istatistiksel modelleme; Git versiyon kontrol sistemini etkin kullanabilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 40,
+    "baslik": "deneyim",
+    "metin": "PyTorch, TensorFlow, Scikit-Learn veya OpenCV ile denetimli/denetimsiz öğrenme, zaman serileri, CNN ve Transformer tabanlı mimarilerin tasarımı, eğitimi, ince ayarı ve doğrulanması konularında tecrübeli olmak.",
+    "kaynak": "CNN ve Transformer tabanlı mimarilerin tasarımı, eğitimi, ince ayarı (Fine-Tuning) ve doğrulanması konularında tecrübeli olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 41,
+    "baslik": "ozel",
+    "metin": "Uydu ve drone görüntüleri, LiDAR, radar, kamera tuzağı, biyoakustik kayıt ve CBS verilerini işleyerek bilgisayarlı görü, tür sınıflandırması, arazi örtüsü/değişim tespiti ve çevresel izleme modelleri geliştirebilmek.",
+    "kaynak": "bilgisayarlı görü (Computer Vision), tür sınıflandırması, arazi örtüsü/değişim tespiti ve çevresel izleme modelleri geliştirebilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 42,
+    "baslik": "ozel",
+    "metin": "MLflow, Kubeflow, DVC veya Weights & Biases ile deney takibi, model/veri kümesi sürümleme, model kaydı ve CI/CD hatlarına otomatik model dağıtımı süreçlerini yönetebilmek.",
+    "kaynak": "MLflow, Kubeflow, DVC veya Weights & Biases ile deney takibi, model/veri kümesi sürümleme",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 43,
+    "baslik": "ozel",
+    "metin": "Büyük ölçekli veri kümelerinde dağıtık veri işleyebilmek; GPU hızlandırmalı (NVIDIA CUDA, TensorRT vb.) altyapılarda model eğitimi ve hesaplama kaynaklarının optimizasyonunu sağlayabilmek.",
+    "kaynak": "GPU hızlandırmalı (NVIDIA CUDA, TensorRT vb.) altyapılarda model eğitimi ve hesaplama kaynaklarının optimizasyonunu sağlayabilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 44,
+    "baslik": "ozel",
+    "metin": "Üretimdeki modellerin doğruluğunu ve veri/kavram kaymasını izleyebilmek; saha verileri ve uzman değerlendirmeleriyle doğrulayarak yeniden eğitim mekanizmaları kurgulayabilmek.",
+    "kaynak": "saha verileri ve uzman değerlendirmeleriyle doğrulayarak yeniden eğitim (retraining) mekanizmaları kurgulamak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 45,
+    "baslik": "ozel",
+    "metin": "Analitik düşünme, karmaşık yazılım mimarilerini kurgulama, teknik dokümantasyon ve iş analistleri, alan uzmanları ve operasyonel ekiplerle koordinasyon/takım çalışması becerilerine sahip olmak.",
+    "kaynak": "Analitik düşünme, karmaşık yazılım mimarilerini kurgulama, teknik dokümantasyon ve disiplinler arası",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 46,
+    "baslik": "ozel",
+    "metin": "Yazılım Geliştirme Yaşam Döngüsü (SDLC) standartlarına hâkim olmak; sistem güvenilirliği, veri gizliliği, hata toleransı ve iş sürekliliği prensiplerini uygulayabilmek.",
+    "kaynak": "sistem güvenilirliği, veri gizliliği, hata toleransı ve iş sürekliliği prensiplerini uygulayabilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 47,
+    "baslik": "ozel",
+    "metin": "Python ve modern arka uç çerçeveleri (FastAPI, Flask, Django vb.) ile mikroservis, REST API, mesaj kuyrukları, olay akışı ve CBS API entegrasyonları geliştirebilmek; Git, Docker, CI/CD ve Kubernetes kullanabilmek.",
+    "kaynak": "Python ve modern arka uç çerçeveleri (FastAPI, Flask, Django vb.) ile mikroservis, REST API, mesaj kuyrukları",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 48,
+    "baslik": "ozel",
+    "metin": "Büyük Dil Modelleri ile konuşma arayüzleri ve otonom yapay zekâ ajanları geliştirebilmek; LangChain, AutoGen, CrewAI veya Semantic Kernel ile çoklu ajan iş akışları, bellek yönetimi, istem mühendisliği ve insan denetimli mekanizmalar tasarlayabilmek.",
+    "kaynak": "LangChain, AutoGen, CrewAI veya Semantic Kernel ile çoklu ajan iş akışları, bellek yönetimi, istem mühendisliği (Prompt Engineering)",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 49,
+    "baslik": "ozel",
+    "metin": "Kurumsal bilgi depolarına yönelik RAG sistemleri kurabilmek; veri parçalama, gömme, anlamsal arama, re-ranking ve vektör indeksleme süreçlerini yönetebilmek.",
+    "kaynak": "anlamsal arama (semantic search), re-ranking ve vektör indeksleme süreçlerini yönetebilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 50,
+    "baslik": "ozel",
+    "metin": "Yapay zekâ modellerini uç cihazlar, kameralar, dronlar, IoT sistemleri ve saha ortamları için nicelleştirme, budama, ONNX, TensorRT veya TensorFlow Lite teknikleriyle optimize edip dağıtabilmek.",
+    "kaynak": "ONNX, TensorRT veya TensorFlow Lite teknikleriyle optimize edip dağıtabilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 51,
+    "baslik": "ozel",
+    "metin": "Model paketleme, çıkarım hatlarının optimizasyonu, vLLM/Ollama benzeri servis altyapıları, MLOps süreçleri, sürüm kontrolü ve loglama/gözlemlenebilirlik mekanizmalarını kurabilmek.",
+    "kaynak": "vLLM/Ollama benzeri servis altyapıları, MLOps süreçleri, sürüm kontrolü ve loglama/gözlemlenebilirlik (observability) mekanizmalarını kurabilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 52,
+    "baslik": "ozel",
+    "metin": "LLM tabanlı uygulamalarda istem enjeksiyonu, yetkisiz araç kullanımı, veri sızıntısı ve hallüsinasyon risklerini yönetebilmek; doğruluk, gecikme süresi, maliyet ve yanıt kalitesini otomatik metriklerle izleyebilmek.",
+    "kaynak": "doğruluk, gecikme süresi, maliyet ve yanıt kalitesini otomatik değerlendirme metrikleriyle izleyebilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 53,
+    "baslik": "deneyim",
+    "metin": "Coğrafi uzamsal analiz, uzaktan algılama veya coğrafi uzamsal veri bilimi alanlarında en az 3 yıl mesleki deneyime sahip olmak.",
+    "kaynak": "Coğrafi uzamsal analiz, uzaktan algılama veya coğrafi uzamsal veri bilimi alanlarında en az 3 (üç) yıl mesleki deneyime sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Coğrafi uzamsal analiz",
+         "Uzaktan algılama",
+         "Coğrafi uzamsal veri bilimi"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "bilisim",
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 54,
+    "baslik": "ozel",
+    "metin": "Analitik düşünme, teknik raporlama, veri kalitesi/meta veri bütünlüğü sağlama ve ekolog, koruma bilimci, park yöneticisi ve yapay zekâ mühendisleriyle koordineli çalışma becerisine sahip olmak.",
+    "kaynak": "Analitik düşünme, teknik raporlama, veri kalitesi/meta veri bütünlüğü sağlama ve multidisipliner ekiplerle",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 55,
+    "baslik": "ozel",
+    "metin": "Python, GeoPandas, Rasterio, GDAL, PostGIS ve ArcGIS/QGIS araçlarına hâkim olmak; GeoTIFF, COG, Shapefile, GeoJSON, NetCDF formatlarında büyük ölçekli coğrafi verileri sorgulayıp indeksleyebilmek ve koordinat dönüşümlerini yönetebilmek.",
+    "kaynak": "Python, GeoPandas, Rasterio, GDAL, PostGIS, ArcGIS/QGIS araçlarına hakim olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 56,
+    "baslik": "ozel",
+    "metin": "Uydu (Sentinel, Landsat vb.), drone, hava, radar (SAR) ve LiDAR verilerini işleyip analiz edebilmek; Google Earth Engine veya Microsoft Planetary Computer gibi bulut platformlarını etkin kullanabilmek.",
+    "kaynak": "Google Earth Engine veya Microsoft Planetary Computer gibi bulut tabanlı platformları etkin kullanabilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 57,
+    "baslik": "ozel",
+    "metin": "Coğrafi uzamsal veriler üzerinde makine öğrenimi ve derin öğrenme ile arazi örtüsü sınıflandırması, nesne tespiti, görüntü segmentasyonu, mekânsal tahmin ve değişiklik tespiti modelleri geliştirebilmek.",
+    "kaynak": "arazi örtüsü sınıflandırması, nesne tespiti, görüntü segmentasyonu, mekânsal tahmin ve değişiklik tespiti modelleri geliştirebilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 58,
+    "baslik": "ozel",
+    "metin": "Habitat izleme, bitki örtüsü sağlığı/yangın riski değerlendirmesi, istilacı tür tespiti ve biyoçeşitlilik haritalamaya yönelik tekrarlanabilir analitik iş akışları kurgulayabilmek.",
+    "kaynak": "istilacı tür tespiti ve biyoçeşitlilik haritalamaya yönelik tekrarlanabilir analitik iş akışları (pipelines) kurgulayabilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 59,
+    "baslik": "ozel",
+    "metin": "Mekânsal otokorelasyon, örnekleme yanlılığı ve model genellenebilirliği prensiplerini uygulayabilmek; model çıktılarını saha gözlemleriyle doğrulayıp karar destek gösterge panelleri hazırlayabilmek.",
+    "kaynak": "Mekânsal otokorelasyon, örnekleme yanlılığı ve model genellenebilirliği prensiplerini uygulayabilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 60,
+    "baslik": "ozel",
+    "metin": "Geomekânsal makine öğrenimi modellerini üretim ortamına aktarabilmek, izleyebilmek ve yeni saha verileriyle yeniden eğiterek doğruluğunu sürekli artırabilmek.",
+    "kaynak": "Geomekânsal makine öğrenimi modellerini üretim ortamına aktarmak, izlemek ve yeni saha verileriyle yeniden eğiterek doğruluğunu sürekli artırabilmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 61,
+    "baslik": "deneyim",
+    "metin": "IoT, telemetri, haberleşme, çevresel izleme veya uzaktan saha teknolojileri alanlarında toplam en az 3 yıl mesleki deneyime sahip olmak.",
+    "kaynak": "IoT, telemetri, haberleşme, çevresel izleme veya uzaktan saha teknolojileri alanlarından en az ikisinde toplam en az 3 (üç) yıl mesleki deneyime sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "IoT",
+         "Telemetri",
+         "Haberleşme",
+         "Çevresel izleme",
+         "Uzaktan saha teknolojileri"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "bilisim",
+         "elektrik",
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 62,
+    "baslik": "deneyim",
+    "metin": "En az 3 yıllık deneyimin IoT, telemetri, haberleşme, çevresel izleme ve uzaktan saha teknolojileri alanlarından en az ikisinde geçmiş olması.",
+    "kaynak": "uzaktan saha teknolojileri alanlarından en az ikisinde toplam en az 3 (üç) yıl",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 63,
+    "baslik": "ozel",
+    "metin": "Analitik düşünme, problem çözme, teknik dokümantasyon hazırlama ve disiplinler arası ekiplerle uyumlu çalışabilme becerilerine sahip olmak.",
+    "kaynak": "Analitik düşünme, problem çözme, teknik dokümantasyon hazırlama ve disiplinler arası ekiplerle uyumlu çalışabilme becerilerine sahip olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 64,
+    "baslik": "ozel",
+    "metin": "LoRaWAN, uydu haberleşmesi, hücresel ağlar, radyo tekrarlayıcılar ve kablosuz/kablolu ağ sistemlerini kurup yapılandırabilmek; MQTT, CoAP ve HTTP/HTTPS ile cihazlar arası veri iletişimini sağlayabilmek.",
+    "kaynak": "LoRaWAN, uydu haberleşmesi, hücresel ağlar, radyo tekrarlayıcılar ve kablosuz/kablolu ağ sistemlerini kurmak, yapılandırmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 65,
+    "baslik": "ozel",
+    "metin": "Koruma alanları, millî parklar ve saha tesislerinde çevresel izleme sistemleri, sensör ağları, IoT ağ geçitleri, dayanıklı mobil cihazlar, GPS ve mobil CBS veri toplama ekipmanlarını kurup işletebilmek.",
+    "kaynak": "dayanıklı mobil cihazlar, GPS ve mobil CBS veri toplama ekipmanlarını kurup işletmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 66,
+    "baslik": "ozel",
+    "metin": "Güneş enerjisi, şarj kontrol üniteleri, aküler, UPS ve güç izleme altyapılarının kurulumunu, önleyici bakımını, enerji sürekliliğini ve akü sağlığı takibini yönetebilmek.",
+    "kaynak": "Güneş enerjisi, şarj kontrol üniteleri, aküler, UPS ve güç izleme altyapılarının kurulumu, önleyici bakımı",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 67,
+    "baslik": "ozel",
+    "metin": "Gömülü Linux/Windows sistemleri, uç bilişim donanımları ve yerel depolama mimarileri kurabilmek; bağlantı kopmalarına karşı veri tamponlama, senkronizasyon ve veri bütünlüğünü sağlayabilmek.",
+    "kaynak": "Gömülü Linux/Windows sistemleri, uç bilişim donanımları ve yerel depolama mimarileri kurmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 68,
+    "baslik": "ozel",
+    "metin": "Saha cihazlarının uzaktan yönetimi, ürün yazılımı güncellemeleri, konfigürasyon yönetimi, cihaz kimlik doğrulama, şifreleme ve güvenli haberleşme standartlarını uygulayabilmek.",
+    "kaynak": "konfigürasyon yönetimi, cihaz kimlik doğrulama, şifreleme ve güvenli haberleşme standartlarını uygulamak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 69,
+    "baslik": "ozel",
+    "metin": "Saha teknoloji varlıklarının envanter takibi, yedek parça planlaması, fiziksel denetimi ile saha personeline teknik destek ve eğitim dokümantasyonu süreçlerini yürütebilmek.",
+    "kaynak": "Saha teknoloji varlıklarının envanter takibi, yedek parça planlaması, fiziksel denetimleri ile saha personeline yönelik teknik destek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 70,
+    "baslik": "deneyim",
+    "metin": "Siber güvenlik, bilgi güvenliği, ağ veya sistem güvenliği alanlarında en az 3 yıl mesleki deneyime sahip olmak.",
+    "kaynak": "Siber güvenlik, bilgi güvenliği, ağ veya sistem güvenliği alanlarında en az 3 (üç) yıl mesleki deneyime sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Siber güvenlik",
+         "Bilgi güvenliği",
+         "Ağ güvenliği",
+         "Sistem güvenliği"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "bilisim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 71,
+    "baslik": "ozel",
+    "metin": "Olay yönetimi, adli analiz, analitik düşünme, teknik dokümantasyon ve kriz anında etkili problem çözme yetkinliğine sahip olmak.",
+    "kaynak": "Olay yönetimi, adli analiz, analitik düşünme, teknik dokümantasyon ve kriz anında etkili problem çözme yetkinliğine sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 72,
+    "baslik": "ozel",
+    "metin": "Bilgi güvenliği yönetişimi, ISO/IEC 27001 standardı, NIST Siber Güvenlik Çerçevesi, KVKK ve kamu siber güvenlik düzenlemelerine hâkim olmak.",
+    "kaynak": "ISO/IEC 27001 standardı, NIST Siber Güvenlik Çerçevesi, KVKK ve kamu siber güvenlik düzenlemelerine hakim olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 73,
+    "baslik": "ozel",
+    "metin": "SIEM ve EDR çözümlerini yönetebilmek; güvenlik olaylarını izleme, tehdit avcılığı, korelasyon analizi, kök neden analizi ve siber olaylara müdahale süreçlerini yürütebilmek.",
+    "kaynak": "SIEM ve EDR çözümlerini yönetmek; güvenlik olaylarını izlemek, tehdit avcılığı (Threat Hunting), korelasyon analizi",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 74,
+    "baslik": "ozel",
+    "metin": "Sunucu, uç nokta, bulut (Azure, M365 vb.), ağ cihazı ve konteyner/Kubernetes altyapılarında zafiyet taraması yapabilmek; güvenlik yamalarını uygulayabilmek ve temel yapılandırmaları yönetebilmek.",
+    "kaynak": "zafiyet taraması yapmak; güvenlik yamalarını uygulamak ve teknik temel yapılandırmaları (Baseline) yönetmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 75,
+    "baslik": "ozel",
+    "metin": "Güvenlik duvarı politikaları, VPN, ağ segmentasyonu, IPS/IDS ve Sıfır Güven mimarilerini uygulayabilmek; IAM, MFA, ayrıcalıklı erişim (PAM) ve koşullu erişim politikalarını yönetebilmek.",
+    "kaynak": "IPS/IDS ve Sıfır Güven (Zero Trust) mimarilerini uygulamak; IAM, MFA, ayrıcalıklı erişim (PAM) ve koşullu erişim politikalarını yönetmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 76,
+    "baslik": "ozel",
+    "metin": "Güvenli yazılım geliştirme (Secure SDLC), OWASP Top 10 ve güvenli API entegrasyonlarını denetleyebilmek; veri kaybı önleme (DLP), veri sınıflandırması ve değiştirilemez yedekleme ile fidye yazılımlarına karşı koruma sağlayabilmek.",
+    "kaynak": "OWASP Top 10 ve güvenli API entegrasyonlarını denetlemek; Veri Kaybı Önleme (DLP), veri sınıflandırması ve değiştirilemez yedekleme",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 77,
+    "baslik": "ozel",
+    "metin": "Coğrafi Bilgi Sistemleri platformları, uzaktan sensör ağları, IoT/OT altyapıları, drone operasyonları ve saha veri toplama sistemlerinin siber tehditlere karşı güvenliğini sağlayabilmek.",
+    "kaynak": "IoT/OT altyapıları, drone operasyonları ve saha veri toplama sistemlerinin siber tehditlere karşı güvenliğini temin etmek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 78,
+    "baslik": "ozel",
+    "metin": "Python, PowerShell veya Bash ile güvenlik operasyonlarını otomatikleştirebilmek; siber felaket kurtarma planları, iş sürekliliği tatbikatları ve oltalama farkındalık eğitimlerini yürütebilmek.",
+    "kaynak": "Python, PowerShell veya Bash betik dilleriyle güvenlik operasyonlarını otomatikleştirmek",
+    "sinif": "kontrol",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro ve bölüm listesi belgeyle uyumlu. Genel şartların 2 ve 3 üncü bentleri ayrı ayrı yazılmış; birlikte sağlanamayacakları için birbirinin alternatifi sayıldı. KPSS P3 (2025 veya 2026) ve İngilizce puanı yalnız sıralamada kullanılıyor: KPSS'si olmayan 70, dil puanı olmayan 0 sayılıyor; bu yüzden şart yazılmadı. Askerlik bendinde muafiyet açıkça geçmiyor; 657 m.48 gereği muaf olanlar da kabul edildi. 'Bilgisayar ve teknoloji üzerine eğitim veren bölümler' belgede tek tek sayılmamış; sınırdaki bölümler için kuruma sorulmalı. 5, 6 ve 7 numaralı kadrolarda alan deneyimi, genel 3 yıllık yazılım/ağ tecrübesine ek olarak isteniyor; aynı sürenin ikisine birden sayılıp sayılmayacağı belgede açık değil. Teknik yetkinlikler profilden ölçülemediği için 'kontrol' yazıldı."
+ }
+}

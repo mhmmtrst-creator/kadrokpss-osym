@@ -1,0 +1,401 @@
+{
+ "imza": "eb730d547fa6750e",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:26:54Z",
+ "maliyet": 0.1021,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "Türkiye Cumhuriyeti vatandaşı olmak.",
+    "kaynak": "Türkiye Cumhuriyeti vatandaşı olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ozel",
+    "metin": "Kamu haklarından mahrum bulunmamak.",
+    "kaynak": "Kamu haklarından mahrum bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ozel",
+    "metin": "Affa uğramış olsa bile Devletin şahsiyetine karşı suçlardan, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik gibi yüz kızartıcı suçlardan, kaçakçılık (istimal ve istihlak hariç), ihaleye fesat karıştırma veya Devlet sırlarını açığa vurma suçlarından hükümlü bulunmamak.",
+    "kaynak": "Affa uğramış olsalar bile Devletin şahsiyetine karşı işlenen suçlarla, zimmet, ihtilas, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "ozel",
+    "metin": "Güvenlik soruşturması ve/veya arşiv araştırması yapılmış olmak.",
+    "kaynak": "Güvenlik soruşturması ve/veya arşiv araştırması yapılmış olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Az tehlikeli işyerlerinde çalışanlar için gerekli işe giriş sağlık raporuna sahip olmak.",
+    "kaynak": "Az tehlikeli işyerlerinde çalışanlar için gerekli işe giriş sağlık raporuna sahip olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak; askerlik çağına gelmişse askerliğini yapmış, ertelenmiş, muaf veya yedek sınıfa geçirilmiş olmak.",
+    "kaynak": "Askerlikle ilgisi bulunmamak, askerlik çağına gelmişse muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI",
+         "CAGI_GELMEMIS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Seyahat engeli bulunmamak ve değişen çalışma koşullarına uyum sağlayabilmek.",
+    "kaynak": "değişen çalışma koşullarına uyum sağlayabilen ve seyahat engeli olmayan",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Her aday yalnızca bir pozisyona başvurabilir; hem uzman hem büro görevlisi pozisyonuna yapılan başvurular değerlendirmeye alınmaz.",
+    "kaynak": "Her aday, yalnızca bir pozisyon için başvuru yapabilecektir. Birden fazla pozisyon için yapılan başvurular değerlendirmeye alınmayacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 06.01.2027 - 20.01.2027 (saat 23.59) arasında e-Devlet veya Kariyer Kapısı üzerinden, bilgi ve belgeleri eksiksiz olarak yapmak.",
+    "kaynak": "Son müracaat tarih ve saatinden sonra yapılan başvurular, eksik bilgi ve belgeyle yapılan başvurular ve ilgisiz başvurular kesinlikle geçersiz sayılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ogrenim",
+    "metin": "Mühendislik bölümlerinden veya kabul edilen iktisadi, idari bilimler, istatistik ve hukuk bölümlerinden birinden, en az dört yıllık lisans mezunu olmak (denkliği YÖK tarafından kabul edilen yurt içi ve yurt dışı mezuniyetler dahil).",
+    "kaynak": "Tablo 2’de belirtilen mezuniyet dallarından en az dört yıllık lisans eğitimi veren yükseköğretim kurumlarından",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 KPSS'den en az 80 puan almış olmak: mühendislik mezunları P1, P2, P3 türlerinden birinden; diğer bölümlerin mezunları P1, P2, P3, P12, P13, P14, P19, P24, P25, P26, P29, P34, P39 türlerinden birinden.",
+    "kaynak": "(2025 ve 2026 yıllarında yapılan KPSS) mezun oldukları öğrenim dallarına göre Tablo 2’ de belirtilen puan türlerinden birinden en az 80 puan almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Mühendislik Bölümleri"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P1",
+         "P2",
+         "P3"
+        ],
+        "en_az": 80,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "bolum",
+        "degerler": [
+         "İşletme",
+         "İktisat",
+         "İstatistik",
+         "Ekonometri",
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Hukuk",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P1",
+         "P2",
+         "P3",
+         "P12",
+         "P13",
+         "P14",
+         "P19",
+         "P24",
+         "P25",
+         "P26",
+         "P29",
+         "P34",
+         "P39"
+        ],
+        "en_az": 80,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "kpss",
+    "metin": "KPSS puanının son başvuru tarihi olan 20.01.2027 itibarıyla geçerli olması.",
+    "kaynak": "son başvuru tarihi itibarıyla geçerliliği bulunan Kamu Personeli Seçme Sınavından",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "dil",
+    "metin": "İngilizceden YDS/e-YDS'de en az (C) düzeyinde (en az 70) puan veya ÖSYM eşdeğerlik çizelgesine göre buna denk uluslararası bir sınav puanına başvuru tarihi itibarıyla sahip olmak. YÖKDİL kabul edilmez.",
+    "kaynak": "İngilizce dilinden Yabancı Dil Seviye Belirleme Sınavı (YDS/E-YDS)’ den (C) düzeyinde veya dil yeterliği bakımından bunlara denkliği kabul edilen",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS, e-YDS veya ÖSYM'ce eşdeğer kabul edilen uluslararası sınav",
+        "isler": [],
+        "kodlar": [
+         "yokdil_haric"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "dil",
+    "metin": "İngilizce sınav sonucunun son başvuru tarihi olan 20.01.2027'den önceki 5 yıl içinde alınmış olması.",
+    "kaynak": "Son Başvuru tarihinden önceki 5 yıl içinde İngilizce dilinden",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "dil",
+    "metin": "YDS/e-YDS yerine uluslararası bir dil sınavı belgesi sunulacaksa belgenin geçerlilik süresinin dolmamış olması.",
+    "kaynak": "geçerlilik süresi dolmamış uluslararası geçerliliği bulunan başka bir sınavdan",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ogrenim",
+    "metin": "İşletme, İktisat, Ekonometri, Maliye, Kamu Yönetimi veya Siyaset Bilimi ve Kamu Yönetimi bölümlerinden birinden lisans düzeyinde mezun olmak (denkliği YÖK tarafından kabul edilen yurt içi ve yurt dışı mezuniyetler dahil).",
+    "kaynak": "Tablo-3’te belirtilen bölümlerden veya bunlara denkliği Yükseköğretim Kurulu’nca kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim kurumlarından lisans düzeyinde mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 KPSS'den P1, P2, P3, P14, P15, P16, P19, P20, P21, P24, P25, P26, P29, P30, P31 puan türlerinden birinden en az 70 puan almış olmak.",
+    "kaynak": "(2025 ve 2026 yıllarında yapılan KPSS) Tabo-3’te belirtilen puan türlerinden birinden en az 70 (yetmiş) puan almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P1",
+         "P2",
+         "P3",
+         "P14",
+         "P15",
+         "P16",
+         "P19",
+         "P20",
+         "P21",
+         "P24",
+         "P25",
+         "P26",
+         "P29",
+         "P30",
+         "P31"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "ozel",
+    "metin": "İdari ve mali işlemleri mevzuata uygun yürütebilmek; bütçe, muhasebe ve ödeme süreçlerinde bilgi sahibi, raporlama ve belge düzenlemede dikkatli ve sorumluluk sahibi olmak.",
+    "kaynak": "bütçe, muhasebe ve ödeme süreçlerinde bilgi sahibi; raporlama ve belge düzenleme konularında dikkatli ve sorumluluk sahibi",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     12,
+     16,
+     17,
+     18
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro ve bölüm listesi belgeyle uyumlu. Belge (C) düzeyi için sayı vermiyor; YDS'de C düzeyi 70-79 olduğundan alt sınır 70 yazıldı. Uluslararası sınavların eşdeğerliği ÖSYM çizelgesinden kontrol edilmeli. Belgede yaş şartı yok. Tercih sebepleri şart olarak yazılmadı. Genel Sekreterlik takvimi değiştirme ve ilanı iptal etme yetkisini saklı tutuyor; belgede iptal veya düzeltme duyurusu yok."
+ }
+}

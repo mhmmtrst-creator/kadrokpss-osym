@@ -1,0 +1,650 @@
+{
+ "imza": "019b4eee7f276d5a",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:14:32Z",
+ "maliyet": 0.1016,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "akademik",
+    "metin": "Doçentliğini Müzik alanından almış olmak.",
+    "kaynak": "Doçentliğini Müzik alanından almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Müzik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "Müzik Teknolojileri alanında yapay zeka ve elektronik müzik konularında çalışmalar yapmış olmak.",
+    "kaynak": "Müzik Teknolojileri alanında yapay zeka ve elektronik müzik konularında çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "Hukuk Fakültesi lisans mezunu olmak.",
+    "kaynak": "Hukuk Fakültesi lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Hukuk Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "akademik",
+    "metin": "Kamu Hukuku alanında tezli yüksek lisans derecesine sahip olmak.",
+    "kaynak": "Kamu Hukuku alanında tezli yüksek lisans ve doktora derecesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kamu Hukuku"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "akademik",
+    "metin": "Kamu Hukuku alanında doktora derecesine sahip olmak.",
+    "kaynak": "Kamu Hukuku alanında tezli yüksek lisans ve doktora derecesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kamu Hukuku"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "Hukuk felsefesi ve sosyolojisi ve insan hakları alanlarında çalışmalar yapmış olmak.",
+    "kaynak": "Hukuk felsefesi ve sosyolojisi ve insan hakları alanlarında çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "Doçentliğini Şehir ve Bölge Planlama alanından almış olmak.",
+    "kaynak": "Doçentliğini Şehir ve Bölge Planlama alanından almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Şehir ve Bölge Planlama"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "Coğrafi bilgi sistemleri tabanlı mekânsal modelleme ve kentsel risk yönetimi konularında çalışmalar yapmış olmak.",
+    "kaynak": "Coğrafi bilgi sistemleri tabanlı mekânsal modelleme ve kentsel risk yönetimi konularında çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "dil",
+    "metin": "İngilizce ders verme yeterliğine sahip olmak.",
+    "kaynak": "İngilizce ders verme yeterliğine sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "akademik",
+    "metin": "Doçentliğini Rekreasyon alanından almış olmak.",
+    "kaynak": "Doçentliğini Rekreasyon alanından almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Rekreasyon"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "Düzenli fiziksel egzersiz engelleri ve egzersiz bağımlılığı konularında çalışmalar yapmış olmak.",
+    "kaynak": "Düzenli fiziksel egzersiz engelleri ve egzersiz bağımlılığı konularında çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "akademik",
+    "metin": "Doktorasını Cerrahi Hastalıklar Hemşireliği alanından almış olmak.",
+    "kaynak": "Doktorasını Cerrahi Hastalıklar Hemşireliği alanından almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Cerrahi Hastalıklar Hemşireliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "Organ nakli ve yanık bakımı alanlarında çalışmalar yapmış olmak.",
+    "kaynak": "Organ nakli ve yanık bakımı alanlarında çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ogrenim",
+    "metin": "Fizyoterapi ve Rehabilitasyon Bölümü lisans mezunu olmak.",
+    "kaynak": "Fizyoterapi ve Rehabilitasyon Bölümü lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Fizyoterapi ve Rehabilitasyon"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Tezli yüksek lisansını veya doktorasını Nöroloji Fizyoterapistliği alanında tamamlamış olmak.",
+    "kaynak": "Tezli yüksek lisans veya doktorasını Nöroloji Fizyoterapistliği alanında tamamlamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Nöroloji Fizyoterapistliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Nöroloji Fizyoterapistliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "akademik",
+    "metin": "Doktor Öğretim Üyesi kadrosu için 2547 sayılı Kanun gereği doktora derecesine sahip olmak.",
+    "kaynak": "2547 sayılı Kanun'un ilgili maddeleri ... uyarınca öğretim üyesi alınacaktır. Unvan: Doktor Öğretim Üyesi",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "akademik",
+    "metin": "Onkolojik rehabilitasyon alanında bilimsel çalışmalar yapmış olmak.",
+    "kaynak": "Onkolojik rehabilitasyon alanında bilimsel çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "Doçent unvanına sahip olmamak ve doçent kadrosunda görev yapmıyor olmak (bu kişiler doktor öğretim üyesi kadrosuna başvuramaz).",
+    "kaynak": "doçent unvanına sahip olanlar veya doçent kadrosunda görev yapanlar doktor öğretim üyesi kadrosuna başvuruda bulunamazlar.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "akademik",
+    "metin": "Profesör kadrosunda görev yapmıyor olmak (profesör kadrosunda görev yapanlar doçent kadrosuna başvuramaz).",
+    "kaynak": "Profesör kadrosunda görev yapanlar doçent kadrosuna ... başvuruda bulunamazlar.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerliğini yapmış, tecilli veya muaf olmak.",
+    "kaynak": "erkek adaylar için askerlik durum belgesi (terhis, tecil veya muaf olduğuna dair)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları taşımak.",
+    "kaynak": "Başvuran adayların 657 sayılı Devlet Memurları Kanun'un 48. maddesinde belirtilen şartları taşımaları gerekmektedir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 22,
+    "baslik": "akademik",
+    "metin": "2547 sayılı Kanun'un ilgili maddelerindeki ve İzmir Demokrasi Üniversitesi Öğretim Üyeliğine Yükseltme ve Atanma Esasları'ndaki şartları sağlamak.",
+    "kaynak": "2547 sayılı Kanun'un ilgili maddeleri ve İzmir Demokrasi Üniversitesi Öğretim Üyeliğine Yükseltme ve Atanma Esasları uyarınca öğretim üyesi alınacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 23,
+    "baslik": "ogrenim",
+    "metin": "Yabancı ülkelerden alınan diplomaların denkliği Yükseköğretim Kurulu veya Üniversitelerarası Kurulca onaylanmış olmalıdır; 1416 sayılı Kanun kapsamındaki bursiyerlerin doktora denklik başvurusu yaptığını belgelendirmesi yeterlidir.",
+    "kaynak": "Yabancı ülkelerden alınan diplomaların Yükseköğretim Kurulu ve/veya Üniversitelerarası Kurulunca denkliğinin onaylanmış olması ve denklik belgesinin sunulması şarttır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 24,
+    "baslik": "akademik",
+    "metin": "Profesör kadrosuna başvuranlar, doçent unvanını aldıktan sonraki eserlerinden birini \"Başlıca Eser\" olarak belirtmelidir.",
+    "kaynak": "Profesör kadrosuna başvuruda bulunan adayların, doçent ünvanını aldıktan sonraki eserlerinden birini \"Başlıca Eser\" olarak belirtmeleri zorunludur.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 25,
+    "baslik": "dil",
+    "metin": "Yükseköğretim Kurulunca kabul edilen merkezi yabancı dil sınavından veya eşdeğerliği kabul edilen bir sınavdan sonuç belgesine sahip olmak (en az puan yazılmamıştır).",
+    "kaynak": "Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavı veya eşdeğerliği kabul edilen sınava ilişkin sonuç belgesi",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 26,
+    "baslik": "ozel",
+    "metin": "Adaylar, şartları uygun olan kadrolardan yalnızca birine başvurabilir.",
+    "kaynak": "Adaylar şartları uygun olan kadrolardan sadece birine başvurabilecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 27,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 21.12.2026 - 04.01.2027 arasında, belgeleri eksiksiz yükleyerek Üniversite Bilgi Yönetimi Sistemi (ÜBYS) üzerinden elektronik olarak tamamlamak; şahsen veya posta ile başvuru kabul edilmez.",
+    "kaynak": "Sistem üzerinde tamamlanmayan taslak durumundaki başvurular ve eksik bilgi/belgesi olan adayların başvurusu kabul edilmeyecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     3,
+     4,
+     5,
+     6,
+     18,
+     20,
+     21,
+     22,
+     23,
+     25,
+     26,
+     27
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     7,
+     8,
+     9,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     10,
+     11,
+     19,
+     20,
+     21,
+     22,
+     23,
+     25,
+     26,
+     27
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     12,
+     13,
+     18,
+     20,
+     21,
+     22,
+     23,
+     25,
+     26,
+     27
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     22,
+     23,
+     25,
+     26,
+     27
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro listesi belgeyle uyumlu, eksik kadro yok. A2026/4-6: nitelik metni tezli yüksek lisans veya doktora diyor; doktora şartı unvandan ve 2547 sayılı Kanun'dan çıkarıldı, ilanda ayrıca yazılı değil. Profesör kadroları: 2547 sayılı Kanun'daki doçentlikten sonra en az 5 yıl çalışma şartı ilanda açıkça yazılmamış, yalnız Kanun'a atıf var; aday ayrıca kontrol etmeli. Askerlik şartı, istenen belgeler maddesindeki \"terhis, tecil veya muaf\" ifadesine dayanıyor. A2026/4-3 için İngilizce ders verme yeterliğinin hangi puan veya belgeyle kanıtlanacağı yazılmamış. A2026/4-1, 4-3, 4-4 ve 4-5 için lisans bölümü belirtilmemiş. İlan tarihleri 21.12.2026 - 04.01.2027; başvuru süresi Resmî Gazete'de yayımdan itibaren 15 gün."
+ }
+}

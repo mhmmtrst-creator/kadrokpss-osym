@@ -1,0 +1,198 @@
+{
+ "imza": "fe61d17ae1e1b9ac",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:26:53Z",
+ "maliyet": 0.0594,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48'inci maddesinde yazılı genel nitelikleri taşımak.",
+    "kaynak": "Devlet Memurları Kanununun 48'inci maddesinde yazılı niteliklere haiz olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "yas",
+    "metin": "01.01.2027 tarihi itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 ve daha sonraki tarihlerde doğanlar).",
+    "kaynak": "01.01.2027 tarihi itibarıyla otuz beş (35) yaşını doldurmamış olmak (01.01.1992 ve daha sonraki tarihlerde doğanlar)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "Hukuk, Siyasal, İktisat, İşletme, İktisadi ve İdari Bilimler Fakültelerinden ya da en az 4 yıl eğitim veren ve bunlara denkliği yetkili makamlarca kabul edilen yurt içi veya yurt dışındaki öğrenim kurumlarından birini bitirmiş olmak.",
+    "kaynak": "Hukuk, Siyasal, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri ile en az 4 yıl eğitim veren ve bunlara denkliği yetkili makamlarca kabul edilen",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "kpss",
+    "metin": "ÖSYM tarafından 2025 veya 2026 yılında yapılan KPSS A Grubu sınavında P48 puan türünden en az 70 puan almış olmak.",
+    "kaynak": "2025 veya 2026 yıllarında yapılan Kamu Personel Seçme Sınavı (KPSS) A Grubu KPSSP48 puan türünden asgari 70 (Yetmiş) ve daha üzeri puan",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P48"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "askerlik",
+    "metin": "Erkek adayların askerlikle ilişiği bulunmamak (askerliğini yapmış, muaf veya tecilli olmak); yazılı sınavı kazananlardan sözlü sınavdan önce yazılı beyan istenir.",
+    "kaynak": "Erkek adayların askerlikle ilişiği olmadığına dair yazılı beyanı",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "TCDD Müfettiş Yardımcılığı giriş sınavına ilk veya ikinci defa giriyor olmak; bu sınava daha önce iki kez girmiş olanlar başvuramaz.",
+    "kaynak": "Yapılacak olan sınava ilk veya ikinci defa giriyor olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Yapılacak soruşturma sonunda sicil ve karakter bakımından müfettişliğe engel bir hâli bulunmamak; yalnızca yazılı sınavı kazananlar için sözlü sınavdan önce incelenir.",
+    "kaynak": "Yapılacak soruşturma sonunda sicil ve karakter bakımından Müfettişliğe engel olacak bir hali bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Sağlık durumu yurdun her tarafına giderek görev yapmaya elverişli olmak, görevini devamlı yapmasına engel olabilecek vücut veya akıl hastalığı ya da vücut sakatlığı bulunmamak.",
+    "kaynak": "Sağlık durumu bakımından, yurdun her tarafına giderek görev yapmaya elverişli olmak, görevini devamlı yapmasına engel olabilecek vücut veya akıl hastalığı",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Temsil niteliği bakımından müfettişliğin gerektirdiği yeterlikte olmak.",
+    "kaynak": "Temsil niteliği itibariyle, Müfettişliğin gerektirdiği yeterlikte bulunmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Sabıka kaydı bulunmamak; yazılı sınavı kazananlardan sözlü sınavdan önce bu konuda yazılı beyan istenir.",
+    "kaynak": "Sabıka kaydı olmadığına dair yazılı beyan",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Başvuruyu, istenen belgelerle birlikte eksiksiz olarak 08.01.2027 Cuma günü mesai saati sonuna kadar şahsen veya posta yoluyla TCDD Teftiş Kurulu Başkanlığına ulaştırmak; postadaki gecikmeler dikkate alınmaz.",
+    "kaynak": "Zamanında yapılmayan veya eksik belge ve bilgi ile yapılan başvurular işleme konulmayacaktır",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Belgede fakülte adı yalnızca \"Siyasal\" olarak geçiyor; listedeki \"Siyasal Bilgiler Fakültesi\" aynı fakülte kabul edildi. Belge, en az 4 yıllık ve bu fakültelere denkliği yetkili makamlarca kabul edilen yurt içi/yurt dışı öğrenim kurumlarını da kabul ediyor; bunlar ad verilmediği için bölüm listesinde yer almıyor. Askerlik şartı katılma şartları arasında değil, sözlü sınavdan önce istenen beyanlarda ve başvuru formunda (Yaptı/Muaf/Tecilli) geçiyor. Başvuranlar 60'tan fazlaysa KPSS puanına göre ilk 60 aday (60'ıncı ile eşit puanlılar dahil) sınava alınır; sıralama olduğu için şart yazılmadı."
+ }
+}

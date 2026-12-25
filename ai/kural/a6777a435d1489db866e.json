@@ -1,0 +1,331 @@
+{
+ "imza": "db892bc7610ad82c",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:25:25Z",
+ "maliyet": 0.08,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "Türkiye Cumhuriyeti vatandaşı olmak ve kamu haklarından mahrum bulunmamak.",
+    "kaynak": "Türkiye Cumhuriyeti vatandaşı olmak, ... Kamu haklarından mahrum bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ozel",
+    "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak; affa uğramış olsa bile devletin güvenliğine ve anayasal düzene karşı suçlar ile zimmet, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, kaçakçılık gibi suçlardan mahkûm olmamak.",
+    "kaynak": "kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ... suçlarından mahkum olmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak: askerlik çağına gelmemiş, askerliğini yapmış, muaf, ertelenmiş (tecilli) veya yedek sınıfa geçirilmiş olmak.",
+    "kaynak": "askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş bulunmak, askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI",
+         "CAGI_GELMEMIS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ozel",
+    "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+    "kaynak": "görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Sözleşme yapmaya hak kazananlar hakkında yapılacak güvenlik soruşturması/arşiv araştırmasının olumlu sonuçlanması.",
+    "kaynak": "Sözleşme yapmaya hak kazanan adaylar hakkında güvenlik soruşturması/arşiv araştırması yapılacak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "Kanun hükmünde kararname (KHK) ile kamu görevinden çıkarılmamış olmak.",
+    "kaynak": "KHK ile kamu görevinden çıkarılmamış olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "kaynak": "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "ogrenim",
+    "metin": "Yurt dışında eğitim görenlerin mezuniyet belgelerinin denkliği ilgili makamlarca onaylanmış olmalıdır.",
+    "kaynak": "Yurtdışında eğitim görenlerin mezuniyet belgelerinin denkliği ilgili makamlarca onaylanmış olmalıdır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Daha önce 4/B'li çalışırken sözleşmesi aykırılık nedeniyle feshedilen veya istisnalar dışında sözleşmesini tek taraflı fesheden adayların, fesih tarihinden itibaren bir yıl beklemiş olması gerekir.",
+    "kaynak": "fesih tarihinden itibaren bir yıl geçmedikçe kurumların sözleşmeli personel pozisyonlarında istihdam edilemezler",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Yalnızca tek bir unvan için başvuru yapmak; birden fazla ilan numarasına başvuranların bütün başvuruları geçersiz sayılır.",
+    "kaynak": "Adaylar sadece tek bir unvan için ilan numarası belirterek başvuru yapacaklardır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 15/12/2026 - 29/12/2026 (saat 13:00) arasında Kariyer Kapısı'ndan yapmak ve \"Aday Başvuru Bilgileri\" dokümanını en geç 05/01/2027 saat 17:00'ye kadar Rektörlük Genel Evrak Birimine şahsen elden teslim etmek; posta kabul edilmez.",
+    "kaynak": "dokümanını en geç 05/01/2027 tarihi 17:00 mesai bitimine kadar Üniversitemiz Rektörlüğü Genel Evrak Birimine şahsen elden teslim etmeleri gerekmektedir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "belge",
+    "metin": "Başvuru için istenen belge ve sertifikalara, ilanın Resmî Gazete'de yayımlandığı tarihten önce sahip olmak.",
+    "kaynak": "Şartlarda belirtilen belge ve sertifikalara ilanın Resmi Gazete'de yayımlandığı tarihinden önce sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "deneyim",
+    "metin": "Altın-gümüş işlemeciliği konusunda en az 5 yıllık tecrübe sahibi olmak ve bunu barkodlu SGK Hizmet Dökümü veya Çalışma Belgesi ile belgelemek.",
+    "kaynak": "Altın-gümüş işlemeciliği konusunda en az 5 (beş) yıllık tecrübe sahibi olduğunu barkodlu SGK Hizmet Dökümü veya Çalışma Belgesi ile belgelemek.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Altın-gümüş işlemeciliği"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "deneyim",
+    "metin": "Telkari (altın-gümüş işlemeciliği) ile ilgili alanda yükseköğretim kurumlarında eğitmenlik yaptığını belgelemek.",
+    "kaynak": "İlgili alanda Yükseköğretim Kurumlarında eğitmenlik yaptığını belgelemek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ogrenim",
+    "metin": "Herhangi bir ortaöğretim (lise) mezunu olmak.",
+    "kaynak": "Herhangi bir ortaöğretim mezunu olmak (KPSS P94)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "kpss",
+    "metin": "2026 KPSS P94 puan türünden en az 60 puan almış olmak.",
+    "kaynak": "2026 PUAN KPSS TÜRÜ: KPSS P94, ASGARİ KPSS PUANI: 60",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "belge",
+    "metin": "Tespihçilik Ustalık Yeterlilik Belgesine sahip olmak.",
+    "kaynak": "Tespihçilik Ustalık Yeterlilik Belgesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Tespihçilik Ustalık Yeterlilik Belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "deneyim",
+    "metin": "Tespihçilikle ilgili alanda yükseköğretim kurumlarında eğitmenlik yaptığını belgelemek.",
+    "kaynak": "İlgili alanda Yükseköğretim Kurumlarında eğitmenlik yaptığını belgelemek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "deneyim",
+    "metin": "Tespih imalatı ve işlenmesi alanında en az 3 yıl mesleki tecrübeye sahip olmak ve bunu barkodlu SGK Hizmet Dökümü veya Çalışma Belgesi ile belgelemek.",
+    "kaynak": "Tespih imalatı ve işlenmesi alanında en az 3 yıl mesleki tecrübeye sahip olduğunu barkodlu SGK Hizmet Dökümü veya Çalışma Belgesi ile belgelemek.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Tespih imalatı ve işlenmesi"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Telkari Ustası için belgede öğrenim düzeyi yazılmamış; KPSS'den muaf, uygulamalı sınavla alınacak. Eğitmenlik şartı (iki kadro) ve Tespihçilik Ustalık Yeterlilik Belgesi yalnızca Özel Şartlar bölümünde var, sondaki tabloda yok; yine de şart olarak yazıldı. \"Eğitmenlik\" öğretim elemanlığı ile aynı olmayabileceğinden kontrol olarak bırakıldı. Belgelerin Resmî Gazete yayım tarihinden önce alınmış olması isteniyor, ancak yayım tarihi belgede yok. Belgede yaş şartı yazılı değil."
+ }
+}

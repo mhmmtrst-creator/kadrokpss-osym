@@ -1,0 +1,171 @@
+{
+ "imza": "242b1b6565a4b099",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:26:54Z",
+ "maliyet": 0.0592,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48'inci maddesindeki genel şartları taşımak (Türk vatandaşı olmak, kamu haklarından mahrum bulunmamak, belirli suçlardan mahkûm olmamak gibi).",
+    "kaynak": "657 sayılı Devlet Memurları Kanununun 48’inci maddesinde belirtilen genel şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıllık lisans eğitimi veren iktisadi ve idari bilimler, siyasal bilgiler, iktisat, işletme veya hukuk fakültelerinden ya da bunlara denkliği yetkili makamlarca kabul edilen dört yıllık fakültelerden birini 08/01/2027 itibarıyla bitirmiş olmak.",
+    "kaynak": "En az dört yıllık lisans eğitimi veren iktisadi ve idarî bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakültelerinden ya da bunlara denkliği yetkili makamlarca kabul edilen",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "kpss",
+    "metin": "ÖSYM tarafından 2025 veya 2026 yılında yapılan KPSS'de P48 puan türünden en az 80 puan almış olmak.",
+    "kaynak": "2025 veya 2026 yılında yapılan Kamu Personel Seçme Sınav sonuçlarına göre (KPSS) KPSSP48 puan türünden en az 80 puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P48"
+        ],
+        "en_az": 80,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "yas",
+    "metin": "Yazılı sınavın yapıldığı 2027 yılının 1 Ocak günü itibarıyla 35 yaşını doldurmamış olmak; 01/01/1992 ve sonrasında doğanlar başvurabilir.",
+    "kaynak": "yılın Ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak (01/01/1992 tarih ve sonraki doğumlular başvurabilecektir).",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Stajyer Muhasebat Kontrolörlüğü giriş sınavına daha önce iki defadan fazla katılmamış olmak.",
+    "kaynak": "Stajyer Muhasebat Kontrolörlüğü giriş sınavına daha önce iki defadan fazla katılmamış olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "askerlik",
+    "metin": "Erkek adayların askerlikle ilişiği bulunmamak (askerliğini yapmış, muaf veya tecilli olmak); sözlü sınavdan önce bu konuda beyan istenir.",
+    "kaynak": "Erkek adaylardan askerlikle ilişiği olmadığına dair beyan.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Görevini devamlı yapmaya engel bir sağlık durumu bulunmamak; sözlü sınavdan önce bu konuda yazılı beyan istenir.",
+    "kaynak": "Sağlıkla ilgili olarak görevini devamlı yapmaya engel bir durum olmadığına dair yazılı beyanı.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 28/12/2026 saat 08.30 ile 08/01/2027 saat 23.59 arasında Kariyer Kapısı Platformu üzerinden, istenen belgeleri yükleyerek usulüne uygun tamamlamak.",
+    "kaynak": "Sınava katılma başvurusunu süresi içerisinde usulüne uygun olarak tamamlamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro ve fakülte listesi belgeyle uyumlu. Belge, sayılan fakültelere denkliği yetkili makamlarca kabul edilen dört yıllık fakülteleri de kabul ediyor; ad verilmediği için listeye yazılmadı. 01/01/1992 doğumlular 01/01/2027'de 35 yaşını doldurmuş sayılabilir, ancak belge bu tarihi açıkça kabul ettiği için doğum tarihi esas alındı. Askerlik şartı başvuru şartları arasında ayrıca yazılmamış; sözlü sınav öncesi istenen beyandan alındı. Belgede iptal veya düzeltme bildirimi yok."
+ }
+}

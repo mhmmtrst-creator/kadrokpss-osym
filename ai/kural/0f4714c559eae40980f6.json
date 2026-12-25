@@ -1,0 +1,108 @@
+{
+ "imza": "64b2913804f3d4f0",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:26:54Z",
+ "maliyet": 0.0483,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıllık lisans eğitimi veren, ilanda sayılan iktisadi, idari, sosyal, beşerî, işletme, siyasal bilgiler ve yönetim bilimleri fakültelerinden birinden ya da bunlara denkliği YÖK tarafından kabul edilen yurt içi veya yurt dışı yükseköğretim kurumlarından mezun olmak.",
+    "kaynak": "en az dört yıllık lisans eğitimi veren fakültelerden ya da bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "kpss",
+    "metin": "ÖSYM tarafından 2026 yılında yapılan KPSS'den P3 puan türünde en az 80 puan almış olmak.",
+    "kaynak": "Ölçme, Seçme ve Yerleştirme Merkezi tarafından 2026 yılında yapılan Kamu Personel Seçme Sınavından (KPSS); KPSSP3 80",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 80,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "kpss",
+    "metin": "Başvuruda kullanılacak KPSS puanıyla, merkezi yerleştirme sonucu (B) grubuna ait herhangi bir kadro veya pozisyona daha önce yerleştirilmemiş olmak.",
+    "kaynak": "merkezi yerleştirme sonucu (B) grubuna ait herhangi bir kadro veya pozisyona, başvuru yapılacak KPSS puanı ile yerleştirilmemiş olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48 inci maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum bulunmamak, belirli suçlardan mahkûm olmamak gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanununun 48 inci maddesinde yer alan genel şartları taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Başvuru sırasında özgeçmiş formunu doldurup sisteme yüklemek; sayılan fakülteler yerine denk bir bölümden veya yurt dışından mezun olanlar için ayrıca denkliği gösteren belgeyi yüklemek. Yüklemeyenlerin başvurusu geçersiz sayılır.",
+    "kaynak": "“Denklik Gösterir Belge” alanına ilgili dokümanı mutlaka yüklemeleri gerekmektedir. Bu belgeleri yüklemeyen adayların başvuruları geçersiz sayılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Fakülte listesi belgeyle aynı. Belge, bu fakültelere denkliği YÖK tarafından kabul edilen yurt içi ve yurt dışı kurumların mezunlarını da kabul ediyor; bu denklik fakülte listesiyle karşılaştırılamaz, denk bölüm mezunları denklik belgesiyle başvurabilir. Belgede yaş, cinsiyet, askerlik ve ehliyet şartı ayrıca yazılmamış; yalnızca 657 sayılı Kanunun 48 inci maddesine atıf var. İptal veya düzeltme notu yok."
+ }
+}

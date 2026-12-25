@@ -1,0 +1,164 @@
+{
+ "imza": "41a9a809f20075f2",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:31:15Z",
+ "maliyet": 0.0838,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Gemi inşaatı, gemi makineleri, deniz ulaştırma ve işletme ya da gemi ve deniz teknolojisi mühendisliği bölümlerinden birinden en az lisans düzeyinde mezun olmak.",
+    "kaynak": "Üniversitelerin en az lisans düzeyinde eğitim veren denizcilikle ilgili fakültelerinin ... bölümlerinden birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma ve İşletme Mühendisliği",
+         "Gemi Makinaları İşletme Mühendisliği",
+         "Gemi ve Deniz Teknolojisi Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Mezun olunan bölümün, üniversitenin denizcilikle ilgili bir fakültesine bağlı olması gerekir.",
+    "kaynak": "Üniversitelerin en az lisans düzeyinde eğitim veren denizcilikle ilgili fakültelerinin",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "kpss",
+    "metin": "Adaylar KPSS puan sıralamasına göre belirlenir; bu nedenle geçerli bir KPSS puanı gerekir. İlan metninde puan türü, sınav yılı ve taban puan yazmamaktadır, İŞKUR ilanından kontrol edilmelidir.",
+    "kaynak": "Seçim yöntemi: KPSS puan sıralaması",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "yas",
+    "metin": "İŞKUR'da ilan edilen iş gücü talebinin son başvuru tarihi itibarıyla 36 yaşından gün almamış olmak.",
+    "kaynak": "İŞKUR’da ilan edilen iş gücü talebinin son başvuru tarihi itibariyle 36 yaşından gün almamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 36,
+        "gun": "son_gun",
+        "ek": "gun_almamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ikamet",
+    "metin": "İşçi talebi il düzeyinde İstanbul'dan karşılanacağı için İstanbul ilinde ikamet ediyor olmak.",
+    "kaynak": "“Kurumdan İşçi Talebinde Bulunma” başlıklı 6’ncı maddesinin 3’üncü fıkrası kapsamında il düzeyinde (İSTANBUL) karşılanacaktır.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ikamet",
+        "degerler": [
+         "İstanbul"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "Konusu ile ilgili mevzuata hâkim olmak.",
+    "kaynak": "Konusu ile ilgili mevzuatlara hakim olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "MS Office programlarını kullanabilmek.",
+    "kaynak": "Ms Office programlarını kullanabilmek",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Analitik düşünebilmek, çözüm odaklı olmak ve sorumluluk alabilmek.",
+    "kaynak": "Analitik düşünebilen, çözüm odaklı olmak ve sorumluluk alabilmek",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "İşe girmeye hak kazananlar için yapılacak güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması gerekir.",
+    "kaynak": "işe girmeye hak kazanan adaylar hakkında yaptırılacak olan güvenlik soruşturması ve arşiv araştırmasının olumlu gelmesi halinde işbaşı yaptırılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Bölüm adları listede belgeden biraz farklı: belgede \"Deniz Ulaştırma ve İşletme Mühendisliği\" ve \"Gemi Makinaları İşletme Mühendisliği\" yazıyor; belgedeki adlar esas alındı. KPSS puan türü, yılı ve taban puanı belgede yok; bu yüzden KPSS şartı kontrol olarak yazıldı. İkamet şartı belgede açıkça yazmıyor; talebin il düzeyinde (İSTANBUL) karşılanacağı ifadesinden çıkarıldı, ikametin hangi tarihte aranacağı belirtilmemiş. Başvuru tarihleri belgede yok; yaş şartı son başvuru gününe bağlı."
+ }
+}

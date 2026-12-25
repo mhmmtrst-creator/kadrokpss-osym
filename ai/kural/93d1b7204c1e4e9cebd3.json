@@ -1,0 +1,347 @@
+{
+ "imza": "9d464322de374a7e",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:25:23Z",
+ "maliyet": 0.0716,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel memurluk şartlarını taşımak gerekir.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu’nun 48. maddesinde belirtilen genel şartlar",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "askerlik",
+    "metin": "Erkek adayların askerliğini yapmış (terhis), tecilli veya muaf olması ve bunu belgelemesi gerekir.",
+    "kaynak": "Erkek adaylar için askerlikle ilgili terhis, tecilli veya muaf olduğunu belirten belge",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "akademik",
+    "metin": "ALES'ten en az 70 puan almış olmak gerekir.",
+    "kaynak": "ALES 70",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL",
+         "SOZEL",
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "akademik",
+    "metin": "ALES sonucu, açıklandığı tarihten itibaren 5 yıl geçerlidir; sonucun süresi geçmemiş olmalıdır.",
+    "kaynak": "ALES sonuç belgesi fotokopisi (Sonuçların açıklanma tarihinden itibaren 5 yıl geçerlidir.)",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "dil",
+    "metin": "Yabancı dil sınavından (YDS veya eşdeğerliği kabul edilen bir sınav) en az 85 puan almış olmak gerekir.",
+    "kaynak": "YDS / EŞDEĞERİ 85",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS veya eşdeğeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "Başvuru belgelerinin eksiksiz olarak, şahsen veya posta ile en geç 30.12.2026 mesai bitimine kadar Personel Daire Başkanlığı'na ulaşması gerekir.",
+    "kaynak": "Süresi içinde yapılmayan ve eksik belgeli başvurular dikkate alınmayacak olup",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ogrenim",
+    "metin": "En az tezli yüksek lisans mezunu olmak gerekir.",
+    "kaynak": "En az tezli yüksek lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Tıp Fakültesi",
+         "Diş Hekimliği Fakültesi",
+         "Eczacılık Fakültesi",
+         "Veteriner Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında uluslararası ilişkiler ofisinde en az 1 yıl çalışmış olmak ve bunu belgelendirmek gerekir.",
+    "kaynak": "yükseköğretim kurumlarında en az 1 yıl uluslararası ilişkiler ofisinde çalışma tecrübesi olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında uluslararası ilişkiler ofisinde çalışma"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "buro"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "deneyim",
+    "metin": "Uluslararası ilişkiler ofisindeki 1 yıllık deneyimin bir yükseköğretim kurumunda ve lisans mezuniyetinden sonra kazanılmış olması gerekir.",
+    "kaynak": "belgelendirmek şartıyla, lisans eğitimi sonrası yükseköğretim kurumlarında en az 1 yıl",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "dil",
+    "metin": "İkinci yabancı dil olarak Fransızca, Almanca veya İspanyolcadan birinde, YÖK'ün kabul ettiği merkezi yabancı dil sınavından en az 85 puan veya eşdeğer bir sınavdan muadili puan almış olmak gerekir.",
+    "kaynak": "ikinci yabancı dil olarak Fransızca, Almanca veya İspanyolca dillerinden birinde Yükseköğretim Kurulu Başkanlığı tarafından kabul edilen merkezi yabancı dil sınavından en az 85 puan",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "Fransızca",
+         "Almanca",
+         "İspanyolca"
+        ],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS veya eşdeğeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "dil",
+    "metin": "Fransızca, Almanca veya İspanyolca ikinci yabancı dil olarak istenir; bu yüzden başka bir yabancı dilden de ayrıca en az 85 puanınız olmalıdır, tek dil iki şartı birden karşılamaz.",
+    "kaynak": "ikinci yabancı dil olarak Fransızca, Almanca veya İspanyolca dillerinden birinde",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ogrenim",
+    "metin": "Fizik, Kimya, Biyoloji, Moleküler Biyoloji ve Genetik, Biyokimya veya Mühendislik alanlarından birinde en az tezli yüksek lisans derecesine sahip olmak gerekir.",
+    "kaynak": "Fizik, Kimya, Biyoloji, Moleküler Biyoloji ve Genetik, Biyokimya veya Mühendislik alanlarından birinde en az tezli yüksek lisans derecesine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Fizik",
+         "Kimya",
+         "Biyoloji",
+         "Moleküler Biyoloji ve Genetik",
+         "Biyokimya",
+         "Mühendislik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Fizik",
+         "Kimya",
+         "Biyoloji",
+         "Moleküler Biyoloji ve Genetik",
+         "Biyokimya",
+         "Mühendislik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "deneyim",
+    "metin": "Şunlardan en az birini lisansüstü tezde ya da iş deneyiminde bizzat kullandığınızı belgelendirmeniz gerekir: SEM/ESEM-EDS, XRD, XPS, AFM, NMR, GC-MS, LC-MS/MS, TGA, DSC; akış sitometrisi, konfokal veya floresan mikroskopi, gerçek zamanlı PCR (qPCR), yeni nesil dizileme, HPLC/FPLC ile biyomolekül analizi veya saflaştırması.",
+    "kaynak": "analiz cihazlarından veya tekniklerinden en az birini lisansüstü tez çalışmasında ya da iş deneyiminde bizzat kullanmış olduğunu belgelendirmek",
+    "sinif": "kontrol",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     12,
+     13
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede iki kadronun adı aynı; tablo sırasına göre 0 = Uluslararası İlişkiler Genel Koordinatörlüğü (6. derece), 1 = İleri Teknolojiler AR-GE Merkez Laboratuvarı (5. derece) kabul edildi. ALES puan türü yazılmamış, üç tür de kabul edildi. YDS 85 şartında dil adı yazılmamış, herhangi bir dil kabul edildi. İlan, ilgili yönetmeliğe atıf yapıyor ama ALES muafiyetini (doktora/uzmanlık mezunları, öğretim elemanı olarak çalışmış olanlar) açıkça yazmıyor; kurala eklenmedi, kurumdan sorulmalı. Kadro 0'da tıp, diş hekimliği, eczacılık ve veteriner mezunları yönetmelik gereği tezli yüksek lisans şartını sağlar sayıldı; ilanda ayrıca yazmıyor."
+ }
+}

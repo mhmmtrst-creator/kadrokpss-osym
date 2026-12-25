@@ -8,9 +8,11 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import kalip  # noqa: E402
+import kural  # noqa: E402
 import okuyucu  # noqa: E402
 import sozluk  # noqa: E402
 from test_sozluk import DICT, post, reading  # noqa: E402
@@ -28,6 +30,28 @@ W = sozluk.BELGE_GERI
 
 def lise(title="İŞÇİ", **kw):
     return post(title, **dict({"education": ["ORTAOGRETIM"], "kpss_types": ["P94"], "any_department": True}, **kw))
+
+
+class Seen:
+    """İkinci okumanın tanığı yerine (kural.Witness'ın kendisi test_kural.WitnessOfTheRules'da denenir)."""
+
+    def __init__(self, service=True, born=()):
+        self.service, self.days = service, set(born)
+
+    def usual_service(self, asked):
+        return self.service
+
+    def closed(self, i, p):
+        return False
+
+    def born(self, i):
+        return self.days
+
+
+def seen_by(case, witness):
+    p = mock.patch.object(kural, "witness", lambda rec, a=None: witness)
+    p.start()
+    case.addCleanup(p.stop)
 
 
 class Sentences(unittest.TestCase):
@@ -437,3 +461,204 @@ class LevelTypes(unittest.TestCase):
         tied["result"]["general_conditions"] = [self.GRAD]
         self.assertIn(kalip.DUZEY, self.tr(tied)["result"]["general_conditions"])
         self.assertTrue(kalip.plain_levels([post("UZMAN", education=["YUKSEK_LISANS"], kpss_types=["P3"]), {"title": "İŞÇİ"}]))
+
+
+class BornBefore(unittest.TestCase):
+    """11. kural (2026-12-25, Şırnak Üniversitesi): doğum günüyle yazılmış en az yaş, telefonun tanıdığı en az yaş cümlesi olur."""
+    OWN = "1 Ocak 2000 öncesi doğumlu olmak."
+
+    def setUp(self):
+        seen_by(self, Seen(born=["1999-12-31"]))
+        self.d = sozluk.Dictionary(DICT, sozluk.Vocab(VOCAB))
+
+    def tr(self, rec):
+        return sozluk.translate(rec, self.d, now="t1", day="2026-12-25")
+
+    def rec(self, *own, general=(), end="2027-01-11", **kw):
+        r = reading([lise(other_conditions=list(own), **dict({"age_rule": None}, **kw)), lise("MEMUR")])
+        r["result"].update(general_conditions=list(general), apply_end=end)
+        return r
+
+    def test_sentences(self):
+        for s, out in ((self.OWN, "31.12.2026 tarihi itibarıyla en az 27 yaşında olmak (1 Ocak 2000 öncesi doğumlu olmak)"),
+                       ("01.01.2000 tarihinden önce doğmuş olmak", "31.12.2026 tarihi itibarıyla en az 27 yaşında olmak (01.01.2000 tarihinden önce doğmuş olmak)"),
+                       ("1999 yılı ve öncesi doğumlu olmak", "31.12.2026 tarihi itibarıyla en az 27 yaşında olmak (1999 yılı ve öncesi doğumlu olmak)"),
+                       ("01.01.2009 tarihinde veya bu tarihten önce doğmuş olmak", "01.01.2027 tarihi itibarıyla en az 18 yaşında olmak (01.01.2009 tarihinde veya bu tarihten önce doğmuş olmak)")):
+            self.assertEqual(out, kalip.born_before(s, "2027-01-11"), s)
+
+    def test_sentences_the_phone_reads_or_that_say_something_else(self):
+        for s in ("1 Ocak 2000 sonrası doğumlu olmak.", "01.01.1991 ile 31.12.2000 arasında doğanlar", "1 Ocak 2000 öncesi doğumlu olmamak",
+                  "1 Ocak 2000 öncesi doğumlu olanlar tercih edilir", "01.01.2000 tarihinden önce mezun olmak", "18 yaşını doldurmuş olmak",
+                  "Müracaatların son günü itibarıyla 18 yaşını tamamlamış olmak (27 Kasım 2008 ve daha önce doğanlar başvurabilir)", None):
+            self.assertIsNone(kalip.born_before(s, "2027-01-11"), s)
+        self.assertIsNone(kalip.born_before(self.OWN, None))
+
+    def test_translate(self):
+        rec = self.rec(self.OWN, "Vardiyalı çalışmak.", general=["18 yaşını tamamlamış olmak."])
+        new = self.tr(rec)
+        p = new["result"]["positions"][0]
+        self.assertEqual(kalip.born_before(self.OWN, "2027-01-11"), p["age_rule"])
+        self.assertEqual([self.OWN, "Vardiyalı çalışmak."], p["other_conditions"])
+        self.assertEqual({"kalip": ["dogum-oncesi"]}, p["sozluk"])
+        self.assertNotIn("sozluk", new["result"]["positions"][1])
+        self.assertIsNone(self.tr(new))
+        self.assertEqual(rec["result"], sozluk.restored(new)["result"])
+
+    def test_the_second_reading_has_to_say_the_same_day(self):
+        for witness in (None, Seen(), Seen(born=["2000-01-01"])):
+            with mock.patch.object(kural, "witness", lambda rec, a=None: witness):
+                self.assertIsNone(self.tr(self.rec(self.OWN)))
+
+    def test_another_age_limit_or_no_last_day_changes_nothing(self):
+        for rec in (self.rec(self.OWN, "35 yaşından gün almamış olmak."), self.rec(self.OWN, general=["35 yaşını doldurmamış olmak."]),
+                    self.rec(self.OWN, age_years=35), self.rec(self.OWN, age_rule="35 yaşını doldurmamış olmak"), self.rec(self.OWN, end=None)):
+            self.assertIsNone(self.tr(rec))
+
+
+class Service(unittest.TestCase):
+    """12. kural (2026-12-25): olağan askerlik şartı "Yapmadım" diyen erkeği düşürmez; "yapmış olmak" isteyen ilan olduğu gibi kalır."""
+    USUAL = "Erkek adaylar için askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş olmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış, ertelenmiş veya yedek sınıfa geçirilmiş olmak."
+    TIE = "Erkek adaylar için askerlik ile ilişiği bulunmamak."
+    LAW = "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinin (A) bendindeki şartları taşımak."
+    DONE = "Askerlik hizmetini yapmış olmak (son başvuru tarihi itibarıyla)."
+    EXEMPT = "Erkek adaylar için askerlikle ilişiği bulunmamak (terhis veya muaf olduğunu gösterir belge)."
+
+    NAMED = kalip.ASKER + kalip.ASKER_BELGE  # ilan "askerlik" diyor
+
+    def setUp(self):
+        seen_by(self, Seen())
+        self.d = sozluk.Dictionary(DICT, sozluk.Vocab(VOCAB))
+
+    def tr(self, rec):
+        return sozluk.translate(rec, self.d, now="t1", day="2026-12-25")
+
+    def rec(self, *own, general=(), **kw):
+        r = reading([lise(other_conditions=list(own)), lise("MEMUR")], **kw)
+        r["result"]["general_conditions"] = list(general)
+        return r
+
+    def test_our_sentence_says_only_what_it_must(self):
+        """Telefonun "şart aranmıyor" kalıbındadır; askerlik kuralı, cinsiyet, puan türü, öğrenim, yaş ya da belge şartı gibi okunmaz."""
+        for text in (kalip.ASKER, self.NAMED):
+            l = kalip.lower(text)
+            self.assertRegex(l, kalip.P_ASKER_FREE)
+            self.assertIsNone(kalip.service(text))
+            for word in ("erkek", "kadın", "kpss", "p93", "p94", "lise", "lisans", "öğretim", "yaş", "yıl", "ikamet", "sertifika", "deneyim", "ehliyet", "engel", "öğrenci", "zorunlu"):
+                self.assertNotIn(word, l)
+            self.assertFalse(kalip.says_age(text) or kalip.bars_higher(text) or kalip.level_types([text]))
+            self.assertIsNone(kalip.residence(text))
+            # Telefonun başvuru yolu saydığı sözler (RequirementExtractor.channels): "e-Devlet'ten alınır" 75 ilanda "Başvuru
+            # e-Devlet üzerinden yapılıyor" dedirtiyordu.
+            self.assertNotRegex(l, r"e-devlet|turkiye\.gov|kariyer|işkur|şahsen|elden|posta|kargo|noter|kura(?!l)|sınav|mülakat|\.tr\b")
+        # Belge satırı (rehber) yalnızca ilan askerliği adıyla anıyorsa; yoksa rehbere satır eklenmez.
+        self.assertNotIn("askerlik durum", kalip.lower(kalip.ASKER))
+        self.assertIn("askerlik durum belgesi", kalip.lower(self.NAMED))
+
+    def test_usual_and_other_sentences(self):
+        for s in (self.USUAL, self.TIE, "Askerlikle ilişiği olmamak.", "Askerlik: Yapmış, muaf veya tecilli olmak",
+                  "Erkek adaylar için askerlikle ilişkisi bulunmamak (askerliğini yapmış, tecilli ya da muaf olmak)."):
+            self.assertTrue(kalip.usual_service(s), s)
+        for s in (self.DONE, self.EXEMPT, "Askerliğini yapmış olmak veya askerlikten muaf olmak", "Askerlik hizmetini yapmış veya tamamlamış sayılmak.",
+                  "Askerlik görevini yapıyor olmak veya terhis olmak ya da muaf tutulmak.", "Askerliğini yapmış veya en az 2 yıl tecilli olmak.",
+                  "Askerlik hizmetini yapmakta iken başvuranlar nitelik belgesi almalıdır.", "Askerlikle ilişiği olmamak (askerliğini yapmış veya muaf)"):
+            self.assertFalse(kalip.usual_service(s), s)
+
+    def test_the_usual_rule_gets_the_sentence(self):
+        for general in ([self.USUAL], [self.TIE], ["Türk vatandaşı olmak.", self.LAW]):
+            rec = self.rec("Vardiyalı çalışmak.", general=general)
+            new = self.tr(rec)
+            self.assertEqual(general + [kalip.ASKER if general[-1] == self.LAW else self.NAMED], new["result"]["general_conditions"])
+            self.assertEqual(rec["result"]["positions"], new["result"]["positions"])
+            self.assertEqual((["askerlik"], general), (new["sozluk"]["genel"], new["sozluk"]["genel_ilan"]))
+            self.assertIsNone(self.tr(new))
+            self.assertEqual(rec["result"], sozluk.restored(new)["result"])
+
+    def test_the_second_reading_has_to_agree(self):
+        """Tanık yoksa ya da ilanda ertelemeyi kabul etmeyen bir şart gördüyse okuma olduğu gibi kalır; sonradan gelince cümle eklenir, gidince silinir."""
+        for rec in (self.rec(general=[self.USUAL]), self.rec(self.TIE, general=[self.TIE], korunsun=True)):
+            new = self.tr(rec)
+            for witness in (None, Seen(service=False)):
+                with mock.patch.object(kural, "witness", lambda rec, a=None: witness):
+                    self.assertIsNone(self.tr(rec))
+                    self.assertEqual(rec["result"], self.tr(new)["result"])
+
+    def test_a_listing_that_wants_the_service_done_is_left_alone(self):
+        for general in ([self.DONE], [self.EXEMPT], [self.USUAL, self.DONE], [self.LAW, self.EXEMPT],
+                        ["Askerlik hizmetini yapma şartı aranmamaktadır."], ["Türk vatandaşı olmak."], []):
+            self.assertIsNone(self.tr(self.rec("Vardiyalı çalışmak.", general=general)), general)
+
+    def test_words_that_are_no_service_rule_do_not_stop_it(self):
+        crime = "Affa uğramış olsa bile halkı askerlikten soğutma, zimmet ve rüşvet suçlarından mahkûm olmamak."
+        self.assertEqual([crime, self.TIE, self.NAMED], self.tr(self.rec(general=[crime, self.TIE]))["result"]["general_conditions"])
+
+    def test_the_rows_own_usual_sentence_moves_and_a_strict_one_stays(self):
+        own = "Erkek adaylar için askerlik hizmetini yapmış, tecilli veya muaf olmak."
+        rec = self.rec("Vardiyalı çalışmak.", own)
+        new = self.tr(rec)
+        p = new["result"]["positions"][0]
+        self.assertEqual((["Vardiyalı çalışmak."], ["Vardiyalı çalışmak.", own]), (p["other_conditions"], p["other_conditions_ilan"]))
+        self.assertEqual([own, self.NAMED], new["result"]["general_conditions"])
+        self.assertIsNone(self.tr(new))
+        self.assertEqual(rec["result"], sozluk.restored(new)["result"])
+        strict = self.rec(self.DONE, general=[self.TIE])
+        new = self.tr(strict)
+        self.assertEqual(strict["result"]["positions"], new["result"]["positions"])
+        self.assertEqual([self.TIE, self.NAMED], new["result"]["general_conditions"])
+        # Telefonun görmediği yazım ("askerliğini …") yerinde kalır.
+        self.assertIsNone(self.tr(self.rec("Erkek adaylar için askerliğini yapmış, tecilli veya muaf olmak.")))
+        # Başka bir şart da taşıyan cümle yerinde kalır; satırda ikisi birden varsa ikisi de.
+        for own in (["Erkek adaylar için askerlikle ilişiği bulunmamak ve B sınıfı sürücü belgesine sahip olmak."], [self.TIE, self.DONE]):
+            self.assertIsNone(self.tr(self.rec(*own)), own)
+
+    def test_a_reading_without_general_conditions(self):
+        rec = reading([lise(other_conditions=["Askerlikle ilişiği bulunmamak"])])
+        rec["result"].pop("general_conditions", None)
+        new = self.tr(rec)
+        self.assertEqual(["Askerlikle ilişiği bulunmamak", self.NAMED], new["result"]["general_conditions"])
+        self.assertIsNone(self.tr(new))
+        self.assertEqual(rec["result"]["positions"], sozluk.restored(new)["result"]["positions"])
+
+    def test_a_listing_that_says_it_asks_none(self):
+        s = "Askerlik ve KPSS şartı aranmaz; adaylar noter kurasıyla belirlenir."
+        out = "Askerlik yapma şartı aranmaz ve KPSS şartı aranmaz; adaylar noter kurasıyla belirlenir."
+        self.assertEqual(out, kalip.service_free(s))
+        self.assertRegex(kalip.lower(out), kalip.P_ASKER_FREE)
+        for x in ("Kadın adaylar için askerlik şartı aranmaz.", "Askerlik hizmetini yapma şartı aranmaz.", "Mavi kartlılar hariç askerlik şartı aranmaz.", self.TIE):
+            self.assertIsNone(kalip.service_free(x), x)
+        self.assertEqual([out], self.tr(self.rec(s))["result"]["positions"][0]["other_conditions"])
+
+    def test_protected_readings_get_this_rule_alone(self):
+        row = ["Artvin ilinde ikamet etmek.", "Askerlikle ilişiği bulunmamak."]
+        for mark in ("korunsun", "denetim_tamam"):
+            rec = self.rec(*row, general=["Emet ilçesinde ikamet etmek.", self.TIE], **{mark: True})
+            new = self.tr(rec)
+            self.assertEqual(["Emet ilçesinde ikamet etmek.", self.TIE, row[1], self.NAMED], new["result"]["general_conditions"])
+            self.assertEqual([row[0]], new["result"]["positions"][0]["other_conditions"])
+            self.assertTrue(new[mark])
+            self.assertIsNone(self.tr(new))
+            self.assertEqual(rec["result"], sozluk.restored(new)["result"])
+        self.assertIsNone(self.tr(reading([lise()], result={"academic": True, "positions": [lise()], "general_conditions": [self.TIE]})))
+        with mock.patch.object(kalip, "KALIP", False):
+            self.assertIsNone(self.tr(self.rec(general=[self.TIE])))
+            self.assertIsNone(self.tr(self.rec(general=[self.TIE], korunsun=True)))
+
+
+class ClosedToHigher(unittest.TestCase):
+    """13. kural (2026-12-25): önlisans mezunu yalnız P94 isteyen, lisans mezunu yalnız P94 / P93 isteyen kadroya giremez."""
+
+    def row(self, edu, types, *own, **kw):
+        return post("KADRO", education=edu, kpss_types=types, other_conditions=list(own), **kw)
+
+    def test_closed(self):
+        for p in (self.row(["ORTAOGRETIM"], ["P94"]), self.row(["ORTAOGRETIM"], ["P94", "P122"]), self.row(["ONLISANS"], ["P93"]), self.row(["ONLISANS"], ["P123"]),
+                  self.row(["ORTAOGRETIM", "ONLISANS"], ["P94", "P93"]),
+                  self.row(["ONLISANS"], ["P93"], "Silahlı olarak görev yapacaklar için en az lise veya dengi okul mezunu olmak.")):
+            self.assertTrue(kalip.closed_to_higher(p), p)
+
+    def test_open(self):
+        for p in (self.row(["ORTAOGRETIM"], ["P94"], "En az lise veya dengi okul mezunu olmak."), self.row(["ONLISANS"], ["P93"], "En az ön lisans mezunu olmak."),
+                  self.row(["ORTAOGRETIM"], ["P94"], "Üst öğrenimi bitirenler de başvurabilir."), self.row(["ORTAOGRETIM"], []), self.row([], ["P94"]),
+                  self.row(["ORTAOGRETIM"], ["P93", "P94"]), self.row(["ORTAOGRETIM", "ONLISANS", "LISANS"], ["P94", "P93", "P3"]), self.row(["LISANS"], ["P3"]),
+                  self.row(["ONLISANS", "LISANS"], ["P93"]), self.row(["ORTAOGRETIM"], ["P94", "EKPSSP1"]),
+                  self.row(["ORTAOGRETIM"], ["P94"], department_kpss=[{"department": "Adalet", "types": ["P93"]}]), {"title": "KADRO"}):
+            self.assertFalse(kalip.closed_to_higher(p), p)

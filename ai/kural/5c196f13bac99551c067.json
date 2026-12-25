@@ -1,0 +1,1178 @@
+{
+ "imza": "99295e58960faf35",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:25:21Z",
+ "maliyet": 0.1665,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, mahkûmiyet bulunmaması gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinde belirtilen şartları taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "2547 sayılı Kanun'un 23, 24 ve 26. maddeleri, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ile Eskişehir Teknik Üniversitesi Öğretim Üyeliği Kadrolarına Yükseltilme ve Atanma Yönergesi'nde kadro unvanı için aranan şartları sağlamak.",
+    "kaynak": "\"Eskişehir Teknik Üniversitesi Öğretim Üyeliği Kadrolarına Yükseltilme ve Atanma Yönergesi\" uyarınca Profesör, Doçent (Devamlı Statüde) ve Doktor Öğretim Üyesi alınacaktır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ozel",
+    "metin": "Adaylar, şartları uyan kadrolardan yalnızca birine başvurabilir.",
+    "kaynak": "Adaylar, şartları uyan kadrolardan sadece birine başvurabilecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "ozel",
+    "metin": "Başvuru dilekçesi, belgeler ve elektronik ortamdaki dosyalar, ilanın yayımlandığı 22.12.2026 tarihinden itibaren 15 gün içinde (son gün 06.01.2027) Personel Daire Başkanlığına şahsen teslim edilmeli veya postayla gönderilmelidir.",
+    "kaynak": "ilanın yayımlandığı tarihten itibaren 15 gün içinde … adresine 'şahsen' teslim etmeleri veya postayla göndermeleri gerekmektedir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Başvuru formu ve belgeler eksiksiz olarak 06.01.2027 tarihine kadar şahsen veya postayla Üniversiteye ulaşmış olmalıdır.",
+    "kaynak": "Belgesi eksik olan veya süresinde Üniversiteye ulaşmayan başvurular kabul edilmeyecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "Doçent unvanını almış olanlar doktor öğretim üyesi kadrosuna başvuramaz.",
+    "kaynak": "Doçent ünvanı alanlar, doktor öğretim üyesi kadrosuna başvuramazlar.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "dil",
+    "metin": "Eğitim dili %100 İngilizce olduğundan, yabancı dille öğretime ilişkin Yönetmeliğin 8/7. maddesinde İngilizce ders verecek öğretim elemanları için aranan şartları sağlamak.",
+    "kaynak": "Yabancı dille öğretim yapılan bölümlerde … Yönetmelik\"in 8/7. maddesi hükümleri uygulanacaktır. Eğitim dili %100 İngilizce'dir.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "ALES sayısal puan türünden en az 85 puan almış olmak.",
+    "kaynak": "ALES-SAY (Sayısal)'dan en az 85 puan",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "dil",
+    "metin": "YDS, KPDS, ÜDS veya YÖKDİL'den en az 85 puan ya da eşdeğerliği Yükseköğretim Kurulu tarafından kabul edilen bir sınavdan buna denk puan almış olmak.",
+    "kaynak": "YDS, KPDS, ÜDS veya YÖKDİL'den en az 85 puan veya eşdeğerliği Yükseköğretim Kurulu tarafından kabul edilen bir sınavdan bu puan muadili",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS, KPDS, ÜDS, YÖKDİL veya YÖK'ün eşdeğer kabul ettiği sınav",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "yas",
+    "metin": "Sınavın yapıldığı yılın 1 Ocak günü (01.01.2027) itibarıyla 35 yaşını doldurmamış olmak.",
+    "kaynak": "sınavın yapıldığı yılın Ocak ayının birinci günü itibariyle otuz beş (35) yaşını doldurmamış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 35,
+        "gun": "2027-01-01",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "ogrencilik",
+    "metin": "Lisansüstü Eğitim ve Öğretim Yönetmeliği ve 07.03.2017 tarihli YÖK Yürütme Kurulu Kararı gereği lisansüstü programdaki azami öğrenim süresini doldurmamış olmak.",
+    "kaynak": "07.03.2017 tarihli YÖK Yürütme Kurulu Kararı gereği \"Azami Öğrenim Süresini\" doldurmamış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "akademik",
+    "metin": "Doktorasını bilgisayar mühendisliği, elektronik ve haberleşme mühendisliği veya elektrik-elektronik mühendisliği alanlarının birinde yapmış olmak.",
+    "kaynak": "Adayların doktorasını; bilgisayar mühendisliği, elektronik ve haberleşme mühendisliği veya elektrik-elektronik mühendisliği alanlarının birinde yapmış olması gerekmektedir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını biyoloji alanında almış olmak.",
+    "kaynak": "doçentlik ünvanını biyoloji alanında almış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Biyoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "akademik",
+    "metin": "Türkiye örümcekleri konusunda SCI-E tarafından taranan dergilerde yayımlanmış akademik çalışmaları olmak.",
+    "kaynak": "Türkiye örümcekleri konusunda SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını fizik alanında almış olmak.",
+    "kaynak": "doçentlik ünvanını fizik alanında almış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Fizik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "akademik",
+    "metin": "İlaç etkileşimleri ve taşınım mekanizmalarının hesaplamalı yöntemlerle incelenmesi konularında SCI-E tarafından taranan dergilerde yayımlanmış akademik çalışmaları olmak.",
+    "kaynak": "ilaç etkileşimleri ve taşınım mekanizmalarının hesaplamalı yöntemlerle incelenmesi konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "akademik",
+    "metin": "Mikrorezonatörler ve süperörgü yapıların büyütülmesi ve karakterizasyonu konularında SCI-E tarafından taranan dergilerde yayımlanmış akademik çalışmaları olmak.",
+    "kaynak": "mikrorezonatörler ve süperörgü yapıların büyütülmesi ve karakterizasyonu konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "Plazmaların teorik analizi ve uygulamaları konularında SCI-E tarafından taranan dergilerde yayımlanmış akademik çalışmaları olmak.",
+    "kaynak": "plazmaların teorik analizi ve uygulamaları konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "akademik",
+    "metin": "Doktorasını uygulamalı istatistik alanında yapmış olmak.",
+    "kaynak": "doktorasını uygulamalı istatistik alanında yapmış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Uygulamalı İstatistik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "akademik",
+    "metin": "Kompozisyonel veri analizi ve tarama istatistikleri konularında akademik çalışmaları olmak.",
+    "kaynak": "kompozisyonel veri analizi ve tarama istatistikleri konularında akademik çalışmaları olması gerekmektedir",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 21,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını matematik alanında almış olmak.",
+    "kaynak": "doçentlik ünvanını matematik alanında almış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Matematik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "akademik",
+    "metin": "Hiperbolik harmonik fonksiyonlar ve Bergman uzayları konularında SCI-E tarafından taranan dergilerde yayımlanmış akademik çalışmaları olmak.",
+    "kaynak": "hiperbolik harmonik fonksiyonlar ve Bergman uzayları konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 23,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını uçak-havacılık-uzay mühendisliği alanında almış olmak.",
+    "kaynak": "doçentlik ünvanını uçak–havacılık-uzay mühendisliği alanında almış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Uçak-Havacılık-Uzay Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "akademik",
+    "metin": "Pilot eğitimi, uçuş simülasyonu, insansız hava araçları ve hava trafik yönetimi konularında akademik çalışmaları olmak.",
+    "kaynak": "pilot eğitimi, uçuş simülasyonu, insansız hava araçları ve hava trafik yönetimi konularında akademik çalışmaları olması gerekmektedir",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 25,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını kimya bilim alanında almış olmak.",
+    "kaynak": "doçentlik ünvanını kimya bilim alanında almış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kimya"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "akademik",
+    "metin": "Konjuge polimerler, karbon esaslı nanomalzemeler ve polimerik nanokompozitler üzerine SCI-E tarafından taranan dergilerde yayımlanmış akademik çalışmaları olmak.",
+    "kaynak": "konjuge polimerler, karbon esaslı nanomalzemeler ve polimerik nanokompozitler üzerine SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 27,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını bilgisayar bilimleri ve mühendisliği alanında almış olmak.",
+    "kaynak": "doçentlik ünvanını bilgisayar bilimleri ve mühendisliği alanında almış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Bilimleri ve Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "akademik",
+    "metin": "Arıza teşhisi ile nanoteknoloji ve fotonikte yapay zekâ uygulamaları konularında SCI-E tarafından taranan dergilerde yayımlanmış akademik çalışmaları olmak.",
+    "kaynak": "arıza teşhisi ile nanoteknoloji ve fotonikte yapay zekâ uygulamaları SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 29,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını bilgisayar bilimleri ve mühendisliği veya elektrik-elektronik mühendisliği alanlarından birinde almış olmak.",
+    "kaynak": "doçentlik ünvanını bilgisayar bilimleri ve mühendisliği veya elektrik-elektronik mühendisliği alanlarından birinde almış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Bilimleri ve Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "baslik": "akademik",
+    "metin": "Demiryolu güvenliği ile tıbbi görüntü iyileştirmede yapay zekâ konularında SCI-E tarafından taranan dergilerde yayımlanmış akademik çalışmaları olmak.",
+    "kaynak": "demiryolu güvenliği ile tıbbi görüntü iyileştirmede yapay zekâ konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 31,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını malzeme ve metalurji mühendisliği alanında almış olmak.",
+    "kaynak": "doçentlik ünvanını malzeme ve metalurji mühendisliği alanında almış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Malzeme ve Metalurji Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "baslik": "akademik",
+    "metin": "İleri teknoloji seramik ve kompozit malzemelerin üretimi, geliştirilmesi ve mikroyapısal karakterizasyonu konularında SCI-E tarafından taranan dergilerde yayımlanmış akademik çalışmaları olmak.",
+    "kaynak": "ileri teknoloji seramik ve kompozit malzemelerin üretimi, geliştirilmesi ve mikroyapısal karakterizasyonu konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 33,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını spor bilimleri alanında almış olmak.",
+    "kaynak": "doçentlik ünvanını, spor bilimleri alanında almış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Spor Bilimleri"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 34,
+    "baslik": "akademik",
+    "metin": "Takım sporlarında performans geliştirme yöntemleri ile ergojenik destek konularında akademik çalışmaları olmak.",
+    "kaynak": "takım sporlarında performans geliştirme yöntemleri ile ergojenik destek konularında akademik çalışmaları olması gerekmektedir",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 35,
+    "baslik": "akademik",
+    "metin": "Doktorasını beden eğitimi ve spor anabilim dalında yapmış olmak.",
+    "kaynak": "doktorasını beden eğitimi ve spor anabilim dalında yapmış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Beden Eğitimi ve Spor"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "baslik": "akademik",
+    "metin": "Sporcularda görsel strateji veya karar verme süreçleri konularında bilimsel çalışmaları olmak.",
+    "kaynak": "sporcularda görsel strateji veya karar verme süreçleri konularında bilimsel çalışmaları olması gerekmektedir",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 37,
+    "baslik": "akademik",
+    "metin": "Doktorasını spor yönetimi ve rekreasyon bilim dalında yapmış olmak.",
+    "kaynak": "doktorasını spor yönetimi ve rekreasyon bilim dalında yapmış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Spor Yönetimi ve Rekreasyon"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 38,
+    "baslik": "akademik",
+    "metin": "Rekreasyon alanında tüketici ve satın alma davranışı ile oyunlara ilişkin bilimsel çalışmaları olmak.",
+    "kaynak": "rekreasyon alanında tüketici ve satın alma davranışı ile oyunlara ilişkin bilimsel çalışmaları olması gerekmektedir",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 39,
+    "baslik": "akademik",
+    "metin": "Veri madenciliği veya veri güvenliği alanlarında SCI-E tarafından taranan dergilerde yayımlanmış akademik çalışmaları olmak.",
+    "kaynak": "veri madenciliği veya veri güvenliği alanlarında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 40,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını harita mühendisliği alanından almış olmak.",
+    "kaynak": "doçentlik ünvanını harita mühendisliği alanından almış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Harita Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 41,
+    "baslik": "akademik",
+    "metin": "Doğal ekosistemlerin mekânsal analizi ve değerlendirilmesi üzerine SCI-E tarafından taranan dergilerde yayımlanmış akademik çalışmaları olmak.",
+    "kaynak": "doğal ekosistemlerin mekânsal analizi ve değerlendirilmesi üzerine SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 42,
+    "baslik": "ogrenim",
+    "metin": "Havacılık ve uzay mühendisliği, uçak mühendisliği, uçak ve uzay mühendisliği veya uzay mühendisliği bölümü lisans mezunu olmak.",
+    "kaynak": "havacılık ve uzay mühendisliği, uçak mühendisliği, uçak ve uzay mühendisliği veya uzay mühendisliği bölümü lisans mezunu olması",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Havacılık ve Uzay Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uçak ve Uzay Mühendisliği",
+         "Uzay Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 43,
+    "baslik": "akademik",
+    "metin": "Havacılık ve uzay mühendisliği, uçak mühendisliği, uçak ve uzay mühendisliği veya uzay mühendisliği alanlarının birinde hâlen tezli yüksek lisans yapıyor olmak.",
+    "kaynak": "bu alanların birinde tezli yüksek lisans yapıyor olması gerekmektedir",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Havacılık ve Uzay Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uçak ve Uzay Mühendisliği",
+         "Uzay Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 44,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar mühendisliği, yazılım mühendisliği veya elektrik-elektronik mühendisliği bölümü lisans mezunu olmak.",
+    "kaynak": "bilgisayar mühendisliği veya yazılım mühendisliği ya da elektrik-elektronik mühendisliği bölümü lisans mezunu olması",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 45,
+    "baslik": "akademik",
+    "metin": "Bilgisayar mühendisliği, yazılım mühendisliği veya elektrik-elektronik mühendisliği alanlarının birinde hâlen tezli yüksek lisans yapıyor olmak.",
+    "kaynak": "bu alanların birinde tezli yüksek lisans yapıyor olması gerekmektedir",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     12
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     13,
+     14
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     15,
+     16
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     15,
+     17
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     15,
+     18
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     19,
+     20
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     21,
+     22
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     23,
+     24
+    ]
+   },
+   {
+    "no": 8,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     25,
+     26
+    ]
+   },
+   {
+    "no": 9,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     27,
+     28
+    ]
+   },
+   {
+    "no": 10,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     29,
+     30
+    ]
+   },
+   {
+    "no": 11,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     31,
+     32
+    ]
+   },
+   {
+    "no": 12,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     33,
+     34
+    ]
+   },
+   {
+    "no": 13,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     35,
+     36
+    ]
+   },
+   {
+    "no": 14,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     37,
+     38
+    ]
+   },
+   {
+    "no": 15,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     27,
+     39
+    ]
+   },
+   {
+    "no": 16,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     40,
+     41
+    ]
+   },
+   {
+    "no": 17,
+    "sartlar": [
+     1,
+     3,
+     5,
+     8,
+     9,
+     10,
+     11,
+     42,
+     43
+    ]
+   },
+   {
+    "no": 18,
+    "sartlar": [
+     1,
+     3,
+     5,
+     8,
+     9,
+     10,
+     11,
+     44,
+     45
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "İlan başlığı 2 öğretim elemanı diyor; belgede 17 öğretim üyesi ve 2 araştırma görevlisi olmak üzere 19 kadro var, listedeki 19 kadro belgeyle aynı. Listede bölüm bilgisi yoktu; araştırma görevlisi kadrolarının lisans bölümleri belgeden yazıldı. Yaş, sınav 11.01.2027'de olduğundan 01.01.2027'ye göre hesaplandı. %100 İngilizce eğitim yapılan kadrolarda (0, 9, 10, 11) Yönetmelik 8/7 şartlarının içeriği belgede yazmıyor. Profesör ve doçent kadroları için 2547 sayılı Kanun'daki ek şartlar (ör. profesörlükte doçentlikten sonra bekleme süresi) belgede açıkça yazmıyor, yalnızca kanuna atıf var. Yabancı dil şartında dil adı belirtilmemiş. Kadro 9'un açıklamasında 'uygulamaları' sözcüğünden sonra 'konularında' ifadesi eksik görünüyor."
+ }
+}

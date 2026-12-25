@@ -1,0 +1,189 @@
+{
+ "imza": "54e7b8cb7ed3c070",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T13:25:21Z",
+ "maliyet": 0.0617,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme veya iktisadî ve idarî bilimler fakültelerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmiş yurt içindeki veya yurt dışındaki yükseköğretim kurumlarından mezun olmak.",
+    "kaynak": "en az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadî ve idarî bilimler fakültelerinden veya bunlara denkliği",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Hukuk Fakültesi",
+         "Siyasal Bilgiler Fakültesi",
+         "İktisat Fakültesi",
+         "İşletme Fakültesi",
+         "İktisadî ve İdarî Bilimler Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "kpss",
+    "metin": "ÖSYM'nin 2025 veya 2026 yılında yaptığı KPSS A Grubu sınavlarının birinden KPSSP48 puan türünde en az 80 puan almış olmak.",
+    "kaynak": "2025 ve 2026 yıllarında yapılan Kamu Personeli Seçme Sınavlarının (KPSS A Grubu) birinden KPSSP48 puan türünde en az 80 (seksen) puan",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P48"
+        ],
+        "en_az": 80,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "dil",
+    "metin": "YDS/e-YDS'den Almanca, Arapça, Fransızca veya İngilizce dillerinden birinde en az 50 puan ya da ÖSYM'nin eşdeğerliğini kabul ettiği uluslararası yabancı dil sınavlarından buna eşdeğer puan almış olmak.",
+    "kaynak": "(YDS/e-YDS) Almanca, Arapça, Fransızca veya İngilizce dillerinin herhangi birinden en az 50 (elli) puan (E seviyesinde) almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "Almanca",
+         "Arapça",
+         "Fransızca",
+         "İngilizce"
+        ],
+        "en_az": 50,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS, e-YDS, ÖSYM'ce eşdeğerliği kabul edilen uluslararası yabancı dil sınavları",
+        "isler": [],
+        "kodlar": [
+         "yokdil_haric"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "dil",
+    "metin": "Yabancı dil puanının, son başvuru tarihi olan 15.01.2027 itibarıyla son beş yıl içinde yapılan bir sınavdan alınmış olması gerekir.",
+    "kaynak": "Son başvuru tarihi itibarıyla son beş yıl içinde ÖSYM tarafından gerçekleştirilen Yabancı Dil Bilgisi Seviye Tespit Sınavından",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "yas",
+    "metin": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak; 01.01.1992 ve daha sonra doğanlar başvurabilir.",
+    "kaynak": "35 (otuz beş) yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğanlar başvurabilecektir)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48 inci maddesinin birinci fıkrasının (A) bendindeki devlet memurluğuna alınma genel şartlarını taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanununun 48 inci maddesinin birinci fıkrasının (A) bendinde belirtilen genel şartları taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Müfettişlik görevini yapmasına engel bir hâlinin bulunmadığını yazılı olarak beyan etmek.",
+    "kaynak": "Müfettişlik görevini yapmasına engel bir hâlinin bulunmadığını yazılı olarak beyan etmek",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 28.12.2026 saat 08.30 ile 15.01.2027 saat 23.59 arasında, istenen bilgi ve belgelerle birlikte e-Devlet üzerinden Kariyer Kapısı'ndan eksiksiz yapmak; şahsen veya postayla başvuru kabul edilmez.",
+    "kaynak": "İlanda belirtilen şartlara uygun olmayan başvurular ile süresi içerisinde yapılmayan başvurular dikkate alınmayacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Müfettiş yardımcılığı sınavında düzeni bozma, kopya çekme veya başkasının yerine sınava girme nedeniyle sınavdan çıkarılmış olanlar bir daha bu sınava alınmaz.",
+    "kaynak": "Sınavdan çıkartılan adaylar bir daha müfettiş yardımcılığı yarışma sınavına alınmazlar.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listedeki bölümler belgede fakülte olarak geçiyor; bu yüzden \"Fakültesi\" sözcüğüyle yeniden yazıldı. Denkliği YÖK'çe kabul edilen kurumlar ad verilmediği için bölüm listesine alınmadı. Belge YÖKDİL'i açıkça dışlamıyor, ancak yalnızca YDS/e-YDS ile ÖSYM'ce eşdeğer sayılan uluslararası sınavları saydığı için YÖKDİL kabul edilmiyor olarak yazıldı. 01.01.1992 doğumlular 01.01.2027'de 35 yaşını doldurmuş sayılabilir; belge bu tarihte doğanların başvurabileceğini açıkça yazdığı için doğum tarihi esas alındı."
+ }
+}
