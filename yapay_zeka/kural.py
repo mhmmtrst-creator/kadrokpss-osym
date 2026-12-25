@@ -407,7 +407,7 @@ UNIT = re.compile(r"\b(?:bölümü|bölüm|ana\s*bilim\s+dalı|ana\s*sanat\s+dal
 LATIN = str.maketrans("çğıöşüâîû", "cgiosuaiu")
 # "Mühendislik Bölümleri": telefon "… Mühendisliği" adlarının hepsini tutar, listede adı başka biten mühendislik bölümünü dışarıda bırakır.
 MUHENDISLIK = re.compile(r"^mühendislik\s+(?:bölüm|program|alan)\w*$")
-ENGINEERING = re.compile(r"^mühendislik(?:\s+(?:bölüm|program|alan|dal)\w*)?$")
+ENGINEERING = re.compile(r"^mühendislik(?:\s+(?:bölüm|program|alan|dal|fakülte)\w*)?$")
 MUHENDISLIKLER = ["Malzeme Bilimi ve Nano Mühendislik", "Mühendislik Bilimleri", "Mühendislik Programları"]
 
 
@@ -460,14 +460,21 @@ DINI_FAKULTE = ["İlahiyat Fakültesi", "İslami İlimler Fakültesi"]
 TURSUZ = re.compile(r"puan\s+tür[^.;]{0,80}(?:yaz|belirt|veril)")   # "ilanda puan türü yazmıyor"
 NOT_FIELD = re.compile(r"tezli|tezsiz|öğretim\b|örgün|uzaktan|doktora|lisans|ingilizce$|türkçe$|almanca$|fransızca$|arapça$|[%\d.,;/]|\bprogram|anabilim|\bve/veya\b|\bveya\b|\bhariç\b")
 SPECIALIST = re.compile(r"uzmanı\s+ol(?:mak|ması|malı)")
+TRAINED = re.compile(r"\beğitim(?:i|ini)?\s+almış\s+ol")
+# Askerliğini yapmakta olanın da başvurabildiği şart ve o adaydan istenen belge.
+SERVING = re.compile(r"\baskerli[^.;]*?\byap(?:ıyor|makta)\s+ol(?!mam|maya)")
+SERVES = re.compile(r"\baskerli[^.;]*\byapmakta\b[^.]*\bbelge")
 # Yalnız bir yoldan başvuranın sözü ("Doktorayla başvuranların …"): öteki yoldan gelene sorulmaz.
 ROUTE = re.compile(r"^(?:doktora|(?:tıpta\s+)?uzmanlık|sanatta\s+yeterlik|yüksek\s+lisans)\w*\s+başvuranlar")
 # Evrak listesindeki dil belgesi, puanı yazılmamış: karşılaştırılacak bir şart değildir (yönetmeliğin 50'sini telefon kendisi yazar).
 DIL_BELGESI = re.compile(r"yabancı\s+dil[^.;]{0,80}\bsınav\w*[^.;]{0,60}\bbelgesi\s+isten\w*[^.]*\bpuan\b[^.]*(?:yazmaz|yazmıyor|belirtilme)")
+OFFICE = re.compile(r"\b(?:başkanlığı|a\.\s?b\.\s?d\b\.?|abd\b|a\.\s?d\b\.?)")      # "Mikrobiyoloji A.B.D.", "… Anabilim Dalı Başkanlığı"
+BRANCH_UNIT = re.compile(r"\b(?:ana\s*bilim|bilim|ana\s*sanat|sanat)\s+dalı\b|\babd\b|\ba\.\s?(?:b\.\s?)?d\b")
+DEGREE_IN = re.compile(r"\b(?:uzmanlı|uzmanı|doktora)\w*[^.]*\b(?:alan|dal|yap|al[ıi]n|ol)")
 FACULTY = {"PROFESOR", "DOCENT", "DR_OGR_UYESI", "OGRETIM_UYESI"}      # AcademicRank.faculty
 # Tek ad sorulunca telefon "öğretim" ve "programları" sözünü unvan ya da birim sanıp adı kendisiyle bile aynı saymaz
 # ("Eğitim Programları ve Öğretim": −40). Aynı ad iki yazımlı bir listede bire bir aranır.
-OWN_WORDS = re.compile(r"\böğretim\b|\bprogramlar")
+OWN_WORDS = re.compile(r"\böğretim\b|\bprogramlar|\bsayısal\b|\bsözel\b|\baraştırma\b|\bders\b")
 BROAD = {"sağlık", "sağlık bilimleri", "fen bilimleri", "sosyal bilimler"}      # program adı değil, geniş alan
 VETERINER = ["Veteriner", "Veterinerlik", "Veteriner Fakültesi", "Veteriner Hekimliği"]
 TIBBI = {"mikrobiyoloji", "biyokimya", "farmakoloji", "genetik", "patoloji", "onkoloji"}      # tıp fakültesinde uzmanlığın adı "Tıbbi …"
@@ -477,14 +484,15 @@ def is_vet(name: str) -> bool:
     return phone_name(name) in {phone_name(v) for v in VETERINER}
 
 
-# Telefon "Yakınçağ Tarihi" ile "Yakın Çağ Tarihi"ni, "Dilbilimi" ile "Dil Bilimi"ni iki ayrı alan sayar.
-APART = [(re.compile(r"\b(Yakın|Yeni|Orta|Eski|İlk) [Çç]ağ\b"), r"\1çağ"), (re.compile(r"\b(Yakın|Yeni|Orta|Eski|İlk)çağ\b"), r"\1 Çağ"),
-         (re.compile(r"\bDil [Bb]ilimi\b"), "Dilbilimi"), (re.compile(r"\bDilbilimi\b"), "Dil Bilimi")]
+# Telefon "Yakınçağ Tarihi" ile "Yakın Çağ Tarihi"ni, "Dilbilimi" ile "Dil Bilimi"ni iki ayrı alan sayar. Aynı sözün yazılışları:
+SPELT = [(re.compile(r"\b(Yakın|Yeni|Orta|Eski|İlk) ?[Çç]ağ\b"), (r"\1çağ", r"\1 Çağ")), (re.compile(r"\bDil ?[Bb]ilimi?\b"), ("Dilbilimi", "Dil Bilimi", "Dilbilim")),
+         (re.compile(r"\bDoğal ?[Gg]az\b"), ("Doğalgaz", "Doğal Gaz")), (re.compile(r"\bMakin[ea]\b"), ("Makine", "Makina")),
+         (re.compile(r"\b(Makro|Mikro) ?[İi]ktisat\b"), (r"\1 İktisat", r"\1iktisat"))]
 
 
-def respelled(name: str):
-    """Aynı alanın bitişik ya da ayrı yazılışı; yoksa None."""
-    return next((p.sub(to, name) for p, to in APART if p.search(name)), None)
+def respelled(name: str) -> list:
+    """Aynı alanın öteki yazılışları."""
+    return [x for p, ways in SPELT if p.search(name) for x in dict.fromkeys(p.sub(w, name) for w in ways) if kalip.lower(x) != kalip.lower(name)]
 
 
 def spellings(names: list, alone: bool = False) -> list:
@@ -492,8 +500,10 @@ def spellings(names: list, alone: bool = False) -> list:
     alana "kontrol edin" yerine "uymuyor" denirdi; ayrı yolda kimse bugünkünden kötü sonuç görmez. alone: ilan tek ad yazmış, liste
     aynı adın yazılışlarıdır ("Bankacılık ve Finans", "Bankacılık Finans")."""
     if len(names) > 1:
-        other = [r for r in map(respelled, names) if r and r not in names]
-        return [[n] for n in (names[:1] if alone else [n for n in names if kalip.lower(n).strip() in BROAD])] + ([names + other] if other else [])
+        other = [r for r in dict.fromkeys(r for n in names for r in respelled(n)) if r not in names]
+        # Telefon tek adı tire, virgül ve parantezden böler: "Matematik-Bilgisayar" tek başına "Matematik"i de tam sayardı.
+        single = [n for n in names[:1] if not re.search(r"[-–,/(]", n)] if alone else [n for n in names if kalip.lower(n).strip() in BROAD]
+        return [[n] for n in single] + ([names + other] if other else [])
     if not names:
         return []
     n, out = names[0].strip(), []
@@ -504,15 +514,45 @@ def spellings(names: list, alone: bool = False) -> list:
         out.append([one.group(1)])
     # "Pediyatrik Endokrinoloji", "Çocuk Nefroloji": yan dalın resmî adı "Çocuk Endokrinolojisi", "Çocuk Nefrolojisi".
     child = re.fullmatch(r"(?:Pediyatrik|Pediatrik|Çocuk)\s+(\S+loji)(?:si)?", n)
-    if child and n != f"Çocuk {child.group(1)}si":
-        out.append([f"Çocuk {child.group(1)}si"])
+    if child:
+        out += [[x] for x in (f"Çocuk {child.group(1)}si", f"Pediatrik {child.group(1)}") if x != n]
     if is_vet(n):
         out.append(list(VETERINER))
-    if respelled(n):
-        out.append([respelled(n)])
+    out += [[r] for r in respelled(n)]
+    # "İlahiyat Fakültesi mezunu": telefon akademik satırda fakültenin adını taşıyan bölümü ("İlahiyat") bire bir saymaz.
+    school = re.fullmatch(r"(.{3,}?)\s+Fakültesi", n)
+    if school and not is_vet(n):
+        out.append([n, school.group(1)])
     if OWN_WORDS.search(kalip.lower(n)):
         out.append([n, n + " Anabilim Dalı"])
     return out
+
+
+# Akademik profilde alan elle yazılır, ekran "bölüm ya da anabilim dallarınız" der: "Tarih Anabilim Dalı", "Tarih Yüksek Lisans".
+FORMS = ("Anabilim Dalı", "Ana Bilim Dalı", "Bilim Dalı", "ABD", "Bölümü", "Lisans", "Yüksek Lisans", "Doktora")
+TITLED = re.compile(r"dalı\b|\babd\b|bölüm|fakülte|yüksekokul|enstitü|program|lisans|doktora")
+
+
+def typed(name: str) -> list:
+    """Adın profile yazılan öteki biçimleri. Telefon listedeki bir maddeyi "/" ile bölüp her parçayı ayrı ad sayar (Matcher.listedNames):
+    biçimler tek maddede durur; 300 harften uzun maddeyi telefon aklında tutmaz, uzun ad ikiye ayrılır."""
+    if TITLED.search(kalip.lower(name)):
+        return []
+    parts = [p for p in (" ".join(x.split()) for x in re.sub(r"\([^)]*\)", " ", name).split("/")) if p]
+    whole = ["/".join(f"{p} {x}" for p in parts for x in some) for some in (FORMS, FORMS[:4], FORMS[4:])]
+    return whole[:1] if len(whole[0]) <= 300 else whole[1:]
+
+
+def typed_names(rec: dict) -> dict:
+    """Akademik kuralların iki ve daha çok adlı listelerine, adların profile yazılan öteki biçimleri de konur. Telefon tek adda bu
+    sözleri adın parçası saymaz, listede ise adın kendisini arar (Matcher.anyListed): "Tıbbi Mikrobiyoloji Anabilim Dalı" yazan uzman
+    40 puan düşüyordu (2026-12-25, bağımsız inceleme). Yalnız ekler; hiçbir adayın sonucu kötüleşmez, adlar ekranda yazmaz."""
+    for s in ((rec.get("akademik") or {}).get("kurallar") or {}).get("sartlar") or []:
+        for m in (m for w in s.get("yollar") or [] for m in w if m["alan"] in ("akademik_alan", "egitim")):
+            key = "degerler" if m["alan"] == "akademik_alan" else "bolum"
+            if len(m.get(key) or []) >= 2:
+                m[key] = list(dict.fromkeys(m[key] + [x for n in m[key] for x in typed(n)]))
+    return rec
 
 
 class Compiler:
@@ -602,7 +642,9 @@ class Compiler:
         out = {"alan": "egitim", "degerler": levels}
         if names:
             names = self.same_names(names, post)
-            if any(MUHENDISLIK.match(kalip.lower(n)) for n in names):
+            if "alanlar" in post and any(ENGINEERING.match(kalip.lower(n).strip()) for n in names):
+                names = names + [n for n in self.engineers() if n not in names]      # akademik karşılaştırmanın "Mühendislik"i hiçbir mühendisi tutmaz
+            elif any(MUHENDISLIK.match(kalip.lower(n)) for n in names):
                 names = names + [n for n in MUHENDISLIKLER if n not in names]
             if "alanlar" in post and len(names) > 1 and any(map(is_vet, names)):
                 names = names + [v for v in VETERINER if v not in names]
@@ -729,21 +771,27 @@ class Compiler:
                 continue
             edu, rest = ([m for m in y["hepsi"] if (m["alan"] in EGITIM) == e] for e in (True, False))
             way = [self.measure(m, post) for m in rest]
+            same = [way] + self.inner(way, {k for k, m in enumerate(rest) if len(m.get("degerler") or []) == 1})
             if edu:
                 ones = self.education(edu, post, default)
                 if not ones:
                     # Yol kendi içinde çelişiyor. Sessizce atılırsa o yoldan giren aday "Uygun Değil" görür.
                     raise ValueError("bir yolun öğrenim ölçüleri birbirini tutmuyor")
-                out += [[one] + way for one in ones]
+                out += [[one] + w for w in same for one in ones]
             else:
-                out.append(way)
-                out += self.inner(way, {k for k, m in enumerate(rest) if len(m.get("degerler") or []) == 1})
+                out += same
         return out
 
     @staticmethod
     def inner(way: list, alone: set) -> list:
         """Alanın öteki yazımlarıyla aynı yol (spellings). alone: ilanın tek ad yazdığı ölçülerin sırası."""
-        return [way[:k] + [{**m, "degerler": v}] + way[k + 1:] for k, m in enumerate(way) if m["alan"] == "akademik_alan" for v in spellings(m["degerler"], k in alone)]
+        out = []
+        for k, m in enumerate(way):
+            if m["alan"] != "akademik_alan" or any(x["alan"] == "akademik_alan" and x["degerler"] == m["degerler"] for x in way[:k]):
+                continue
+            # Aynı alanı iki derecede isteyen yolda ("yüksek lisans ve doktorasını … alanında") ikisi birlikte değişir.
+            out += [[{**x, "degerler": v} if x["alan"] == "akademik_alan" and x["degerler"] == m["degerler"] else x for x in way] for v in spellings(m["degerler"], k in alone)]
+        return out
 
     def check(self, sart: dict, why: str) -> dict:
         self.warn.append(f"kontrol'e indi: {why} | {sart['metin'][:90]}")
@@ -777,13 +825,18 @@ class Compiler:
         """"Tıp Doktoru olmak, ilgili alanda uzmanlık eğitimi almış olmak" (Mikrobiyoloji Anabilim Dalı): satır alanın adını yazmıyor.
         Telefon böyle satırda alanı kadronun birimiyle kendisi karşılaştırır, ama bir şart bölüm adı ("Tıp") yazınca alanı orada
         karşılaştırılmış sayar; kardiyoloji uzmanı hekim o kadroda "Tam Uygun" çıkardı (2026-12-25, 0705ccb0). Birim, şart olarak yazılır."""
-        unit = UNIT.sub(" ", kalip.lower(post.get("birim") or "")).split("/")[-1].strip()
+        dal = kalip.lower(post.get("birim") or "").split("/")[-1]
+        unit = " ".join(UNIT.sub(" ", OFFICE.sub(" ", dal)).split())
         ms = [m for r in rules if r["sinif"] == "karsilastir" for w in r["yollar"] for m in w]
-        if post["alanlar"] or not unit or post.get("unvan") not in FACULTY or any(m["alan"] == "akademik_alan" for m in ms) or not any(m.get("bolum") for m in ms):
+        # Yalnız gerçek bir anabilim dalı doktora alanıdır; meslek yüksekokulunun programı ya da "Klinik Bilimler Bölümü" değildir.
+        if post["alanlar"] or post.get("meslek") or len(re.findall(r"[^\W\d_]", unit)) < 4 or not BRANCH_UNIT.search(dal) or post.get("unvan") not in FACULTY or \
+                any(m["alan"] == "akademik_alan" for m in ms) or not any(m.get("bolum") for m in ms):
             return rules
         name = " ".join(w if w == "ve" else ("İ" if w[0] == "i" else w[0].upper()) + w[1:] for w in unit.split())
         ways = [[{"alan": "akademik_alan", "degerler": [n]}] for n in [name] + (["Tıbbi " + name] if unit in TIBBI and "tıp" in kalip.lower(post.get("fakulte") or "") else [])]
-        said = next((r for r in rules if r["sinif"] == "kontrol" and phone_name(name) in phone_name(r["metin"])), None)
+        # Yerine yazılan cümle, uzmanlığın ya da doktoranın dalını söyleyen cümledir; birimin adı geçen başka bir şart sorulmaya devam eder.
+        said = next((r for r in rules if r["sinif"] == "kontrol" and r["baslik"] == "akademik" and DEGREE_IN.search(kalip.lower(r["metin"])) and
+                     f" {phone_name(name)} " in f" {phone_name(r['metin'])} "), None)
         one = {"baslik": "akademik", "metin": said["metin"] if said else f"Kadronun anabilim dalı: {name}.", "sinif": "karsilastir", "yollar": ways}
         return [one if r is said else r for r in rules] + ([] if said else [one])
 
@@ -817,7 +870,8 @@ class Compiler:
         # Mesleği telefonun iş listesinde olmayan aday "Diğer"i seçer (mimar, kaptan): deneyim ona hiçbir zaman "tamam" demez.
         other = any(m["alan"] == "deneyim" and "diger" in (m.get("isler") or []) for r in rules if r["sinif"] == "karsilastir" for w in r["yollar"] for m in w)
         cost = sum(min(40, sum(costs)) for k, costs in held.items() if k != "EXPERIENCE") + max(15 * other, min(40, sum(held.get("EXPERIENCE", {}))))
-        return [{k: v for k, v in {**r, "sinif": "kontrol"}.items() if k != "yollar"} if paper(r) else r for r in rules] if 100 - cost < LEAST else rules
+        # Akademik kadroda "akademik" başlıklı "kontrol" yalnız bilgidir: belge "belge" başlığında sorulur.
+        return [{"baslik": "belge" if academic and r["baslik"] == "akademik" else r["baslik"], "metin": r["metin"], "sinif": "kontrol"} if paper(r) else r for r in rules] if 100 - cost < LEAST else rules
 
     @staticmethod
     def one_question(rules: list, academic: bool) -> list:
@@ -878,11 +932,13 @@ class Compiler:
         başvuramaz ("ilk 100'deki bir üniversiteden doktora", "tezli yüksek lisansı … dallarının birinde yapmış olmak"): soru olur.
         Profesörlüğün "doçentlikten sonra 5 yıl"ı ise kanunun şartıdır, telefon onu her profesör kadrosunda kendisi sorar."""
         t, r = kalip.lower(s["metin"]), {"baslik": s["baslik"], "metin": s["metin"], "sinif": s["sinif"]}
-        if r["sinif"] == "kontrol" and (post.get("unvan") == "PROFESOR" and AFTER_DOCENT.search(t) or DIL_BELGESI.search(t)):
+        if r["sinif"] == "kontrol" and (post.get("unvan") == "PROFESOR" and AFTER_DOCENT.search(t) or DIL_BELGESI.search(t) and not re.search(r"\d|\bders\b", t)):
             r["sinif"] = "bilgi"
         elif r["sinif"] == "kontrol" and r["baslik"] == "akademik" and not ROUTE.search(t) and (
                 DEGREE_DONE.search(t) and not WORKS.search(t) or SPECIALIST.search(t) and post.get("alanlar") and not branches([t], post["alanlar"])):
             r["baslik"] = "ogrenim"      # "Klinik nörofizyoloji uzmanı olmak": karşılaştırılan alanlar arasında adı yok
+        elif r["sinif"] == "kontrol" and r["baslik"] == "akademik" and TRAINED.search(t):
+            r["baslik"] = "belge"        # "Tiroid ultrasonografisi konusunda eğitim almış olmak": çalışma konusu değil, eğitimi olmayan başvuramaz
         return r
 
     @staticmethod
@@ -924,6 +980,40 @@ class Compiler:
         return {**s, "yollar": [{**y, "hepsi": [wide(m) for m in y["hepsi"]]} for y in s["yollar"]]}
 
     @staticmethod
+    def serving(sartlar: list) -> list:
+        """"Askerlik görevini yapıyor olmak, terhis olmak ya da muaf tutulmak" (uzman erbaş, b70d1333): profilde "yapıyorum" seçeneği
+        yok, o aday "Yapmadım" yazar ve elenirdi. Ona ilanın bu adaydan istediği belge sorulur; belge yazmıyorsa "durumunuzu kontrol
+        edin" denir. Askerliği ertelenmiş olan yine elenir."""
+        out = list(sartlar)
+        for s in sartlar:
+            done = [y for y in s["yollar"] if any(m["alan"] == "askerlik" and "YAPTI" in m["degerler"] and set(m["degerler"]) <= {"YAPTI", "MUAF"} for m in y["hepsi"])]
+            if s["sinif"] != "karsilastir" or not done or not SERVING.search(kalip.lower(s["metin"])):
+                continue
+            paper = next((x for x in out if x["sinif"] != "karsilastir" and SERVES.search(kalip.lower(x["metin"]))), None)
+            def way(y, states, more):
+                return {**y, "hepsi": [{**m, "degerler": list(states)} if m["alan"] == "askerlik" else m for m in y["hepsi"]] + more}
+            if paper:
+                doc = {**done[0]["hepsi"][0], "alan": "belge", "degerler": ["Birlik komutanlığından nitelik belgesi"], "ek": ""}
+                new = {**s, "metin": s["metin"].strip() + " " + paper["metin"].strip(), "yollar": s["yollar"] + [way(y, ["YAPMADI"], [doc]) for y in done]}
+                out.remove(paper)
+            else:
+                check = {**next(m for m in done[0]["hepsi"] if m["alan"] == "askerlik"), "degerler": ["YAPTI", "MUAF", "TECILLI"]}
+                new = {**s, "yollar": s["yollar"] + [way(y, ["YAPMADI"], [check]) for y in done]}
+            out[out.index(s)] = new
+        return out
+
+    @staticmethod
+    def age_first(ways: list) -> list:
+        """Askerliğe göre ayrı yaş sınırı ("yapmış olanlar 25 yaşını bitirmemiş, yapmamış olanlar 20-25 yaşında", c3496c4a): hiçbir yol
+        tutmayınca telefon ilk yolun ilk tutmayan ölçüsünü anlatır (MacRules.rule). 18 yaşındaki "Yapmadım" adaya neden olarak askerlik
+        değil yaş yazılsın diye yaş öne, askerliğini yapmamış olanın yolu başa gelir. Karar değişmez."""
+        service = [next((m for m in w if m["alan"] == "askerlik"), None) for w in ways]
+        if len(ways) < 2 or not all(service) or not all(any(m["alan"] in ("yas", "dogum") for m in w) for w in ways):
+            return ways
+        order = sorted(range(len(ways)), key=lambda k: "YAPMADI" not in service[k]["degerler"])
+        return [sorted(ways[k], key=lambda m: m["alan"] == "askerlik") for k in order]
+
+    @staticmethod
     def everybody(ways: list) -> bool:
         """Bir yolu her askerlik durumunu kabul ediyor: şart kimseyi elemez. Bilgi olarak yazılır, yoksa telefon askerliğini
         (ya da cinsiyetini) yazmamış adaya boşuna "profilde yok" der ve kadroyu "Kısmen"e indirirdi."""
@@ -946,7 +1036,7 @@ class Compiler:
                               if m["alan"] in ("akademik_alan", "bolum") for n in m.get("degerler") or []}}
         sartlar = [self.specialist(self.usual_service(self.with_equivalents(self.religious(self.scored(self.clean[i], post)))), post) for i in ids if not self.not_said(self.clean[i], post)]
         self.shut = self.closed(post, sartlar)
-        sartlar = self.folded(sartlar, academic)
+        sartlar = self.folded(self.serving(sartlar), academic)
         pure = [s for s in sartlar if s["sinif"] == "karsilastir" and all(m["alan"] in EGITIM for y in s["yollar"] for m in y["hepsi"])]
         said = {x for s in pure for y in s["yollar"] for m in y["hepsi"] if m["alan"] == "ogrenim" for x in m["degerler"]}
         default = [x for x in LEVELS if x in (said or set(post.get("education") or []))]
@@ -969,7 +1059,7 @@ class Compiler:
                 # Profil öğretim elemanlığını yalnızca ALES muafiyeti için sorar: tek başına şartsa işaretlemeyen kesin elenmez.
                 out.append(self.check(s, "öğretim elemanlığı tek başına şart"))
                 continue
-            out.append({"baslik": s["baslik"], "metin": s["metin"], "sinif": "karsilastir", "yollar": ways} if ways else self.check(s, "yollar birbirini tutmuyor"))
+            out.append({"baslik": s["baslik"], "metin": s["metin"], "sinif": "karsilastir", "yollar": self.age_first(ways)} if ways else self.check(s, "yollar birbirini tutmuyor"))
         if pure:
             # Öğrenim şartları birlikte sağlanır: yollarının çarpımı tek şart olur (düzey bir cümlede, bölüm başka cümlede yazılır).
             combos = [([], frozenset())]

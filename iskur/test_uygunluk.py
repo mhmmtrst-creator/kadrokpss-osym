@@ -17,7 +17,7 @@ class _NoReader:  # testler gerçek okuyucuya (ücretli) hiç ulaşmaz
         raise AssertionError("testte gerçek okuyucu çağrıldı")
 
 
-uygunluk.Reader = _NoReader
+uygunluk.Reader = uygunluk.RuleReader = _NoReader
 import uygunluk as u  # noqa: E402
 import ek  # noqa: E402
 
@@ -278,6 +278,8 @@ class Kpss(unittest.TestCase):
         self.assertEqual(r["result"]["positions"][0]["kpss_types"], [])                       # saklanan okuma değişmez
         r["result"]["positions"][0]["education"] = ["ONLISANS", "LISANS"]
         self.assertEqual(u.with_kpss(r, j)["result"]["positions"][0]["kpss_types"], ["P93", "P3"])
+        r["result"]["positions"][0]["education"] = ["LISANS", "YUKSEK_LISANS", "DOKTORA"]
+        self.assertEqual(u.with_kpss(r, j)["result"]["positions"][0]["kpss_types"], ["P3"])   # KPSS'de lisans üstünün ayrı puan türü yok
         r["result"]["positions"][0]["education"] = []
         self.assertEqual(u.with_kpss(r, j)["result"]["positions"][0]["kpss_types"], [])       # düzey bilinmiyor: dokunulmaz
         self.assertEqual(u.with_kpss(raw(j), job(1))["result"]["positions"][0]["kpss_types"], [])  # kura ilanı

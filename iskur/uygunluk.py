@@ -149,7 +149,7 @@ def with_floor(rec: dict, j: dict) -> dict:
     return rec
 
 
-KPSS_OF = {"ORTAOGRETIM": "P94", "ONLISANS": "P93", "LISANS": "P3"}
+KPSS_OF = {"ORTAOGRETIM": "P94", "ONLISANS": "P93", "LISANS": "P3", "YUKSEK_LISANS": "P3", "DOKTORA": "P3"}
 
 
 def with_kpss(rec: dict, j: dict) -> dict:
@@ -158,9 +158,10 @@ def with_kpss(rec: dict, j: dict) -> dict:
     posts = (rec.get("result") or {}).get("positions") or []
     if j.get("method") != "KPSS" or len(posts) != 1 or posts[0].get("kpss_types"):
         return rec
-    types = [KPSS_OF[e] for e in posts[0].get("education") or [] if e in KPSS_OF]
-    if not types or len(types) != len(posts[0].get("education") or []):
+    levels = posts[0].get("education") or []
+    if not levels or any(e not in KPSS_OF for e in levels):
         return rec
+    types = list(dict.fromkeys(KPSS_OF[e] for e in levels))
     rec = json.loads(json.dumps(rec))
     p = rec["result"]["positions"][0]
     p["kpss_types"] = types

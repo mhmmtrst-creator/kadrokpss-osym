@@ -169,6 +169,7 @@ def bound(rec: dict, a: dict | None, d=None, table: dict = None) -> tuple:
         return bare, []
     clean, w1 = kural.check(a["yanit"], len(posts(bare)))
     new, w2 = kural.compiled(bare, clean, d, table)
+    new = kural.typed_names(new)
     box = new["akademik"] if (new.get("akademik") or {}).get("rows") else new["result"]
     # Hiçbir kadroya kural bağlanmadıysa okuma olduğu gibi kalır.
     return (new if box["kurallar"]["sartlar"] else bare), w1 + w2
