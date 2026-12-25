@@ -4,7 +4,7 @@
  "institution": "KUZEY ANADOLU KALKINMA AJANSI",
  "title": "4 ALACAK",
  "range": "24 Aralık - 14 Ocak",
- "read_at": "2026-12-07T07:16:49Z",
+ "read_at": "2026-12-25T16:06:48Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 4,
@@ -60,6 +60,23 @@
      "Son başvuru tarihinden önceki 5 yıl içinde ÖSYM YDS/e-YDS İngilizce sınavından en az 70 puan almış olmak veya ÖSYM tarafından denkliği kabul edilen uluslararası geçerliliği olan başka bir sınavdan en az C düzeyine karşılık gelen puanın eşdeğerini sağlayan belgeye sahip olmak (YÖKDİL kabul edilmez)",
      "Seyahat engeli olmamak",
      "Ajans Genel Sekreterinin uygun göreceği Kastamonu, Çankırı veya Sinop illerinden birinde çalışmayı kabul etmek"
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
     ]
    },
    {
@@ -101,6 +118,23 @@
      "Son başvuru tarihinden önceki 5 yıl içinde ÖSYM YDS/e-YDS İngilizce sınavından en az 70 puan almış olmak veya ÖSYM tarafından denkliği kabul edilen uluslararası geçerliliği olan başka bir sınavdan en az C düzeyine karşılık gelen puanın eşdeğerini sağlayan belgeye sahip olmak (YÖKDİL kabul edilmez)",
      "Seyahat engeli olmamak",
      "Ajans Genel Sekreterinin uygun göreceği Kastamonu, Çankırı veya Sinop illerinden birinde çalışmayı kabul etmek"
+    ],
+    "kural": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     15,
+     16
     ]
    },
    {
@@ -131,6 +165,23 @@
      "Son başvuru tarihinden önceki 5 yıl içinde ÖSYM YDS/e-YDS İngilizce sınavından en az 70 puan almış olmak veya ÖSYM tarafından denkliği kabul edilen uluslararası geçerliliği olan başka bir sınavdan en az C düzeyine karşılık gelen puanın eşdeğerini sağlayan belgeye sahip olmak (YÖKDİL kabul edilmez)",
      "Seyahat engeli olmamak",
      "Ajans Genel Sekreterinin uygun göreceği Kastamonu, Çankırı veya Sinop illerinden birinde çalışmayı kabul etmek"
+    ],
+    "kural": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     15,
+     17
     ]
    }
   ],
@@ -142,9 +193,238 @@
    "Az tehlikeli işyerlerinde (bürolar, ofisler ve restoranlar) çalışanlar için gerekli işe giriş sağlık raporunu alabiliyor olmak",
    "Askerlikle ilgisi bulunmamak, askerlik çağına gelmişse muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak",
    "En az dört yıllık lisans eğitimi veren yükseköğretim kurumlarından veya denkliği YÖK tarafından kabul edilen yurt içi/yurt dışı yükseköğretim kurumlarından mezun olmak",
+   "Son başvuru tarihi itibarıyla geçerli 2025-2026 KPSS'den ilgili puan türlerinden en az 80 puan almış olmak",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
+  ],
+  "notes": "Başvuru tarihleri Tablo 1'den alındı (24.12.2026 – 14.01.2027). Üç satır Tablo 2'deki bölüm grupları esas alınarak ayrıldı; her grubun kadro sayısı tabloda verildi (2, 1, 1; toplam 4). KPSS yılı 2025-2026 olarak belirtildiğinden 2026 yazıldı. YDS taban puanı 70 tüm kadrolar için geçerli.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ogrenim",
+     "metin": "Yurt dışındaki veya yurt içindeki denk kurumlardan mezun olanların diplomasının denkliği Yükseköğretim Kurulunca (YÖK) kabul edilmiş olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2025 veya 2026 KPSS'den P12, P14, P19, P24, P29, P34 veya P39 puan türlerinin birinden en az 80 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P12",
+         "P14",
+         "P19",
+         "P24",
+         "P29",
+         "P34",
+         "P39"
+        ],
+        "en_az": 80,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "KPSS puanı son başvuru tarihi olan 14.01.2027 itibarıyla geçerli olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "dil",
+     "metin": "İngilizceden YDS veya e-YDS'de en az 70 puan (C düzeyi) almış olmak ya da ÖSYM'nin denk saydığı, uluslararası geçerliliği olan başka bir sınavdan bunun eşdeğeri puana sahip olmak. YÖKDİL puanı kabul edilmez.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 70,
+        "ek": "YDS, e-YDS veya ÖSYM'nin denk kabul ettiği uluslararası geçerliliği olan sınav",
+        "kodlar": [
+         "yokdil_haric"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "YDS veya e-YDS puanı, son başvuru tarihi olan 14.01.2027'den önceki 5 yıl içinde alınmış olmalıdır; başka bir eşdeğer sınavın belgesine de 14.01.2027 itibarıyla sahip olunmalıdır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adayların askerlikle ilgisi bulunmamalı; askerlik çağına gelmişlerse askerliğini yapmış, erteletmiş, muaf olmuş veya yedek sınıfa geçirilmiş olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Affa uğramış olsa bile Devletin şahsiyetine karşı suçlardan, zimmet, rüşvet, hırsızlık, dolandırıcılık, sahtecilik gibi yüz kızartıcı suçlardan, kaçakçılık (istimal ve istihlak hariç), ihaleye fesat karıştırma veya Devlet sırlarını açığa vurma suçlarından hükümlü bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Güvenlik soruşturması ve/veya arşiv araştırması yapılmış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Az tehlikeli işyerlerinde (büro, ofis, restoran) çalışanlar için gerekli işe giriş sağlık raporunu alabilecek durumda olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Seyahat engeli olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Sınavı kazananlar, Genel Sekreterin uygun göreceği Kastamonu, Çankırı veya Sinop illerinden birinde çalışmayı kabul etmiş sayılır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu 24.12.2026 - 14.01.2027 tarihleri arasında e-Devlet veya Kariyer Kapısı üzerinden, istenen belgeleri ekleyerek yapmak; elden, posta veya e-posta ile yapılan başvurular kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık lisans eğitimi veren bir yükseköğretim kurumunun İşletme, İktisat, Maliye, Kamu Yönetimi, Ekonometri, İstatistik, Siyaset Bilimi gibi bu kadro için sayılan bölümlerinden birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Uluslararası Ticaret ve İşletmecilik",
+         "Uluslararası İşletme Yönetimi",
+         "Uluslararası Ticaret ve Finans",
+         "İstatistik",
+         "İstatistik ve Bilgisayar Bilimleri",
+         "Ekonometri",
+         "Ekonomi",
+         "Ekonomi ve Finans",
+         "Siyaset Bilimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Çalışma Ekonomisi ve Endüstri İlişkileri"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2025 veya 2026 KPSS'den P1, P2 veya P3 puan türlerinin birinden en az 80 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P1",
+         "P2",
+         "P3"
+        ],
+        "en_az": 80,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık lisans eğitimi veren bir yükseköğretim kurumunun bu kadro için sayılan 12 mühendislik bölümünden (Endüstri, İşletme, Bilgisayar, Yazılım, Makine, Çevre, İnşaat, Su Ürünleri, Orman Endüstrisi, Orman, Ziraat, Jeoloji Mühendisliği) birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Makine Mühendisliği",
+         "Çevre Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Orman Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Jeoloji Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık lisans eğitimi veren bir yükseköğretim kurumunun Şehir ve Bölge Planlama bölümünden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Şehir ve Bölge Planlama"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Türk vatandaşı olmak",
+   "Kamu haklarından mahrum bulunmamak",
+   "Affa uğramış olsalar bile Devletin şahsiyetine karşı işlenen suçlarla, zimmet, ihtilas, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, inancı kötüye kullanma, dolanlı iflas gibi yüz kızartıcı veya şeref ve haysiyeti kırıcı suçtan veya istimal ve istihlak kaçakçılığı hariç kaçakçılık, resmî ihale ve alım satımlara fesat karıştırma, Devlet sırlarını açığa vurma suçlarından dolayı hükümlü bulunmamak",
+   "Güvenlik soruşturması ve/veya arşiv araştırması yapılmış olmak",
+   "Az tehlikeli işyerlerinde (bürolar, ofisler ve restoranlar) çalışanlar için gerekli işe giriş sağlık raporunu alabiliyor olmak",
+   "Askerlikle ilgisi bulunmamak, askerlik çağına gelmişse muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak",
+   "En az dört yıllık lisans eğitimi veren yükseköğretim kurumlarından veya denkliği YÖK tarafından kabul edilen yurt içi/yurt dışı yükseköğretim kurumlarından mezun olmak",
    "Son başvuru tarihi itibarıyla geçerli 2025-2026 KPSS'den ilgili puan türlerinden en az 80 puan almış olmak"
   ],
-  "notes": "Başvuru tarihleri Tablo 1'den alındı (24.12.2026 – 14.01.2027). Üç satır Tablo 2'deki bölüm grupları esas alınarak ayrıldı; her grubun kadro sayısı tabloda verildi (2, 1, 1; toplam 4). KPSS yılı 2025-2026 olarak belirtildiğinden 2026 yazıldı. YDS taban puanı 70 tüm kadrolar için geçerli."
+  "genel_iz": "2576ebb09ed0"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-12-07T07:16:49Z"
 }

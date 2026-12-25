@@ -4,7 +4,7 @@
  "institution": "MİLLİ SAVUNMA BAKANLIĞI",
  "title": "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ",
  "range": "9 Aralık - 29 Aralık",
- "read_at": "2026-12-10T06:32:26Z",
+ "read_at": "2026-12-25T16:06:48Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -43,6 +43,27 @@
      "Belge: Askerlik hizmetini tamamlamış adaylar için terhis belgesi.",
      "Sporcu branşı için: Atıcılık, Atletizm, Biatlon, Boks, Kick Boks, Kürek, Modern Pentatlon, Okçuluk, Muay Thai, Oryantiring, Taekwondo, Wushu, Tırmanma, Triatlon, Yelken ve Yüzme branşlarında federasyonların olimpik kadrolarında olan sporcu olmak veya A, B ya da C sınıfı millî sporcu belgesine sahip olmak.",
      "Belge: Sporcu branşı için millî sporcu belgesi."
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
     ]
    }
   ],
@@ -67,7 +88,226 @@
    "Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmış olmak.",
    "Başvuru şartları başvuru son günü esas alınarak (yaş, eğitim, terhis vb.) kontrol edilir."
   ],
-  "notes": "İlan bir başvuru kılavuzudur; tablo içermez, kadro sayısı ve yer belirtilmemiştir (kontenjan MSB tarafından belirlenir, ilanda yazmaz). Tek bir 'Sözleşmeli Er' kaydı çıkarıldı; count null. Ön başvuru bitişi 28 Aralık 2026 (saat 23.59), sınav ücreti (250 TL) son ödeme 29 Aralık 2026; başlangıç tarihi 'kılavuzun yayımlanmasıyla' denmiş, tarih verilmemiştir. Ek-2'de boy tablosu 164-210 cm için tam liste verilmiştir, burada örnek değerler özetlendi."
+  "notes": "İlan bir başvuru kılavuzudur; tablo içermez, kadro sayısı ve yer belirtilmemiştir (kontenjan MSB tarafından belirlenir, ilanda yazmaz). Tek bir 'Sözleşmeli Er' kaydı çıkarıldı; count null. Ön başvuru bitişi 28 Aralık 2026 (saat 23.59), sınav ücreti (250 TL) son ödeme 29 Aralık 2026; başlangıç tarihi 'kılavuzun yayımlanmasıyla' denmiş, tarih verilmemiştir. Ek-2'de boy tablosu 164-210 cm için tam liste verilmiştir, burada örnek değerler özetlendi.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Erkek olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "Askerliğini erbaş ve er olarak tamamlamış olanlar 01.01.2001 tarihinden sonra doğmuş (01.01.2026'da 25 yaşını bitirmemiş); askerliğe başlamamış veya askerliğini tamamlamamış olanlar 01.01.2001 ile 31.12.2006 tarihleri arasında doğmuş (20 yaşından gün almış ve 25 yaşını bitirmemiş) olmalıdır.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI"
+        ]
+       },
+       {
+        "alan": "dogum",
+        "degerler": [
+         "2001-01-02"
+        ],
+        "ek": "ve_sonra"
+       }
+      ],
+      [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPMADI",
+         "TECILLI",
+         "MUAF",
+         "CAGI_GELMEMIS"
+        ]
+       },
+       {
+        "alan": "dogum",
+        "degerler": [
+         "2001-01-01",
+         "2006-12-31"
+        ],
+        "ek": "arasi"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "Yaş hesabında düzeltilmemiş nüfus kaydı esas alınır; sonradan yapılan yaş düzeltmesi dikkate alınmaz.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Askerliğini tamamlamış adayların bu hizmeti erbaş ve er olarak yapmış olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Askerî okullardan ve Türk Silahlı Kuvvetlerinden her ne sebeple olursa olsun ilişiği kesilmemiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk Silahlı Kuvvetlerinde daha önce subay, astsubay, uzman jandarma, uzman erbaş veya sözleşmeli erbaş ve er olarak istihdam edilmemiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamusal hakları kullanmaktan yoksun bırakılmamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Cezası ertelenmiş, affa uğramış veya hükmün açıklanması geri bırakılmış olsa dahi; devletin güvenliğine karşı suçlardan, hırsızlık, dolandırıcılık, sahtecilik, cinsel saldırı, kaçakçılık gibi yüz kızartıcı suçlardan, firar, üste hakaret, emre itaatsizlikte ısrar gibi askerî suçlardan ve Askerî Ceza Kanununun 148. maddesindeki suçlardan mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Taksirli suçlar hariç olmak üzere bir suçtan bir ay veya daha fazla hapis cezası ile mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Terör örgütlerine veya Millî Güvenlik Kurulunca devletin millî güvenliğine karşı faaliyette bulunduğuna karar verilen yapı, oluşum ve gruplara üyeliği, mensubiyeti, iltisakı veya bunlarla irtibatı bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Terör örgütleriyle eylem birliği içinde olmamış, bu örgütlere yardım etmemiş, kamu imkân ve kaynaklarını bu örgütler için kullanmamış veya kullandırmamış, propagandalarını yapmamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Hâlen askerliğini yapmakta olup hizmetinin en az 3 aylık bölümünü tamamlamış adayların, birlik komutanlığından olumlu (en az 60 notlu) Sözleşmeli Er Olacaklar İçin Nitelik Belgesi almış olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Boyu 164-210 cm arasında olmak ve kilosu boyuna göre belirlenen sınırlar içinde bulunmak. 10 kg'lık üst sınır payı dâhil örnekler: 164 cm için 51-82 kg, 170 cm için 55-85 kg, 180 cm için 62-94 kg, 190 cm için 69-104 kg, 210 cm için 84-125 kg. Ölçüm ayakkabısız yapılır.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kilo_tablosu",
+        "degerler": [
+         "164:51-82",
+         "165:52-82",
+         "166:52-82",
+         "167:53-83",
+         "168:54-83",
+         "169:54-84",
+         "170:55-85",
+         "171:56-86",
+         "172:56-87",
+         "173:57-88",
+         "174:58-89",
+         "175:58-90",
+         "176:59-91",
+         "177:60-91",
+         "178:60-92",
+         "179:61-93",
+         "180:62-94",
+         "181:62-95",
+         "182:63-96",
+         "183:64-97",
+         "184:64-98",
+         "185:65-99",
+         "186:66-100",
+         "187:66-101",
+         "188:67-102",
+         "189:68-103",
+         "190:69-104",
+         "191:70-105",
+         "192:70-106",
+         "193:71-107",
+         "194:72-108",
+         "195:72-109",
+         "196:73-110",
+         "197:74-111",
+         "198:75-112",
+         "199:75-113",
+         "200:76-114",
+         "201:77-115",
+         "202:78-116",
+         "203:78-117",
+         "204:79-118",
+         "205:80-119",
+         "206:81-120",
+         "207:81-121",
+         "208:82-122",
+         "209:83-124",
+         "210:84-125"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı Sağlık Yeteneği Yönetmeliğinde sözleşmeli erler için aranan sağlık şartlarını taşımak ve \"Sözleşmeli Er Olur\" kararlı sağlık raporu alabilmek.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Öğrenimini kendi adına yapmış olmak veya herhangi bir kurum veya kuruluşa karşı hizmet veya tazminat yükümlülüğü bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu 28 Aralık 2026 saat 23.59'a kadar internetten yapmak ve 250 TL sınav ücretini 29 Aralık 2026 saat 23.30'a kadar yatırmak gerekir; belgesini sisteme yükleyen şehit/gazi eş ve çocukları ücret ödemez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az ilköğretim veya yurt dışındaki dengi okul mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ILKOGRETIM",
+         "ORTAOGRETIM",
+         "ONLISANS",
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
+        ],
+        "her": true
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
- "reading": 3
+ "reading": 3,
+ "okuyucu_read_at": "2026-12-10T06:32:26Z"
 }

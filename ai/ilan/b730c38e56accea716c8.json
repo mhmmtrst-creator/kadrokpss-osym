@@ -4,7 +4,7 @@
  "institution": "SİİRT ÜNİVERSİTESİ",
  "title": "DÜZELTME İLANI",
  "range": "24 Aralık - 5 Ocak",
- "read_at": "2026-12-24T07:32:18Z",
+ "read_at": "2026-12-25T16:06:48Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -129,7 +129,11 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1
+    ]
    },
    {
     "no": "2026-15",
@@ -150,7 +154,11 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     2,
+     3
+    ]
    },
    {
     "no": "2026-56 57 ve 58",
@@ -174,7 +182,14 @@
     "foreign_language_post": false,
     "vocational": true,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
    }
   ],
   "notes": "Siirt Üniversitesi düzeltme ilanı: yalnızca 2026-14, 2026-15 ve 2026-56/57/58 numaralı ilanların açıklama kısmı düzeltilmiştir. Başvurular devam etmektedir, ancak başvuru tarihleri, yöntemi ve genel şartlar bu metinde yoktur. Toplam kadro sayısı belirtilmemiştir (tablodaki adetlerin toplamı 5). Üçüncü satır 2026-56, 57 ve 58 numaralı üç ilanı tek satırda birleştirir (derece 5, adet 3). ALES türü belirtilmemiştir, yalnızca 70 puan yazılıdır. Yabancı dil sütunu boştur.",
@@ -182,6 +197,158 @@
   "talimat": 2,
   "read_at": "2026-12-24T07:46:01Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
- }
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "akademik",
+     "metin": "Sosyoloji alanında doktora yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Sosyoloji"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tepkisel sekülerleşme ile dijitalleşme ve ailenin dönüşümü konularında çalışmaları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçentlik unvanını ilgili alanda (İslam Tarihi) almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İslam Tarihi"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Haçlı seferlerinde Almanlar ve onlar tarafından kurulan şövalye tarikatları hakkında çalışmaları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Tezli yüksek lisansı, Veteriner Klinik Öncesi Bilimleri bölümünün anabilim dallarından birinde yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "belge",
+     "metin": "Ana arı yetiştiriciliği ve arıcılık eğitimi alanlarında sertifikaya sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Ana arı yetiştiriciliği sertifikası"
+        ],
+        "kimlik": [
+         []
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Arıcılık eğitimi sertifikası"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "en_az": 70
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Veteriner Fakültesi mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Veteriner"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Veteriner",
+         "Veterinerlik",
+         "Veteriner Fakültesi",
+         "Veteriner Hekimliği"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "okuyucu_read_at": "2026-12-24T07:32:18Z"
 }

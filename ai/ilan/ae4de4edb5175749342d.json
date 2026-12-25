@@ -4,7 +4,7 @@
  "institution": "GEBZE TEKNİK ÜNİVERSİTESİ",
  "title": "5 ADET ÖĞRETİM ÜYESİ ALACAK",
  "range": "21 Aralık - 5 Ocak",
- "read_at": "2026-12-21T07:31:55Z",
+ "read_at": "2026-12-25T16:06:48Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -65,7 +65,17 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
    },
    {
     "no": "20261211",
@@ -88,7 +98,16 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10
+    ]
    },
    {
     "no": "20261212",
@@ -111,7 +130,16 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     3,
+     4,
+     5,
+     6,
+     11,
+     12,
+     13
+    ]
    },
    {
     "no": "20261213",
@@ -135,7 +163,16 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     4,
+     5,
+     6,
+     14,
+     15,
+     16,
+     17
+    ]
    },
    {
     "no": "20261214",
@@ -158,7 +195,17 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     3,
+     4,
+     5,
+     6,
+     18,
+     19,
+     20,
+     21
+    ]
    }
   ],
   "notes": "Başvuru tarihleri yazılmamış; süre Resmî Gazete'de yayımlandığı tarihten itibaren 15 gün olarak belirtilmiş, bu yüzden başlangıç ve bitiş tarihi boş bırakıldı. Ön değerlendirme, sınav ve sonuç tarihleri belgede yok. İlk üç satırdaki (*) işareti İngilizce ders verebilme şartını gösterir; 20261214 satırında da (*) vardır. 20261210 satırında (*) yalnızca 20. yüzyıl mimarlığı şartının sonunda yer alıyor, ancak genel olarak satır için geçerli sayıldı. İlan 5 kadro içeriyor; başlıkta '5 ADET' yazıyor.",
@@ -166,7 +213,259 @@
   "talimat": 2,
   "read_at": "2026-12-21T07:31:55Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "akademik",
+     "metin": "Mimarlık Tarihi alanında doktora mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Mimarlık Tarihi"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Mimarlık alanında doçent unvanına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Mimarlık"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "20. yüzyıl mimarlığı ve modern mimarlık alanlarında bilimsel çalışmalar yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dilde Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmeliğin 8. maddesinin 7. fıkrası uyarınca İngilizce ders verebiliyor olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "2547 sayılı Yükseköğretim Kanununun öğretim üyeliğine atanma şartlarını ve Gebze Teknik Üniversitesi Akademik Yükseltme ve Atama Koşulları Yönergesindeki koşulları taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Kadronun asgari koşullarının sağlandığına dair Akademik Yükseltme ve Değerlendirme Kurulunun (AYDEK) olumlu görüşünü almak; AYDEK başvurusu kadro başvurusuyla aynı anda PAYS üzerinden yapılır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Belgeleri son başvuru günü mesai bitimine (17:00) kadar PAYS'a eksiksiz yüklemek ve ıslak imzalı başvuru dilekçesini aynı süre içinde ilgili birime ulaştırmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Mimarlık Bölümü lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Mimarlık"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Malzeme ve Metalurji Mühendisliği bilim/sanat alanında doçent unvanına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Malzeme ve Metalurji Mühendisliği"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Antimikrobiyal metal oksit nanoparçacıkların yeşil sentez ile üretimi konusunda uluslararası yayınlar yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Kronik yaralara karşı etkili biyomalzeme geliştirilmesi konusunda ulusal veya uluslararası destekli araştırma projelerinde yürütücü ya da araştırmacı olarak görev almış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Elektrik-Elektronik ve Haberleşme Mühendisliği alanında doçent unvanına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Elektrik-Elektronik ve Haberleşme Mühendisliği"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "RF, mikrodalga ve milimetre dalga devreleri, akıllı anten sistemleri veya elektromanyetik malzeme karakterizasyonu konularında bilimsel çalışmaları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "RF ve mikrodalga devre tasarımı, elektronik hüzme yönlendirmeli akıllı anten teknolojileri ve elektromanyetik karakterizasyon alanlarında uluslararası yayın ve araştırma projesi deneyimine sahip olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Profesör kadrosuna başvurmak için 2547 sayılı Kanunun 26. maddesi gereği doçentlik unvanını almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "2547 sayılı Kanunun 26. maddesi gereği, doçentlik unvanını aldıktan sonra en az 5 yıl kadroyla ilgili bilim alanında çalışmış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Memristör cihaz teknolojisi ve nano ölçekli manyetik malzemeler üzerine çalışmalar yapmış olmak ve bu alanda uluslararası yayınları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Fizik veya Fizik Mühendisliği Bölümü lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Fizik",
+         "Fizik Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Matematik alanında doktora yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Matematik"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Etkin sınır üretimi konusunda çalışmalar yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Başarıyla tamamlanmış bilimsel araştırma projelerinde yürütücü ve araştırmacı olarak yer almış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Matematik Bölümü lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Matematik"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-21T07:31:55Z"
 }

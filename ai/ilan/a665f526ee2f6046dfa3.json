@@ -4,7 +4,7 @@
  "institution": "İÇİŞLERİ BAKANLIĞI",
  "title": "10 STAJYER KONTROLÖR ALACAK",
  "range": "22 Mart - 26 Mart",
- "read_at": "2026-12-24T21:11:00Z",
+ "read_at": "2026-12-25T16:06:48Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 10,
@@ -46,6 +46,16 @@
      "En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden veya bunlara denkliği yetkili makamlarca kabul edilen yurt içi ve yurt dışındaki öğrenim kurumlarından birisini bitirmiş olmak"
     ],
     "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
     "departments_ilan": [
      "Hukuk Fakültesi",
      "Siyasal Bilgiler Fakültesi",
@@ -68,16 +78,111 @@
   "general_conditions": [
    "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesinin (A) fıkrasında sayılan şartları taşımak",
    "2025-2026 yıllarına ait KPSS P9 puan türünden en az 70 puan almış olmak",
-   "Giriş (sözlü) sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 tarihinden sonra doğanlar)"
+   "Giriş (sözlü) sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 tarihinden sonra doğanlar)",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
   ],
-  "notes": "Sözlü sınav 05 Mayıs 2027'de Ankara'da yapılacak. İlanda KPSS yılı olarak '2025-2026 yılları' yazıldığından kpss_year boş bırakıldı. Kadro yeri olarak yalnızca İçişleri Bakanlığı merkez teşkilatı ve sınav yeri Ankara belirtilmiştir. KPSSP(9) puanı en az 70 olanlar arasından kadro sayısının en fazla dört katı aday sözlü sınava alınır."
+  "notes": "Sözlü sınav 05 Mayıs 2027'de Ankara'da yapılacak. İlanda KPSS yılı olarak '2025-2026 yılları' yazıldığından kpss_year boş bırakıldı. Kadro yeri olarak yalnızca İçişleri Bakanlığı merkez teşkilatı ve sınav yeri Ankara belirtilmiştir. KPSSP(9) puanı en az 70 olanlar arasından kadro sayısının en fazla dört katı aday sözlü sınava alınır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinin (A) fıkrasındaki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak, askerlikle ilgisi bulunmamak, görevini yapmasına engel akıl hastalığı olmamak gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Denk bir yurt içi veya yurt dışı öğretim kurumundan mezun olanların, öğrenimlerinin denkliğini gösteren belgeye sahip olması ve bunu başvuruda e-Devlet üzerinden yüklemesi gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "yas",
+     "metin": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü (01.01.2027) itibarıyla 35 yaşını doldurmamış olmak; yani 01.01.1992 tarihinden sonra doğmuş olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-02"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2025 veya 2026 yılına ait KPSS'den P9 puan türünde en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P9"
+        ],
+        "en_az": 70,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "KPSS P9 puanının, giriş (sözlü) sınavının yapıldığı dönemde (05.05.2027) geçerli olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu 22-26 Mart 2027 tarihleri arasında, en geç 26 Mart 2027 saat 16.00'ya kadar e-Devlet veya Kariyer Kapısı üzerinden, istenen belgeleri eksiksiz yükleyerek tamamlamak; posta ile veya şahsen başvuru kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Gerçeğe aykırı beyanda bulunmamış olmak ve atanma şartlarını taşıyıp kaybetmemiş olmak; aksi hâlde aday sınava alınmaz, sınavı veya ataması iptal edilir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden veya bunlara denkliği yetkili makamlarca kabul edilen yurt içi ya da yurt dışı öğrenim kurumlarından birini bitirmiş olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Hukuk",
+         "Siyasal Bilgiler Fakültesi",
+         "İktisat Fakültesi",
+         "İşletme Fakültesi",
+         "İktisadi ve İdari Bilimler Fakültesi"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-24T21:10:59Z",
  "sozluk": {
   "tarih": "2026-12-25",
   "cevrilen_satir": 1,
   "geri_donulen": [],
-  "olu": []
- },
- "okuyucu_read_at": "2026-12-24T21:10:59Z"
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesinin (A) fıkrasında sayılan şartları taşımak",
+   "2025-2026 yıllarına ait KPSS P9 puan türünden en az 70 puan almış olmak",
+   "Giriş (sözlü) sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 tarihinden sonra doğanlar)"
+  ],
+  "genel_iz": "d47bd4732f97"
+ }
 }

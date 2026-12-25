@@ -4,7 +4,7 @@
  "institution": "MARDİN ARTUKLU ÜNİVERSİTESİ",
  "title": "2 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "15 Aralık - 29 Aralık",
- "read_at": "2026-12-21T11:15:09Z",
+ "read_at": "2026-12-25T16:06:48Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -86,6 +86,25 @@
      "cutoff": null,
      "instead": null
     },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
     "other_conditions_ilan": [
      "Belge: Tespihçilik Ustalık Yeterlilik Belgesi",
      "İlgili alanda Yükseköğretim Kurumlarında eğitmenlik yaptığını belgelemek.",
@@ -95,7 +114,16 @@
      "kalip": [
       "belge-adi"
      ]
-    }
+    },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    }
   ],
   "general_conditions": [
@@ -110,19 +138,180 @@
    "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
    "Yurtdışında eğitim görenlerin mezuniyet belgelerinin denkliği ilgili makamlarca onaylanmış olmak.",
    "Şartlarda belirtilen belge ve sertifikalara ilanın Resmi Gazete'de yayımlandığı tarihten önce sahip olmak.",
-   "Sözleşme yapmaya hak kazanan adaylar sözleşmede belirtilen görev yerinde ikamet etmek zorundadır."
+   "Sözleşme yapmaya hak kazanan adaylar sözleşmede belirtilen görev yerinde ikamet etmek zorundadır.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
   ],
-  "notes": "Telkari Ustası pozisyonu KPSS'den muaf olup sadece mesleki uygulama sınavına tabidir. Telkari Ustası için 5 yıl tecrübe 1800 gün (5x360) olarak yazıldı. Telkari Ustası için eğitim düzeyi belirtilmemiştir. Her iki pozisyonda 'ilgili alanda Yükseköğretim Kurumlarında eğitmenlik yaptığını belgelemek' şartı özel şartlar bölümünde geçmekte, başvuru tablosunda yer almamaktadır; her iki pozisyona da eklenmiştir. Başvuru tarihleri 2026-12-15 ile 2026-12-29 arasındadır (ilanda yıl 2026 olarak geçmektedir)."
+  "notes": "Telkari Ustası pozisyonu KPSS'den muaf olup sadece mesleki uygulama sınavına tabidir. Telkari Ustası için 5 yıl tecrübe 1800 gün (5x360) olarak yazıldı. Telkari Ustası için eğitim düzeyi belirtilmemiştir. Her iki pozisyonda 'ilgili alanda Yükseköğretim Kurumlarında eğitmenlik yaptığını belgelemek' şartı özel şartlar bölümünde geçmekte, başvuru tablosunda yer almamaktadır; her iki pozisyona da eklenmiştir. Başvuru tarihleri 2026-12-15 ile 2026-12-29 arasındadır (ilanda yıl 2026 olarak geçmektedir).",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "Türkiye Cumhuriyeti vatandaşı olmak ve kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak; affa uğramış olsa bile devletin güvenliğine ve anayasal düzene karşı suçlar ile zimmet, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, kaçakçılık gibi suçlardan mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak: askerlik çağına gelmemiş, askerliğini yapmış, muaf, ertelenmiş (tecilli) veya yedek sınıfa geçirilmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Sözleşme yapmaya hak kazananlar hakkında yapılacak güvenlik soruşturması/arşiv araştırmasının olumlu sonuçlanması.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kanun hükmünde kararname (KHK) ile kamu görevinden çıkarılmamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "emekli_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Yurt dışında eğitim görenlerin mezuniyet belgelerinin denkliği ilgili makamlarca onaylanmış olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Daha önce 4/B'li çalışırken sözleşmesi aykırılık nedeniyle feshedilen veya istisnalar dışında sözleşmesini tek taraflı fesheden adayların, fesih tarihinden itibaren bir yıl beklemiş olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Yalnızca tek bir unvan için başvuru yapmak; birden fazla ilan numarasına başvuranların bütün başvuruları geçersiz sayılır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu 15/12/2026 - 29/12/2026 (saat 13:00) arasında Kariyer Kapısı'ndan yapmak ve \"Aday Başvuru Bilgileri\" dokümanını en geç 05/01/2027 saat 17:00'ye kadar Rektörlük Genel Evrak Birimine şahsen elden teslim etmek; posta kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "belge",
+     "metin": "Başvuru için istenen belge ve sertifikalara, ilanın Resmî Gazete'de yayımlandığı tarihten önce sahip olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 KPSS P94 puan türünden en az 60 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 60,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Tespihçilik Ustalık Yeterlilik Belgesine sahip olmak.",
+     "sinif": "kontrol",
+     "yollar": [
+      [
+       {
+        "alan": "belge"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Tespihçilikle ilgili alanda yükseköğretim kurumlarında eğitmenlik yaptığını belgelemek.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Tespih imalatı ve işlenmesi alanında en az 3 yıl mesleki tecrübeye sahip olmak ve bunu barkodlu SGK Hizmet Dökümü veya Çalışma Belgesi ile belgelemek.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Tespih imalatı ve işlenmesi"
+        ],
+        "en_az": 1080,
+        "isler": [
+         "diger"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Herhangi bir ortaöğretim (lise) mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "her": true,
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-15T07:17:48Z",
  "sozluk": {
-  "tarih": "2026-12-21",
+  "tarih": "2026-12-25",
   "cevrilen_satir": 0,
   "geri_donulen": [],
   "olu": [],
   "kalip": [
    1
-  ]
- },
- "okuyucu_read_at": "2026-12-15T07:17:48Z"
+  ],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Türkiye Cumhuriyeti vatandaşı olmak.",
+   "Her kadro için belirlenmiş öğrenim şartlarını taşımak.",
+   "Kamu haklarından mahrum bulunmamak.",
+   "Türk Ceza Kanunu'nun 53. maddesindeki süreler geçmiş veya affa uğramış olsa bile; kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak; devletin güvenliğine karşı suçlar, Anayasal düzene ve işleyişine karşı suçlar, zimmet, irtikap, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkum olmamak.",
+   "Erkek adaylar için askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak veya askerlik çağına gelmişse muvazzaf askerlik hizmetini yapmış, ertelenmiş ya da yedek sınıfa geçirilmiş olmak.",
+   "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+   "Güvenlik soruşturması/arşiv araştırması sonucu olumlu olmak.",
+   "KHK ile kamu görevinden çıkarılmamış olmak.",
+   "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+   "Yurtdışında eğitim görenlerin mezuniyet belgelerinin denkliği ilgili makamlarca onaylanmış olmak.",
+   "Şartlarda belirtilen belge ve sertifikalara ilanın Resmi Gazete'de yayımlandığı tarihten önce sahip olmak.",
+   "Sözleşme yapmaya hak kazanan adaylar sözleşmede belirtilen görev yerinde ikamet etmek zorundadır."
+  ],
+  "genel_iz": "4562084d17aa"
+ }
 }

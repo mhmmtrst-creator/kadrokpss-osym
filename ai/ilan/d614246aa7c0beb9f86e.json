@@ -4,7 +4,7 @@
  "institution": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
  "title": "6 ÖĞRETİM ELEMANI ALACAK",
  "range": "21 Aralık - 4 Ocak",
- "read_at": "2026-12-20T21:02:08Z",
+ "read_at": "2026-12-25T16:06:49Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 6,
@@ -64,7 +64,21 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 35,
-    "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+    "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
    },
    {
     "no": "ÖE2026/3-2",
@@ -90,7 +104,21 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 35,
-    "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+    "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     12,
+     13,
+     14
+    ]
    },
    {
     "no": "ÖE2026/3-3",
@@ -116,7 +144,21 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 35,
-    "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+    "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     15,
+     16
+    ]
    },
    {
     "no": "ÖE2026/3-4",
@@ -139,7 +181,21 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     12,
+     17,
+     18,
+     19,
+     20
+    ]
    },
    {
     "no": "ÖE2026/3-5",
@@ -163,7 +219,24 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     12,
+     17,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26
+    ]
    },
    {
     "no": "ÖE2026/3-6",
@@ -191,7 +264,20 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     12,
+     17,
+     27,
+     28
+    ]
    }
   ],
   "notes": "Başvuru bitiş saati ilanda yazılı değil. Başvuru bitiş tarihi 04.01.2027. Taramada bazı yerler okunaklı değil; ALES puan türü belirtilmemiş. Genel şartlarda 35 yaş sınırı yalnızca Araştırma Görevlisi kadrosu için geçerlidir. Yabancı dil puanları satırlarda belirtilen değerlerdir (85 veya 65). Öğretim Görevlisi (DV)* satırındaki yıldız (*) açıklaması okunamadı; (UB)/(DV) ibareleri ilanda açıklanmamıştır. ÖE2026/3-5 satırında 'Yabancı Dil Olarak Türkçe Öğretimi' sertifikası istendiği için yabancı dil kadrosu olarak işaretlenmedi.",
@@ -199,7 +285,492 @@
   "talimat": 2,
   "read_at": "2026-12-20T21:02:08Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel memurluk şartlarını (vatandaşlık, kamu haklarından mahrum olmama, mahkûmiyet bulunmaması gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "yas",
+     "metin": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü (1 Ocak 2027) itibarıyla 35 yaşını doldurmamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 34,
+        "gun": "2027-01-01"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten en az 70 puan almış olmak veya ALES muafiyetinden yararlanmak (doktora, sanatta yeterlik veya uzmanlık eğitimini tamamlamış olanlar ile öğretim elemanı olarak çalışan veya çalışmış olanlar).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES muafiyetinden yararlanmayanların ALES puanı, kadronun alanıyla ilgili puan türünden (sayısal, sözel veya eşit ağırlık) olmalıdır; ilanda türün adı yazılmamıştır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES muafiyetinden yararlanmayanların ALES puanı son beş yıl içinde alınmış olmalıdır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yabancı dil sınavından en az 85 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 85
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Araştırma görevlisi kadrolarına başvuranlar tezli yüksek lisans, doktora veya sanatta yeterlik öğrencisi olmalıdır.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar askerliğini yapmış (terhis), tecilli veya askerlikten muaf olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Adaylar aynı ilan döneminde, şartlarını taşıdıkları yalnız bir kadroya başvurabilir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Yurt dışından alınmış diplomaların denkliği Yükseköğretim Kurulu Başkanlığınca onaylanmış olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Matematik alanında tezli yüksek lisans yapıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Matematik"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Matematik Bölümü lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Matematik"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yabancı dil sınavından en az 65 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 65
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Özel Hukuk alanında tezli yüksek lisans yapıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Özel Hukuk"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Hukuk Fakültesi lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Hukuk"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "İşletme veya Pazarlama alanlarından birinde tezli yüksek lisans yapıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İşletme",
+         "Pazarlama"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "İşletme Bölümü lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İşletme"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Öğretim görevlisi kadrolarına başvuranlar en az tezli yüksek lisans derecesine sahip olmalı veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmalıdır.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Veterinerlik",
+         "Veteriner Fakültesi",
+         "Veteriner Hekimliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Tezli yüksek lisans, İletişim Fakültesi lisans programlarının alanlarından birinde yapılmış olmalıdır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "İletişim Fakültesi lisans programlarının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İletişim Fakültesi"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Türk Dili ve Edebiyatı veya Türk Edebiyatı alanında tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Türk Dili ve Edebiyatı",
+         "Türk Edebiyatı"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Türk Dili ve Edebiyatı veya Türk Edebiyatı alanında doktora yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Türk Dili ve Edebiyatı",
+         "Türk Edebiyatı"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Yabancı Dil Olarak Türkçe Öğretimi sertifikasına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Yabancı Dil Olarak Türkçe Öğretimi sertifikası"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yükseköğretim kurumlarında en az 2 yıl ders verme tecrübesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında ders verme"
+        ],
+        "en_az": 720,
+        "isler": [
+         "egitim"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "En az 2 yıllık ders verme tecrübesi yükseköğretim kurumlarında (üniversite, yüksekokul gibi) kazanılmış olmalıdır; okul veya kurslardaki öğretmenlik yeterli değildir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında ders verme"
+        ],
+        "en_az": 720,
+        "isler": [
+         "egitim"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Türk Dili ve Edebiyatı lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Türk Dili ve Edebiyatı"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Bilgisayar, yazılım, yapay zekâ veya elektrik-elektronik mühendisliği, bilgisayar bilimleri ya da bilgisayar ve öğretim teknolojileri eğitimi alanlarının birinde tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Bilgisayar ve Öğretim Teknolojileri Eğitimi",
+         "Bilgisayar Bilimleri",
+         "Yapay Zekâ Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Bilgisayar, yazılım, yapay zekâ veya elektrik-elektronik mühendisliği, bilgisayar bilimleri ya da bilgisayar ve öğretim teknolojileri eğitimi lisans programlarının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Bilgisayar ve Öğretim Teknolojileri Eğitimi",
+         "Bilgisayar Bilimleri",
+         "Yapay Zekâ Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-20T21:02:08Z"
 }

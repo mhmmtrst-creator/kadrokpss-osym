@@ -4,7 +4,7 @@
  "institution": "BURSA TEKNİK ÜNİVERSİTESİ",
  "title": "1 ÖĞRETİM ÜYESİ ALACAK",
  "range": "18 Aralık - 1 Ocak",
- "read_at": "2026-12-19T22:34:13Z",
+ "read_at": "2026-12-25T16:06:48Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 1,
@@ -58,7 +58,13 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3
+    ]
    }
   ],
   "notes": "Tabloda K/D sütunu 3 (kadro derecesi), Ad sütunu 1 (adet). Ön değerlendirme, sınav ve sonuç tarihleri ilanda yazılmamıştır. Başvuru süresi ilanda Resmî Gazete'den 15 gün olarak da belirtilmiştir; tarihler ilandaki başlama ve bitiş tarihlerinden alınmıştır. Rektörlük gerekli gördüğü takdirde ilanın her aşamasını iptal edebilir.",
@@ -66,7 +72,50 @@
   "talimat": 2,
   "read_at": "2026-12-19T22:34:13Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "akademik",
+     "metin": "Doçentlik unvanını Uluslararası İlişkiler alanında almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Uluslararası İlişkiler"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Orta Doğu, İran, İsrail, Jeopolitik ve Türk Dış Politikası konularında çalışmalar yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartlar ile 2547 ve 2914 sayılı kanunlarda ve ilgili yönetmeliklerde öğretim üyeliği için aranan şartları taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Bursa Teknik Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi'ndeki ölçütleri sağlamak.",
+     "sinif": "bilgi"
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-19T22:34:13Z"
 }

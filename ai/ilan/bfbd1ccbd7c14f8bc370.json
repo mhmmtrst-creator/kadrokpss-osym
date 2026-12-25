@@ -4,7 +4,7 @@
  "institution": "ORMAN GENEL MÜDÜRLÜĞÜ",
  "title": "76 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "14 Aralık - 28 Aralık",
- "read_at": "2026-12-14T12:18:05Z",
+ "read_at": "2026-12-25T16:06:48Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 76,
@@ -44,7 +44,34 @@
      "Aktif örgün yükseköğretim öğrencisi olmamak.",
      "İlanda belirtilen öğrenim düzeyinin üstünde bir öğrenim programından mezun olmamak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": null,
@@ -77,7 +104,34 @@
      "Aktif örgün yükseköğretim öğrencisi olmamak.",
      "İlanda belirtilen öğrenim düzeyinin üstünde bir öğrenim programından mezun olmamak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     15,
+     16,
+     17
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    }
   ],
   "general_conditions": [
@@ -91,9 +145,231 @@
    "Son başvuru tarihi itibarıyla yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak.",
    "Son başvuru tarihi itibarıyla ilanda belirtilen öğrenim düzeyinin üstünde bir öğrenim programından mezun olmamak.",
    "Adaylar yalnızca kendi cinsiyetleri için ilan edilen pozisyona başvurabilir.",
+   "Ankara ilinde istihdam edilecek; sözleşmeli personel sağlık ve can güvenliği sebepleri hariç üç yıl süreyle başka bir yere atanamaz.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
+  ],
+  "notes": "İlan 70 erkek ve 6 kadın olmak üzere iki kadro satırı içerir; yedek kontenjan ayrıca (70 erkek, 6 kadın) belirtilmiştir ve kadro sayısına eklenmemiştir. Yaş şartı 29/12/1991 ve sonrası doğumlu olmak şeklinde yazılmıştır (alt/üst yaş sınırı yerine doğum tarihi).",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları taşımak: kamu haklarından mahrum olmamak, memuriyete engel mahkûmiyeti bulunmamak, erkekler için askerlikle ilişiği olmamak ve görevini yapmasına engel akıl hastalığı bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılında yapılan Ortaöğretim KPSS (B) grubu sınavının P94 puan türünden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 70,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Daha önce 4/B sözleşmeli personel olarak çalışırken sözleşmesi sona erenler, yeniden sözleşmeli olarak işe alınmaya ilişkin bekleme süresi kurallarına ve istisnalarına uygun durumda olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kanun Hükmünde Kararname (KHK) ile kamu görevinden çıkarılmamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Yapılacak güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrencilik",
+     "metin": "Son başvuru tarihi olan 28.12.2026 itibarıyla bir yükseköğretim kurumunda aktif örgün eğitim öğrencisi olarak kaydı bulunmamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ogrenci_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun'un 10. maddesinde özel güvenlik görevlileri için aranan şartları (vatandaşlık, yaş, öğrenim, sabıka, sağlık ve özel güvenlik eğitimi gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "belge",
+     "metin": "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Silahlı Özel Güvenlik Görevlisi Kimlik Kartı"
+        ],
+        "kimlik": [
+         [
+          "ogg_silahli"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Silahlı özel güvenlik kimlik kartı son başvuru tarihi olan 28.12.2026'da geçerli olmalıdır; bu tarihten sonra alınan veya yenilenen kartlar kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "7 gün 24 saat esasına göre vardiyalı düzende, kapalı ve açık alanlarda çalışmasına engel bir durumu bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Koruma ve güvenlik görevlisi olarak çalışmasına engel sağlık sorunu bulunmamak; atanmaya hak kazananlardan kulak burun boğaz, göz, ortopedi ve ruh sağlığı muayenelerini içeren sağlık kurulu raporu istenir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Erkek adayların boyu en az 170 cm olmalıdır.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "boy",
+        "en_az": 170
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Kilo, boyun santimetre olarak 100'ün üzerindeki kısmından en çok 20 kg fazla veya 20 kg az olabilir (örneğin 175 cm boy için 55-95 kg, 170 cm boy için 50-90 kg).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kilo_farki",
+        "en_az": -20,
+        "en_cok": 20
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "29.12.1991 veya daha sonraki bir tarihte doğmuş olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1991-12-29"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Bu pozisyona yalnızca erkek adaylar başvurabilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Lise veya dengi bir okulun herhangi bir alanından mezun olmak; son başvuru tarihi olan 28.12.2026 itibarıyla önlisans, lisans gibi daha üst bir programdan mezun olmamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "her": true,
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Kadın adayların boyu en az 160 cm olmalıdır.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "boy",
+        "en_az": 160
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Bu pozisyona yalnızca kadın adaylar başvurabilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinin birinci fıkrasının (A) bendinin (4), (5), (6) ve (7) numaralı alt bentlerinde belirtilen şartları taşımak.",
+   "2026 yılında yapılan Ortaöğretim KPSS (B) grubu KPSSP94 puan türünden en az 70 puan almış olmak.",
+   "Son başvuru tarihi itibarıyla ilanda belirtilen genel ve özel şartların tamamını taşımak; diploma, sertifika ve diğer belgeler son başvuru tarihi itibarıyla temin edilmiş ve geçerli olmak.",
+   "657 sayılı Kanun'un 4'üncü maddesinin (B) fıkrası kapsamında sözleşmeli çalışırken hizmet sözleşmesi sona erenler hakkında Esasların ek 1'inci maddesinin üçüncü ve dördüncü fıkralarındaki hükümler uygulanır; istisna kapsamında olmayanların ataması yapılmaz.",
+   "Kanun Hükmünde Kararname ile kamu görevinden çıkarılmamış olmak.",
+   "Güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması.",
+   "Ortaöğretim kurumlarının (lise ve dengi) herhangi bir alanından mezun olmak.",
+   "Son başvuru tarihi itibarıyla yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak.",
+   "Son başvuru tarihi itibarıyla ilanda belirtilen öğrenim düzeyinin üstünde bir öğrenim programından mezun olmamak.",
+   "Adaylar yalnızca kendi cinsiyetleri için ilan edilen pozisyona başvurabilir.",
    "Ankara ilinde istihdam edilecek; sözleşmeli personel sağlık ve can güvenliği sebepleri hariç üç yıl süreyle başka bir yere atanamaz."
   ],
-  "notes": "İlan 70 erkek ve 6 kadın olmak üzere iki kadro satırı içerir; yedek kontenjan ayrıca (70 erkek, 6 kadın) belirtilmiştir ve kadro sayısına eklenmemiştir. Yaş şartı 29/12/1991 ve sonrası doğumlu olmak şeklinde yazılmıştır (alt/üst yaş sınırı yerine doğum tarihi)."
+  "genel_iz": "d44647bfca01"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-12-14T12:18:05Z"
 }

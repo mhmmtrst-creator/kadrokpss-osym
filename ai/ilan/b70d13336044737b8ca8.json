@@ -4,7 +4,7 @@
  "institution": "MİLLİ SAVUNMA BAKANLIĞI",
  "title": "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ",
  "range": "9 Aralık - 29 Aralık",
- "read_at": "2026-12-19T09:00:09Z",
+ "read_at": "2026-12-25T16:06:48Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -52,7 +52,37 @@
      "kalip": [
       "boy"
      ]
-    }
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ]
    },
    {
     "code": null,
@@ -93,7 +123,37 @@
      "kalip": [
       "boy"
      ]
-    }
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28
+    ]
    }
   ],
   "general_conditions": [
@@ -123,7 +183,296 @@
    "İlköğretim mezunları yalnızca Piyade/Komando Branşına, en az lise mezunları her iki branşa (Piyade/Komando ve Genel Sınıflar) başvurabilir.",
    "Boy ve kilo Ek-2 standartları içinde olmalıdır: 164 cm: 51-72 kg; 165 cm: 52-72 kg; 166 cm: 52-72 kg; 167 cm: 53-73 kg; 168 cm: 54-73 kg; 169 cm: 54-74 kg; 170 cm: 55-75 kg; 171 cm: 56-76 kg; 172 cm: 56-77 kg; 173 cm: 57-78 kg; 174 cm: 58-79 kg; 175 cm: 58-80 kg; 176 cm: 59-81 kg; 177 cm: 60-81 kg; 178 cm: 60-82 kg; 179 cm: 61-83 kg; 180 cm: 62-84 kg; 181 cm: 62-85 kg; 182 cm: 63-86 kg; 183 cm: 64-87 kg; 184 cm: 64-88 kg; 185 cm: 65-89 kg; 186 cm: 66-90 kg; 187 cm: 66-91 kg; 188 cm: 67-92 kg; 189 cm: 68-93 kg; 190 cm: 69-94 kg; 191 cm: 70-95 kg; 192 cm: 70-96 kg; 193 cm: 71-97 kg; 194 cm: 72-98 kg; 195 cm: 72-99 kg; 196 cm: 73-100 kg; 197 cm: 74-101 kg; 198 cm: 75-102 kg; 199 cm: 75-103 kg; 200 cm: 76-104 kg; 201 cm: 77-105 kg; 202 cm: 78-106 kg; 203 cm: 78-107 kg; 204 cm: 79-108 kg; 205 cm: 80-109 kg; 206 cm: 81-110 kg; 207 cm: 81-111 kg; 208 cm: 82-112 kg; 209 cm: 83-114 kg; 210 cm: 84-115 kg (alt-üst sınır)."
   ],
-  "notes": "Kılavuzda kadro/kontenjan sayısı verilmemiştir; iki branş (Piyade/Komando ve Genel Sınıflar) metinden çıkarılmış, sayılar null bırakılmıştır. Şemada 'ilköğretim' seviyesi yok; Piyade/Komando için 'en az ilköğretim' şartı ORTAOGRETIM ve üstü olarak yazıldı, asıl şart other_conditions'ta belirtildi. Başvuru başlangıç tarihi 'kılavuzun yayımlanmasıyla' olarak belirtilmiş, tarih verilmemiştir. Ön başvuru son günü 28 Aralık 2026, sınav ücreti (250 TL) son ödeme günü 29 Aralık 2026'dır (belgede yazıldığı gibi). KPSS istenmemektedir."
+  "notes": "Kılavuzda kadro/kontenjan sayısı verilmemiştir; iki branş (Piyade/Komando ve Genel Sınıflar) metinden çıkarılmış, sayılar null bırakılmıştır. Şemada 'ilköğretim' seviyesi yok; Piyade/Komando için 'en az ilköğretim' şartı ORTAOGRETIM ve üstü olarak yazıldı, asıl şart other_conditions'ta belirtildi. Başvuru başlangıç tarihi 'kılavuzun yayımlanmasıyla' olarak belirtilmiş, tarih verilmemiştir. Ön başvuru son günü 28 Aralık 2026, sınav ücreti (250 TL) son ödeme günü 29 Aralık 2026'dır (belgede yazıldığı gibi). KPSS istenmemektedir.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Yalnızca erkek adaylar başvurabilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "1 Ocak 2026 itibarıyla 27 yaşını bitirmemiş olmak, yani 1 Ocak 1999 veya daha sonra doğmuş olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1999-01-01"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Askerlik görevini yapıyor olmak, terhis olmuş olmak veya muvazzaflık hizmetinden muaf tutulmuş olmak gerekir; askerliğini hâlen yapmakta olanlar da başvurabilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Askerlikten muaf olanların muafiyeti, 7179 sayılı Askeralma Kanunu'nun 42'nci maddesinde sayılan muvazzaflık hizmetinden muaf tutulma hâllerinden olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Öğrenimini yurt dışında bitirenlerin diplomalarının denkliği onaylanmış olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Askerlik hizmetini yapmakta iken başvuranlar, birliklerinden “Uzman Erbaş Olur” kanaatli ve en az 80 puanlı nitelik belgesi almış olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Son başvuru tarihi itibarıyla sözleşmesi devam eden sözleşmeli erbaş ve erler başvuramaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kamu_gorevlisi_degil",
+        "degerler": [
+         "SOZLESMELI"
+        ],
+        "ek": "sözleşmesi devam eden sözleşmeli erbaş/erler"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Askerî okullar, Jandarma ve Sahil Güvenlik Akademisi ile Jandarma ve Sahil Güvenlik eğitim komutanlıklarından herhangi bir sebeple çıkmamış veya çıkarılmamış olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Diğer okullardan disiplinsizlik nedeniyle çıkarılmamış olmak ve ortaöğretimde örgün öğretim dışına çıkarma cezası almamış olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "TSK, Jandarma veya Sahil Güvenlik'te muvazzaf/sözleşmeli subay veya astsubay, uzman jandarma, uzman erbaş ya da bunların adayı olarak görev yapmıyor olmak ve bu görevlerden daha önce ayrılmamış veya çıkarılmamış olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Her ne sebeple olursa olsun sözleşmesi feshedilerek Türk Silahlı Kuvvetleri ile ilişiği kesilen uzman erbaşlar tekrar alınmaz.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Devlet memurluğundan veya kamu görevinden herhangi bir nedenle çıkarılmamış olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Sözleşmeli erbaş/er veya bunların adayı iken sözleşmesi kendi kusuru nedeniyle idarece feshedilmemiş olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Taksirli suçlar dışındaki suçlardan 30 günden fazla, taksirli suçlardan 6 ay veya daha fazla hürriyeti bağlayıcı cezaya mahkûm edilmemiş olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Ceza ertelenmiş, affa uğramış veya hükmün açıklanması geri bırakılmış olsa bile Devletin şahsiyetine karşı suçlardan, hırsızlık, dolandırıcılık, zimmet, rüşvet, sahtecilik gibi yüz kızartıcı suçlardan, kaçakçılık ve ihaleye fesat suçlarından mahkûm olmamak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Firar, amir veya üste fiilen taarruz, emre itaatsizlikte ısrar, üste hakaret, mukavemet, fesat, isyan ve Askeri Ceza Kanunu'nun 148'inci maddesindeki suçlardan, hükmün açıklanması geri bırakılmış olsa bile hapis veya adli para cezası almamış olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "TSK, Jandarma ve Sahil Güvenlik'in manevi şahsiyetine gölge düşürmemiş, askerliğin şeref ve haysiyetiyle bağdaşmayan eylemlerde bulunmamış, yasa dışı, siyasi, yıkıcı ve bölücü görüşleri benimsememiş olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Toplumca tasvip edilmeyen ve uygun görülmeyen kazanç yollarında çalışmamış ve hâlen çalışmıyor olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Terör örgütlerine veya Devletin millî güvenliğine karşı faaliyette bulunan yapı, oluşum veya gruplara üyeliği, mensubiyeti, iltisakı veya irtibatı olmamak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Silah taşımaya veya silahlı görev yapmaya hukuki bir engeli bulunmamak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Alkol, uyuşturucu veya uyarıcı madde kullanımı nedeniyle tedavi görmemiş ve görmüyor olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Sevk edilecek yetkili hastaneden “Uzman Erbaş Olur” kararlı sağlık kurulu raporu almak ve branşın gerektirdiği sağlık koşullarını karşılamak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Boy, ayakkabısız ölçümde en az 164 cm, en çok 210 cm olmalıdır.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "boy",
+        "en_az": 164,
+        "en_cok": 210
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Kilo, boya göre belirlenen alt ve üst sınırlar içinde olmalıdır (örneğin 164 cm için 51-72 kg, 170 cm için 55-75 kg, 180 cm için 62-84 kg, 190 cm için 69-94 kg).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kilo_tablosu",
+        "degerler": [
+         "164:51-72",
+         "165:52-72",
+         "166:52-72",
+         "167:53-73",
+         "168:54-73",
+         "169:54-74",
+         "170:55-75",
+         "171:56-76",
+         "172:56-77",
+         "173:57-78",
+         "174:58-79",
+         "175:58-80",
+         "176:59-81",
+         "177:60-81",
+         "178:60-82",
+         "179:61-83",
+         "180:62-84",
+         "181:62-85",
+         "182:63-86",
+         "183:64-87",
+         "184:64-88",
+         "185:65-89",
+         "186:66-90",
+         "187:66-91",
+         "188:67-92",
+         "189:68-93",
+         "190:69-94",
+         "191:70-95",
+         "192:70-96",
+         "193:71-97",
+         "194:72-98",
+         "195:72-99",
+         "196:73-100",
+         "197:74-101",
+         "198:75-102",
+         "199:75-103",
+         "200:76-104",
+         "201:77-105",
+         "202:78-106",
+         "203:78-107",
+         "204:79-108",
+         "205:80-109",
+         "206:81-110",
+         "207:81-111",
+         "208:82-112",
+         "209:83-114",
+         "210:84-115"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Ön başvuru 28 Aralık 2026 saat 23.59'a kadar internetten yapılmalı, 250 TL sınav ücreti 29 Aralık 2026 saat 23.30'a kadar yatırılmalıdır; belgesini sisteme yükleyen şehit/gazi eş ve çocukları ücret ödemez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Piyade/Komando Branşı için en az ilköğretim okulu veya yurt dışındaki dengi okul mezunu olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ILKOGRETIM",
+         "ORTAOGRETIM",
+         "ONLISANS",
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
+        ],
+        "her": true
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Genel Sınıflar için en az lise ve dengi okul mezunu veya yurt dışındaki dengi okul mezunu olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM",
+         "ONLISANS",
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
+        ],
+        "her": true
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
  "sozluk": {

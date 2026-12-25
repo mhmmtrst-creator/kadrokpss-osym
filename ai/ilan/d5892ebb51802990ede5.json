@@ -4,7 +4,7 @@
  "institution": "NECMETTİN ERBAKAN ÜNİVERSİTESİ",
  "title": "1 ARAŞTIRMA GÖREVLİSİ ALACAK",
  "range": "21 Aralık - 5 Ocak",
- "read_at": "2026-12-21T06:01:45Z",
+ "read_at": "2026-12-25T16:06:49Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 1,
@@ -72,7 +72,18 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 35,
-    "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+    "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
    }
   ],
   "notes": "Başvuru başlangıç tarihi ve son gün saati belgede yazılı değil (ilanın Resmî Gazete'de yayımlandığı tarihten itibaren). ALES türü belirtilmemiş. Tabloda ALES 75 ve Y. Dil 80 yazıyor; dipnota göre Senato kararına göre uygulanacak.",
@@ -80,7 +91,132 @@
   "talimat": 2,
   "read_at": "2026-12-21T06:01:45Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "akademik",
+     "metin": "Psikiyatri Hemşireliği, Ruh Sağlığı ve Hastalıkları Hemşireliği veya Hemşirelik (Ruh Sağlığı ve Hastalıkları) alanında hâlen tezli yüksek lisans öğrencisi olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Psikiyatri Hemşireliği",
+         "Ruh Sağlığı ve Hastalıkları Hemşireliği",
+         "Hemşirelik (Ruh Sağlığı ve Hastalıkları)"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü (01.01.2027) itibarıyla 35 yaşını doldurmamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 34,
+        "gun": "2027-01-01"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten en az 75 puan almış olmak. Doktora, tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlayanlar ile yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışmakta olanlarda ALES şartı aranmaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "en_az": 75
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yükseköğretim Kurulunca kabul edilen merkezi yabancı dil sınavından (YDS veya muadili) en az 80 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 80,
+        "ek": "YDS veya muadili"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki devlet memuru olma genel şartlarını taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Diploması yabancı ülkeden alınmış olanların, diploma denkliğinin Üniversitelerarası Kurul Başkanlığınca onaylanmış olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Üniversitenin ilan ettiği kadrolardan yalnızca birine başvurmak; birden fazla kadroya başvuranların başvuruları geçersiz sayılır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Elektronik başvuruyu akds.erbakan.edu.tr adresinden yapıp onaylamak ve istenen belgeleri en geç 05.01.2027 tarihine kadar şahsen veya posta yoluyla eksiksiz vermek.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Hemşirelik programından lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Hemşirelik"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-21T06:01:45Z"
 }

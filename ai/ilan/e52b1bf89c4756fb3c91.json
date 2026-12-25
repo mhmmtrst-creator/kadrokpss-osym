@@ -4,7 +4,7 @@
  "institution": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ",
  "title": "13 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "24 Aralık - 7 Ocak",
- "read_at": "2026-12-25T10:55:40Z",
+ "read_at": "2026-12-25T16:06:49Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 13,
@@ -43,7 +43,27 @@
     "other_conditions": [
      "Yükseköğretim kurumlarında örgün öğretim öğrencisi olarak aktif ve/veya pasif kaydı bulunmamak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": "BP02",
@@ -76,7 +96,18 @@
     "other_conditions": [
      "Yükseköğretim kurumlarında örgün öğretim öğrencisi olarak aktif ve/veya pasif kaydı bulunmamak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10
+    ]
    },
    {
     "code": "DP01",
@@ -116,7 +147,32 @@
      "cutoff_ref": null,
      "cutoff": null,
      "instead": null
-    }
+    },
+    "kural": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": "DP02",
@@ -156,7 +212,32 @@
      "cutoff_ref": null,
      "cutoff": null,
      "instead": null
-    }
+    },
+    "kural": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    }
   ],
   "general_conditions": [
@@ -171,17 +252,253 @@
    "4/B kapsamında sözleşmesini kendisi feshedenler veya sözleşmesi feshedilenler, fesihten ya da sözleşme bitiminden itibaren bir yıl geçmedikçe sözleşmeli pozisyonlarda istihdam edilemez.",
    "Arşiv araştırması sonucunun olumlu olması gerekir.",
    "Sözleşme yapmaya hak kazananlardan Sağlık Bakanlığına bağlı tam teşekküllü hastane veya kamu hastanesinden alınmış sağlık kurulu raporu istenir.",
-   "Başvurulan kadronun öğrenim düzeyine ait puan türü esas alınır."
+   "Başvurulan kadronun öğrenim düzeyine ait puan türü esas alınır.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
   ],
-  "notes": "Toplam 13 kadro (3+2+6+2). Başvuru 24.12.2026 saat 09:00'da başlar, 07.01.2027 saat 13:00'te biter. Doğum yılı veya yaş sınırı yoktur. Experience için temizlik alanında en az 1 yıl 360 gün sayıldı."
+  "notes": "Toplam 13 kadro (3+2+6+2). Başvuru 24.12.2026 saat 09:00'da başlar, 07.01.2027 saat 13:00'te biter. Doğum yılı veya yaş sınırı yoktur. Experience için temizlik alanında en az 1 yıl 360 gün sayıldı.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ogrencilik",
+     "metin": "Yükseköğretim kurumlarında örgün öğretim öğrencisi olarak kaydı bulunmamak. Yükseköğretim kurumlarında örgün öğretimde pasif öğrenci kaydı da (devam edilmeyen, silinmemiş kayıt) bulunmamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ogrenci_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 KPSS (B) Grubu P93 puan türünden en az 60 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 60,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "emekli_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesindeki devlet memurluğuna alınma genel şartlarını taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "KHK ile kamu görevinden çıkarılmamış veya kamu görevine iadesi reddedilmemiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Daha önce 4/B'li çalışıp sözleşmesi kurumca feshedilen, istisnalar dışında sözleşmesini kendisi fesheden veya yenilemeyen adaylar için fesih ya da bitiş tarihinden itibaren 1 yıl geçmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Bu ilandaki pozisyonlardan yalnızca birine başvurmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Yerleşmeye hak kazananlar için yapılacak arşiv araştırmasının sonucu olumlu olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Büro yönetimi, sekreterlik, yönetici asistanlığı veya ofis teknolojileri alanındaki kabul edilen ön lisans programlarının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Büro Yönetimi",
+         "Büro Yönetimi ve Sekreterlik",
+         "Büro Yönetimi ve Yönetici Asistanlığı",
+         "Ofis Teknolojileri ve Yönetimi",
+         "Büro Hizmetleri ve Yönetici Asistanlığı"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 KPSS (B) Grubu P3 puan türünden en az 60 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 60,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Çalışma Ekonomisi ve Endüstri İlişkileri, Ekonometri, İktisat, İşletme, Maliye, Siyaset Bilimi ve Kamu Yönetimi veya Uluslararası İlişkiler lisans programlarının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "İktisat",
+         "İşletme",
+         "Maliye",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Erkek olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Temizlik alanında en az 1 yıl mesleki tecrübeye sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "temizlik"
+        ],
+        "en_az": 360,
+        "isler": [
+         "temizlik"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Temizlik tecrübesini e-Devlet üzerinden alınacak barkodlu SGK Tescil ve Hizmet Dökümü ile belgelendirmek.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 KPSS (B) Grubu P94 puan türünden en az 60 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 60,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Temizlik işini yapmaya engel herhangi bir sağlık sorunu bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Üniversite yönetiminin belirleyeceği yerlerde ve gerektiğinde vardiyalı olarak çalışabilmek.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Ortaöğretim (lise ve dengi) mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "her": true,
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Kadın olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-23T21:02:02Z",
  "sozluk": {
   "tarih": "2026-12-25",
   "cevrilen_satir": 0,
   "geri_donulen": [],
   "olu": [],
   "genel": [
+   "askerlik",
    "puan-duzeyi"
   ],
   "genel_ilan": [
@@ -197,7 +514,6 @@
    "Arşiv araştırması sonucunun olumlu olması gerekir.",
    "Sözleşme yapmaya hak kazananlardan Sağlık Bakanlığına bağlı tam teşekküllü hastane veya kamu hastanesinden alınmış sağlık kurulu raporu istenir."
   ],
-  "genel_iz": "1c0f7a8919f3"
- },
- "okuyucu_read_at": "2026-12-23T21:02:02Z"
+  "genel_iz": "07cad7e5c1ff"
+ }
 }
