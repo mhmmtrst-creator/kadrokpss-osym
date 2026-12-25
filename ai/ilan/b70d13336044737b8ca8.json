@@ -4,7 +4,7 @@
  "institution": "MİLLİ SAVUNMA BAKANLIĞI",
  "title": "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ",
  "range": "9 Aralık - 29 Aralık",
- "read_at": "2026-12-25T16:06:48Z",
+ "read_at": "2026-12-25T16:35:29Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -80,8 +80,7 @@
      23,
      24,
      25,
-     26,
-     27
+     26
     ]
    },
    {
@@ -151,8 +150,7 @@
      23,
      24,
      25,
-     26,
-     28
+     27
     ]
    }
   ],
@@ -225,7 +223,7 @@
     },
     {
      "baslik": "askerlik",
-     "metin": "Askerlik görevini yapıyor olmak, terhis olmuş olmak veya muvazzaflık hizmetinden muaf tutulmuş olmak gerekir; askerliğini hâlen yapmakta olanlar da başvurabilir.",
+     "metin": "Askerlik görevini yapıyor olmak, terhis olmuş olmak veya muvazzaflık hizmetinden muaf tutulmuş olmak gerekir; askerliğini hâlen yapmakta olanlar da başvurabilir. Askerlik hizmetini yapmakta iken başvuranlar, birliklerinden “Uzman Erbaş Olur” kanaatli ve en az 80 puanlı nitelik belgesi almış olmalıdır.",
      "sinif": "karsilastir",
      "yollar": [
       [
@@ -234,6 +232,23 @@
         "degerler": [
          "YAPTI",
          "MUAF"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPMADI"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Birlik komutanlığından nitelik belgesi"
+        ],
+        "kimlik": [
+         []
         ]
        }
       ]
@@ -247,11 +262,6 @@
     {
      "baslik": "ogrenim",
      "metin": "Öğrenimini yurt dışında bitirenlerin diplomalarının denkliği onaylanmış olmalıdır.",
-     "sinif": "bilgi"
-    },
-    {
-     "baslik": "askerlik",
-     "metin": "Askerlik hizmetini yapmakta iken başvuranlar, birliklerinden “Uzman Erbaş Olur” kanaatli ve en az 80 puanlı nitelik belgesi almış olmalıdır.",
      "sinif": "bilgi"
     },
     {

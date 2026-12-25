@@ -4,7 +4,7 @@
  "institution": "MİLLİ SAVUNMA BAKANLIĞI",
  "title": "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ",
  "range": "9 Aralık - 29 Aralık",
- "read_at": "2026-12-25T16:06:48Z",
+ "read_at": "2026-12-25T16:35:29Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -119,20 +119,13 @@
      "yollar": [
       [
        {
-        "alan": "askerlik",
-        "degerler": [
-         "YAPTI"
-        ]
-       },
-       {
         "alan": "dogum",
         "degerler": [
-         "2001-01-02"
+         "2001-01-01",
+         "2006-12-31"
         ],
-        "ek": "ve_sonra"
-       }
-      ],
-      [
+        "ek": "arasi"
+       },
        {
         "alan": "askerlik",
         "degerler": [
@@ -141,14 +134,21 @@
          "MUAF",
          "CAGI_GELMEMIS"
         ]
-       },
+       }
+      ],
+      [
        {
         "alan": "dogum",
         "degerler": [
-         "2001-01-01",
-         "2006-12-31"
+         "2001-01-02"
         ],
-        "ek": "arasi"
+        "ek": "ve_sonra"
+       },
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI"
+        ]
        }
       ]
      ]
