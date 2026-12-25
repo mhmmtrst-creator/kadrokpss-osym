@@ -1,0 +1,324 @@
+{
+ "imza": "89d4d7b01c6ad9c3",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T16:03:41Z",
+ "maliyet": 0.062,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim (lise ve dengi) kurumlarının herhangi bir alanından mezun olmak; herhangi bir önlisans veya lisans mezuniyeti bulunmamak.",
+    "kaynak": "Ortaöğretim kurumlarının herhangi bir alanından mezun olmak. … herhangi bir lisans ve/veya önlisans mezuniyeti bulunmamak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ust_olmaz",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "kpss",
+    "metin": "2026 KPSS (B) grubu sınavına girmiş ve ortaöğretim P94 puanı almış olmak (en az puan belirtilmemiştir).",
+    "kaynak": "2026 KPSS (B) grubu sınavına girmiş olmak şarttır. Değerlendirmede ortaöğretim mezunları için 2026 KPSS (P94) puanı esas alınacaktır.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "cinsiyet",
+    "metin": "Erkek olmak.",
+    "kaynak": "CİNSİYET: ERKEK",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ehliyet",
+    "metin": "B veya E sınıfı ya da 1 Ocak 2016'dan itibaren verilen yeni tip D sınıfı sürücü belgesine sahip olmak.",
+    "kaynak": "B veya E sınıfı sürücü belgesine veya … 1 Ocak 2016 tarihi itibariyle yeni tip D sınıfı sürücü belgesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "B",
+         "E",
+         "D"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "deneyim",
+    "metin": "Şoförlük alanında en az 2 yıl tecrübeye sahip olmak ve bunu SGK Hizmet Dökümü ile belgelendirmek.",
+    "kaynak": "Şoförlük alanında en az 2 yıl tecrübeye sahip olmak (SGK Hizmet Dökümü ile belgelendirmek).",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Şoförlük"
+        ],
+        "en_az": 720,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "sofor"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "yas",
+    "metin": "Son başvuru tarihi olan 25.12.2026 itibarıyla 35 yaşını doldurmamış olmak.",
+    "kaynak": "Son başvuru tarihi itibariyle 35 yaşını doldurmamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 35,
+        "gun": "son_gun",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ogrencilik",
+    "metin": "Yükseköğretim kurumlarında örgün (lisans) eğitim öğrencisi olmamak.",
+    "kaynak": "Yükseköğretim kurumlarında aktif veya pasif örgün (Lisans) eğitim öğrencisi kaydı bulunmamak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenci_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "ogrencilik",
+    "metin": "Yükseköğretim kurumlarında pasif durumda (derslere devam edilmese bile silinmemiş) örgün lisans öğrenci kaydı da bulunmamak.",
+    "kaynak": "Yükseköğretim kurumlarında aktif veya pasif örgün (Lisans) eğitim öğrencisi kaydı bulunmamak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "askerlik",
+    "metin": "Erkek adayların askerlikle ilişiği bulunmamak; askerlik görevini tamamlamış veya askerlikten muaf olmak.",
+    "kaynak": "Erkek adayların askerlikle ilişiğinin bulunmaması (askerlik görevini tamamlamış veya muaf olmak) gerekmektedir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "kaynak": "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak şarttır.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları taşımak.",
+    "kaynak": "Başvuracak adayların 657 sayılı Devlet Memurları Kanununun 48. maddesinde belirtilen genel şartları taşıması gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Daha önce 4/B sözleşmesi kurumunca feshedilmiş veya sözleşmesini istisnalar dışında tek taraflı feshetmiş olanlar için fesih tarihinden itibaren bir yıl geçmiş olmak.",
+    "kaynak": "fesih tarihinden itibaren bir yıl geçmedikçe kurumların sözleşmeli personel pozisyonlarında istihdam edilemeyeceklerine dair hükme uygun olması gerekir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Atanmaya hak kazananlar hakkında 7315 sayılı Kanun gereğince yapılacak arşiv araştırmasının sonucu olumlu olmak.",
+    "kaynak": "7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanununun 3. maddesi gereğince arşiv araştırması yapılacak olup, sonucun olumlu olması halinde",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "Ulaşım ve taşıma hizmetlerinde, iç ve dış mekânda, gece ve vardiyalı çalışmaya engel sağlık sorunu bulunmamak; atanmaya hak kazananlar bunu göreve başlamadan önce Sağlık Kurulu Raporu ile belgeler.",
+    "kaynak": "Üniversite birimleri arasındaki ulaşım ve taşıma hizmetlerinde çalışmaya engel sağlık sorunu bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ozel",
+    "metin": "Vardiyalı çalışma usulüne göre çalışabilmek.",
+    "kaynak": "Bu pozisyonda istihdam edilecek personel, vardiyalı çalışma usulüne göre çalıştırılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "Üniversitenin taşıma, ulaşım ve lojistik hizmetlerindeki şoförlük görevlerini trafik ve iş güvenliği kurallarına uygun yapabilecek durumda olmak ve idarece verilecek diğer görevleri yapmak.",
+    "kaynak": "şoförlük görevlerini trafik kurallarına ve İş Güvenliği Talimatı hükümlerine uygun olarak yerine getirebilecek şartları sağlamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "ozel",
+    "metin": "Kariyer Kapısı başvurusuna ek olarak, Aday Başvuru Bilgileri belgesini ve istenen diğer belgeleri 11.12.2026 - 25.12.2026 tarihleri içinde Göztepe Yerleşkesi Personel Daire Başkanlığına şahsen teslim etmek.",
+    "kaynak": "istenilen diğer tüm belgelerin başvuru tarihleri içinde Üniversitemize (Göztepe Yerleşkesi - Personel Daire Başkanlığı) şahsen teslim edilmesi zorunludur.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro listesi belgeyle uyumlu. Askerlikte parantez içinde yalnız \"tamamlamış veya muaf\" yazıyor; tecilli adaylar bu yüzden kabul edilenlere eklenmedi. Öğrencilik şartı \"örgün (Lisans)\" diye yazılmış; örgün önlisans öğrencilerinin durumu açık değil. 1. sayfada önlisans ve lisans mezuniyeti bulunmaması isteniyor, 4. sayfadaki beyan maddesinde yalnız lisans mezuniyeti geçiyor; 1. sayfadaki şart esas alındı. D sınıfı ehliyette 1 Ocak 2016 sonrası yeni tip aranıyor; ölçü eski/yeni tip ayrımını taşımıyor. KPSS için en az puan verilmemiş."
+ }
+}

@@ -1,0 +1,2155 @@
+{
+ "imza": "880d3c3f5bce3fb6",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T16:03:41Z",
+ "maliyet": 0.2938,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "Türkiye Cumhuriyeti vatandaşı olmak gerekir.",
+    "kaynak": "Türkiye Cumhuriyeti vatandaşı olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesindeki genel memurluk şartlarını taşımak gerekir.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde belirtilen şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "yas",
+    "metin": "Son başvuru tarihi itibarıyla 18 yaşını tamamlamış olmak gerekir.",
+    "kaynak": "Son başvuru tarihi itibarıyla 18 yaşını tamamlamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": 18,
+        "en_cok": null,
+        "gun": "son_gun",
+        "ek": "doldurmus",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "yas",
+    "metin": "Son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak gerekir.",
+    "kaynak": "Son başvuru tarihi itibarıyla 35 (otuz beş) yaşını doldurmamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 35,
+        "gun": "son_gun",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "SGK'dan emeklilik, yaşlılık veya malullük aylığı almamak gerekir (dul ve yetim aylığı hariç).",
+    "kaynak": "Sosyal Güvenlik Kurumundan emeklilik, yaşlılık veya malullük aylığı almamak (dul ve yetim aylığı hariç).",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sebeple kamu görevinden çıkarılmamış olmak gerekir.",
+    "kaynak": "Herhangi bir sebeple kamu görevinden çıkarılmamış olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Daha önce tam zamanlı 4/B'li çalışırken sözleşmesi kurumunca feshedilen veya sözleşmesini tek taraflı fesheden adayların bir yıllık bekleme süresini tamamlamış olması gerekir.",
+    "kaynak": "Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların Ek 1'inci maddesinin dördüncü fıkrasında belirtilen şartları taşıyor olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Görevi devamlı yapmaya engel sağlık sorunu bulunmamak gerekir.",
+    "kaynak": "Görevi devamlı yapmaya engel sağlık sorunu bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Gece ve gündüz, iç ve dış mekânda 24 saat esasına göre vardiyalı çalışmaya engel bir durumu bulunmamak gerekir.",
+    "kaynak": "Gece ve gündüz, iç ve dış mekânda 24 saat esasına göre vardiyalı sistemde çalışmaya engel durumu bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Güvenlik soruşturması ve arşiv araştırması sonucunun atanmaya engel olmaması gerekir.",
+    "kaynak": "güvenlik soruşturması ve arşiv araştırmasının sonucunun atanmaya engel teşkil etmemesi.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Genel Yatırım ve Finansman Programı Tebliği kapsamındaki kurum ve kuruluşlarda hâlen sözleşmeli çalışanların üç yıllık görev yapmış olma şartını taşıması gerekir.",
+    "kaynak": "Tebliğ’in kapsamına giren kurum ve kuruluşlarda çalışan sözleşmeli personelin üç yıllık görev yapmış olma şartını taşıması.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Aday, ilan edilen pozisyonlardan yalnızca birine başvurabilir.",
+    "kaynak": "Adaylar, ilan edilen pozisyonlardan yalnızca biri için başvuruda bulunabilecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS P3 puan türünden en az 70 puan almış olmak gerekir.",
+    "kaynak": "2026 yılı KPSS P3 puanı türünden en az 70 (yetmiş) puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS P93 puan türünden en az 70 puan almış olmak gerekir.",
+    "kaynak": "2026 yılı KPSS P93 puanı türünden en az 70 (yetmiş) puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS P94 puan türünden en az 60 puan almış olmak gerekir.",
+    "kaynak": "2026 yılı KPSS P94 puanı türünden en az 60 (altmış) puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS P93 puan türünden en az 60 puan almış olmak gerekir.",
+    "kaynak": "2026 yılı KPSS P93 puanı türünden en az 60 (altmış) puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "ogrencilik",
+    "metin": "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak gerekir.",
+    "kaynak": "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenci_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "ogrenim",
+    "metin": "Hukuk lisans programından veya denkliği YÖK tarafından onaylanmış yurt içi ya da yurt dışı bir programdan mezun olmak gerekir.",
+    "kaynak": "Hukuk lisans programından ya da buna denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "baslik": "ogrenim",
+    "metin": "Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği lisans bölümlerinden ya da YÖK'ün bunlara denk kabul ettiği bölümlerden mezun olmak gerekir.",
+    "kaynak": "lisans düzeyinde eğitim veren Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği bölümleri",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "ogrenim",
+    "metin": "Makine Mühendisliği, Makine ve İmalat Mühendisliği veya Makine ve Malzeme Mühendisliği lisans bölümlerinden ya da YÖK'ün bunlara denk kabul ettiği bölümlerden mezun olmak gerekir.",
+    "kaynak": "lisans düzeyinde eğitim veren Makine Mühendisliği, Makine ve İmalat Mühendisliği veya Makine ve Malzeme Mühendisliği bölümleri",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "ogrenim",
+    "metin": "Beslenme ve Diyetetik lisans bölümünden ya da YÖK'ün buna denk kabul ettiği bölümlerden mezun olmak gerekir.",
+    "kaynak": "Üniversitelerin lisans düzeyinde eğitim veren Beslenme ve Diyetetik bölümü",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "ogrenim",
+    "metin": "İşletme, İktisat, Maliye veya Maliye-Muhasebe lisans bölümlerinden ya da YÖK'ün bunlara denk kabul ettiği bölümlerden mezun olmak gerekir.",
+    "kaynak": "lisans düzeyinde eğitim veren İşletme, İktisat, Maliye veya Maliye-Muhasebe bölümleri",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "baslik": "ogrenim",
+    "metin": "Bilgi ve Belge Yönetimi, Dokümantasyon ve Enformasyon, Arşivcilik veya Kütüphanecilik lisans bölümlerinden ya da YÖK'ün bunlara denk kabul ettiği bölümlerden mezun olmak gerekir.",
+    "kaynak": "lisans düzeyinde eğitim veren Bilgi ve Belge Yönetimi, Dokümantasyon ve Enformasyon, Arşivcilik veya Kütüphanecilik bölümleri",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "ogrenim",
+    "metin": "İnsan Kaynakları, Personel Yönetimi veya İnsan Kaynakları Yönetimi ön lisans bölümlerinden ya da YÖK'ün bunlara denk kabul ettiği bölümlerden mezun olmak gerekir.",
+    "kaynak": "ön lisans düzeyinde eğitim veren İnsan Kaynakları, Personel Yönetimi veya İnsan Kaynakları Yönetimi bölümleri",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "baslik": "ogrenim",
+    "metin": "Büro yönetimi, sekreterlik, yönetici asistanlığı, ofis teknolojileri ve büro hizmetleri alanındaki kabul edilen ön lisans bölümlerinden ya da YÖK'ün bunlara denk kabul ettiği bölümlerden mezun olmak gerekir.",
+    "kaynak": "ön lisans düzeyinde eğitim veren Büro Yönetimi, Büro Yönetimi ve Sekreterlik, Büro Yönetimi ve Yönetici Asistanlığı, Sekreterlik, Ofis Teknolojileri ve Yönetimi",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "ogrenim",
+    "metin": "Muhasebe, Bilgisayar Destekli Muhasebe, Bilgisayarlı Muhasebe ve Vergi Uygulamaları, Muhasebe ve Vergi Uygulamaları veya İşletme-Muhasebe ön lisans bölümlerinden ya da YÖK'ün bunlara denk kabul ettiği bölümlerden mezun olmak gerekir.",
+    "kaynak": "ön lisans düzeyinde eğitim veren Muhasebe, Bilgisayar Destekli Muhasebe, Bilgisayarlı Muhasebe ve Vergi Uygulamaları, Muhasebe ve Vergi Uygulamaları veya İşletme-Muhasebe bölümleri",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "baslik": "ogrenim",
+    "metin": "Halkla İlişkiler, Halkla İlişkiler ve Reklamcılık, Halkla İlişkiler ve Tanıtım veya İletişim ve Halkla İlişkiler ön lisans bölümlerinden ya da YÖK'ün bunlara denk kabul ettiği bölümlerden mezun olmak gerekir.",
+    "kaynak": "ön lisans düzeyinde eğitim veren Halkla İlişkiler, Halkla İlişkiler ve Reklamcılık, Halkla İlişkiler ve Tanıtım, İletişim ve Halkla İlişkiler bölümleri",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "ogrenim",
+    "metin": "Çağrı Merkezi Hizmetleri ön lisans bölümünden ya da YÖK'ün buna denk kabul ettiği bölümlerden mezun olmak gerekir.",
+    "kaynak": "Üniversitelerin ön lisans düzeyinde eğitim veren Çağrı Merkezi Hizmetleri bölümü",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "baslik": "ogrenim",
+    "metin": "Lojistik Yönetimi ön lisans bölümünden ya da YÖK'ün buna denk kabul ettiği bölümlerden mezun olmak gerekir.",
+    "kaynak": "Üniversitelerin ön lisans düzeyinde eğitim veren Lojistik Yönetimi bölümü",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının Tesisat Teknolojisi ve İklimlendirme Alanından (herhangi bir dalından) mezun olmak gerekir.",
+    "kaynak": "Ortaöğretim kurumlarının Tesisat Teknolojisi ve İklimlendirme Alanı ve Dallarının herhangi birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Tesisat Teknolojisi ve İklimlendirme Alanı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının Tesisat Teknolojisi ve İklimlendirme Alanının Yapı Tesisat Sistemleri veya Isıtma ve Sıhhi Tesisat Sistemleri dalından mezun olmak gerekir.",
+    "kaynak": "Tesisat Teknolojisi ve İklimlendirme Alanının Yapı Tesisat Sistemleri, Isıtma ve Sıhhi Tesisat Sistemleri Dallarından herhangi birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Tesisat Teknolojisi ve İklimlendirme Alanı - Yapı Tesisat Sistemleri Dalı",
+         "Tesisat Teknolojisi ve İklimlendirme Alanı - Isıtma ve Sıhhi Tesisat Sistemleri Dalı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının Ahşap Teknolojisi Alanından (herhangi bir dalından) mezun olmak gerekir.",
+    "kaynak": "Ortaöğretim kurumlarının Ahşap Teknolojisi Alanı ve Dallarının herhangi birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Ahşap Teknolojisi Alanı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının Metal Teknolojisi Alanının Kaynakçılık, Metal Doğrama, Metal Levha İşlemeciliği veya Sac İşleri dalından mezun olmak gerekir.",
+    "kaynak": "Metal Teknolojisi Alanının Kaynakçılık, Metal Doğrama, Metal Levha İşlemeciliği, Sac İşleri Dallarından herhangi birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Metal Teknolojisi Alanı - Kaynakçılık Dalı",
+         "Metal Teknolojisi Alanı - Metal Doğrama Dalı",
+         "Metal Teknolojisi Alanı - Metal Levha İşlemeciliği Dalı",
+         "Metal Teknolojisi Alanı - Sac İşleri Dalı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 34,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının Elektrik-Elektronik Teknolojisi Alanının Otomasyon Sistemleri, Görüntü ve Ses Sistemleri, Haberleşme Sistemleri, Elektronik ve Haberleşme veya Güvenlik Sistemleri dalından mezun olmak gerekir.",
+    "kaynak": "Elektrik-Elektronik Teknolojisi Alanının Otomasyon Sistemleri, Görüntü ve Ses Sistemleri, Haberleşme Sistemleri, Elektronik ve Haberleşme, Güvenlik Sistemleri Dallarından herhangi birinden",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Elektrik-Elektronik Teknolojisi Alanı - Otomasyon Sistemleri Dalı",
+         "Elektrik-Elektronik Teknolojisi Alanı - Görüntü ve Ses Sistemleri Dalı",
+         "Elektrik-Elektronik Teknolojisi Alanı - Haberleşme Sistemleri Dalı",
+         "Elektrik-Elektronik Teknolojisi Alanı - Elektronik ve Haberleşme Dalı",
+         "Elektrik-Elektronik Teknolojisi Alanı - Güvenlik Sistemleri Dalı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 35,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının Elektrik-Elektronik Teknolojisi Alanının Yüksek Gerilim Sistemleri, Elektrik Tesisatları ve Dağıtımı veya Elektrik Tesisatları ve Pano Montörlüğü dalından mezun olmak gerekir.",
+    "kaynak": "Elektrik-Elektronik Teknolojisi Alanının Yüksek Gerilim Sistemleri, Elektrik Tesisatları ve Dağıtımı, Elektrik Tesisatları ve Pano Montörlüğü Dallarından herhangi birinden",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Elektrik-Elektronik Teknolojisi Alanı - Yüksek Gerilim Sistemleri Dalı",
+         "Elektrik-Elektronik Teknolojisi Alanı - Elektrik Tesisatları ve Dağıtımı Dalı",
+         "Elektrik-Elektronik Teknolojisi Alanı - Elektrik Tesisatları ve Pano Montörlüğü Dalı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının Elektrik-Elektronik Teknolojisi Alanının Büro Makinaları Teknik Servisi, Elektrikli Cihazlar Teknik Servisi, Elektrikli Ev Aletleri Teknik Servisi veya Endüstriyel Bakım Onarım dalından mezun olmak gerekir.",
+    "kaynak": "Alanının Büro Makinaları Teknik Servisi, Elektrikli Cihazlar Teknik Servisi, Elektrikli Ev Aletleri Teknik Servisi, Endüstriyel Bakım Onarım Dallarından herhangi birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Elektrik-Elektronik Teknolojisi Alanı - Büro Makinaları Teknik Servisi Dalı",
+         "Elektrik-Elektronik Teknolojisi Alanı - Elektrikli Cihazlar Teknik Servisi Dalı",
+         "Elektrik-Elektronik Teknolojisi Alanı - Elektrikli Ev Aletleri Teknik Servisi Dalı",
+         "Elektrik-Elektronik Teknolojisi Alanı - Endüstriyel Bakım Onarım Dalı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 37,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının İnşaat Teknolojisi Alanının Yapı Duvarcılığı, Yapı Dekorasyonculuğu, Yapı Yüzey Kaplama ve Yalıtım veya Yapı Yüzey Kaplama dalından mezun olmak gerekir.",
+    "kaynak": "İnşaat Teknolojisi Alanının Yapı Duvarcılığı, Yapı Dekorasyonculuğu, Yapı Yüzey Kaplama ve Yalıtım, Yapı Yüzey Kaplama Dallarından herhangi birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "İnşaat Teknolojisi Alanı - Yapı Duvarcılığı Dalı",
+         "İnşaat Teknolojisi Alanı - Yapı Dekorasyonculuğu Dalı",
+         "İnşaat Teknolojisi Alanı - Yapı Yüzey Kaplama ve Yalıtım Dalı",
+         "İnşaat Teknolojisi Alanı - Yapı Yüzey Kaplama Dalı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 38,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının İnşaat Teknolojisi Alanının Beton, Çimento ve Zemin Teknolojisi, Yapı Yüzey Kaplamacılığı veya Yapı Yüzey Kaplama ve Yalıtım dalından mezun olmak gerekir.",
+    "kaynak": "İnşaat Teknolojisi Alanının Beton, Çimento ve Zemin Teknolojisi, Yapı Yüzey Kaplamacılığı, Yapı Yüzey Kaplama ve Yalıtım Dallarından herhangi birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "İnşaat Teknolojisi Alanı - Beton, Çimento ve Zemin Teknolojisi Dalı",
+         "İnşaat Teknolojisi Alanı - Yapı Yüzey Kaplamacılığı Dalı",
+         "İnşaat Teknolojisi Alanı - Yapı Yüzey Kaplama ve Yalıtım Dalı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 39,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının İnşaat Teknolojisi Alanının Yapı İç Mekan Dekorasyonu, Cephe Sistemleri ve PVC Doğrama veya PVC Doğrama İmalat ve Montajcılığı dalından mezun olmak gerekir.",
+    "kaynak": "İnşaat Teknolojisi Alanının Yapı İç Mekan Dekorasyonu, Cephe Sistemleri ve PVC Doğrama, PVC Doğrama İmalat ve Montajcılığı Dallarından herhangi birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "İnşaat Teknolojisi Alanı - Yapı İç Mekan Dekorasyonu Dalı",
+         "İnşaat Teknolojisi Alanı - Cephe Sistemleri ve PVC Doğrama Dalı",
+         "İnşaat Teknolojisi Alanı - PVC Doğrama İmalat ve Montajcılığı Dalı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 40,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının Bilişim Teknolojileri Alanından (herhangi bir dalından) mezun olmak gerekir.",
+    "kaynak": "Ortaöğretim kurumlarının Bilişim Teknolojileri Alanı ve bu alanın dallarından herhangi birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Bilişim Teknolojileri Alanı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 41,
+    "baslik": "ogrenim",
+    "metin": "Üniversitelerin ön lisans düzeyindeki herhangi bir bölümünden ya da YÖK'ün denk kabul ettiği bir bölümden mezun olmak gerekir.",
+    "kaynak": "Üniversitelerin ön lisans düzeyinde eğitim veren bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 42,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim (lise ve dengi) kurumlarından mezun olmak gerekir.",
+    "kaynak": "Ortaöğretim (lise ve dengi) kurumlarından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 43,
+    "baslik": "belge",
+    "metin": "Son başvuru tarihi itibarıyla avukatlık ruhsatnamesine sahip olmak gerekir.",
+    "kaynak": "Son başvuru tarihi itibarıyla avukatlık ruhsatnamesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Avukatlık ruhsatnamesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 44,
+    "baslik": "cinsiyet",
+    "metin": "Bu pozisyona yalnızca kadın adaylar başvurabilir.",
+    "kaynak": "Cinsiyeti kadın olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 45,
+    "baslik": "cinsiyet",
+    "metin": "Bu pozisyona yalnızca erkek adaylar başvurabilir.",
+    "kaynak": "Cinsiyeti erkek olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 46,
+    "baslik": "boy_kilo",
+    "metin": "Boyu 163 cm'den kısa olmamak gerekir.",
+    "kaynak": "163 cm'den kısa boylu olmamak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "boy",
+        "degerler": [],
+        "en_az": 163,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 47,
+    "baslik": "boy_kilo",
+    "metin": "Boyu 175 cm'den kısa olmamak gerekir.",
+    "kaynak": "175 cm'den kısa boylu olmamak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "boy",
+        "degerler": [],
+        "en_az": 175,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 48,
+    "baslik": "boy_kilo",
+    "metin": "Boyun santimetre cinsinden son iki rakamı ile kilo arasındaki fark 15'i aşmamalıdır (örneğin 163 cm için 48-78 kg, 180 cm için 65-95 kg).",
+    "kaynak": "boy uzunluğunun santimetre cinsinden son iki rakamı ile kilogram cinsinden ağırlığı arasındaki mutlak farkın 15’i aşmaması gerekir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kilo_farki",
+        "degerler": [],
+        "en_az": -15,
+        "en_cok": 15,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 49,
+    "baslik": "ozel",
+    "metin": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun'un 10'uncu maddesindeki özel güvenlik görevlisi olma şartlarını taşımak gerekir.",
+    "kaynak": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanunun 10’uncu maddesinde belirtilen şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 50,
+    "baslik": "belge",
+    "metin": "Silahlı özel güvenlik görevlisi kimlik kartına sahip olmak gerekir. Özel güvenlik eğitim sertifikasıyla yapılan başvurular geçersiz sayılır.",
+    "kaynak": "silahlı özel güvenlik görevlisi kimlik kartına sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Silahlı özel güvenlik görevlisi kimlik kartı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 51,
+    "baslik": "belge",
+    "metin": "Silahlı özel güvenlik görevlisi kimlik kartının geçerlilik süresinin bitimine, son başvuru tarihi olan 25 Aralık 2026 itibarıyla en az 6 ay kalmış olmalıdır.",
+    "kaynak": "Son başvuru tarihi itibarıyla geçerlilik süresi en az 6 (altı) ay kalmış olan silahlı özel güvenlik görevlisi kimlik kartına sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 52,
+    "baslik": "belge",
+    "metin": "Başvuru sırasında, son başvuru tarihinde geçerli, “özel güvenlik görevlisi olur” ibareli, boy ve kilo bilgilerini içeren sağlık kurulu raporuna sahip olmak gerekir. Özel hastanelerden alınan raporlar kabul edilmez.",
+    "kaynak": "“özel güvenlik görevlisi olur” ibaresini içeren ve son başvuru tarihi itibarıyla geçerli olan sağlık kurulu raporuna sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 53,
+    "baslik": "ehliyet",
+    "metin": "En az B sınıfı sürücü belgesine sahip olmak gerekir.",
+    "kaynak": "En az B sınıfı sürücü belgesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "B"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 54,
+    "baslik": "belge",
+    "metin": "Atanmaya hak kazananlardan, ilan tarihi itibarıyla son 6 ay içinde düzenlenmiş, şoförlüğe engel hastalığı olmadığını belirten sağlık kurulu raporu ile psikoteknik açıdan uygunluk raporu istenir; başvuruda istenmez.",
+    "kaynak": "sağlık kurulu raporuna ve psikoteknik açıdan uygun olduklarını gösteren rapora sahip olmaları gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 55,
+    "baslik": "belge",
+    "metin": "Atanmaya hak kazananlardan, ilan tarihi itibarıyla son 6 ay içinde düzenlenmiş, bulaşıcı hastalığı ve temizlik görevine engel hastalığı olmadığını belirten sağlık kurulu raporu istenir; başvuruda istenmez.",
+    "kaynak": "“Bulaşıcı hastalığı ile temizlik görevini devamlı yapmasına engel olabilecek hastalık ve benzeri engelleri bulunmamaktadır.” ibaresini içeren sağlık kurulu raporuna",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 56,
+    "baslik": "ozel",
+    "metin": "Başkanlığın tüm yerleşkelerinin iç ve dış mekânlarında vardiyalı çalışmaya engel bir durumu bulunmamak gerekir.",
+    "kaynak": "Başkanlığın tüm yerleşkelerinin iç ve dış mekânlarında vardiyalı çalışmaya engel bir durumu bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 57,
+    "baslik": "ozel",
+    "metin": "Her türlü temizlik, taşıma ve servis hizmeti işlerini yapmaya engeli bulunmamak gerekir.",
+    "kaynak": "Her türlü temizlik, taşıma ve servis hizmeti işlerini yapmaya engeli bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 58,
+    "baslik": "belge",
+    "metin": "Lisenin aşçılık veya dengi bir bölümünden mezun olmak ya da lise veya dengi okul mezunu olup aşçılık sertifikasına, aşçılık ustalık belgesine veya dengi bir belgeye sahip olmak gerekir.",
+    "kaynak": "Ortaöğretim kurumlarının aşçılık veya dengi bir bölümünden mezun olmak ya da lise veya dengi okul mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Aşçılık"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Aşçılık sertifikası",
+         "Aşçılık alanında ustalık belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 59,
+    "baslik": "belge",
+    "metin": "Aşçılık belgesiyle başvuranların belgesi, halk eğitim müdürlükleri veya diğer resmî kurumlarca düzenlenen kurslarda verilmiş ve Millî Eğitim Bakanlığının aşçılık kriterlerine uygun olmalıdır.",
+    "kaynak": "halk eğitim müdürlükleri veya diğer resmî kurum ve kuruluşlarca düzenlenen kurslar kapsamında verilen, Millî Eğitim Bakanlığının aşçılık mesleği için belirlediği kriterlere uygun",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 60,
+    "baslik": "deneyim",
+    "metin": "Aşçılık işlerinde en az 2 yıl çalışmış olmak gerekir. Özel sektördeki çalışma, çalışma belgesi ve SGK hizmet dökümüyle gösterilir; meslek kodu ayrımı yapılmaz.",
+    "kaynak": "İlanın yayımlandığı tarihten önce aşçılık işlerinde en az 2 (iki) yıl çalışmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Aşçılık işleri"
+        ],
+        "en_az": 720,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "asci"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 61,
+    "baslik": "deneyim",
+    "metin": "Aşçılıktaki 2 yıllık çalışmanın ilanın yayımlandığı tarihten önce tamamlanmış olması gerekir.",
+    "kaynak": "İlanın yayımlandığı tarihten önce aşçılık işlerinde en az 2 (iki) yıl çalışmış olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 62,
+    "baslik": "belge",
+    "metin": "Atanmaya hak kazananlardan, ilan tarihi itibarıyla son 6 ay içinde düzenlenmiş, bulaşıcı hastalığı ve aşçılık görevine engel hastalığı olmadığını belirten sağlık kurulu raporu istenir; başvuruda istenmez.",
+    "kaynak": "“Bulaşıcı hastalığı ile aşçılık görevini devamlı yapmasına engel olabilecek hastalık ve benzeri engelleri bulunmamaktadır.” ibaresini içeren sağlık kurulu raporuna",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     18,
+     43
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     19
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     20
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     21
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     22
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     23
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     24
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     25
+    ]
+   },
+   {
+    "no": 8,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     26
+    ]
+   },
+   {
+    "no": 9,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     27
+    ]
+   },
+   {
+    "no": 10,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     28
+    ]
+   },
+   {
+    "no": 11,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     29
+    ]
+   },
+   {
+    "no": 12,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     30
+    ]
+   },
+   {
+    "no": 13,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     31
+    ]
+   },
+   {
+    "no": 14,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     32
+    ]
+   },
+   {
+    "no": 15,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     33
+    ]
+   },
+   {
+    "no": 16,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     34
+    ]
+   },
+   {
+    "no": 17,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     35
+    ]
+   },
+   {
+    "no": 18,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     36
+    ]
+   },
+   {
+    "no": 19,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     37
+    ]
+   },
+   {
+    "no": 20,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     38
+    ]
+   },
+   {
+    "no": 21,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     39
+    ]
+   },
+   {
+    "no": 22,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     40
+    ]
+   },
+   {
+    "no": 23,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     16,
+     17,
+     41,
+     44,
+     46,
+     48,
+     49,
+     50,
+     51,
+     52
+    ]
+   },
+   {
+    "no": 24,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     16,
+     17,
+     41,
+     45,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52
+    ]
+   },
+   {
+    "no": 25,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     42,
+     44,
+     46,
+     48,
+     49,
+     50,
+     51,
+     52
+    ]
+   },
+   {
+    "no": 26,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     42,
+     45,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52
+    ]
+   },
+   {
+    "no": 27,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     42,
+     53,
+     54
+    ]
+   },
+   {
+    "no": 28,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     42,
+     55,
+     56,
+     57
+    ]
+   },
+   {
+    "no": 29,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     42,
+     58,
+     59,
+     60,
+     61,
+     62
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede eksik kadro yok; bölüm listeleri belgeyle uyumlu. Aşçı kadrosu listede \"her bölüm\" görünüyor, ancak belge aşçılık veya dengi lise bölümü ya da aşçılık belgesi istiyor (şart 58). \"Dengi bölüm\" ve \"dengi belge\" adları belgede sayılmadığından kurala yazılamadı; bu durumdaki adaylar kuruma danışmalı. YÖK denkliği olan bölümler de adları verilmediği için kurala girmedi. İlanın yayım tarihi belgede yazmıyor. Şoför, temizlik ve aşçı için sağlık/psikoteknik raporları yalnız atanmaya hak kazananlardan isteniyor, bu yüzden bilgi olarak yazıldı. Belgede iptal veya düzeltme duyurusu yok."
+ }
+}

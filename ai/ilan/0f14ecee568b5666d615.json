@@ -4,7 +4,7 @@
  "institution": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ",
  "title": "2 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "11 Aralık - 25 Aralık",
- "read_at": "2026-12-18T04:45:11Z",
+ "read_at": "2026-12-25T16:03:41Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -38,8 +38,21 @@
     "other_conditions": [
      "Belge: Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescilli olduğunu gösteren belge",
      "Görevini devamlı yapmasına engel olabilecek sağlık sorunu ve benzeri engeli bulunmamak.",
-     "Erkek adaylar için askerlikle ilişiği bulunmamak (yapmış olmak, tecilli olmak veya muaf olmak).",
      "Belge: İlanın istediği belge (adı uygulamanın listesinde yok), resmî ilandan kontrol edin"
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
     ],
     "other_conditions_ilan": [
      "Belge: Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescilli olduğunu gösteren belge",
@@ -49,6 +62,9 @@
     "sozluk": {
      "belge": [
       "Belge: Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescilli olduğunu gösteren belge"
+     ],
+     "kalip": [
+      "askerlik"
      ]
     }
    }
@@ -62,19 +78,149 @@
    "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
    "Nöbet usulü çalışmaya engel bir durumu bulunmamak.",
    "657 sayılı Kanun'un 4/B maddesi gereği, hizmet sözleşmesi esaslarına aykırı davranması nedeniyle sözleşmesi feshedilenler veya sözleşmeyi tek taraflı feshedenler fesih tarihinden, sözleşmeyi yenilemeyenler sözleşmenin bitiminden itibaren bir yıl geçmedikçe başvuru yapamaz.",
-   "Çeşitli Kanun Hükmünde Kararnameler ile kamu görevinden çıkarılmamış olmak."
+   "Çeşitli Kanun Hükmünde Kararnameler ile kamu görevinden çıkarılmamış olmak.",
+   "Erkek adaylar için askerlikle ilişiği bulunmamak (yapmış olmak, tecilli olmak veya muaf olmak).",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
   ],
-  "notes": "Tek pozisyon (Psikolog, 2 kadro). Asgari puan (60) genel şartlarda Lisans mezunları için P3 puan türünden belirtilmiştir. Başvuru saatleri: 09.00 - 13.00."
+  "notes": "Tek pozisyon (Psikolog, 2 kadro). Asgari puan (60) genel şartlarda Lisans mezunları için P3 puan türünden belirtilmiştir. Başvuru saatleri: 09.00 - 13.00.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "2026 KPSS (B) grubu sınavında P3 puan türünden en az 60 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 60,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescil edilmiş olmak ve bunu belgelendirmek.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Sağlık Bakanlığı Klinik Psikolog tescil belgesi"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerlikle ilişiği bulunmamak (askerliğini yapmış, tecilli veya muaf olmak).",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "emekli_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinin (A) bendindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum bulunmamak gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel olabilecek sağlık sorunu, akıl hastalığı veya benzeri bir engeli bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kasten işlenen bir suçtan 1 yıl veya daha fazla hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, zimmet, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, kaçakçılık gibi suçlardan mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "7315 sayılı Kanun uyarınca yaptırılacak arşiv araştırmasının sonucu olumlu olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Nöbet usulü çalışmaya engel bir durumu bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Daha önce 4/B sözleşmeli çalışıp sözleşmesi kurumca feshedilen, istisnalar dışında sözleşmesini tek taraflı fesheden veya yenilemeyenlerin, fesih ya da sözleşme bitiş tarihinden itibaren bir yıllık bekleme süresini doldurmuş olması.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kanun Hükmünde Kararnameler ile kamu görevinden çıkarılmamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Üniversitelerin Psikoloji lisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Psikoloji"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-11T07:02:47Z",
  "sozluk": {
-  "tarih": "2026-12-18",
+  "tarih": "2026-12-25",
   "cevrilen_satir": 0,
   "geri_donulen": [],
   "olu": [],
   "belge": [
    0
-  ]
- },
- "okuyucu_read_at": "2026-12-11T07:02:47Z"
+  ],
+  "kalip": [
+   0
+  ],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesinin (A) bendinde belirtilen şartları taşımak.",
+   "657 sayılı Kanun'un 53'üncü maddesi hükümleri saklı kalmak kaydıyla, görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+   "Türk Ceza Kanunu'nun 53. maddesinde belirtilen süreler geçmiş olsa bile kasten işlenen bir suçtan dolayı 1 yıl veya daha fazla hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, anayasal düzene ve bu düzenin işleyişine karşı suçlar, milli savunmaya karşı suçlar, devlet sırlarına karşı suçlar ve casusluk, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hile iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan mal varlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+   "7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca yaptırılacak arşiv araştırması sonucu olumlu olmak.",
+   "2026 KPSS (B grubu) P3 puan türünden en az 60 puan almış olmak.",
+   "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+   "Nöbet usulü çalışmaya engel bir durumu bulunmamak.",
+   "657 sayılı Kanun'un 4/B maddesi gereği, hizmet sözleşmesi esaslarına aykırı davranması nedeniyle sözleşmesi feshedilenler veya sözleşmeyi tek taraflı feshedenler fesih tarihinden, sözleşmeyi yenilemeyenler sözleşmenin bitiminden itibaren bir yıl geçmedikçe başvuru yapamaz.",
+   "Çeşitli Kanun Hükmünde Kararnameler ile kamu görevinden çıkarılmamış olmak."
+  ],
+  "genel_iz": "c79a4f95aadf"
+ }
 }

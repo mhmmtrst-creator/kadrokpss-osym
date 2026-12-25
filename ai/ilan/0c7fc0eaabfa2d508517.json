@@ -4,7 +4,7 @@
  "institution": "SAMSUN ÜNİVERSİTESİ",
  "title": "2 ARAŞTIRMA GÖREVLİSİ ALACAK",
  "range": "17 Aralık - 31 Aralık",
- "read_at": "2026-12-19T22:34:13Z",
+ "read_at": "2026-12-25T16:03:41Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -66,7 +66,17 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
    },
    {
     "no": "2026-11/2",
@@ -91,7 +101,17 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
    }
   ],
   "notes": "Son başvuru günü için kesin saat yazılmamış, yalnızca 'mesai bitimine kadar' denmiştir; bu yüzden apply_end_hour boş bırakıldı. ALES puan türü belirtilmemiştir. Yaş sınırı yazılmamıştır.",
@@ -99,7 +119,115 @@
   "talimat": 2,
   "read_at": "2026-12-19T22:34:13Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum bulunmamak, belirli suçlardan mahkûm olmamak gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten en az 70 puan almış olmak. Merkezi sınav muafiyetinden yararlananların (doktora, uzmanlık veya sanatta yeterliğini tamamlamış olanlar ile öğretim elemanı olarak çalışmış veya çalışanlar) ALES puanı 70 kabul edilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yükseköğretim Kurulunca kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puana denk bir puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 50
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Mimarlık alanında hâlen yüksek lisans yapıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Mimarlık"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Yabancı yükseköğretim kurumlarından mezun olanların diplomalarının denkliği Yükseköğretim Kurulu Başkanlığınca onaylanmış olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "İlan edilen kadrolardan yalnızca birine başvurmak; birden fazla kadroya başvuranların bütün başvuruları iptal edilir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu belgeleri eksiksiz olarak 31.12.2026 mesai bitimine kadar kadronun ait olduğu birime şahsen veya posta ile ulaştırmak; internet üzerinden yapılan başvurular kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Mimarlık lisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Mimarlık"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-19T22:34:13Z"
 }

@@ -4,7 +4,7 @@
  "institution": "MARMARA ÜNİVERSİTESİ",
  "title": "3 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "11 Aralık - 25 Aralık",
- "read_at": "2026-12-11T18:09:00Z",
+ "read_at": "2026-12-25T16:03:41Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 3,
@@ -58,7 +58,34 @@
      "cutoff_ref": null,
      "cutoff": null,
      "instead": null
-    }
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    }
   ],
   "general_conditions": [
@@ -69,8 +96,187 @@
    "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak",
    "7315 sayılı Kanun gereği yapılacak güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması"
   ],
-  "notes": "Tek pozisyon var. Başvuru tarihleri 11.12.2026-25.12.2026 olarak belirtilmiş. Şoför pozisyonunda ortaöğretimin herhangi bir alanından mezun olmak yeterli. Ehliyet ifadesi: B veya E sınıfı ya da 1 Ocak 2016 itibariyle yeni tip D sınıfı."
+  "notes": "Tek pozisyon var. Başvuru tarihleri 11.12.2026-25.12.2026 olarak belirtilmiş. Şoför pozisyonunda ortaöğretimin herhangi bir alanından mezun olmak yeterli. Ehliyet ifadesi: B veya E sınıfı ya da 1 Ocak 2016 itibariyle yeni tip D sınıfı.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "2026 KPSS (B) grubu sınavına girmiş ve ortaöğretim P94 puanı almış olmak (en az puan belirtilmemiştir).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Erkek olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ehliyet",
+     "metin": "B veya E sınıfı ya da 1 Ocak 2016'dan itibaren verilen yeni tip D sınıfı sürücü belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "B",
+         "E",
+         "D"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Şoförlük alanında en az 2 yıl tecrübeye sahip olmak ve bunu SGK Hizmet Dökümü ile belgelendirmek.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Şoförlük"
+        ],
+        "en_az": 720,
+        "isler": [
+         "sofor"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "Son başvuru tarihi olan 25.12.2026 itibarıyla 35 yaşını doldurmamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 34,
+        "gun": "son_gun"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrencilik",
+     "metin": "Yükseköğretim kurumlarında örgün (lisans) eğitim öğrencisi olmamak. Yükseköğretim kurumlarında pasif durumda (derslere devam edilmese bile silinmemiş) örgün lisans öğrenci kaydı da bulunmamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ogrenci_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adayların askerlikle ilişiği bulunmamak; askerlik görevini tamamlamış veya askerlikten muaf olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "emekli_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Daha önce 4/B sözleşmesi kurumunca feshedilmiş veya sözleşmesini istisnalar dışında tek taraflı feshetmiş olanlar için fesih tarihinden itibaren bir yıl geçmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Atanmaya hak kazananlar hakkında 7315 sayılı Kanun gereğince yapılacak arşiv araştırmasının sonucu olumlu olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Ulaşım ve taşıma hizmetlerinde, iç ve dış mekânda, gece ve vardiyalı çalışmaya engel sağlık sorunu bulunmamak; atanmaya hak kazananlar bunu göreve başlamadan önce Sağlık Kurulu Raporu ile belgeler.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Vardiyalı çalışma usulüne göre çalışabilmek.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Üniversitenin taşıma, ulaşım ve lojistik hizmetlerindeki şoförlük görevlerini trafik ve iş güvenliği kurallarına uygun yapabilecek durumda olmak ve idarece verilecek diğer görevleri yapmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kariyer Kapısı başvurusuna ek olarak, Aday Başvuru Bilgileri belgesini ve istenen diğer belgeleri 11.12.2026 - 25.12.2026 tarihleri içinde Göztepe Yerleşkesi Personel Daire Başkanlığına şahsen teslim etmek.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Ortaöğretim (lise ve dengi) kurumlarının herhangi bir alanından mezun olmak; herhangi bir önlisans veya lisans mezuniyeti bulunmamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "her": true,
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
- "deneyim": 1
+ "deneyim": 1,
+ "okuyucu_read_at": "2026-12-11T18:09:00Z"
 }

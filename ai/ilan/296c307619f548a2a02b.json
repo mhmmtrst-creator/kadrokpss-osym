@@ -4,7 +4,7 @@
  "institution": "GEBZE TEKNİK ÜNİVERSİTESİ",
  "title": "5 ADET ÖĞRETİM ÜYESİ ALACAK",
  "range": "25 Aralık - 11 Ocak",
- "read_at": "2026-12-24T21:03:13Z",
+ "read_at": "2026-12-25T16:03:41Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -65,7 +65,17 @@
     "foreign_language_post": true,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
    },
    {
     "no": "20261216",
@@ -88,7 +98,16 @@
     "foreign_language_post": true,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11
+    ]
    },
    {
     "no": "20261217",
@@ -111,7 +130,15 @@
     "foreign_language_post": true,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     4,
+     5,
+     6,
+     10,
+     12,
+     13
+    ]
    },
    {
     "no": "20261218",
@@ -134,7 +161,15 @@
     "foreign_language_post": true,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     4,
+     5,
+     6,
+     10,
+     14,
+     15
+    ]
    },
    {
     "no": "20261219",
@@ -157,7 +192,16 @@
     "foreign_language_post": true,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     3,
+     4,
+     5,
+     6,
+     16,
+     17,
+     18
+    ]
    }
   ],
   "notes": "Başvuru süresi Resmî Gazete'de yayımlandığı tarihten itibaren 15 gün olarak yazılmış; belgede Resmî Gazete yayım tarihi ve kesin başvuru tarihleri yer almadığından apply_start ve apply_end boş bırakıldı. Ön değerlendirme, sınav ve sonuç tarihleri yazılmamış. (*) işaretli satırlar İngilizce ders verebiliyor olmayı gerektirdiğinden yabancı dilde öğretim kabul edilip foreign_language_post true işaretlendi. 20261215'te lisans için Bilgisayar veya Elektrik-Elektronik Mühendisliği, doktora için 'ilgili mühendislik alanları' yazıyor. Doçent satırlarında Makro İktisat/Makroiktisat doçentlik alanı alan olarak alındı. Satır 20261216'da 'doktora mezunu olmak' şartı Ana Bilim Dalı olarak geçiyor.",
@@ -165,7 +209,237 @@
   "talimat": 2,
   "read_at": "2026-12-24T21:03:13Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "akademik",
+     "metin": "Bilgisayar Mühendisliği veya Elektrik-Elektronik Mühendisliği alanlarının birinden doktora mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Doktorayı, alındığı yılın THE World University Rankings veya QS World University Rankings genel sıralamasında ilk 100'de yer alan bir üniversiteden almış olmak ya da bu nitelikteki bir üniversitede en az 1 yıl doktora sonrası araştırmacı olarak görev yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Makine öğrenmesi veya donanım hızlandırmalı yapay zekâ konularında çalışmaları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Yükseköğretim kurumlarında yabancı dilde öğretime ilişkin 23.03.2016 tarihli Yönetmeliğin 8. maddesinin 7. fıkrası uyarınca İngilizce ders verebiliyor olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "2547 sayılı Kanunun 23. ve 24. maddelerindeki şartları ve Gebze Teknik Üniversitesi Akademik Yükseltme ve Atama Koşulları Yönergesi'ndeki koşulları taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Kadronun asgari koşullarının sağlandığına dair Akademik Yükseltme ve Değerlendirme Kurulu'nun (AYDEK) olumlu görüşünü almak; AYDEK başvurusu kadro başvurusuyla eş zamanlı olarak PAYS üzerinden yapılır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Belgeleri son başvuru gününün mesai bitimine (17:00) kadar PAYS'a yüklemek ve ıslak imzalı başvuru dilekçesini aynı süre içinde ilgili birime şahsen ya da postayla ulaştırmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Bilgisayar Mühendisliği veya Elektrik-Elektronik Mühendisliği bölümlerinin birinden lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Bilgisayar Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Şehir ve Bölge Planlama Ana Bilim Dalı doktora mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Şehir ve Bölge Planlama"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Mekansal Planlama Sistemleri ve Ekoloji Temelli Planlama Yaklaşımları konularında çalışmalar yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yükseköğretim kurumlarında yabancı dilde öğretime ilişkin 23.03.2016 tarihli Yönetmeliğin 8. maddesinin 7. fıkrası uyarınca İngilizce ders verebiliyor olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Şehir ve Bölge Planlama Bölümü lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Şehir ve Bölge Planlama"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Makro İktisat alanında Doçent unvanına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Makro İktisat"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Merkez bankası iletişimi, finansal piyasa dinamikleri ve konut piyasaları üzerine yayınlar yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Makro İktisat alanında Doçent unvanına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Makro İktisat",
+         "Makroiktisat"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Makro İktisat"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Yapay Öğrenme, Veri Bilimi ve Doğal Dil İşleme, Yakınsama konularında çalışmalar yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "İktisat alanında doktora mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İktisat"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Sürdürülebilir finans, finansal ekonomi ve uygulamalı mikro ekonometri alanlarında yayınlar yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Doktora sonrasında 2 yıl yurtdışı tecrübesine sahip olmak.",
+     "sinif": "kontrol"
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-24T21:03:13Z"
 }

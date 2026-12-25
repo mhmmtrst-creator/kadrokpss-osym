@@ -4,7 +4,7 @@
  "institution": "BALIKESİR ÜNİVERSİTESİ",
  "title": "5 ÖĞRETİM ÜYESİ ALACAK",
  "range": "14 Aralık - 28 Aralık",
- "read_at": "2026-12-19T22:48:34Z",
+ "read_at": "2026-12-25T16:03:41Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -71,7 +71,20 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
    },
    {
     "no": "",
@@ -95,7 +108,19 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
    },
    {
     "no": "",
@@ -119,7 +144,18 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     13,
+     14,
+     15,
+     16
+    ]
    },
    {
     "no": "",
@@ -142,7 +178,20 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     8,
+     9,
+     17,
+     18,
+     19,
+     20
+    ]
    },
    {
     "no": "",
@@ -165,7 +214,20 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     8,
+     9,
+     20,
+     21,
+     22,
+     23
+    ]
    }
   ],
   "notes": "Başvuru son tarihi ilanın Resmi Gazete'de yayımlandığı tarihten itibaren 15 gün olarak yazılmış; Resmi Gazete tarihi belgede olmadığından başlangıç ve bitiş tarihleri boş bırakıldı. Satırlarda numara yok. Tıp Fakültesi'nin son satırında bölüm hücresinde 'Tıp Fakültesi' yazıyor, fakülte olarak birleşik hücreden alındı. Doçent satırı için 55 puan dil şartı yalnızca Doktor Öğretim Üyesi başvurusu için yazıldığından language_min 0 bırakıldı. Dr. Öğr. Üyesi satırlarında derece açıkça yazılmamış olanlar için uzmanlık/doktora şartından DOKTORA çıkarıldı. Fields için 'Tıp Fakültesi' ile 'Tıbbi Onkoloji' yan dal ayrıca belirtildi. Bunlardan Tıp Fakültesi satırlarındaki Hukuk/Tıp mezuniyeti şartı yalnızca Hukuk satırlarında açık yazılmıştır.",
@@ -173,7 +235,267 @@
   "talimat": 2,
   "read_at": "2026-12-19T22:48:34Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum bulunmamak vb.) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Balıkesir Üniversitesi Öğretim Üyesi Kadrolarına Başvuru ve Atanma/Yeniden Atanma Kriterlerini sağlamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Diploma yabancı ülkeden alınmışsa denkliğinin Üniversitelerarası Kurul'ca onaylanmış olması.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu, ilanın Resmi Gazete'de yayınlandığı tarihten itibaren 15 gün içinde, belgeleri eksiksiz olarak şahsen veya posta yoluyla yapmak; internetten yapılan başvurular kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Bu ilandaki kadrolardan yalnızca birine başvurmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Kamu Hukuku alanında tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kamu Hukuku"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Kamu Hukuku alanında doktora yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kamu Hukuku"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "İdare Hukuku alanında yapay zeka, şeffaflık, gıda güvenliği ve idarenin sorumluluğunu azaltan durumlar konularında yayınları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçent unvanına sahip olmamak; doçentler doktor öğretim üyesi kadrosuna başvuramaz.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Merkezi yabancı dil sınavlarından en az 55 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 55,
+        "ek": "Merkezi Yabancı Dil Sınavları"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Hukuk Fakültesi mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Hukuk"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Özel Hukuk alanında doktora yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Özel Hukuk"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Eklenti, arazi toplulaştırması ve mirasın paylaşılması alanlarında yayınları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tıpta uzmanlık derecesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Tıbbi Onkoloji"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçentlik unvanına (Doçentlik Belgesine) sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "İç Hastalıkları uzmanı olup Tıbbi Onkoloji yan dal uzmanı olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Profesör unvanına sahip olmamak; profesörler doçent kadrosuna başvuramaz.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tıpta uzmanlık derecesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Endokrinoloji ve Metabolizma"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Endokrinoloji ve Metabolizma yan dal uzmanı olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Diyabetik böbrek hastalığında finerenonun erken dönem etkileri üzerine çalışması bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "dil",
+     "metin": "6 ay veya daha fazla Devlet Hizmeti Yükümlülüğü bulunmamak; yükümlü olmadığını ya da 6 aydan az yükümlülüğü kaldığını belgelemek.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tıpta uzmanlık derecesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Göğüs Cerrahisi"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Göğüs cerrahisi uzmanı olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Akciğer kanseri hastalarında sentinel lenf nodu konusunda çalışmaları bulunmak.",
+     "sinif": "kontrol"
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-19T22:48:34Z"
 }

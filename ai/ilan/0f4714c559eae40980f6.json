@@ -4,7 +4,7 @@
  "institution": "NÜKLEER DÜZENLEME KURUMU",
  "title": "7 VERİ HAZIRLAMA VE KONTROL İŞLETMENİ ALACAK",
  "range": "21 Aralık - 31 Aralık",
- "read_at": "2026-12-18T05:00:09Z",
+ "read_at": "2026-12-25T16:03:41Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 7,
@@ -47,6 +47,13 @@
     "other_conditions": [
      "En az dört yıllık eğitim veren sayılan fakültelerden veya bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim kurumlarından mezun olmak."
     ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
     "sozluk": {
      "yapilamadi": "kapali",
      "olu": [
@@ -63,14 +70,86 @@
   "general_conditions": [
    "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesindeki genel şartları taşımak.",
    "2026 yılında yapılan KPSS'den P3 puan türünde en az 80 puan almış olmak.",
-   "Kamu Görevlerine İlk Defa Atanacaklar İçin Yapılacak Sınavlar Hakkında Genel Yönetmelik kapsamındaki merkezi yerleştirme sonucunda (B) grubuna ait herhangi bir kadro veya pozisyona, başvuru yapılacak KPSS puanı ile yerleştirilmemiş olmak."
+   "Kamu Görevlerine İlk Defa Atanacaklar İçin Yapılacak Sınavlar Hakkında Genel Yönetmelik kapsamındaki merkezi yerleştirme sonucunda (B) grubuna ait herhangi bir kadro veya pozisyona, başvuru yapılacak KPSS puanı ile yerleştirilmemiş olmak.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
   ],
-  "notes": "Tek unvan ve tek satır var; görev yeri olarak Kurum Merkez teşkilatı (Ankara) kullanıldı. Kadro adedi belirtilen bölümler dışındaki bölümlerden veya yurt dışındaki denk bölümlerden mezun olup başvuru yapabilenler için 'Denklik Gösterir Belge' yüklemesi gerekiyor; bu başvuru belgesi niteliğinde olduğundan koşullara eklenmedi. Sınav tarihi 25-29 Ocak 2027."
+  "notes": "Tek unvan ve tek satır var; görev yeri olarak Kurum Merkez teşkilatı (Ankara) kullanıldı. Kadro adedi belirtilen bölümler dışındaki bölümlerden veya yurt dışındaki denk bölümlerden mezun olup başvuru yapabilenler için 'Denklik Gösterir Belge' yüklemesi gerekiyor; bu başvuru belgesi niteliğinde olduğundan koşullara eklenmedi. Sınav tarihi 25-29 Ocak 2027.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "ÖSYM tarafından 2026 yılında yapılan KPSS'den P3 puan türünde en az 80 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 80,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Başvuruda kullanılacak KPSS puanıyla, merkezi yerleştirme sonucu (B) grubuna ait herhangi bir kadro veya pozisyona daha önce yerleştirilmemiş olmak.",
+     "sinif": "kontrol",
+     "yollar": [
+      [
+       {
+        "alan": "kpss"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 48 inci maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum bulunmamak, belirli suçlardan mahkûm olmamak gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuru sırasında özgeçmiş formunu doldurup sisteme yüklemek; sayılan fakülteler yerine denk bir bölümden veya yurt dışından mezun olanlar için ayrıca denkliği gösteren belgeyi yüklemek. Yüklemeyenlerin başvurusu geçersiz sayılır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık lisans eğitimi veren, ilanda sayılan iktisadi, idari, sosyal, beşerî, işletme, siyasal bilgiler ve yönetim bilimleri fakültelerinden birinden ya da bunlara denkliği YÖK tarafından kabul edilen yurt içi veya yurt dışı yükseköğretim kurumlarından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İktisadi ve İdari Bilimler Fakültesi",
+         "İktisadi, İdari ve Sosyal Bilimler Fakültesi",
+         "İktisat Fakültesi",
+         "İnsan ve Toplum Bilimleri Fakültesi",
+         "İnsani ve Sosyal Bilimler Fakültesi",
+         "İşletme Fakültesi",
+         "İşletme ve Yönetim Bilimleri Fakültesi",
+         "Siyasal Bilgiler Fakültesi",
+         "Sosyal ve Beşerî Bilimler Fakültesi",
+         "Yönetim Bilimleri Fakülteleri"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
  "okuyucu_read_at": "2026-12-10T08:02:18Z",
  "sozluk": {
-  "tarih": "2026-12-18",
+  "tarih": "2026-12-25",
   "cevrilen_satir": 0,
   "geri_donulen": [],
   "olu": [
@@ -83,6 +162,15 @@
   ],
   "yapilamadi": [
    0
-  ]
+  ],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesindeki genel şartları taşımak.",
+   "2026 yılında yapılan KPSS'den P3 puan türünde en az 80 puan almış olmak.",
+   "Kamu Görevlerine İlk Defa Atanacaklar İçin Yapılacak Sınavlar Hakkında Genel Yönetmelik kapsamındaki merkezi yerleştirme sonucunda (B) grubuna ait herhangi bir kadro veya pozisyona, başvuru yapılacak KPSS puanı ile yerleştirilmemiş olmak."
+  ],
+  "genel_iz": "6e1a9692e72c"
  }
 }

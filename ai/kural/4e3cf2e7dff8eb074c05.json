@@ -1,0 +1,210 @@
+{
+ "imza": "bad578ab28bb535c",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T16:03:41Z",
+ "maliyet": 0.0685,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinin (A) fıkrasındaki genel memuriyet şartlarını (Türk vatandaşlığı, kamu haklarından mahrum olmama, mahkûmiyet, askerlik, sağlık gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesinin (A) fıkrasında sayılan şartları taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Siyasal Bilgiler, İktisat, İşletme veya İktisadi ve İdari Bilimler Fakültelerinin birinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içi veya yurt dışı bir öğrenim kurumundan mezun olmak.",
+    "kaynak": "SİYASAL BİLGİLER, İKTİSAT, İŞLETME, İKTİSADİ VE İDARİ BİLİMLER FAKÜLTELERİ",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Siyasal Bilgiler Fakültesi",
+         "İktisat Fakültesi",
+         "İşletme Fakültesi",
+         "İktisadi ve İdari Bilimler Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "Hukuk Fakültesinden ya da buna denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içi veya yurt dışı bir öğrenim kurumundan mezun olmak.",
+    "kaynak": "HUKUK FAKÜLTESİ",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ogrenim",
+    "metin": "Aranan öğrenim durumuna denklikle başvuran adayların denkliğinin Yükseköğretim Kurulu tarafından kabul edilmiş olması ve denklik belgesini başvuru sistemine yüklemesi gerekir.",
+    "kaynak": "bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içi ve yurt dışındaki öğrenim kurumlarından birisini bitirmiş olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "yas",
+    "metin": "1 Ocak 2027 itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 tarihinden sonra doğmuş olmak).",
+    "kaynak": "ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 tarihinden sonra doğanlar)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-02"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 yılına ait KPSS'den P33 puan türünde en az 70 puan almış olmak.",
+    "kaynak": "2025 – 2026 yıllarına ait Kamu Personel Seçme Sınavından istenilen puan türünden en az 70 ve üzerinde KPSS puanı almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P33"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 yılına ait KPSS'den P4 puan türünde en az 70 puan almış olmak.",
+    "kaynak": "2025 – 2026 yıllarına ait Kamu Personel Seçme Sınavından istenilen puan türünden en az 70 ve üzerinde KPSS puanı almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P4"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 29 Mart - 2 Nisan 2027 tarihleri arasında, en geç 2 Nisan 2027 saat 16.00'ya kadar e-Devlet üzerinden eksiksiz tamamlamak; posta ile veya bizzat yapılan başvurular kabul edilmez.",
+    "kaynak": "Usulüne uygun ve/veya zamanında yapılmayan başvurular ile eksik veya hatalı sınav başvuru belgeleri kabul edilmeyecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede iller eksik. Belgede 0 numaralı kadro 15 ilde 15 kişidir: Adana, Aydın, Balıkesir, Bursa, Denizli, Diyarbakır, Erzurum, Eskişehir, Gaziantep, İstanbul, İzmir, Kayseri, Kocaeli, Konya, Manisa. 1 numaralı kadro 5 ilde 5 kişidir: Hatay, İstanbul, Kahramanmaraş, Malatya, Şanlıurfa. Listede kişi sayıları da yazılmamış. 0 numaralı kadroda son fakülte adı listede \"Fakülteleri\" diye geçtiği için bölüm listesi \"Fakültesi\" biçiminde yeniden yazıldı. Belge \"01.01.1992 tarihinden sonra doğanlar\" dediğinden 01.01.1992 doğumlular hariç tutuldu (o gün 35 yaşını doldururlar). En fazla 3 tercih hakkı ve KPSS sıralamasında kadronun 4 katı aday arasına girme kuralı, seçme usulü olduğu için şart olarak yazılmadı."
+ }
+}

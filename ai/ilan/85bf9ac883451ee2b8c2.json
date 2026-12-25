@@ -4,7 +4,7 @@
  "institution": "KADIKÖY (İSTANBUL) BELEDİYE BAŞKANLIĞI",
  "title": "31 ZABITA MEMURU ALACAK",
  "range": "15 Mart - 19 Mart",
- "read_at": "2026-12-21T21:25:06Z",
+ "read_at": "2026-12-25T16:00:12Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 31,
@@ -119,7 +119,16 @@
      "En az (B) sınıfı sürücü belgesine sahip olmak.",
      "Erkeklerde en az 1.67 metre boyunda olmak; boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak (tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla)."
     ],
-    "experience": null
+    "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": "2",
@@ -226,7 +235,16 @@
      "En az (B) sınıfı sürücü belgesine sahip olmak.",
      "Kadınlarda en az 1.60 metre boyunda olmak; boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak (tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla)."
     ],
-    "experience": null
+    "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": "3",
@@ -254,7 +272,16 @@
      "En az (A2) sınıfı sürücü belgesine sahip olmak.",
      "Erkeklerde en az 1.67 metre boyunda olmak; boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak (tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla)."
     ],
-    "experience": null
+    "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": "4",
@@ -282,7 +309,16 @@
      "En az (B) sınıfı sürücü belgesine sahip olmak.",
      "Kadınlarda en az 1.60 metre boyunda olmak; boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak (tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla)."
     ],
-    "experience": null
+    "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": "5",
@@ -371,7 +407,8 @@
    "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak.",
    "Boy ve kilo: erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak; boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak (aç karnına, soyunuk ve çıplak ayakla; başvuru sırasında Belediyece ölçülür).",
    "Karayolları Trafik Kanunu uyarınca, kadronun niteliğinde belirtilen sınıftaki sürücü belgesine sahip olmak.",
-   "Yalnızca şartlarını sağladığı bir kadroya başvuru yapabilmek."
+   "Yalnızca şartlarını sağladığı bir kadroya başvuru yapabilmek.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
   ],
   "notes": "Düzeltme: 1 ve 2 numaralı kadrolarda 'mesleki ve teknik anadolu liseleri ya da teknik ve endüstri meslek liselerinin herhangi bir alanından mezun olmak' ifadesi belirli bir bölüm adı değil, herhangi bir alan kabulüdür; bu nedenle bölüm listesi boşaltılıp any_department true yapıldı, okul türü şartı other_conditions içinde yazıldı. Diğer alanlar ilanla uyumludur. Başvuru 15/03/2027-19/03/2027 tarihleri arasında mesai günlerinde 08.30-16.00 saatleri arasında şahsen yapılır. Yaş sınırı 'sınavın yapıldığı tarihte' aranır; sınav 05-08/04/2027 tarihlerinde birkaç güne yayıldığından tek bir gün belirlenemediği için age_ref_date boş bırakıldı. Kadro adetleri toplamı 9+2+8+2+8+2=31'dir."
  },
@@ -382,5 +419,28 @@
   "\"ZABITA MEMURU (GİH 10) – Kadıköy Belediye Başkanlığı\" satırına uyan aday (Lise · Mesleki ve teknik anadolu liseleri ya da teknik ve endüstri meslek liselerinin herhangi bir alanı · P94=90 · Kadın) uygulamada \"Uygun Değil\" çıkıyor: Bölüm Şartı Tutmuyor: UYGUN DEĞİL! (ilan: Şu programlardan biri: Mesleki ve teknik anadolu liseleri ya da teknik ve endüstri meslek liselerinin herhangi bir alanı, aday: Mesleki ve teknik anadolu liseleri ya da teknik ve endüstri meslek liselerinin herhangi bir alanı)"
  ],
  "korunsun": true,
- "reading_note": "Elle (2026-12-22): yalnızca meslek lisesi mezunları başvurabilir (\"herhangi bir alanından\"); telefonun bütün lise alanları yazıldı, Anadolu lisesi mezunu \"Tam Uygun\" görmesin."
+ "reading_note": "Elle (2026-12-22): yalnızca meslek lisesi mezunları başvurabilir (\"herhangi bir alanından\"); telefonun bütün lise alanları yazıldı, Anadolu lisesi mezunu \"Tam Uygun\" görmesin.",
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Türk vatandaşı olmak.",
+   "Kamu haklarından mahrum bulunmamak.",
+   "Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+   "Erkek adaylar için askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş bulunmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+   "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+   "2026 yılı KPSS'den, kadronun karşısındaki puan türünden en az 65 puan almış olmak.",
+   "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak.",
+   "Boy ve kilo: erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak; boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak (aç karnına, soyunuk ve çıplak ayakla; başvuru sırasında Belediyece ölçülür).",
+   "Karayolları Trafik Kanunu uyarınca, kadronun niteliğinde belirtilen sınıftaki sürücü belgesine sahip olmak.",
+   "Yalnızca şartlarını sağladığı bir kadroya başvuru yapabilmek."
+  ],
+  "genel_iz": "d61a2f7accfa"
+ },
+ "okuyucu_read_at": "2026-12-21T21:25:06Z"
 }

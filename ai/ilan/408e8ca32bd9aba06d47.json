@@ -4,7 +4,7 @@
  "institution": "DEVLET ARŞİVLERİ BAŞKANLIĞI",
  "title": "30 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "21 Aralık - 31 Aralık",
- "read_at": "2026-12-21T20:57:46Z",
+ "read_at": "2026-12-25T16:00:12Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 30,
@@ -99,7 +99,16 @@
      "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'in 18. maddesinde belirtilen şartları taşımak.",
      "Cinsiyeti erkek olmak."
     ],
-    "experience": null
+    "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": null,
@@ -127,7 +136,16 @@
      "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'in 18. maddesinde belirtilen şartları taşımak.",
      "Cinsiyeti kadın olmak."
     ],
-    "experience": null
+    "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": null,
@@ -154,7 +172,16 @@
     "age_rule": null,
     "license_classes": [],
     "other_conditions": [],
-    "experience": null
+    "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": null,
@@ -180,7 +207,16 @@
     "age_rule": null,
     "license_classes": [],
     "other_conditions": [],
-    "experience": null
+    "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": null,
@@ -205,7 +241,16 @@
     "age_rule": null,
     "license_classes": [],
     "other_conditions": [],
-    "experience": null
+    "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": null,
@@ -232,7 +277,16 @@
     "age_rule": null,
     "license_classes": [],
     "other_conditions": [],
-    "experience": null
+    "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": null,
@@ -258,7 +312,16 @@
     "age_rule": null,
     "license_classes": [],
     "other_conditions": [],
-    "experience": null
+    "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": null,
@@ -283,7 +346,16 @@
     "age_rule": null,
     "license_classes": [],
     "other_conditions": [],
-    "experience": null
+    "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": null,
@@ -322,7 +394,16 @@
     "age_rule": null,
     "license_classes": [],
     "other_conditions": [],
-    "experience": null
+    "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": null,
@@ -347,7 +428,16 @@
     "other_conditions": [
      "Ortaöğretim kurumlarının herhangi bir alanından mezun olmak."
     ],
-    "experience": null
+    "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": null,
@@ -374,7 +464,16 @@
     "age_rule": null,
     "license_classes": [],
     "other_conditions": [],
-    "experience": null
+    "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    }
   ],
   "general_conditions": [
@@ -393,12 +492,41 @@
    "Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almamak.",
    "Son başvuru tarihi itibarıyla pozisyon için belirlenen öğrenim ve bölüm mezunu olmak.",
    "Adaylar sadece bir pozisyon ve bir il için başvuru yapabilir.",
-   "Atamaya hak kazananlar hakkında 7315 sayılı Kanun uyarınca güvenlik soruşturması ve arşiv araştırması yapılacaktır."
+   "Atamaya hak kazananlar hakkında 7315 sayılı Kanun uyarınca güvenlik soruşturması ve arşiv araştırması yapılacaktır.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
   ],
   "notes": "Tüm pozisyonlarda KPSS asgari puanı 60 (Arşiv Uzmanı ve Büro Personeli için 70). Yaş sınırı belirtilmemiştir. Cinsiyet sütununda KADIN/ERKEK yazan pozisyonlar her iki cinsiyete açıktır."
  },
  "reading": 3,
  "okuyucu_read_at": "2026-12-20T21:02:40Z",
  "korunsun": true,
- "reading_note": "Elle (2026-12-21): büro personeli satırında ilan beş fakültenin bütün lisans programlarını istiyor; okuma adları \"Fakültesi\" sözü olmadan bölüm gibi yazmıştı (Kamu Yönetimi gibi İİBF mezunları \"Uygun Değil\" görüyordu). Fakülte adlarıyla yazıldı. Korunuyor: yeniden okuma eski yazımı geri getirirdi. | Elle (2026-12-22): Teknisyen (İnşaat) lise alanları telefonun adlarıyla yazıldı (ilan: \"İnşaat Teknolojisi Alanı ve Dalları\", \"Ahşap Teknolojisi Alanı - Ahşap Yapı (Doğramacılık) Dalı\")."
+ "reading_note": "Elle (2026-12-21): büro personeli satırında ilan beş fakültenin bütün lisans programlarını istiyor; okuma adları \"Fakültesi\" sözü olmadan bölüm gibi yazmıştı (Kamu Yönetimi gibi İİBF mezunları \"Uygun Değil\" görüyordu). Fakülte adlarıyla yazıldı. Korunuyor: yeniden okuma eski yazımı geri getirirdi. | Elle (2026-12-22): Teknisyen (İnşaat) lise alanları telefonun adlarıyla yazıldı (ilan: \"İnşaat Teknolojisi Alanı ve Dalları\", \"Ahşap Teknolojisi Alanı - Ahşap Yapı (Doğramacılık) Dalı\").",
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Türk vatandaşı olmak.",
+   "Kamu haklarından mahrum bulunmamak.",
+   "Türk Ceza Kanunu'nun 53. maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+   "Erkek adaylar için askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş olmak veya askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış, ertelenmiş ya da yedek sınıfa geçirilmiş olmak.",
+   "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+   "Tercih edilecek pozisyon için aranan nitelikleri taşımak.",
+   "Lisans mezuniyeti aranan pozisyonlar için 2026 yılı KPSS (B) grubu sınavına girmiş olmak; KPSSP3 puanı esas alınır.",
+   "Ön lisans mezuniyeti aranan pozisyonlar için 2026 yılı KPSS (B) grubu sınavına girmiş olmak; KPSSP93 puanı esas alınır.",
+   "Ortaöğretim mezuniyeti aranan pozisyonlar için 2026 yılı KPSS (B) grubu sınavına girmiş olmak; KPSSP94 puanı esas alınır.",
+   "Herhangi bir kamu kurum ve kuruluşunda 4/B sözleşmeli personel olarak çalışmıyor olmak.",
+   "4/B sözleşmesini kurumunca feshedilen veya sözleşmeyi tek taraflı fesheden ya da yenilemeyenlerin fesih/bitim tarihinden itibaren bir yıl geçmiş olması gerekir.",
+   "KHK ile kamu görevinden çıkarılmamış olmak.",
+   "Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almamak.",
+   "Son başvuru tarihi itibarıyla pozisyon için belirlenen öğrenim ve bölüm mezunu olmak.",
+   "Adaylar sadece bir pozisyon ve bir il için başvuru yapabilir.",
+   "Atamaya hak kazananlar hakkında 7315 sayılı Kanun uyarınca güvenlik soruşturması ve arşiv araştırması yapılacaktır."
+  ],
+  "genel_iz": "0f443799239a"
+ }
 }

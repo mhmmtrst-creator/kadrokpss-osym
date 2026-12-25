@@ -4,7 +4,7 @@
  "institution": "ATATÜRK ÜNİVERSİTESİ",
  "title": "5 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "14 Aralık - 28 Aralık",
- "read_at": "2026-12-25T10:55:40Z",
+ "read_at": "2026-12-25T16:03:41Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -39,7 +39,21 @@
      "Klinik Psikoloji alanında yüksek lisans yapmış olmak.",
      "Üniversite Sağlık Araştırma ve Uygulama Merkezi Müdürlüğü (Hastane) emrinde görevlendirilecektir."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
    },
    {
     "code": "DP 01",
@@ -67,7 +81,31 @@
      "İhtiyaç halinde vardiyalı çalışma düzenine uyum sağlamak.",
      "Üniversite Sağlık Araştırma ve Uygulama Merkezi Müdürlüğü (Hastane) emrinde görevlendirilecektir."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    }
   ],
   "general_conditions": [
@@ -82,18 +120,191 @@
    "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almamak.",
    "Sözleşmesi kendi kusuru veya tek taraflı feshi nedeniyle sona ermiş ise fesihten itibaren en az bir yıl geçmiş olmak.",
    "Aynı ilan döneminde yalnızca bir pozisyona başvurmak.",
-   "Başvurulan kadronun öğrenim düzeyine ait puan türü esas alınır."
+   "Başvurulan kadronun öğrenim düzeyine ait puan türü esas alınır.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
   ],
-  "notes": "Her iki pozisyon için 2026 KPSS'den en az 60 puan şartı ilan tablosundaki satırlarda yer almaktadır. Görev yeri olarak hastane birimi alınmıştır."
+  "notes": "Her iki pozisyon için 2026 KPSS'den en az 60 puan şartı ilan tablosundaki satırlarda yer almaktadır. Görev yeri olarak hastane birimi alınmıştır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "akademik",
+     "metin": "Klinik Psikoloji alanında yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Klinik Psikoloji"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS'den P3 puan türünde en az 60 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 60,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerliğini yapmış, askerlikten muaf veya tecilli olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "emekli_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "7315 sayılı Kanun uyarınca yaptırılacak arşiv araştırmasının sonucu olumlu olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini sürekli yapmasına engel olabilecek hastalığı, zihinsel veya fiziksel engeli bulunmamak; bunu gösteren sağlık belgesi yerleştirmeden sonra istenir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Nöbet usulü çalışmaya engel bir durumu bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kanun hükmünde kararname (KHK) ile kamu görevinden çıkarılmamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Daha önce sözleşmeli personelken sözleşmesi kurumunca feshedilen veya sözleşmesini dönem içinde tek taraflı fesheden adaylar için fesih tarihinden itibaren bir yıl geçmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Bu ilandaki pozisyonlardan yalnızca birine başvurmak; birden fazla pozisyona başvuranların başvuruları iptal edilir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Fakültelerin Psikoloji bölümünden lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Psikoloji"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS'den P94 puan türünde en az 60 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 60,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "Son başvuru tarihi olan 28.12.2026 itibarıyla 35 yaşını doldurmamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 34,
+        "gun": "son_gun"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "İhtiyaç hâlinde vardiyalı çalışma düzenine uyum sağlamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Ortaöğretim kurumlarının (lise) Hasta ve Yaşlı Hizmetleri alanından veya bu alanın dallarından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "bolum": [
+         "Hasta ve Yaşlı Hizmetleri Alanı"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
  "reading_note": "Elle (2026-12-20): PSK 01 Psikolog kadrosunun öğrenim düzeyi YUKSEK_LISANS yazıldı. İlan \"Klinik Psikoloji alanında yüksek lisans yapmış olmak\" şartını arıyor; eski uygulama sürümleri bu cümleyi öğrenim şartı saymadığı için lisans mezununa uygun diyordu. Başka hiçbir alan değişmedi.",
+ "okuyucu_read_at": "2026-12-20T09:22:41Z",
  "sozluk": {
   "tarih": "2026-12-25",
   "cevrilen_satir": 0,
   "geri_donulen": [],
   "olu": [],
   "genel": [
+   "askerlik",
    "puan-duzeyi"
   ],
   "genel_ilan": [
@@ -109,7 +320,6 @@
    "Sözleşmesi kendi kusuru veya tek taraflı feshi nedeniyle sona ermiş ise fesihten itibaren en az bir yıl geçmiş olmak.",
    "Aynı ilan döneminde yalnızca bir pozisyona başvurmak."
   ],
-  "genel_iz": "95a7098062a3"
- },
- "okuyucu_read_at": "2026-12-20T09:22:41Z"
+  "genel_iz": "14d404300b9d"
+ }
 }

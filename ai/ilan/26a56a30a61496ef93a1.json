@@ -4,7 +4,7 @@
  "institution": "BURSA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
  "title": "90 MEMUR ALACAK",
  "range": "4 Ocak - 8 Ocak",
- "read_at": "2026-12-21T21:03:20Z",
+ "read_at": "2026-12-25T16:03:41Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -39,6 +39,34 @@
      "En az (B) sınıfı sürücü belgesine sahip olmak.",
      "Boy erkeklerde en az 1.67 metre olmak.",
      "Boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg dan fazla fark olmamak."
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
     ]
    },
    {
@@ -73,6 +101,26 @@
      "En az (B) sınıfı sürücü belgesine sahip olmak.",
      "Boy erkeklerde en az 1.67 metre olmak.",
      "Boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg dan fazla fark olmamak."
+    ],
+    "kural": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     18,
+     19
     ]
    },
    {
@@ -107,6 +155,25 @@
      "En az (B) sınıfı sürücü belgesine sahip olmak.",
      "Boy kadınlarda en az 1.60 metre olmak.",
      "Boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg dan fazla fark olmamak."
+    ],
+    "kural": [
+     2,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     18,
+     19,
+     20,
+     21
     ]
    },
    {
@@ -144,6 +211,25 @@
      "En az (B) sınıfı sürücü belgesine sahip olmak.",
      "Boy kadınlarda en az 1.60 metre olmak.",
      "Boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg dan fazla fark olmamak."
+    ],
+    "kural": [
+     2,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     18,
+     20,
+     21,
+     22,
+     23
     ],
     "departments_ilan": [
      "Turizm Rehberliği",
@@ -196,6 +282,26 @@
      "Boy erkeklerde en az 1.67 metre olmak.",
      "Boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg dan fazla fark olmamak."
     ],
+    "kural": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     18,
+     22,
+     23
+    ],
     "departments_ilan": [
      "Turizm Rehberliği",
      "Turizm ve Otel İşletmeciliği",
@@ -222,16 +328,295 @@
    "Tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla yapılmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak.",
    "Boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg dan fazla fark olmamak.",
    "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak.",
-   "Adaylar şartlarını sağladığı yalnızca bir kadroya başvurabilir."
+   "Adaylar şartlarını sağladığı yalnızca bir kadroya başvurabilir.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
   ],
-  "notes": "İlan başlığında 90 memur yazıyor; tablodaki kadro adetleri toplamı 45+22+13+5+5=90. İlan metni toplam sayıyı açıkça belirtmediği için declared_total null bırakıldı. Birinci satırda ön lisans için herhangi bir program kabul ediliyor. Tabloda 'siyaset bilimi ve kamu yönetimi' tek program olarak yazılmıştır; satırda 'kamu yönetimi' ayrı program olarak da geçiyor."
+  "notes": "İlan başlığında 90 memur yazıyor; tablodaki kadro adetleri toplamı 45+22+13+5+5=90. İlan metni toplam sayıyı açıkça belirtmediği için declared_total null bırakıldı. Birinci satırda ön lisans için herhangi bir program kabul ediliyor. Tabloda 'siyaset bilimi ve kamu yönetimi' tek program olarak yazılmıştır; satırda 'kamu yönetimi' ayrı program olarak da geçiyor.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS (B grubu) sınavına girmiş ve P93 puan türünden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 70,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Bu kadroya yalnızca erkek adaylar başvurabilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ehliyet",
+     "metin": "En az B sınıfı sürücü belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "B"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak ya da askerliğini yapmış, erteletmiş veya yedek sınıfa geçirilmiş olmak zorundadır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "yas",
+     "metin": "Sınavın yapıldığı tarihte (yazılı sınav 23/01/2027) 30 yaşını doldurmamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 29,
+        "gun": "2027-01-23"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Erkek adayların boyu, aç karnına, soyunuk ve çıplak ayakla ölçüldüğünde en az 1,67 metre olmalıdır; ölçümü belediye yapar.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "boy",
+        "en_az": 167
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Boyun 1 metreden fazla olan kısmı (santimetre) ile kilo arasında artı veya eksi 10 kilogramdan fazla fark olmamalıdır; ölçümü belediye yapar.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kilo_farki",
+        "en_az": -10,
+        "en_cok": 10
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak; affa uğramış olsa bile devletin güvenliğine ve Anayasal düzene karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye veya edimin ifasına fesat karıştırma, aklama ya da kaçakçılıktan mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 40 ıncı maddesindeki memurluğa giriş yaşı şartını ve 48 inci maddesindeki genel şartları taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Yabancı bir okuldan mezun olan adayların denklik belgesi bulunmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Adaylar, şartlarını sağladıkları kadrolardan yalnızca birine başvurabilir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuru, belgelerle birlikte 04/01/2027 - 08/01/2027 tarihleri arasında mesai günlerinde 08:00-17:00 saatlerinde Bursa Büyükşehir Belediyesine şahsen yapılmalıdır; posta veya elektronik başvuru kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Alım, ilk defa memurluğa atanacaklar için açıktan atama yoluyla yapılır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Herhangi bir ön lisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "her": true,
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Mezun olunan işletme, iktisat, kamu yönetimi, siyaset bilimi ve kamu yönetimi veya maliye programının lisans düzeyinde eğitim veren bir fakülteye ait olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS (B grubu) sınavına girmiş ve P3 puan türünden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Lisans düzeyinde işletme, iktisat, kamu yönetimi, siyaset bilimi ve kamu yönetimi veya maliye programlarının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İşletme",
+         "İktisat",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Maliye"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Bu kadroya yalnızca kadın adaylar başvurabilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Kadın adayların boyu, aç karnına, soyunuk ve çıplak ayakla ölçüldüğünde en az 1,60 metre olmalıdır; ölçümü belediye yapar.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "boy",
+        "en_az": 160
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Mezun olunan turizm, seyahat, rehberlik veya mütercim tercümanlık programının bir fakülteye ait olması gerekir; dört yıllık yüksekokul mezunları kabul edilip edilmediklerini belediyeye sormalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Lisans düzeyinde turizm, seyahat işletmeciliği ve rehberlik alanındaki kabul edilen programların veya İngilizce mütercim ve tercümanlık programının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Turizm Rehberliği",
+         "Turizm ve Otel İşletmeciliği",
+         "Seyahat İşletmeciliği ve Turizm Rehberliği",
+         "Seyahat İşletmeciliği",
+         "Turizm İşletmeciliği",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Turizm ve Rehberlik",
+         "Mütercim-tercümanlık (ingilizce)"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-11-30T08:02:56Z",
  "sozluk": {
-  "tarih": "2026-12-22",
+  "tarih": "2026-12-25",
   "cevrilen_satir": 0,
   "geri_donulen": [],
-  "olu": []
- },
- "okuyucu_read_at": "2026-11-30T08:02:56Z"
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Türk vatandaşı olmak.",
+   "Kamu haklarından mahrum bulunmamak.",
+   "Türk Ceza Kanunu'nun 53. maddesinde belirtilen süreler geçmiş olsa bile, kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+   "Erkek adaylar için askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş olmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış, ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+   "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+   "2026 yılı KPSS (B grubu) sınavına girmiş olmak ve unvan karşısındaki puan türünden tabloda belirtilen asgari KPSS puanını almış olmak.",
+   "Tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla yapılmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak.",
+   "Boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg dan fazla fark olmamak.",
+   "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak.",
+   "Adaylar şartlarını sağladığı yalnızca bir kadroya başvurabilir."
+  ],
+  "genel_iz": "90fe0019c4f2"
+ }
 }

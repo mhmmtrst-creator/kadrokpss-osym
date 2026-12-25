@@ -4,7 +4,7 @@
  "institution": "İSTANBUL SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ",
  "title": "5 MÜFETTİŞ YARDIMCISI ALACAK",
  "range": "21 Aralık - 28 Aralık",
- "read_at": "2026-12-18T04:45:11Z",
+ "read_at": "2026-12-25T16:03:41Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -45,6 +45,18 @@
      "Bu sınava en fazla iki defa katılmış olmak.",
      "Genel İdare Hizmetleri sınıfında 6. derecede kadro."
     ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
     "departments_ilan": [
      "Hukuk Fakültesi",
      "Siyasal Bilgiler Fakültesi",
@@ -71,16 +83,125 @@
    "Erkek adaylar için askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş olmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış, ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
    "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
    "KPSS A Grubu P48 puan türünden 2025 veya 2026 yılında en az 70 puan almış olmak.",
-   "İlanda belirtilen KPSS puan türü dışında farklı bir puan türüyle başvuru yapılamaz."
+   "İlanda belirtilen KPSS puan türü dışında farklı bir puan türüyle başvuru yapılamaz.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
   ],
-  "notes": "Tek kadro unvanı var (5 Müfettiş Yardımcısı, 6. derece, 657 sayılı Kanun). KPSS yılı 2025 ve 2026 olarak belirtilmiş; kpss_year alanına 2025 yazıldı. Başvuru e-Devlet üzerinden yapılır."
+  "notes": "Tek kadro unvanı var (5 Müfettiş Yardımcısı, 6. derece, 657 sayılı Kanun). KPSS yılı 2025 ve 2026 olarak belirtilmiş; kpss_year alanına 2025 yazıldı. Başvuru e-Devlet üzerinden yapılır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "ÖSYM tarafından 2025 veya 2026 yılında yapılan KPSS A Grubu sınavında P48 puan türünden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P48"
+        ],
+        "en_az": 70,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "Yazılı sınavın yapıldığı yılın 1 Ocak günü itibarıyla 35 yaşını doldurmamış olmak (01/01/1992 tarihinde veya bu tarihten sonra doğmuş olmak).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş olmak ya da askerlik çağına gelmişse muvazzaf askerliğini yapmış, erteletmiş veya yedek sınıfa geçirilmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Bu müfettiş yardımcılığı giriş sınavına en fazla iki defa katılmış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Müfettişlik karakter ve vasıflarına sahip olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak; affa uğramış olsa bile devletin güvenliğine ve Anayasal düzene karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, görevi kötüye kullanma, hileli iflas, ihaleye veya edimin ifasına fesat karıştırma, suç gelirlerini aklama ya da kaçakçılıktan mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Hukuk, Siyasal Bilgiler, İktisat, İşletme veya İktisadi ve İdari Bilimler Fakültelerinden ya da bu alanlarda en az dört yıllık lisans eğitimi veren ve denkliği YÖK tarafından kabul edilen yerli veya yabancı fakültelerden birini bitirmiş olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Hukuk",
+         "Siyasal Bilgiler Fakültesi",
+         "İktisat Fakültesi",
+         "İşletme Fakültesi",
+         "İktisadi ve İdari Bilimler Fakültesi"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-11-30T05:31:48Z",
  "sozluk": {
-  "tarih": "2026-12-18",
+  "tarih": "2026-12-25",
   "cevrilen_satir": 1,
   "geri_donulen": [],
-  "olu": []
- },
- "okuyucu_read_at": "2026-11-30T05:31:48Z"
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Türk vatandaşı olmak.",
+   "Kamu haklarından mahrum bulunmamak.",
+   "Türk Ceza Kanunu'nun 53. maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, görevi kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+   "Erkek adaylar için askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş olmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış, ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+   "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+   "KPSS A Grubu P48 puan türünden 2025 veya 2026 yılında en az 70 puan almış olmak.",
+   "İlanda belirtilen KPSS puan türü dışında farklı bir puan türüyle başvuru yapılamaz."
+  ],
+  "genel_iz": "cea9c6167d28"
+ }
 }

@@ -4,7 +4,7 @@
  "institution": "DİYANET İŞLERİ BAŞKANLIĞI",
  "title": "7 DİN İŞLERİ YÜKSEK KURULU UZMAN YARDIMCISI ALACAK",
  "range": "18 Aralık - 28 Aralık",
- "read_at": "2026-12-16T14:47:24Z",
+ "read_at": "2026-12-25T16:03:41Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 7,
@@ -40,7 +40,17 @@
      "Daha önce yapılmış Din İşleri Yüksek Kurulu uzman yardımcılığı yarışma sınavlarında iki defa başarısız olmamak.",
      "Kadro derecesi 9, sınıfı Genel İdare Hizmetleri."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
    }
   ],
   "general_conditions": [
@@ -51,9 +61,115 @@
    "2025 veya 2026 yıllarında yapılan KPSS'nin P3 puan türünden en az 70 puan almış olmak.",
    "2025 ve 2026 yıllarına ait KPSS puanı bulunan adaylarda yüksek olan puan dikkate alınır.",
    "Daha önce yapılmış Din İşleri Yüksek Kurulu uzman yardımcılığı yarışma sınavlarında iki defa başarısız olmamak.",
+   "7315 sayılı Kanun gereğince arşiv araştırması/güvenlik soruşturması sonucu olumlu olmak.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
+  ],
+  "notes": "KPSS puanı 2025 veya 2026 yılından olabilir (tek bir yıl belirtilmediği için kpss_year null). Yaş sınırı için sınav yılı 1 Ocak günü esas alınmış; belge 01.01.1992 ve sonrası doğumlu olmayı yazıyor ancak sınav yılını açıkça vermediği için age_ref_date boş bırakıldı. Başvuru sınav ücreti 750 TL olup başvuru tarihleri içinde ödenmelidir. Yazılı sınav 20.03.2027'de Ankara'da yapılacaktır. Bölüm olarak yalnızca 'en az dört yıllık dini yükseköğrenim' belirtilmiş, belirli bölüm adı verilmemiştir.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "2025 veya 2026 yılında yapılan KPSS'nin P3 puan türünden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "Sınavın yapılacağı yılın ilk günü itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 tarihinde veya sonrasında doğmuş olmak).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Daha önce yapılmış Din İşleri Yüksek Kurulu uzman yardımcılığı yarışma sınavlarında iki defa başarısız olmamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Devlet memuru olmak için 657 sayılı Kanun'un 48. maddesinin (A) bendinde aranan genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak, askerlik ve sağlık şartları gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Diyanet personelinde aranan \"Ortak Nitelik\" şartını taşımak: itikat, ibadet, tavır ve hareketlerinin İslam törelerine uygun olduğu çevresinde bilinir olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Atanabilmek için arşiv araştırması ve güvenlik soruşturması sonucunun olumlu olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu 18.12.2026 - 28.12.2026 (saat 16.30'a kadar) tarihleri arasında sinav.diyanet.gov.tr üzerinden yapmak ve 750 TL sınav ücretini bu süre içinde ödemek gerekir; ödenmeyen başvurular kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık yükseköğrenim (lisans) mezunu olmak. Mezun olunan en az dört yıllık programın dini yükseköğrenim (dini öğretim veren fakülte) olması gerekir; ilan kabul edilen fakülte ve bölümleri tek tek saymamıştır.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
+        ],
+        "bolum": [
+         "İlahiyat Fakültesi",
+         "İslami İlimler Fakültesi"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinin (A) bendindeki genel şartları taşımak.",
+   "Diyanet İşleri Başkanlığı Atama ve Yer Değiştirme Yönetmeliği'nin 5'inci maddesinin (B) bendinde belirtilen \"Ortak Nitelik\" şartını taşımak.",
+   "En az dört yıllık dini yükseköğrenim mezunu olmak.",
+   "Sınavın yapılacağı yılın ilk günü itibariyle 35 yaşını doldurmamış olmak (01.01.1992 tarihi ve sonrasında doğmuş olmak).",
+   "2025 veya 2026 yıllarında yapılan KPSS'nin P3 puan türünden en az 70 puan almış olmak.",
+   "2025 ve 2026 yıllarına ait KPSS puanı bulunan adaylarda yüksek olan puan dikkate alınır.",
+   "Daha önce yapılmış Din İşleri Yüksek Kurulu uzman yardımcılığı yarışma sınavlarında iki defa başarısız olmamak.",
    "7315 sayılı Kanun gereğince arşiv araştırması/güvenlik soruşturması sonucu olumlu olmak."
   ],
-  "notes": "KPSS puanı 2025 veya 2026 yılından olabilir (tek bir yıl belirtilmediği için kpss_year null). Yaş sınırı için sınav yılı 1 Ocak günü esas alınmış; belge 01.01.1992 ve sonrası doğumlu olmayı yazıyor ancak sınav yılını açıkça vermediği için age_ref_date boş bırakıldı. Başvuru sınav ücreti 750 TL olup başvuru tarihleri içinde ödenmelidir. Yazılı sınav 20.03.2027'de Ankara'da yapılacaktır. Bölüm olarak yalnızca 'en az dört yıllık dini yükseköğrenim' belirtilmiş, belirli bölüm adı verilmemiştir."
+  "genel_iz": "8a83968a436a"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-12-16T14:47:24Z"
 }

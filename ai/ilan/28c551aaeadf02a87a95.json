@@ -4,7 +4,7 @@
  "institution": "ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI",
  "title": "30 ÇEVRE VE ŞEHİRCİLİK UZMANI YARDIMCISI ALACAK",
  "range": "24 Aralık - 31 Aralık",
- "read_at": "2026-12-24T07:55:43Z",
+ "read_at": "2026-12-25T16:03:41Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 30,
@@ -39,7 +39,16 @@
     "age_ref_date": "2027-01-01",
     "license_classes": [],
     "other_conditions": [],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
    },
    {
     "code": null,
@@ -65,7 +74,16 @@
     "age_ref_date": "2027-01-01",
     "license_classes": [],
     "other_conditions": [],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ]
    },
    {
     "code": null,
@@ -91,7 +109,16 @@
     "age_ref_date": "2027-01-01",
     "license_classes": [],
     "other_conditions": [],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     8
+    ]
    },
    {
     "code": null,
@@ -117,7 +144,16 @@
     "age_ref_date": "2027-01-01",
     "license_classes": [],
     "other_conditions": [],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     9
+    ]
    },
    {
     "code": null,
@@ -143,7 +179,16 @@
     "age_ref_date": "2027-01-01",
     "license_classes": [],
     "other_conditions": [],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     10
+    ]
    },
    {
     "code": null,
@@ -169,7 +214,16 @@
     "age_ref_date": "2027-01-01",
     "license_classes": [],
     "other_conditions": [],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     11
+    ]
    },
    {
     "code": null,
@@ -242,7 +296,16 @@
     "age_ref_date": "2027-01-01",
     "license_classes": [],
     "other_conditions": [],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     12,
+     13
+    ]
    }
   ],
   "general_conditions": [
@@ -250,9 +313,338 @@
    "En az dört yıllık lisans eğitimi veren ilgili bölümlerden veya denkliği YÖK tarafından kabul edilen yurt içi ya da yurt dışı yükseköğretim kurumlarından mezun olmak.",
    "ÖSYM tarafından 2025 veya 2026 yılında A Grubu kadrolar için yapılan, son başvuru tarihi itibarıyla geçerlilik süresi dolmamış KPSS'den ilgili puan türünden en az 70 puan almış olmak.",
    "Mezuniyet alanı için ilanda belirtilen KPSS puan türünden başvuru yapmak; yalnızca bir mezuniyet alanı için başvurulabilir.",
+   "01.01.1992 ve daha sonra doğmuş olmak (sınav yılının ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak).",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
+  ],
+  "notes": "Başvuru 24 Aralık 2026'da başlayıp 31 Aralık 2026 saat 23:59:59'da bitiyor (Kariyer Kapısı). KPSS yılı 2025 veya 2026 olduğundan kpss_year boş bırakıldı. Yazılı sınav 27 Mart 2027'de yapılacak; sınav yılı 2027 olduğu için yaş sınırı günü 2027-01-01 alındı (ilandaki 01.01.1992 doğum tarihi bu hesapla uyumlu). Kadro derecesi 8.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesinin birinci fıkrasının (A) bendindeki genel memurluk şartlarını (Türk vatandaşlığı, kamu haklarından mahrum olmamak, mahkûmiyet, askerlik ve sağlıkla ilgili şartlar gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Bölümün dengi sayılan yurt içi veya yurt dışı bir yükseköğretim kurumundan mezun olanların denkliği Yükseköğretim Kurulu tarafından kabul edilmiş olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2025 veya 2026 yılında yapılan KPSS'nin P3 puan türünden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "KPSS puanı, ÖSYM'nin A Grubu kadrolar için yaptığı sınavdan alınmış olmalı ve son başvuru tarihi olan 31 Aralık 2026 itibarıyla geçerlilik süresi dolmamış olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "yas",
+     "metin": "Yarışma sınavının yapıldığı yılın 1 Ocak günü itibarıyla 35 yaşını doldurmamış olmak; 01.01.1992 ve daha sonra doğmuş olanlar başvurabilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Adaylar yalnızca bir mezuniyet alanı için başvuruda bulunabilir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık lisans eğitimi veren Çevre Mühendisliği bölümünden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Çevre Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık lisans eğitimi veren İnşaat Mühendisliği bölümünden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İnşaat Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık lisans eğitimi veren Mimarlık bölümünden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Mimarlık"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık lisans eğitimi veren Şehir ve Bölge Planlama bölümünden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Şehir ve Bölge Planlama"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık lisans eğitimi veren Harita Mühendisliği (Geomatik Mühendisliği) bölümünden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Harita Mühendisliği (Geomatik Mühendisliği)"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık lisans eğitimi veren Orman Mühendisliği bölümünden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Orman Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2025 veya 2026 KPSS'den, mezun olunan bölümün puan türünde en az 70 puan almış olmak: Maliye için P19, İktisat için P14, İşletme için P24, Kamu Yönetimi için P29, Çalışma Ekonomisi ve Endüstri İlişkileri için P39, Uluslararası İlişkiler için P34.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Maliye"
+        ]
+       },
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P19"
+        ],
+        "en_az": 70,
+        "ek": "2025,2026"
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İktisat"
+        ]
+       },
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P14"
+        ],
+        "en_az": 70,
+        "ek": "2025,2026"
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İşletme"
+        ]
+       },
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P24"
+        ],
+        "en_az": 70,
+        "ek": "2025,2026"
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Kamu Yönetimi"
+        ]
+       },
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P29"
+        ],
+        "en_az": 70,
+        "ek": "2025,2026"
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri"
+        ]
+       },
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P39"
+        ],
+        "en_az": 70,
+        "ek": "2025,2026"
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Uluslararası İlişkiler"
+        ]
+       },
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P34"
+        ],
+        "en_az": 70,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık lisans eğitimi veren Maliye, İktisat, İşletme, Kamu Yönetimi, Çalışma Ekonomisi ve Endüstri İlişkileri veya Uluslararası İlişkiler bölümlerinin birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Maliye",
+         "İktisat",
+         "İşletme",
+         "Kamu Yönetimi",
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Uluslararası İlişkiler"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesinin birinci fıkrasının (A) bendindeki genel şartlara sahip olmak.",
+   "En az dört yıllık lisans eğitimi veren ilgili bölümlerden veya denkliği YÖK tarafından kabul edilen yurt içi ya da yurt dışı yükseköğretim kurumlarından mezun olmak.",
+   "ÖSYM tarafından 2025 veya 2026 yılında A Grubu kadrolar için yapılan, son başvuru tarihi itibarıyla geçerlilik süresi dolmamış KPSS'den ilgili puan türünden en az 70 puan almış olmak.",
+   "Mezuniyet alanı için ilanda belirtilen KPSS puan türünden başvuru yapmak; yalnızca bir mezuniyet alanı için başvurulabilir.",
    "01.01.1992 ve daha sonra doğmuş olmak (sınav yılının ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak)."
   ],
-  "notes": "Başvuru 24 Aralık 2026'da başlayıp 31 Aralık 2026 saat 23:59:59'da bitiyor (Kariyer Kapısı). KPSS yılı 2025 veya 2026 olduğundan kpss_year boş bırakıldı. Yazılı sınav 27 Mart 2027'de yapılacak; sınav yılı 2027 olduğu için yaş sınırı günü 2027-01-01 alındı (ilandaki 01.01.1992 doğum tarihi bu hesapla uyumlu). Kadro derecesi 8."
+  "genel_iz": "a200ef2bc3a7"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-12-24T07:55:43Z"
 }

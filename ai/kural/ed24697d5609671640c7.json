@@ -1,0 +1,240 @@
+{
+ "imza": "19be4dd91af4e7a7",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-25T16:03:41Z",
+ "maliyet": 0.0764,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Üniversitelerin Bilgisayar Mühendisliği lisans programından mezun olmak.",
+    "kaynak": "Üniversitelerin Bilgisayar Mühendisliği lisans programından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "kpss",
+    "metin": "KPSS P3 puan türünden en az 70 puan almış olmak.",
+    "kaynak": "KPSS (P3) puan türünden geçerli sonuç belgesi ile en az 70 puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "kpss",
+    "metin": "KPSS sonuç belgesi geçerlilik süresi dolmamış olmalıdır.",
+    "kaynak": "KPSS (P3) puan türünden geçerli sonuç belgesi ile",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "dil",
+    "metin": "İngilizceden YDS, e-YDS veya ÖSYM'nin denk kabul ettiği uluslararası geçerliliği olan bir yabancı dil sınavından en az 60 puan almış olmak.",
+    "kaynak": "İngilizce dilinden YDS/e-YDS veya ÖSYM tarafından denk kabul edilen uluslararası geçerliliği bulunan yabancı dil sınavlarının geçerli sonuç belgesinden en az 60 puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS, e-YDS veya ÖSYM tarafından denk kabul edilen uluslararası yabancı dil sınavları",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "dil",
+    "metin": "İngilizce sınav sonuç belgesinin geçerliliği sürüyor olmalı ve belge YDS, e-YDS ya da ÖSYM'nin denk kabul ettiği uluslararası bir sınavdan alınmış olmalıdır. İlanda YÖKDİL'in adı geçmemektedir.",
+    "kaynak": "ÖSYM tarafından denk kabul edilen uluslararası geçerliliği bulunan yabancı dil sınavlarının geçerli sonuç belgesinden",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "yas",
+    "metin": "Başvuru tarihi itibarıyla 18 yaşını tamamlamış olmak.",
+    "kaynak": "Başvuru tarihi itibarıyla 18 yaşını tamamlamış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": 18,
+        "en_cok": null,
+        "gun": "son_gun",
+        "ek": "doldurmus",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar askerlik hizmetini yapmış, askerlikten muaf veya başvuru tarihi itibarıyla tecilli olmalıdır.",
+    "kaynak": "Erkek adaylar için askerlik hizmetini yapmış, muaf veya başvuru tarihi itibarıyla askerliği tecilli olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Türkiye Cumhuriyeti vatandaşı olmak.",
+    "kaynak": "Türkiye Cumhuriyeti vatandaşı olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Kamu haklarından mahrum bulunmamak.",
+    "kaynak": "Kamu haklarından mahrum bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak; affa uğramış olsa bile devletin güvenliğine ve Anayasal düzene karşı suçlar ile zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye veya edimin ifasına fesat karıştırma, aklama ve kaçakçılık suçlarından mahkûm olmamak.",
+    "kaynak": "kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Görevini devamlı yapmasına engel olabilecek herhangi bir sağlık sorunu bulunmamak.",
+    "kaynak": "Görevini devamlı yapmasına engel olabilecek herhangi bir sağlık sorunu bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Güvenlik soruşturması ve/veya arşiv araştırması sonucu olumlu olmak.",
+    "kaynak": "Güvenlik soruşturması ve/veya arşiv araştırması sonucu olumlu olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Kanun Hükmünde Kararnamelerle kamu görevinden çıkarılmamış olmak.",
+    "kaynak": "Çeşitli Kanun Hükmünde Kararnamelerle kamu görevinden çıkarılmamış olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ogrenim",
+    "metin": "Yurt dışındaki yükseköğretim kurumlarından mezun olan adayların YÖK tarafından düzenlenen denklik belgesi bulunmalıdır.",
+    "kaynak": "Denklik belgesi (yurt dışındaki yükseköğretim kurumlarından mezun olan adaylar için YÖK tarafından düzenlenen belge).",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Liste belgeyle uyumlu; tek kadro var. İlan YÖKDİL'i ne kabul ediyor ne de açıkça dışlıyor; yalnızca YDS/e-YDS ve ÖSYM'ce denk kabul edilen uluslararası sınavlar sayıldığından YÖKDİL'in kabulü kuruma sorulmalı. KPSS yılı belirtilmemiş, yalnızca 'geçerli' deniyor. 18 yaş şartı başvuru tarihine bağlı; son başvuru günü esas alındı. Belgede başvuru tarihleri gün olarak yazılı değil, Resmî Gazete yayımından itibaren 30 gün deniyor."
+ }
+}

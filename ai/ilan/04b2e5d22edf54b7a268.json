@@ -4,7 +4,7 @@
  "institution": "SARAYKENT BELEDİYE BAŞKANLIĞI",
  "title": "5 İTFAİYE ERİ ALACAK",
  "range": "1 Şubat - 3 Şubat",
- "read_at": "2026-12-23T11:47:19Z",
+ "read_at": "2026-12-25T16:03:41Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -45,7 +45,25 @@
      "Boy erkeklerde en az 1,67 metre olmalı; boyun 1 metreden fazla olan kısmı ile kilo arasında (+,-) 10 kg'dan fazla fark olmamalı (aç karnına, soyunuk ve çıplak ayakla ölçülür).",
      "Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla itfaiye teşkilatının çalışma şartlarına uygun olmak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
    },
    {
     "code": "2",
@@ -78,7 +96,34 @@
      "Boy erkeklerde en az 1,67 metre olmalı; boyun 1 metreden fazla olan kısmı ile kilo arasında (+,-) 10 kg'dan fazla fark olmamalı (aç karnına, soyunuk ve çıplak ayakla ölçülür).",
      "Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla itfaiye teşkilatının çalışma şartlarına uygun olmak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    }
   ],
   "general_conditions": [
@@ -92,9 +137,230 @@
    "Kadınlarda en az 1,60 metre, erkeklerde en az 1,67 metre boyunda olmak; boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak.",
    "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak.",
    "Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla itfaiye teşkilatının çalışma şartlarına uygun olmak.",
+   "En az (B) sınıfı sürücü belgesine sahip olmak.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
+  ],
+  "notes": "Başvuru son günü 'mesai bitimine kadar' olarak belirtilmiş, kesin saat verilmemiştir. Yaş sınırı sınav tarihi (16/02/2027) itibarıyla sayılır ('sınavın yapıldığı tarihte'); sözlü ve uygulamalı sınav 16/02/2027 tarihindedir, ancak bu tarih yaş referansı olarak açıkça bağlanmadığı için age_ref_date boş bırakıldı. Başvurular şahsen yapılır. İlan başlığında 5 kadro belirtilmiştir (2+3).",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS'den P3 puan türünde en az 55 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 55,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Erkek olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "Sınavın yapıldığı 16/02/2027 tarihinde 30 yaşını doldurmamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 29,
+        "gun": "2027-02-16"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ehliyet",
+     "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "B"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Aç karnına, soyunuk ve çıplak ayakla ölçüldüğünde erkeklerde en az 1.67 metre boyunda olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "boy",
+        "en_az": 167
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Boyun 1 metreden fazla olan kısmı ile kilosu arasında 10 kg'dan fazla (eksik ya da fazla) fark olmamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kilo_farki",
+        "en_az": -10,
+        "en_cok": 10
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş olmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış, ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak; affa uğramış olsa bile devletin güvenliğine ve Anayasal düzene karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye veya edimin ifasına fesat karıştırma, suç gelirlerini aklama veya kaçakçılıktan mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak ve itfaiye teşkilatının çalışma şartlarına uygun olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Şartları sağlanan yalnızca bir kadroya başvurmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "01/02/2027 - 03/02/2027 tarihleri arasında, mesai bitimine kadar, belgelerle birlikte Saraykent Belediyesi Fen İşleri Müdürlüğüne şahsen başvurmak ve boy ile kilo ölçümünü yaptırmak; posta ile başvuru kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Alım, itfaiye eri kadrolarına ilk defa ve açıktan atanacak adaylar içindir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Lisans düzeyinde siyaset bilimi ve kamu yönetimi, çalışma ekonomisi veya çalışma ekonomisi ve endüstri ilişkileri programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Çalışma Ekonomisi",
+         "Çalışma Ekonomisi ve Endüstri İlişkileri"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS'den P93 puan türünde en az 60 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 60,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Ön lisans düzeyinde harita ve kadastro, adalet veya sivil savunma ve itfaiyecilik programlarının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Harita ve Kadastro",
+         "Adalet",
+         "Sivil Savunma ve İtfaiyecilik"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Türk vatandaşı olmak.",
+   "Kamu haklarından mahrum bulunmamak.",
+   "Türk Ceza Kanununun 53. maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+   "Erkek adaylar için askerlik durumu itibariyle askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş bulunmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+   "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+   "İlan edilen kadrolar için aranan öğrenim şartını taşımak.",
+   "2026 yılı KPSS'den kadronun karşısındaki puan türünden belirtilen asgari puanı almış olmak.",
+   "Kadınlarda en az 1,60 metre, erkeklerde en az 1,67 metre boyunda olmak; boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak.",
+   "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak.",
+   "Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla itfaiye teşkilatının çalışma şartlarına uygun olmak.",
    "En az (B) sınıfı sürücü belgesine sahip olmak."
   ],
-  "notes": "Başvuru son günü 'mesai bitimine kadar' olarak belirtilmiş, kesin saat verilmemiştir. Yaş sınırı sınav tarihi (16/02/2027) itibarıyla sayılır ('sınavın yapıldığı tarihte'); sözlü ve uygulamalı sınav 16/02/2027 tarihindedir, ancak bu tarih yaş referansı olarak açıkça bağlanmadığı için age_ref_date boş bırakıldı. Başvurular şahsen yapılır. İlan başlığında 5 kadro belirtilmiştir (2+3)."
+  "genel_iz": "d366bd94607f"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-12-23T11:47:19Z"
 }

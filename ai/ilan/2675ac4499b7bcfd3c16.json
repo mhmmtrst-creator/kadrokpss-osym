@@ -4,7 +4,7 @@
  "institution": "SAMSUN ÜNİVERSİTESİ",
  "title": "1 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "24 Aralık - 7 Ocak",
- "read_at": "2026-12-23T21:02:34Z",
+ "read_at": "2026-12-25T16:03:41Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 1,
@@ -43,12 +43,33 @@
     "license_classes": [],
     "other_conditions": [],
     "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
     "sozluk": {
      "yapilamadi": "kapali",
      "olu": [
       "Büro Hizmetleri ve Sekreterlik"
      ]
-    }
+    },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    }
   ],
   "general_conditions": [
@@ -59,13 +80,118 @@
    "Kamu görevinden herhangi bir nedenle çıkarılmamış olmak.",
    "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
    "2026 yılı KPSS'de ilanda belirtilen puan türünde en az 60 puan almış olmak.",
-   "7315 sayılı Kanun uyarınca yapılacak arşiv araştırmasının olumlu sonuçlanması."
+   "7315 sayılı Kanun uyarınca yapılacak arşiv araştırmasının olumlu sonuçlanması.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
   ],
-  "notes": "Son başvuru günü için mesai bitimine kadar denmiş, saat verilmemiştir. Yaş sınırı için son başvuru tarihi (2027-01-07) esas alınmıştır."
+  "notes": "Son başvuru günü için mesai bitimine kadar denmiş, saat verilmemiştir. Yaş sınırı için son başvuru tarihi (2027-01-07) esas alınmıştır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS (B) grubu sınavından P93 puan türünde en az 60 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 60,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "Son başvuru tarihi olan 07.01.2027 itibarıyla 30 yaşını doldurmamış olmak (08.01.1997 ve sonraki tarihlerde doğmuş olmak).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1997-01-08"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerlikle ilişiği bulunmamak (askerliğini yapmış, tecilli ya da muaf olmak).",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "emekli_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 48'inci maddesindeki genel memuriyet şartlarını taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Daha önce 4/B sözleşmesi kurumca feshedilmiş veya istisnalar dışında sözleşmesini kendisi tek taraflı feshetmiş olanlar için fesih tarihinden itibaren bir yıl geçmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu görevinden herhangi bir nedenle çıkarılmamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Yerleştirme için 7315 sayılı Kanun gereğince yapılacak arşiv araştırmasının sonucu olumlu olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "belge",
+     "metin": "Mezuniyet bilgisi sisteme otomatik gelmeyen adayların mezuniyet belgesini, denkliği olan adayların denklik belgesini başvuru süresi içinde (24.12.2026-07.01.2027) Kariyer Kapısı'na yüklemesi gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Büro yönetimi, büro hizmetleri, sekreterlik ve yönetici asistanlığı alanındaki kabul edilen ön lisans programlarının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Büro Yönetimi",
+         "Büro Yönetimi ve Sekreterlik",
+         "Büro Yönetimi ve Yönetici Asistanlığı",
+         "Büro Hizmetleri ve Sekreterlik",
+         "Büro Hizmetleri ve Yönetici Asistanlığı"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-23T21:02:02Z",
  "sozluk": {
-  "tarih": "2026-12-24",
+  "tarih": "2026-12-25",
   "cevrilen_satir": 0,
   "geri_donulen": [],
   "olu": [
@@ -73,7 +199,20 @@
   ],
   "yapilamadi": [
    0
-  ]
- },
- "okuyucu_read_at": "2026-12-23T21:02:02Z"
+  ],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "İlanın son başvuru tarihi itibarıyla 30 yaşını doldurmamış olmak (08.01.1997 ve sonraki tarihlerde doğmuş olanlar başvuru yapabilir).",
+   "657 sayılı Devlet Memurları Kanununun 48'inci maddesinde belirtilen şartları taşımak.",
+   "Erkek adaylar için askerlikle ilişkisi bulunmamak (askerliğini yapmış, tecilli ya da muaf olmak).",
+   "657 sayılı Kanunun 4/B maddesi uyarınca, hizmet sözleşmesi esaslarına aykırı hareket etmesi nedeniyle sözleşmesi feshedilen veya sözleşme dönemi içinde istisnalar hariç sözleşmeyi tek taraflı fesheden kişinin fesih tarihinden itibaren bir yıl geçmiş olması.",
+   "Kamu görevinden herhangi bir nedenle çıkarılmamış olmak.",
+   "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+   "2026 yılı KPSS'de ilanda belirtilen puan türünde en az 60 puan almış olmak.",
+   "7315 sayılı Kanun uyarınca yapılacak arşiv araştırmasının olumlu sonuçlanması."
+  ],
+  "genel_iz": "1007f42aa74e"
+ }
 }

@@ -4,7 +4,7 @@
  "institution": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
  "title": "2 SüREKLİ İŞÇİ ALACAK",
  "range": "21 Aralık - 25 Aralık",
- "read_at": "2026-12-21T12:13:21Z",
+ "read_at": "2026-12-25T16:03:41Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -64,7 +64,18 @@
        ]
       }
      ]
-    }
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
    },
    {
     "code": null,
@@ -117,6 +128,20 @@
      "İşe girmeye hak kazanan adaylar İSTANBUL veya ÇANAKKALE ilinde istihdam edilecektir.",
      "İşe başlayacak aday Kuruluşun öngördüğü yerde çalışmaya muvafakat vermiş sayılır.",
      "Deneme süresi 3 aydır."
+    ],
+    "kural": [
+     1,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
     ]
    }
   ],
@@ -127,7 +152,234 @@
    "İlan edilen başvuru şartlarını sağlamayan adayların başvuruları geçersiz sayılır.",
    "Kuruluşa doğrudan yapılan başvurular geçersizdir."
   ],
-  "notes": "Başvuru tarihleri ilanda yer almıyor (İŞKUR ilanında yayımlanacak). Deniz Trafik Operatörü için Türk vatandaşı olma, medeni hakları kullanma ehliyeti ve TCK 53. madde kapsamındaki suçlardan mahkûm olmama şartları yazılmıştır ancak bunlar yalnızca bu satırın şartları arasında verilmiştir; bu şartlar da bu satıra eklenmemiştir, aday kontrolünde ilana bakılmalıdır. KPSS yılı ve asgari puan belirtilmemiş. Yaş sınırı yalnızca Mühendis satırında yazılı."
+  "notes": "Başvuru tarihleri ilanda yer almıyor (İŞKUR ilanında yayımlanacak). Deniz Trafik Operatörü için Türk vatandaşı olma, medeni hakları kullanma ehliyeti ve TCK 53. madde kapsamındaki suçlardan mahkûm olmama şartları yazılmıştır ancak bunlar yalnızca bu satırın şartları arasında verilmiştir; bu şartlar da bu satıra eklenmemiştir, aday kontrolünde ilana bakılmalıdır. KPSS yılı ve asgari puan belirtilmemiş. Yaş sınırı yalnızca Mühendis satırında yazılı.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ogrenim",
+     "metin": "Mezun olunan mühendislik bölümü, üniversitenin denizcilikle ilgili bir fakültesine bağlı olmalıdır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "KPSS P3 puanına sahip olmak (taban puan ve sınav yılı belirtilmemiştir).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "İŞKUR'da ilan edilen iş gücü talebinin son başvuru tarihi itibarıyla 36 yaşından gün almamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 34,
+        "gun": "son_gun"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ikamet",
+     "metin": "İşçi talebi il düzeyinde karşılanacağından İstanbul ilinde ikamet ediyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ikamet",
+        "degerler": [
+         "İstanbul"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Mühendislik görevinin konusuyla ilgili mevzuata hâkim olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "MS Office programlarını kullanabilmek.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Analitik düşünebilen, çözüm odaklı ve sorumluluk alabilen biri olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "İşe girmeye hak kazananların güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Gemi İnşaatı ve Gemi Makineleri, Deniz Ulaştırma ve İşletme, Gemi Makinaları İşletme veya Gemi ve Deniz Teknolojisi Mühendisliği bölümlerinin birinden en az lisans düzeyinde mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma ve İşletme Mühendisliği",
+         "Gemi Makineleri İşletme Mühendisliği",
+         "Gemi ve Deniz Teknolojisi Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Lisans mezuniyeti, denizcilik alanında lisans düzeyinde eğitim veren bir yükseköğretim kurumundan olmalıdır; ilanda bölüm adı sayılmamıştır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Medeni hakları kullanma ehliyetine sahip olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kasten işlenen bir suçtan iki yıl veya daha fazla hapis cezasına ya da devletin güvenliğine ve anayasal düzene karşı suçlar, casusluk, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, kaçakçılık gibi suçlardan mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Uzakyol Kaptanı yeterlilik belgesine sahip olmak.",
+     "sinif": "kontrol",
+     "yollar": [
+      [
+       {
+        "alan": "belge"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "En az bir yıl deniz hizmeti tecrübesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Deniz hizmeti"
+        ],
+        "en_az": 360,
+        "isler": [
+         "diger"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Mülakata kadar sunulmak üzere: İngilizce YDS'den en az 60 puan veya ÖSYM'nin denk saydığı belge ya da GASM Denizcilik İngilizcesi sınavından en az 75 puan almak veya kılavuz kaptan yeterliliğiyle bir kılavuzluk teşkilatında fiilen kılavuz kaptan olarak çalışıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 60,
+        "ek": "YDS veya ÖSYM tarafından denk kabul edilen yabancı dil belgesi"
+       }
+      ],
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "GASM Denizcilik İngilizcesi sınavından en az 75 puan belgesi"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Kılavuz kaptan yeterlilik belgesi"
+        ],
+        "kimlik": [
+         []
+        ]
+       },
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Kılavuzluk teşkilatında kılavuz kaptanlık"
+        ],
+        "isler": [
+         "diger"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "İngilizce şartını sınav puanı yerine kılavuz kaptan yeterliliğiyle karşılayanlar, hâlen bir kılavuzluk teşkilatında fiilen kılavuz kaptan olarak çalışıyor olmalıdır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Herhangi bir sosyal güvenlik kurumundan emekliye ayrılmış olmamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "emekli_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az lisans düzeyinde mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
  "okuyucu_read_at": "2026-12-21T06:47:20Z",

@@ -4,7 +4,7 @@
  "institution": "TRABZON ÜNİVERSİTESİ",
  "title": "4 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "21 Aralık - 4 Ocak",
- "read_at": "2026-12-21T11:00:44Z",
+ "read_at": "2026-12-25T16:00:12Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 4,
@@ -46,7 +46,16 @@
      "Vardiya sistemi uygulandığından vardiyalı olarak çalışmayı kabul ve taahhüt etmek",
      "İlk başvuru tarihi itibarıyla Yükseköğrenim Kurumlarında devam zorunluluğu bulunan örgün eğitim öğrencisi olmamak"
     ],
-    "experience": null
+    "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    }
   ],
   "general_conditions": [
@@ -61,11 +70,37 @@
    "Çeşitli Kanun Hükmünde Kararnameler ile kamu görevinden çıkarılmamış olmak",
    "İlanda belirtilen genel ve aranan nitelikler kısmındaki özel şartların ilan tarihinin ilk günü itibarıyla sağlanıyor olması gerekir",
    "Gerçeğe aykırı belge vermemiş veya beyanda bulunmamış olmak",
-   "Atama için yapılacak arşiv araştırmasının olumlu sonuçlanması gerekir"
+   "Atama için yapılacak arşiv araştırmasının olumlu sonuçlanması gerekir",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
   ],
   "notes": "Başvuru saatleri: başlangıç günü 09:00, bitiş günü 13:00. Ön değerlendirme sonuçları 18.01.2027, nihai değerlendirme sonuçları 25.01.2027; kazanan adayların evrak teslimi 25.01.2027–08.02.2027. Yaş sınırı için ilk başvuru günü (21.12.2026) esas alınmıştır. Yedek aday sayısı 10 katıdır."
  },
  "reading": 3,
  "korunsun": true,
- "reading_note": "Elle (2026-12-21): kart cümlesi telefonun tanıdığı \"özel güvenlik görevlisi kimlik kartı\" yazımıyla yazıldı (silahlı ya da silahsız kart yeter); beden kitle endeksi 18-27 şartı 170-230 cm için boy-kilo tablosu olarak eklendi (alt sınır yukarı, üst sınır aşağı yuvarlandı). Korunuyor: yeniden okuma eski yazımı geri getirirdi."
+ "reading_note": "Elle (2026-12-21): kart cümlesi telefonun tanıdığı \"özel güvenlik görevlisi kimlik kartı\" yazımıyla yazıldı (silahlı ya da silahsız kart yeter); beden kitle endeksi 18-27 şartı 170-230 cm için boy-kilo tablosu olarak eklendi (alt sınır yukarı, üst sınır aşağı yuvarlandı). Korunuyor: yeniden okuma eski yazımı geri getirirdi.",
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Türkiye Cumhuriyeti vatandaşı olmak",
+   "Kamu haklarından mahrum bulunmamak",
+   "657 sayılı Kanunun 53'üncü maddesinde belirtilen suçlardan (devletin güvenliğine karşı suçlar, Anayasal düzene karşı suçlar, zimmet, irtikap, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık) mahkum olmamak; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla hapis cezasına ya da af uğramış olsa bile mahkum olmamak",
+   "Erkek adaylar için askerlik durumu itibarıyla askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş veya askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya göreve başlamasına engel hali bulunmamak",
+   "Görevini devamlı yapmasına engel olabilecek akıl/ruh sağlığı ve vücut hastalığı ile ilgili özrü bulunmamak",
+   "Sözleşmesi esaslarına aykırı hareket etmesi nedeniyle kurumlarca feshedilen veya sözleşme dönemi içerisinde Cumhurbaşkanlığı kararı ile belirlenen istisnalar hariç sözleşmeyi tek taraflı feshettiği tarihten itibaren bir yıl geçmedikçe 4/B sözleşmeli personel olarak istihdam edilmemiş olmak",
+   "2026 KPSS (B) grubu P93 puanına sahip olmak; KPSS puanının başvurulan ilan kodunda aranan öğrenim şartına uygun olması gerekir",
+   "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak",
+   "Çeşitli Kanun Hükmünde Kararnameler ile kamu görevinden çıkarılmamış olmak",
+   "İlanda belirtilen genel ve aranan nitelikler kısmındaki özel şartların ilan tarihinin ilk günü itibarıyla sağlanıyor olması gerekir",
+   "Gerçeğe aykırı belge vermemiş veya beyanda bulunmamış olmak",
+   "Atama için yapılacak arşiv araştırmasının olumlu sonuçlanması gerekir"
+  ],
+  "genel_iz": "ae8ebed1227a"
+ },
+ "okuyucu_read_at": "2026-12-21T11:00:44Z"
 }
