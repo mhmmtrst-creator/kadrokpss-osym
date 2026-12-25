@@ -385,3 +385,38 @@ class CardAndBmi(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LevelTypes(unittest.TestCase):
+    """10. kural (2026-12-25): düzeye göre puan türü cümlesi varken telefon kadronun kendi türünü sorsun."""
+    GRAD = "2026 KPSS (B) grubundan lisans mezunları için KPSSP3, ön lisans mezunları için KPSSP93, ortaöğretim mezunları için KPSSP94 puan türünden en az 60 puan almış olmak."
+
+    def setUp(self):
+        self.d = sozluk.Dictionary(DICT, sozluk.Vocab(VOCAB))
+
+    def tr(self, rec):
+        return sozluk.translate(rec, self.d, now="2026-12-25T10:00:00Z", day="2026-12-25")
+
+    def test_sentences(self):
+        self.assertTrue(kalip.level_types([self.GRAD]))
+        self.assertTrue(kalip.level_types(["Lisans mezunları için 2026 KPSS (B) grubu P3, ön lisans mezunları için P93, ortaöğretim mezunları için P94 puanı esas alınır."]))
+        self.assertTrue(kalip.level_types(["2026 KPSS'den lisans mezunları için P3, ortaöğretim mezunları için P94 puanına sahip olmak."]))
+        # Tek düzey, mezun sözü olmayan yazım, türü kadroya bağlayan cümle: telefon düzeye göre tür kurmuyor.
+        self.assertFalse(kalip.level_types(["Lisans mezunları için KPSS P3 puan türünden en az 70 almış olmak."]))
+        self.assertFalse(kalip.level_types(["2026 KPSS (B) grubu puan türüne sahip olmak: ortaöğretim için P94, ön lisans için P93, lisans için P3."]))
+        self.assertFalse(kalip.level_types([self.GRAD, "Lisans pozisyonları için KPSSP3, ön lisans pozisyonları için KPSSP93 puanı esas alınır."]))
+        self.assertFalse(kalip.level_types([self.GRAD, kalip.DUZEY]))
+
+    def test_translate(self):
+        rec = reading([lise("DESTEK PERSONELİ"), post("TEKNİKER", education=["ONLISANS"], kpss_types=["P93"], any_department=True)])
+        rec["result"]["general_conditions"] = ["Türk vatandaşı olmak.", self.GRAD]
+        new = self.tr(rec)
+        self.assertEqual(["Türk vatandaşı olmak.", self.GRAD, kalip.DUZEY], new["result"]["general_conditions"])
+        self.assertEqual(["Türk vatandaşı olmak.", self.GRAD], new["sozluk"]["genel_ilan"])
+        self.assertEqual(["puan-duzeyi"], new["sozluk"]["genel"])
+        self.assertNotIn("sozluk", new["result"]["positions"][0])
+        self.assertIsNone(sozluk.translate(new, self.d, now="t2", day="2026-12-26"))
+        self.assertEqual(rec["result"], sozluk.restored(new)["result"])
+        plain = reading([lise()])
+        plain["result"]["general_conditions"] = ["Lisans mezunları için KPSS P3 puan türünden en az 70 almış olmak."]
+        self.assertIsNone(self.tr(plain))

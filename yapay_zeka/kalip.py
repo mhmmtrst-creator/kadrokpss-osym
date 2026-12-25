@@ -28,6 +28,15 @@ telefon şartı görmüyor (yanlış "Kısmen" / "Tam Uygun") ya da KPSS'siz kad
   9. Hak ehliyeti (2026-12-21, Kıyı Emniyeti 00009939322): telefon "ehliyet" sözünü gördüğü her cümleyi sürücü belgesi sayıyor;
      "Medeni hakları kullanma ehliyetine sahip olmak" sürücü belgesi olmayan adaya "Uygun Değil" diyordu. O söz "yetkisine"
      olur; aynı cümledeki gerçek ehliyet ("B sınıfı sürücü belgesi", "araç kullanma ehliyeti") olduğu gibi kalır.
+ 10. Düzeye göre puan türü (2026-12-25, bir kullanıcının e-postası): genel şartlarda "lisans mezunları için P3, ön lisans
+     mezunları için P93, ortaöğretim mezunları için P94" cümlesi varken mağazadaki telefonlar (Android 1.5.0, iPhone 1.1.6/1.1.7)
+     üst mezunu alt düzey kadroda kendi puan türüyle değerlendiriyor: yalnız P93'ü olan ön lisans mezununa lise (P94) kadrosu
+     "Kısmen Uygun %90" çıkıyordu; Kariyer Kapısı o başvuruyu kabul etmiyor. Kullanıcının kuralı: ön lisans mezunu P94 ile,
+     lisans mezunu P93/P94 ile atanamaz. Genel şartlara telefonun "puan türü kadroya göre" kalıbındaki cümle eklenir:
+     "Başvurulan kadronun öğrenim düzeyine ait puan türü esas alınır." (RequirementExtractor.typeByPost); telefon düzeye göre
+     türü kurmaz, her kadro kendi türüyle istenir (mağazadaki motorla denendi: yalnız üst mezunların bu kadroları "Uygun Değil"e
+     döner, lise mezunlarında hiçbir şey değişmez). İlanın kendi cümlesi yerinde kalır. Kadronun puan türünü cümle zaten
+     kadroya bağlıyorsa ("lisans pozisyonları için …") dokunulmaz.
 Yalnızca telefonun BUGÜN tanımadığı yazıma dokunulur (telefonun kalıpları aşağıda birebir yazılıdır: RequirementExtractor.kt
 residenceRule, noHigherRule, kpssFree; ExtractionAudit.kt unknownDocumentPhrase); tanıdığı cümle olduğu gibi kalır.
 
@@ -43,6 +52,7 @@ import re
 KALIP = True
 UST = "Üst öğrenim mezunu olmamak."
 KPSSSIZ = "KPSS şartı aranmaz."
+DUZEY = "Başvurulan kadronun öğrenim düzeyine ait puan türü esas alınır."
 L = r"[^\W\d_]"  # Kotlin'in \p{L}'si
 
 
@@ -112,6 +122,23 @@ LISE_ANY = re.compile(r"(?:herhangi\s+bir|tüm|bütün)\s+dal")
 # 6. kural: boy-kilo tablosu ("164 cm: 51-72 kg; 165 cm: 52-72 kg; …").
 BOY_ROW = re.compile(r"(\d{3})\s*cm\s*:?\s*\d{2,3}\s*[-–]\s*\d{2,3}\s*kg")
 BOY_SAYS = re.compile(r"boy\s+en\s+az\s+\d")
+
+
+# 10. RequirementExtractor.kpssByGraduate: graduateType (düzey + mezun… + puan türü) ve typeByPost (tür kadroya bağlı).
+P_GRAD = re.compile(rf"(ön\s?lisans|lisans|lise|orta\s?öğretim)(?:\s*\([^)]{{0,30}}\))?(?:\s+ve\s+dengi(?:\s+okul)?)?\s+mezun{L}*\s+"
+                    r"(?:için\s+)?[^.;,]{0,40}?p\s*-?\s*(\d{1,3})(?!\d)")
+P_BYPOST = re.compile(rf"(?:lisans|lise|orta\s?öğretim)\s+(?:düzey{L}*\s+)?(?:pozisyon|kadro|unvan){L}*\s+için|"
+                      rf"(?:ilan\s+kodundaki|başvurulan\s+(?:pozisyon|kadro|unvan){L}*)\s+öğrenim")
+
+
+def level_types(general) -> bool:
+    """Telefon genel şartlardan düzeye göre puan türü kuruyor mu (en az iki düzey, türü kadroya bağlayan cümle yok)."""
+    low = [re.sub(r"\s+", " ", lower(s)) for s in general if isinstance(s, str)]
+    if any(P_BYPOST.search(s) for s in low):
+        return False
+    found = {"onlisans" if m.group(1).startswith("ön") else ("lisans" if m.group(1) == "lisans" else "orta")
+             for s in low for m in P_GRAD.finditer(s)}
+    return len(found) >= 2
 
 
 def height_table(sentence: str):
@@ -444,6 +471,11 @@ def apply(result: dict, keys, warning: str) -> list:
                     result["general_conditions"] = general
                     done.append({"kural": "vki", "satir": None, "sonra": out[:80]})
                 break
+    # 10. Düzeye göre puan türü: telefonun kadroya göre tür kalıbındaki cümle genel şartlara.
+    if level_types(general) and DUZEY not in general:
+        general.append(DUZEY)
+        result["general_conditions"] = general
+        done.append({"kural": "puan-duzeyi", "satir": None, "sonra": DUZEY})
     for i, p in rows:
         if any(x["satir"] == i for x in done) and p.get("other_conditions") != before[i]:
             p.setdefault("other_conditions_ilan", before[i])
