@@ -4,7 +4,7 @@
  "institution": "ŞIRNAK ÜNİVERSİTESİ",
  "title": "6 ÖĞRETİM ÜYESİ ALACAK",
  "range": "14 Aralık - 28 Aralık",
- "read_at": "2026-12-25T16:05:23Z",
+ "read_at": "2026-12-25T16:35:09Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 6,
@@ -428,6 +428,22 @@
         ],
         "ek": "YUKSEK_LISANS"
        }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Petrol ve Doğalgaz Mühendisliği"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
       ]
      ]
     },
@@ -447,6 +463,21 @@
         "alan": "akademik_alan",
         "degerler": [
          "Petrol ve Doğal Gaz Mühendisliği"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Petrol ve Doğalgaz Mühendisliği"
         ],
         "ek": "DOKTORA"
        }
@@ -542,7 +573,34 @@
         "alan": "akademik_alan",
         "degerler": [
          "Petrol ve Doğal Gaz Mühendisliği",
-         "Makine Mühendisliği"
+         "Makine Mühendisliği",
+         "Petrol ve Doğal Gaz Mühendisliği Anabilim Dalı/Petrol ve Doğal Gaz Mühendisliği Ana Bilim Dalı/Petrol ve Doğal Gaz Mühendisliği Bilim Dalı/Petrol ve Doğal Gaz Mühendisliği ABD",
+         "Petrol ve Doğal Gaz Mühendisliği Bölümü/Petrol ve Doğal Gaz Mühendisliği Lisans/Petrol ve Doğal Gaz Mühendisliği Yüksek Lisans/Petrol ve Doğal Gaz Mühendisliği Doktora",
+         "Makine Mühendisliği Anabilim Dalı/Makine Mühendisliği Ana Bilim Dalı/Makine Mühendisliği Bilim Dalı/Makine Mühendisliği ABD/Makine Mühendisliği Bölümü/Makine Mühendisliği Lisans/Makine Mühendisliği Yüksek Lisans/Makine Mühendisliği Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Petrol ve Doğal Gaz Mühendisliği",
+         "Makine Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Makina Mühendisliği",
+         "Petrol ve Doğal Gaz Mühendisliği Anabilim Dalı/Petrol ve Doğal Gaz Mühendisliği Ana Bilim Dalı/Petrol ve Doğal Gaz Mühendisliği Bilim Dalı/Petrol ve Doğal Gaz Mühendisliği ABD",
+         "Petrol ve Doğal Gaz Mühendisliği Bölümü/Petrol ve Doğal Gaz Mühendisliği Lisans/Petrol ve Doğal Gaz Mühendisliği Yüksek Lisans/Petrol ve Doğal Gaz Mühendisliği Doktora",
+         "Makine Mühendisliği Anabilim Dalı/Makine Mühendisliği Ana Bilim Dalı/Makine Mühendisliği Bilim Dalı/Makine Mühendisliği ABD/Makine Mühendisliği Bölümü/Makine Mühendisliği Lisans/Makine Mühendisliği Yüksek Lisans/Makine Mühendisliği Doktora",
+         "Petrol ve Doğalgaz Mühendisliği Anabilim Dalı/Petrol ve Doğalgaz Mühendisliği Ana Bilim Dalı/Petrol ve Doğalgaz Mühendisliği Bilim Dalı/Petrol ve Doğalgaz Mühendisliği ABD",
+         "Petrol ve Doğalgaz Mühendisliği Bölümü/Petrol ve Doğalgaz Mühendisliği Lisans/Petrol ve Doğalgaz Mühendisliği Yüksek Lisans/Petrol ve Doğalgaz Mühendisliği Doktora",
+         "Makina Mühendisliği Anabilim Dalı/Makina Mühendisliği Ana Bilim Dalı/Makina Mühendisliği Bilim Dalı/Makina Mühendisliği ABD/Makina Mühendisliği Bölümü/Makina Mühendisliği Lisans/Makina Mühendisliği Yüksek Lisans/Makina Mühendisliği Doktora"
         ],
         "ek": "DOKTORA"
        }
@@ -567,7 +625,11 @@
         ],
         "bolum": [
          "Petrol ve Doğalgaz Mühendisliği",
-         "Petrol ve Doğal Gaz Mühendisliği"
+         "Petrol ve Doğal Gaz Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği Anabilim Dalı/Petrol ve Doğalgaz Mühendisliği Ana Bilim Dalı/Petrol ve Doğalgaz Mühendisliği Bilim Dalı/Petrol ve Doğalgaz Mühendisliği ABD",
+         "Petrol ve Doğalgaz Mühendisliği Bölümü/Petrol ve Doğalgaz Mühendisliği Lisans/Petrol ve Doğalgaz Mühendisliği Yüksek Lisans/Petrol ve Doğalgaz Mühendisliği Doktora",
+         "Petrol ve Doğal Gaz Mühendisliği Anabilim Dalı/Petrol ve Doğal Gaz Mühendisliği Ana Bilim Dalı/Petrol ve Doğal Gaz Mühendisliği Bilim Dalı/Petrol ve Doğal Gaz Mühendisliği ABD",
+         "Petrol ve Doğal Gaz Mühendisliği Bölümü/Petrol ve Doğal Gaz Mühendisliği Lisans/Petrol ve Doğal Gaz Mühendisliği Yüksek Lisans/Petrol ve Doğal Gaz Mühendisliği Doktora"
         ]
        }
       ],
@@ -600,6 +662,21 @@
         "alan": "akademik_alan",
         "degerler": [
          "Makine Mühendisliği"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Makina Mühendisliği"
         ],
         "ek": "DOKTORA"
        }
