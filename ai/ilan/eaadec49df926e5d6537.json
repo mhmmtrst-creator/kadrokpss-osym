@@ -4,7 +4,7 @@
  "institution": "GÜNDOĞMUŞ BELEDİYE BAŞKANLIĞI",
  "title": "4 MEMUR ALACAK",
  "range": "21 Aralık - 5 Ocak",
- "read_at": "2026-11-27T16:35:22Z",
+ "read_at": "2026-12-25T16:07:28Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -39,6 +39,19 @@
     ],
     "other_conditions": [
      "En az (B) sınıfı sürücü belgesine sahip olmak."
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
     ]
    },
    {
@@ -67,6 +80,19 @@
     ],
     "other_conditions": [
      "En az (B) sınıfı sürücü belgesine sahip olmak."
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
     ]
    },
    {
@@ -99,6 +125,19 @@
     ],
     "other_conditions": [
      "En az (B) sınıfı sürücü belgesine sahip olmak."
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     12
     ]
    },
    {
@@ -131,6 +170,19 @@
     ],
     "other_conditions": [
      "En az (B) sınıfı sürücü belgesine sahip olmak."
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     13
     ]
    }
   ],
@@ -142,9 +194,188 @@
    "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
    "2026 yılı KPSS (B grubu) sınavına girmiş olmak ve ilgili unvan için belirtilen puan türünden en az 60 KPSS puanı almış olmak.",
    "İlan edilen unvanlar için mezun olunan okul itibarıyla öğrenim şartlarını taşımak.",
+   "Yabancı okul mezunları için denklik belgesine sahip olmak.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
+  ],
+  "notes": "İlanda toplam kadro sayısı belirtilmemiş; başlıkta 4 memur yazıyor, tablodaki kadro adetleri toplamı 4'tür. Cinsiyet olarak Kadın/Erkek yazıldığı için cinsiyet kısıtı yok. Yaş sınırı belirtilmemiş. Unvanlara parantez içinde bölüm eklenmesi (İNŞAAT) yalnızca niteliğe dayanmaktadır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS (B grubu) sınavına girmiş ve P3 puan türünden en az 60 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 60,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ehliyet",
+     "metin": "En az B sınıfı sürücü belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "B"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak ya da çağa gelmişse muvazzaf askerlik hizmetini yapmış, ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine ve Anayasal düzene karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye veya edimin ifasına fesat karıştırma, aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 40 ve 48/A maddelerindeki memurluğa giriş genel şartlarını (memuriyete giriş yaşı dahil) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "İlandaki kadrolardan yalnızca birine başvurmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu istenen belgelerle birlikte eksiksiz olarak 21/12/2026-05/01/2027 tarihleri arasında yapmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İnşaat Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Lisans düzeyinde eğitim veren fakültelerin mimarlık programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Mimarlık"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Lisans düzeyinde eğitim veren fakültelerin maliye, işletme, muhasebe ve finansal yönetim, ekonomi ve finans, muhasebe ve finans yönetimi programlarının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Maliye",
+         "İşletme",
+         "Muhasebe ve Finansal Yönetim",
+         "Ekonomi ve Finans",
+         "Muhasebe ve Finans Yönetimi"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Lisans düzeyinde eğitim veren fakültelerin kamu yönetimi, siyaset bilimi ve kamu yönetimi, yerel yönetimler, uluslararası ilişkiler, çalışma ekonomisi ve endüstri ilişkileri programlarının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Yerel Yönetimler",
+         "Uluslararası İlişkiler",
+         "Çalışma Ekonomisi ve Endüstri İlişkileri"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Türk vatandaşı olmak.",
+   "Kamu haklarından mahrum bulunmamak.",
+   "Türk Ceza Kanunu'nun 53. maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+   "Erkek adaylar için askerlik durumu itibariyle askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş bulunmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış, ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+   "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+   "2026 yılı KPSS (B grubu) sınavına girmiş olmak ve ilgili unvan için belirtilen puan türünden en az 60 KPSS puanı almış olmak.",
+   "İlan edilen unvanlar için mezun olunan okul itibarıyla öğrenim şartlarını taşımak.",
    "Yabancı okul mezunları için denklik belgesine sahip olmak."
   ],
-  "notes": "İlanda toplam kadro sayısı belirtilmemiş; başlıkta 4 memur yazıyor, tablodaki kadro adetleri toplamı 4'tür. Cinsiyet olarak Kadın/Erkek yazıldığı için cinsiyet kısıtı yok. Yaş sınırı belirtilmemiş. Unvanlara parantez içinde bölüm eklenmesi (İNŞAAT) yalnızca niteliğe dayanmaktadır."
+  "genel_iz": "bcde3bc75f83"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-11-27T16:35:22Z"
 }

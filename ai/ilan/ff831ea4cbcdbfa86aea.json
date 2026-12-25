@@ -4,7 +4,7 @@
  "institution": "BOĞAZİÇİ ÜNİVERSİTESİ",
  "title": "5 ÖĞRETİM ÜYESİ ALACAK",
  "range": "11 Aralık - 25 Aralık",
- "read_at": "2026-12-19T22:48:34Z",
+ "read_at": "2026-12-25T16:07:29Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -62,7 +62,18 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
    },
    {
     "no": "b",
@@ -85,7 +96,16 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     9,
+     10,
+     11
+    ]
    },
    {
     "no": "c",
@@ -108,7 +128,16 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     12,
+     13,
+     14
+    ]
    },
    {
     "no": "d",
@@ -132,7 +161,18 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     12,
+     13,
+     15,
+     16
+    ]
    },
    {
     "no": "e",
@@ -155,7 +195,16 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     17,
+     18,
+     19
+    ]
    }
   ],
   "notes": "Başvuru süresi tarih yazılmadan 'ilanın yayım tarihinden itibaren 15 gün içinde' olarak belirtilmiş; bu yüzden başvuru başlangıç ve bitiş tarihleri ile saati boş bırakıldı. Ön değerlendirme, sınav ve sonuç tarihleri belirtilmemiş. Tabloda satır numarası yok; no alanına nitelik harfi (a-e) yazıldı. Kadro derecesi belirtilmemiş.",
@@ -163,7 +212,215 @@
   "talimat": 2,
   "read_at": "2026-12-19T22:48:34Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel memurluk şartlarını (vatandaşlık, kamu haklarından mahrum olmamak, mahkûmiyet bulunmaması gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "2547 sayılı Kanun'un, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği'nin ve Boğaziçi Üniversitesi Öğretim Üyeliğine Atanma ve Yükseltilme Esasları'nın aradığı şartları sağlamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Boğaziçi Üniversitesi öğretim üyesi kadrolarına ilk kez başvuranların, yabancı dille ders verecek öğretim elemanları için Yabancı Dil Öğretimi Yönetmeliği'nin 8. maddesinin 7. fıkrasında aranan yabancı dil şartlarından en az birini sağladığını belgelemesi gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuru dilekçesini, formları ve istenen belgeleri içeren USB'yi ilanın yayım tarihinden itibaren 15 gün içinde teslim etmek (doçent kadroları için Personel Daire Başkanlığına, doktor öğretim üyesi kadroları için ilgili Fakülte Dekanlığına).",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçentlik belgesini Üniversitelerarası Kurul Başkanlığından almış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora derecesini Hukuk alanında almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Hukuk"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Doktorayı 2026 yılı QS, THE veya USNews dünya üniversiteler sıralamasında Hukuk alanında ilk 300'de yer alan bir üniversiteden almış olmak veya bu nitelikteki bir üniversitede en az üç yıl doktora sonrası araştırma yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçentlik unvanını medeni usul ve icra iflas hukuku alanında almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Medeni Usul ve İcra İflas Hukuku"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "SSCI tarafından taranan Q1 kategorisindeki dergilerde medeni usul ve icra iflas alanında yayını olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora derecesini Moleküler Biyoloji alanında almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Moleküler Biyoloji"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Doktorayı 2026 yılı QS, THE veya USNews dünya üniversiteler sıralamasında moleküler biyoloji ve/veya genetik alanında ilk 300'de yer alan bir üniversiteden almış olmak veya bu nitelikteki bir üniversitede en az üç yıl doktora sonrası araştırma yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "SCIE tarafından taranan Q1 kategorisindeki dergilerde mitokondriyal biyoloji ve mitokondriyal enerji metabolizması alanlarında yayını olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora derecesini İktisat alanında almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İktisat"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Doktorayı 2026 yılı QS, THE veya USNews dünya üniversiteler sıralamasında iktisat alanında ilk 150'de yer alan bir üniversiteden almış olmak veya bu nitelikteki bir üniversitede en az üç yıl doktora sonrası araştırma yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "SCIE/SSCI tarafından taranan dergilerde makine öğrenmesi yöntemlerinin ekonomi veya finans alanlarına uygulanması konusunda yayını olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçentlik unvanını Makro İktisat alanında almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Makro İktisat"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "SSCI tarafından taranan Q1 kategorisindeki dergilerde uluslararası ticaret, uluslararası politik ekonomi ve ekonomik kalkınma konularında yayını olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora derecesini Siyaset Bilimi alanında almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Siyaset Bilimi"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Doktorayı 2026 yılı QS, THE veya USNews dünya üniversiteleri sıralamalarında sosyal bilimler alanında ilk 150'de yer alan bir üniversiteden almış olmak veya bu nitelikteki bir üniversitede en az üç yıl doktora sonrası araştırma yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "SSCI tarafından taranan Q1 kategorisindeki dergilerde batılı ülkelerde göç siyaseti ve demokratikleşme alanında yayını olmak.",
+     "sinif": "kontrol"
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-19T22:48:34Z"
 }

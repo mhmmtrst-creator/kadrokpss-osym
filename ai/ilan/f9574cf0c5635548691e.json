@@ -4,7 +4,7 @@
  "institution": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
  "title": "STAJYER VE ASİSTAN HAVA TRAFİK KONTROLÖRÜ ALACAK",
  "range": "30 Aralık - 6 Ocak",
- "read_at": "2026-12-25T06:33:26Z",
+ "read_at": "2026-12-25T16:07:29Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -78,7 +78,25 @@
     "other_conditions": [
      "Belge: Geçerli bir hava trafik kontrolör lisansına sahip olmak (SHY 65-01 Hava Trafik Kontrol Hizmetleri Personeli Lisans ve Derecelendirme Yönetmeliği'ne göre)."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
    },
    {
     "code": null,
@@ -157,7 +175,25 @@
     "other_conditions": [
      "Daha önce disiplin, başarısızlık ve idari yönden kursla veya Genel Müdürlükle ilişiği kesilmemiş olmak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
    }
   ],
   "general_conditions": [
@@ -172,9 +208,202 @@
    "Hava/yer ve yer/yer sesli iletişiminde yanlış anlamalara ve aksamalara yol açabilecek belirgin bir aksan veya lehçe, dilde pelteklik, gizli kekemelik ve aşırı heyecan sahibi olmamak.",
    "Son başvuru tarihi itibarıyla son beş yıl içinde İngilizce Yabancı Dil Sınavından en az 'C' düzeyinde puan aldığını belgelemek (ÖSYM eşdeğerlik tablosundaki belgeler; 06.01.2022 tarihinden sonraki belgeler geçerlidir).",
    "399 sayılı KHK'ya tabi sözleşmeli personel olarak görev yapanlar, istisnalar hariç, bulundukları pozisyonda son başvuru tarihi itibarıyla 3 yıllık hizmet süresini tamamlamış olmalıdır.",
+   "KPSS merkezi yerleştirme sonucu B grubuna ait herhangi bir kadro veya pozisyona yerleştirilen adaylar, yerleştirmelerine esas alınan puanla başvuru yapamaz.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
+  ],
+  "notes": "Toplam kadro ilanda ayrıca toplam olarak yazılmamış; Asistan 11 ve Stajyer 19 olarak verilmiş (toplam 30). Bölüm şartı yok, lisans/4 yıllık yüksekokul mezunu herkes başvurabilir. Başvuru 30.12.2026 – 06.01.2027 saat 17.00, Kariyer Kapısı üzerinden. Yaş sınırı yalnızca Stajyer pozisyonu için geçerlidir.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "6 Eylül 2026 tarihli KPSS'den, P3 puan türünde en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "18 yaşını tamamlamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_az": 18
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak ya da askerliğini yapmış, erteletmiş veya yedek sınıfa geçirilmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "dil",
+     "metin": "İngilizce yabancı dil sınavından en az C düzeyinde (YDS'de en az 70) puan veya ÖSYM'nin eşdeğer saydığı bir sınavdan buna denk puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 70,
+        "ek": "YDS veya ÖSYM'nin eşdeğerliğini kabul ettiği sınavlar"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "İngilizce sınav belgesinin son başvuru tarihi olan 06.01.2027 itibarıyla son beş yıl içinde alınmış olması (06.01.2022 tarihinden sonraki belgeler geçerlidir).",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "belge",
+     "metin": "Hava trafik kontrolör lisansına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Hava trafik kontrolör lisansı"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Hava trafik kontrolör lisansının geçerli (SHY 65-01 Hava Trafik Kontrol Hizmetleri Personeli Lisans ve Derecelendirme Yönetmeliği'ne uygun) olması.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Taksirli suçlar hariç, ağır hapis cezasından veya affa uğramış olsa bile Devletin şahsiyetine karşı suçlardan, zimmet, rüşvet, hırsızlık, dolandırıcılık, sahtecilik gibi yüz kızartıcı suçlardan, kaçakçılık, ihaleye fesat karıştırma veya Devlet sırlarını açığa vurmadan hükümlü bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Sözlü sınav aşamasında, yetkili bir hastaneden Havacılık Sağlık Talimatı'na (SHT-MED) göre düzenlenen Sınıf 3 Sağlık Sertifikası almak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Sesli iletişimde yanlış anlamalara veya aksamalara yol açabilecek belirgin aksan veya lehçe, peltek konuşma, gizli kekemelik ve aşırı heyecan sahibi olmamak; bu durum sınav komisyonunca tespit edilir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "399 sayılı KHK'ye tabi sözleşmeli personel olarak görev yapan veya yapmış olanların, mevzuattaki istisnalar dışında, bulundukları pozisyonda 06.01.2027 itibarıyla 3 yıllık hizmet süresini tamamlamış olması.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "Merkezi yerleştirmeyle B grubu bir kadro veya pozisyona yerleştirilmiş olanlar, o yerleştirmede kullanılan KPSS puanıyla başvuramaz.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu 30.12.2026 ile 06.01.2027 saat 17.00 arasında Kariyer Kapısı üzerinden, istenen belgeleri eksiksiz yükleyerek yapmak; şahsen veya postayla başvuru kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Fakülte veya 4 yıllık yüksekokul mezunu olmak (her bölüm kabul edilir).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "03/05/2001 ve sonrasında doğmuş olmak (kursun başlayacağı 03/05/2027 tarihinde 27 yaşından gün almamış olmak).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "2001-05-03"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "İngilizce sınav belgesinin son başvuru tarihi olan 06.01.2027 itibarıyla son beş yıl içinde alınmış olması (06.01.2022 tarihinden sonraki belgeler geçerlidir).",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Daha önce disiplin, başarısızlık veya idari nedenlerle hava trafik kontrol kursuyla ya da DHMİ Genel Müdürlüğüyle ilişiği kesilmemiş olmak.",
+     "sinif": "bilgi"
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Türk vatandaşı olmak.",
+   "Kamu haklarından mahrum bulunmamak.",
+   "18 yaşını tamamlamış olmak.",
+   "Askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak ya da askerlik çağına gelmişse muvazzaf askerlik hizmetini yapmış, ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+   "Taksirli suçlar hariç, ağır hapis veya affa uğramış olsa bile Devletin şahsiyetine karşı işlenen suçlar, zimmet, ihtilas, irtikap, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, inancı kötüye kullanma, dolanlı iflas gibi yüz kızartıcı veya şeref ve haysiyeti kırıcı suçlar, istimal ve istihlak kaçakçılığı hariç kaçakçılık, resmi ihale ve alım satımlara fesat karıştırma, Devlet sırlarını açığa vurma suçlarından hükümlü bulunmamak.",
+   "Fakülte veya 4 yıllık yüksekokul mezunu olmak.",
+   "Son başvuru tarihi itibarıyla KPSSP3 puan türünden en az 70 puan almış olmak (6 Eylül 2026 tarihli KPSS).",
+   "Sivil Havacılık Genel Müdürlüğü Havacılık Sağlık Talimatı (SHT-MED) hükümlerine göre yetkili hastaneden Sınıf 3 Sağlık Sertifikası almak (sözlü sınav aşamasında).",
+   "Hava/yer ve yer/yer sesli iletişiminde yanlış anlamalara ve aksamalara yol açabilecek belirgin bir aksan veya lehçe, dilde pelteklik, gizli kekemelik ve aşırı heyecan sahibi olmamak.",
+   "Son başvuru tarihi itibarıyla son beş yıl içinde İngilizce Yabancı Dil Sınavından en az 'C' düzeyinde puan aldığını belgelemek (ÖSYM eşdeğerlik tablosundaki belgeler; 06.01.2022 tarihinden sonraki belgeler geçerlidir).",
+   "399 sayılı KHK'ya tabi sözleşmeli personel olarak görev yapanlar, istisnalar hariç, bulundukları pozisyonda son başvuru tarihi itibarıyla 3 yıllık hizmet süresini tamamlamış olmalıdır.",
    "KPSS merkezi yerleştirme sonucu B grubuna ait herhangi bir kadro veya pozisyona yerleştirilen adaylar, yerleştirmelerine esas alınan puanla başvuru yapamaz."
   ],
-  "notes": "Toplam kadro ilanda ayrıca toplam olarak yazılmamış; Asistan 11 ve Stajyer 19 olarak verilmiş (toplam 30). Bölüm şartı yok, lisans/4 yıllık yüksekokul mezunu herkes başvurabilir. Başvuru 30.12.2026 – 06.01.2027 saat 17.00, Kariyer Kapısı üzerinden. Yaş sınırı yalnızca Stajyer pozisyonu için geçerlidir."
+  "genel_iz": "e09ec261f306"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-12-25T06:33:26Z"
 }

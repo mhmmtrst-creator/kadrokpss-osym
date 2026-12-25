@@ -4,7 +4,7 @@
  "institution": "TÜRKİYE SU ENSTİTÜSÜ",
  "title": "1 ALACAK",
  "range": "26 Kasım - 25 Aralık",
- "read_at": "2026-11-27T16:35:22Z",
+ "read_at": "2026-12-25T16:07:28Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 1,
@@ -37,6 +37,22 @@
     "license_classes": [],
     "other_conditions": [
      "İngilizce dilinden YDS/e-YDS veya ÖSYM tarafından denk kabul edilen uluslararası geçerliliği bulunan yabancı dil sınavlarının geçerli sonuç belgesinden en az 60 puan almış olmak."
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
     ]
    }
   ],
@@ -48,9 +64,151 @@
    "Görevini devamlı yapmasına engel olabilecek herhangi bir sağlık sorunu bulunmamak.",
    "Güvenlik soruşturması ve/veya arşiv araştırması sonucu olumlu olmak.",
    "Erkek adaylar için askerlik hizmetini yapmış, muaf veya başvuru tarihi itibarıyla askerliği tecilli olmak.",
+   "Çeşitli Kanun Hükmünde Kararnamelerle kamu görevinden çıkarılmamış olmak.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
+  ],
+  "notes": "Başvuru tarihleri kesin verilmemiş: ilanın Resmî Gazete'de yayımlandığı tarihten itibaren 30 gün. KPSS yılı belirtilmemiş. Görev yeri İstanbul olarak alınmıştır (kurum adı ve sınav yeri).",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "KPSS P3 puan türünden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "KPSS sonuç belgesi geçerlilik süresi dolmamış olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "dil",
+     "metin": "İngilizceden YDS, e-YDS veya ÖSYM'nin denk kabul ettiği uluslararası geçerliliği olan bir yabancı dil sınavından en az 60 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 60,
+        "ek": "YDS, e-YDS veya ÖSYM tarafından denk kabul edilen uluslararası yabancı dil sınavları"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "İngilizce sınav sonuç belgesinin geçerliliği sürüyor olmalı ve belge YDS, e-YDS ya da ÖSYM'nin denk kabul ettiği uluslararası bir sınavdan alınmış olmalıdır. İlanda YÖKDİL'in adı geçmemektedir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "yas",
+     "metin": "Başvuru tarihi itibarıyla 18 yaşını tamamlamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_az": 18,
+        "gun": "son_gun"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar askerlik hizmetini yapmış, askerlikten muaf veya başvuru tarihi itibarıyla tecilli olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türkiye Cumhuriyeti vatandaşı olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak; affa uğramış olsa bile devletin güvenliğine ve Anayasal düzene karşı suçlar ile zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye veya edimin ifasına fesat karıştırma, aklama ve kaçakçılık suçlarından mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel olabilecek herhangi bir sağlık sorunu bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Güvenlik soruşturması ve/veya arşiv araştırması sonucu olumlu olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kanun Hükmünde Kararnamelerle kamu görevinden çıkarılmamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Yurt dışındaki yükseköğretim kurumlarından mezun olan adayların YÖK tarafından düzenlenen denklik belgesi bulunmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Üniversitelerin Bilgisayar Mühendisliği lisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Bilgisayar Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Türkiye Cumhuriyeti vatandaşı olmak.",
+   "Başvuru tarihi itibarıyla 18 yaşını tamamlamış olmak.",
+   "Kamu haklarından mahrum bulunmamak.",
+   "Türk Ceza Kanunu'nun 53'üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+   "Görevini devamlı yapmasına engel olabilecek herhangi bir sağlık sorunu bulunmamak.",
+   "Güvenlik soruşturması ve/veya arşiv araştırması sonucu olumlu olmak.",
+   "Erkek adaylar için askerlik hizmetini yapmış, muaf veya başvuru tarihi itibarıyla askerliği tecilli olmak.",
    "Çeşitli Kanun Hükmünde Kararnamelerle kamu görevinden çıkarılmamış olmak."
   ],
-  "notes": "Başvuru tarihleri kesin verilmemiş: ilanın Resmî Gazete'de yayımlandığı tarihten itibaren 30 gün. KPSS yılı belirtilmemiş. Görev yeri İstanbul olarak alınmıştır (kurum adı ve sınav yeri)."
+  "genel_iz": "54c6be11a0e3"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-11-27T16:35:22Z"
 }

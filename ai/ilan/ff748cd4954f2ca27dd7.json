@@ -4,7 +4,7 @@
  "institution": "DİYANET İŞLERİ BAŞKANLIĞI",
  "title": "3 MUHASEBECİ ALACAK",
  "range": "18 Aralık - 28 Aralık",
- "read_at": "2026-12-16T15:02:50Z",
+ "read_at": "2026-12-25T16:07:29Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 3,
@@ -41,16 +41,92 @@
      "Bölümlere YÖK tarafından eş değerliği kabul edilmiş bölümlerden mezun olanlar da başvurabilir.",
      "Sınıfı: Genel İdare Hizmetleri."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3
+    ]
    }
   ],
   "general_conditions": [
    "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesinde belirtilen şartları taşımak.",
    "Üniversitelerin lisans düzeyinde eğitim veren tabloda belirtilen bölümlerinden veya bu bölümlere eş değerliği YÖK tarafından kabul edilmiş bölümlerden mezun olmak.",
    "2026 yılında yapılan KPSS'nin KPSSP3 puan türünden en az 60 puan almış olmak.",
+   "7315 sayılı Kanun gereğince arşiv araştırması/güvenlik soruşturması sonucu olumlu olmak.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
+  ],
+  "notes": "Kadro Diyanet İşleri Başkanlığı Döner Sermaye İşletme Müdürlüğü muhasebeci kadrosudur. Başvuru 18.12.2026-28.12.2026 saat 16.30'a kadar sinav.diyanet.gov.tr adresinden yapılır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları taşımak (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirtilen suçlardan mahkûm olmamak, görevini yapmasına engel sağlık sorunu bulunmamak gibi).",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılında yapılan Kamu Personel Seçme Sınavı'nda (KPSS) P3 puan türünden en az 60 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 60,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Atama için arşiv araştırması ve güvenlik soruşturması sonucunun olumlu olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Üniversitelerin lisans düzeyindeki Muhasebe ve Finans Yönetimi veya Maliye bölümlerinden ya da bu bölümlere eş değerliği Yükseköğretim Kurulu (YÖK) tarafından kabul edilmiş bölümlerden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Muhasebe ve Finans Yönetimi",
+         "Maliye",
+         "Bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen bölümler"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesinde belirtilen şartları taşımak.",
+   "Üniversitelerin lisans düzeyinde eğitim veren tabloda belirtilen bölümlerinden veya bu bölümlere eş değerliği YÖK tarafından kabul edilmiş bölümlerden mezun olmak.",
+   "2026 yılında yapılan KPSS'nin KPSSP3 puan türünden en az 60 puan almış olmak.",
    "7315 sayılı Kanun gereğince arşiv araştırması/güvenlik soruşturması sonucu olumlu olmak."
   ],
-  "notes": "Kadro Diyanet İşleri Başkanlığı Döner Sermaye İşletme Müdürlüğü muhasebeci kadrosudur. Başvuru 18.12.2026-28.12.2026 saat 16.30'a kadar sinav.diyanet.gov.tr adresinden yapılır."
+  "genel_iz": "197221f4f4b8"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-12-16T15:02:50Z"
 }

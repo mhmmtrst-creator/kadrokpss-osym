@@ -4,7 +4,7 @@
  "institution": "İPEKYOLU KALKINMA AJANSI",
  "title": "2 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "6 Ocak - 20 Ocak",
- "read_at": "2026-12-18T05:00:09Z",
+ "read_at": "2026-12-25T16:07:28Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -271,6 +271,23 @@
      "Tablo 2'de belirtilen puan türlerinden birinden mezun olunan öğrenim dalına göre en az 80 KPSS puanı almış olmak."
     ],
     "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
     "sozluk": {
      "yapilamadi": "kapali",
      "olu": [
@@ -323,7 +340,22 @@
      "Tablo-3'te belirtilen bölümlerden veya denkliği YÖK tarafından kabul edilen yurt içi ya da yurt dışı yükseköğretim kurumlarından lisans düzeyinde mezun olmak.",
      "Tablo-3'teki puan türlerinden birinden en az 70 KPSS puanı almış olmak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     15,
+     16,
+     17
+    ]
    }
   ],
   "general_conditions": [
@@ -334,14 +366,263 @@
    "Az tehlikeli işyerlerinde çalışanlar için gerekli işe giriş sağlık raporuna sahip olmak.",
    "Askerlikle ilgisi bulunmamak; askerlik çağına gelmişse muvazzaf askerlik hizmetini yapmış, ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
    "Son başvuru tarihi itibarıyla geçerliliği bulunan, 2025 ve 2026 yıllarında yapılan KPSS sonucuna sahip olmak.",
-   "Her aday yalnızca bir pozisyon için başvurabilir."
+   "Her aday yalnızca bir pozisyon için başvurabilir.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
   ],
-  "notes": "KPSS yılı 2025 ve 2026 olarak iki yıl belirtildiği için kpss_year boş bırakıldı. Uzman Personel için Tablo-2'deki 'alınacak kişi sayısı 1' iki satıra yayılan hücredir; ilan girişinde toplam 1 uzman denmiştir, bu yüzden tek kadro yazıldı. Tercih sebepleri koşul değildir, dışarıda bırakıldı."
+  "notes": "KPSS yılı 2025 ve 2026 olarak iki yıl belirtildiği için kpss_year boş bırakıldı. Uzman Personel için Tablo-2'deki 'alınacak kişi sayısı 1' iki satıra yayılan hücredir; ilan girişinde toplam 1 uzman denmiştir, bu yüzden tek kadro yazıldı. Tercih sebepleri koşul değildir, dışarıda bırakıldı.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "Türkiye Cumhuriyeti vatandaşı olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Affa uğramış olsa bile Devletin şahsiyetine karşı suçlardan, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik gibi yüz kızartıcı suçlardan, kaçakçılık (istimal ve istihlak hariç), ihaleye fesat karıştırma veya Devlet sırlarını açığa vurma suçlarından hükümlü bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Güvenlik soruşturması ve/veya arşiv araştırması yapılmış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Az tehlikeli işyerlerinde çalışanlar için gerekli işe giriş sağlık raporuna sahip olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak; askerlik çağına gelmişse askerliğini yapmış, ertelenmiş, muaf veya yedek sınıfa geçirilmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Seyahat engeli bulunmamak ve değişen çalışma koşullarına uyum sağlayabilmek.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Her aday yalnızca bir pozisyona başvurabilir; hem uzman hem büro görevlisi pozisyonuna yapılan başvurular değerlendirmeye alınmaz.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu 06.01.2027 - 20.01.2027 (saat 23.59) arasında e-Devlet veya Kariyer Kapısı üzerinden, bilgi ve belgeleri eksiksiz olarak yapmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2025 veya 2026 KPSS'den en az 80 puan almış olmak: mühendislik mezunları P1, P2, P3 türlerinden birinden; diğer bölümlerin mezunları P1, P2, P3, P12, P13, P14, P19, P24, P25, P26, P29, P34, P39 türlerinden birinden.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Mühendislik Bölümleri",
+         "Malzeme Bilimi ve Nano Mühendislik",
+         "Mühendislik Bilimleri",
+         "Mühendislik Programları"
+        ]
+       },
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P1",
+         "P2",
+         "P3"
+        ],
+        "en_az": 80,
+        "ek": "2025,2026"
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İşletme",
+         "İktisat",
+         "İstatistik",
+         "Ekonometri",
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Hukuk",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler"
+        ]
+       },
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P1",
+         "P2",
+         "P3",
+         "P12",
+         "P13",
+         "P14",
+         "P19",
+         "P24",
+         "P25",
+         "P26",
+         "P29",
+         "P34",
+         "P39"
+        ],
+        "en_az": 80,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "KPSS puanının son başvuru tarihi olan 20.01.2027 itibarıyla geçerli olması.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "dil",
+     "metin": "İngilizceden YDS/e-YDS'de en az (C) düzeyinde (en az 70) puan veya ÖSYM eşdeğerlik çizelgesine göre buna denk uluslararası bir sınav puanına başvuru tarihi itibarıyla sahip olmak. YÖKDİL kabul edilmez.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 70,
+        "ek": "YDS, e-YDS veya ÖSYM'ce eşdeğer kabul edilen uluslararası sınav",
+        "kodlar": [
+         "yokdil_haric"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "İngilizce sınav sonucunun son başvuru tarihi olan 20.01.2027'den önceki 5 yıl içinde alınmış olması.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "dil",
+     "metin": "YDS/e-YDS yerine uluslararası bir dil sınavı belgesi sunulacaksa belgenin geçerlilik süresinin dolmamış olması.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Mühendislik bölümlerinden veya kabul edilen iktisadi, idari bilimler, istatistik ve hukuk bölümlerinden birinden, en az dört yıllık lisans mezunu olmak (denkliği YÖK tarafından kabul edilen yurt içi ve yurt dışı mezuniyetler dahil).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Mühendislik Bölümleri",
+         "İşletme",
+         "İktisat",
+         "İstatistik",
+         "Ekonometri",
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Hukuk",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Malzeme Bilimi ve Nano Mühendislik",
+         "Mühendislik Bilimleri",
+         "Mühendislik Programları"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2025 veya 2026 KPSS'den P1, P2, P3, P14, P15, P16, P19, P20, P21, P24, P25, P26, P29, P30, P31 puan türlerinden birinden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P1",
+         "P2",
+         "P3",
+         "P14",
+         "P15",
+         "P16",
+         "P19",
+         "P20",
+         "P21",
+         "P24",
+         "P25",
+         "P26",
+         "P29",
+         "P30",
+         "P31"
+        ],
+        "en_az": 70,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "İdari ve mali işlemleri mevzuata uygun yürütebilmek; bütçe, muhasebe ve ödeme süreçlerinde bilgi sahibi, raporlama ve belge düzenlemede dikkatli ve sorumluluk sahibi olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "İşletme, İktisat, Ekonometri, Maliye, Kamu Yönetimi veya Siyaset Bilimi ve Kamu Yönetimi bölümlerinden birinden lisans düzeyinde mezun olmak (denkliği YÖK tarafından kabul edilen yurt içi ve yurt dışı mezuniyetler dahil).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İşletme",
+         "İktisat",
+         "Ekonometri",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
  "okuyucu_read_at": "2026-12-14T12:18:05Z",
  "sozluk": {
-  "tarih": "2026-12-18",
+  "tarih": "2026-12-25",
   "cevrilen_satir": 0,
   "geri_donulen": [],
   "olu": [
@@ -349,6 +630,20 @@
   ],
   "yapilamadi": [
    0
-  ]
+  ],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Türkiye Cumhuriyeti vatandaşı olmak.",
+   "Kamu haklarından mahrum bulunmamak.",
+   "Affa uğramış olsalar bile Devletin şahsiyetine karşı işlenen suçlar, zimmet, ihtilas, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, inancı kötüye kullanma, dolanlı iflas gibi yüz kızartıcı veya şeref ve haysiyeti kırıcı suçlar, istimal ve istihlak kaçakçılığı hariç kaçakçılık, resmî ihale ve alım satımlara fesat karıştırma, Devlet sırlarını açığa vurma suçlarından hükümlü bulunmamak.",
+   "Güvenlik soruşturması ve/veya arşiv araştırması yapılmış olmak.",
+   "Az tehlikeli işyerlerinde çalışanlar için gerekli işe giriş sağlık raporuna sahip olmak.",
+   "Askerlikle ilgisi bulunmamak; askerlik çağına gelmişse muvazzaf askerlik hizmetini yapmış, ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+   "Son başvuru tarihi itibarıyla geçerliliği bulunan, 2025 ve 2026 yıllarında yapılan KPSS sonucuna sahip olmak.",
+   "Her aday yalnızca bir pozisyon için başvurabilir."
+  ],
+  "genel_iz": "6c05f150b89b"
  }
 }

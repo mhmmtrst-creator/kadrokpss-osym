@@ -4,7 +4,7 @@
  "institution": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
  "title": "10 SüREKLİ İŞÇİ ALACAK",
  "range": "21 Aralık - 25 Aralık",
- "read_at": "2026-12-21T11:15:09Z",
+ "read_at": "2026-12-25T16:07:28Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 10,
@@ -56,6 +56,17 @@
      "cutoff": null,
      "instead": null
     },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
     "other_conditions_ilan": [
      "Belge: Geçerliliği devam eden en az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak",
      "En az 1 yıl deniz hizmeti tecrübesine sahip olmak ve bunu belgelemek",
@@ -69,7 +80,16 @@
      "kalip": [
       "belge-adi"
      ]
-    }
+    },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": null,
@@ -103,6 +123,17 @@
      "Kuruluşun öngördüğü yerde çalışmaya muvafakat vermiş sayılır"
     ],
     "experience": null,
+    "kural": [
+     0,
+     2,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
     "other_conditions_ilan": [
      "Belge: Geçerliliği devam eden en az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak",
      "Belge: CE sürücü ehliyetine sahip olmak",
@@ -116,7 +147,16 @@
      "kalip": [
       "belge-adi"
      ]
-    }
+    },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    }
   ],
   "general_conditions": [
@@ -124,11 +164,171 @@
    "Güvenlik soruşturması ve arşiv araştırmasının olumlu gelmesi gerekir",
    "İş yerinde uygulanan ücret, tazminat, prim, fazla mesai, eğitim, görev yeri ve benzeri çalışma şartlarını kabul etmiş sayılmak"
   ],
-  "notes": "Başvuru tarihleri ilan metninde yazılmıyor; İŞKUR'da yayınlanacak ilana göre belirlenir. Alım il düzeyinde İSTANBUL için yapılacaktır. KPSS yılı ve asgari puan belirtilmemiştir. Tahlisiyeci için 1 yıl deniz hizmeti tecrübesi 360 gün olarak çevrilmiştir. Yaş sınırı için sayılan gün 'İŞKUR'da ilan edilen işgücü talebinin son başvuru tarihi'dir; bu tarih ilanda yazılı olmadığından age_ref_date boş bırakıldı."
+  "notes": "Başvuru tarihleri ilan metninde yazılmıyor; İŞKUR'da yayınlanacak ilana göre belirlenir. Alım il düzeyinde İSTANBUL için yapılacaktır. KPSS yılı ve asgari puan belirtilmemiştir. Tahlisiyeci için 1 yıl deniz hizmeti tecrübesi 360 gün olarak çevrilmiştir. Yaş sınırı için sayılan gün 'İŞKUR'da ilan edilen işgücü talebinin son başvuru tarihi'dir; bu tarih ilanda yazılı olmadığından age_ref_date boş bırakıldı.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "KPSS P93 puanına sahip olmak (en düşük puan belirtilmemiştir).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "En az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak.",
+     "sinif": "kontrol",
+     "yollar": [
+      [
+       {
+        "alan": "belge"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Gemici veya Yağcı gemiadamı yeterlilik belgesinin geçerliliği devam ediyor olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "En az 1 yıl deniz hizmeti tecrübesine sahip olmak ve bunu belgelemek.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Deniz hizmeti"
+        ],
+        "en_az": 360,
+        "isler": [
+         "diger"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Gemiadamı yeterliliğiyle ilgili güncel ve uluslararası kuralların gerektirdiği bütün sertifikalara (STCW vb.) ve belgelere sahip olmak.",
+     "sinif": "kontrol",
+     "yollar": [
+      [
+       {
+        "alan": "belge"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "İŞKUR'da ilan edilen işgücü talebinin son başvuru tarihi itibarıyla 36 yaşından gün almamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 34,
+        "gun": "son_gun"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ikamet",
+     "metin": "İşçi talebi il düzeyinde karşılanacağından İstanbul ilinde ikamet ediyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ikamet",
+        "degerler": [
+         "İstanbul"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "İşe girmeye hak kazananların güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Herhangi bir ön lisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "her": true,
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "En az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Gemici gemiadamı yeterlilik belgesi",
+         "Yağcı gemiadamı yeterlilik belgesi"
+        ],
+        "kimlik": [
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Gemiadamı yeterliliğiyle ilgili güncel ve uluslararası kuralların gerektirdiği bütün sertifikalara (STCW vb.) ve belgelere sahip olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ehliyet",
+     "metin": "CE sınıfı sürücü belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "CE"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-21T06:47:20Z",
  "sozluk": {
-  "tarih": "2026-12-21",
+  "tarih": "2026-12-25",
   "cevrilen_satir": 0,
   "geri_donulen": [],
   "olu": [],
@@ -136,6 +336,5 @@
    0,
    1
   ]
- },
- "okuyucu_read_at": "2026-12-21T06:47:20Z"
+ }
 }
