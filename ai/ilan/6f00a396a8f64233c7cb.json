@@ -4,7 +4,7 @@
  "institution": "KAFKAS ÜNİVERSİTESİ",
  "title": "KAFKAS ÜNİVERSİTESİ DÜZELTME İLANI",
  "range": "22 Aralık - 28 Aralık",
- "read_at": "2026-12-22T07:09:27Z",
+ "read_at": "2026-12-25T16:06:03Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -181,7 +181,14 @@
     "foreign_language_post": false,
     "vocational": true,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
    },
    {
     "no": "12",
@@ -208,7 +215,14 @@
     "foreign_language_post": false,
     "vocational": true,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     3,
+     5,
+     6,
+     7,
+     8
+    ]
    },
    {
     "no": "17",
@@ -237,7 +251,14 @@
     "foreign_language_post": false,
     "vocational": true,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
    }
   ],
   "notes": "Bu bir düzeltme ilanıdır; yalnızca 10, 12 ve 17 numaralı satırlar yeniden yayımlanmıştır. Başvuru tarihleri, yöntem ve genel şartlar bu metinde yoktur. İlk ilan 14.12.2026 tarihli ve 33460 sayılı Resmî Gazete'dedir. Yabancı dil puanı sütununda tireli (belirtilmemiş) değer vardır. 12 numaralı satırda 'Biyoloji Anabilim Dalı' yüksek lisans alanı olarak alınmıştır.",
@@ -245,6 +266,239 @@
   "talimat": 2,
   "read_at": "2026-12-22T07:17:48Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
- }
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "akademik",
+     "metin": "Öğretim görevlisi kadrosu için en az tezli yüksek lisans derecesi gerekir; lisans ve yüksek lisans derecesini birlikte veren Eczacılık Fakültesi mezunları bu şartı sağlar.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Eczacılık"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Sülfanilamitli hidrozonopirazolonların antibakteriyel etkileri konusunda çalışması olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Alanında (eczacılık) en az 1 yıllık iş deneyimine sahip olmak ve bunu belgelendirmek.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Eczacılık alanında iş deneyimi"
+        ],
+        "en_az": 360,
+        "isler": [
+         "saglik"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten sayısal puan türünde en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 70
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Eczacılık Fakültesi mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Eczacılık"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Biyoloji Anabilim Dalında tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Biyoloji"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Moleküler Biyoloji ve Biyokimya alanında, SCI indekslerinde yer alan in vivo esaslı çalışmaları olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Alanında (veterinerlik, biyoloji) en az 5 yıl iş deneyimine sahip olmak ve bunu belgelendirmek.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Veterinerlik veya biyoloji alanında iş deneyimi"
+        ],
+        "en_az": 1800,
+        "isler": [
+         "saglik",
+         "diger"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Veterinerlik veya Biyoloji bölümü lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Veterinerlik",
+         "Biyoloji",
+         "Biyoloji Anabilim Dalı",
+         "Veteriner",
+         "Veteriner Fakültesi",
+         "Veteriner Hekimliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Kamu kurumlarında veya özel sektörde güvenlik hizmetleri, risk yönetimi ve güvenlik sistemleri alanlarında en az 4 yıl mesleki tecrübeye sahip olmak ve bunu belgelendirmek.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Güvenlik hizmetleri, risk yönetimi ve güvenlik sistemleri"
+        ],
+        "en_az": 1440,
+        "isler": [
+         "guvenlik"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "4 yıllık mesleki tecrübe lisans mezuniyetinden sonra kazanılmış olmalı ve güvenlik hizmetleri, risk yönetimi ve güvenlik sistemleri alanlarının hepsini kapsamalıdır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yükseköğretim kurumlarında ders verme deneyimine sahip olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten sayısal, sözel veya eşit ağırlık puan türlerinden birinde en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL",
+         "SOZEL",
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Acil Yardım ve Afet Yönetimi, Kamu Yönetimi veya Yönetim Bilişim Sistemleri lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Acil Yardım ve Afet Yönetimi",
+         "Kamu Yönetimi",
+         "Yönetim Bilişim Sistemleri"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "okuyucu_read_at": "2026-12-22T07:09:27Z"
 }

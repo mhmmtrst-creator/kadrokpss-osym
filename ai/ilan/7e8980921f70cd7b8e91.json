@@ -4,7 +4,7 @@
  "institution": "TARSUS ÜNİVERSİTESİ",
  "title": "7 ÖĞRETİM ÜYESİ ALACAK",
  "range": "21 Aralık - 5 Ocak",
- "read_at": "2026-12-21T05:32:17Z",
+ "read_at": "2026-12-25T16:06:03Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 7,
@@ -63,7 +63,17 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
    },
    {
     "no": "2026ÖÜ18",
@@ -87,7 +97,18 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     10
+    ]
    },
    {
     "no": "2026ÖÜ19",
@@ -110,7 +131,17 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     11,
+     12
+    ]
    },
    {
     "no": "2026ÖÜ20",
@@ -133,7 +164,17 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     11,
+     13
+    ]
    },
    {
     "no": "2026ÖÜ21",
@@ -156,7 +197,17 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     14,
+     15
+    ]
    },
    {
     "no": "2026ÖÜ22",
@@ -179,7 +230,17 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     16,
+     17
+    ]
    },
    {
     "no": "2026ÖÜ23",
@@ -202,7 +263,17 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     18,
+     19
+    ]
    }
   ],
   "notes": "Son başvuru günü için 'Mesai Bitimi' yazıyor, saat belirtilmemiş; apply_end_hour boş bırakıldı. Ön değerlendirme, sınav ve sonuç tarihleri belgede yok. 2026ÖÜ18 satırında İngilizce ders verebilme yeterliliği isteniyor, ancak eğitim dilinin yabancı dil olduğu açıkça belirtilmediği için foreign_language_post false bırakıldı. Dil puanı için asgari puan belgede yazmıyor (Yönerge'ye atıf var). Resmi Gazete ilan tarihi 21.12.2026.",
@@ -210,7 +281,233 @@
   "talimat": 2,
   "read_at": "2026-12-21T05:32:17Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları ve 2547 sayılı Kanun'un öğretim üyeliğine ilişkin 23. ve 24. madde hükümlerini taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ile Tarsus Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Ölçütleri Yönergesi'ndeki koşulları sağlamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Tarsus Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Ölçütleri Yönergesi'ndeki yabancı dil başvuru koşulunu YÖKDİL, e-YÖKDİL, YDS, E-YDS, KPDS, ÜDS, e-TEP veya ÖSYM'nin eş değer saydığı bir belgeyle sağlamak. En az puan ilanda yazmıyor; yönergeden kontrol edilmelidir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yabancı dil belgesinin üzerinde geçerlilik tarihi varsa belgenin süresi dolmamış olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Unvanını veya diplomasını yurt dışından alanların Yükseköğretim Kurulu Başkanlığından ve Üniversitelerarası Kuruldan denklik belgesi almış olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu istenen belgelerle eksiksiz olarak 21.12.2026 ile 05.01.2027 mesai bitimi arasında yapmak; postayla gönderilen başvurunun da bu sürede ulaşması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora derecesini Uçak Mühendisliği alanında almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Uçak Mühendisliği"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçentliğini Uçak-Havacılık-Uzay Mühendisliği alanında almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Uçak-Havacılık-Uzay Mühendisliği"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora derecesini Elektrik-Elektronik Mühendisliği veya Elektrik Mühendisliği alanında almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Elektrik-Elektronik Mühendisliği",
+         "Elektrik Mühendisliği"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Elektrik Tesisleri üzerine çalışmaları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik hükümlerine göre İngilizce ders verebilme yeterliliğine sahip olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçentliğini Ebelik alanında almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Ebelik"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doğuma İlişkin Psikolojik Travma, Perinatal Ruh Sağlığı veya Ebelik Bakım Modelleri üzerine çalışmaları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doğum Eylemi Yönetimi, Doğum Topu, Emzirme Danışmanlığı veya Ten Teması üzerine çalışmaları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçentliğini Cerrahi Hastalıklar Hemşireliği alanında almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Cerrahi hastalıklar hemşireliği"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Cerrahi Onkoloji Hemşireliği alanında çalışmaları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora derecesini Dil ve Konuşma Terapisi alanında almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Dil ve Konuşma Terapisi"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Ses bozuklukları, motor konuşma bozuklukları veya Alternatif ve Destekleyici İletişim Sistemleri üzerine çalışmaları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora derecesini Sosyal Hizmet alanında almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Sosyal Hizmet"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Yaşlı Refahı, Grup ve Toplumla Sosyal Hizmet, Afet Sosyal Hizmeti veya Klinik Sosyal Hizmet üzerine çalışmaları bulunmak.",
+     "sinif": "kontrol"
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-21T05:32:17Z"
 }

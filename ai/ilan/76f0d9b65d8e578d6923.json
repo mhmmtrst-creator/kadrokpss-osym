@@ -4,7 +4,7 @@
  "institution": "İÇİŞLERİ BAKANLIĞI",
  "title": "15 İÇİŞLERİ BAKANLIĞI DERNEKLER DENETÇİ YARDIMCISI ALACAK",
  "range": "29 Mart - 2 Nisan",
- "read_at": "2026-12-24T21:10:59Z",
+ "read_at": "2026-12-25T16:06:03Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 15,
@@ -47,6 +47,14 @@
      "Görev yapılmasına engel bir halin olmadığına dair yazılı beyanda bulunmuş olmak."
     ],
     "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
     "departments_ilan": [
      "Hukuk Fakültesi",
      "Siyasal Bilgiler Fakültesi",
@@ -70,16 +78,101 @@
    "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesinin (A) fıkrasında sayılan şartları taşımak.",
    "Sınavın yapılacağı dönemde son başvuru tarihi itibarıyla geçerlilik süresi dolmamış KPSSP(23) puan türünden en az 70 puan almış olmak.",
    "Giriş (sözlü) sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 tarihinden sonra doğanlar).",
-   "Görev yapılmasına engel bir halin olmadığına dair yazılı beyanda bulunmuş olmak."
+   "Görev yapılmasına engel bir halin olmadığına dair yazılı beyanda bulunmuş olmak.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
   ],
-  "notes": "Sözlü sınav 03-04 Mayıs 2027'de Ankara'da yapılacaktır. KPSS puan türü P23 olarak alınmıştır. KPSS yılı belirtilmemiştir; KPSS'nin son başvuru tarihi itibarıyla geçerli olması istenmektedir. Kadro, merkez teşkilatında Genel İdare Hizmetleri Sınıfındadır; yer olarak sınavın yapıldığı Ankara yazılmıştır, ilanda görev yeri ayrıca belirtilmemiştir (merkez teşkilatı)."
+  "notes": "Sözlü sınav 03-04 Mayıs 2027'de Ankara'da yapılacaktır. KPSS puan türü P23 olarak alınmıştır. KPSS yılı belirtilmemiştir; KPSS'nin son başvuru tarihi itibarıyla geçerli olması istenmektedir. Kadro, merkez teşkilatında Genel İdare Hizmetleri Sınıfındadır; yer olarak sınavın yapıldığı Ankara yazılmıştır, ilanda görev yeri ayrıca belirtilmemiştir (merkez teşkilatı).",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesinin (A) fıkrasındaki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum bulunmamak, belirli suçlardan mahkûm olmamak, askerlikle ilgili şart, görevi yapmaya engel hâli olmamak gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "yas",
+     "metin": "1 Ocak 2027 itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 tarihinden sonra doğmuş olmak).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-02"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görev yapmasına engel bir hâli olmadığına dair yazılı beyanda bulunmuş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "KPSS P23 puan türünden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P23"
+        ],
+        "en_az": 70
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "KPSS puanının geçerlilik süresi, son başvuru tarihi olan 2 Nisan 2027 itibarıyla dolmamış olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden veya bunlara denkliği yetkili makamlarca kabul edilen yurt içi ya da yurt dışındaki öğrenim kurumlarından birini bitirmiş olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Hukuk",
+         "Siyasal Bilgiler Fakültesi",
+         "İktisat Fakültesi",
+         "İşletme Fakültesi",
+         "İktisadi ve İdari Bilimler Fakültesi"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-24T21:10:59Z",
  "sozluk": {
   "tarih": "2026-12-25",
   "cevrilen_satir": 1,
   "geri_donulen": [],
-  "olu": []
- },
- "okuyucu_read_at": "2026-12-24T21:10:59Z"
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesinin (A) fıkrasında sayılan şartları taşımak.",
+   "Sınavın yapılacağı dönemde son başvuru tarihi itibarıyla geçerlilik süresi dolmamış KPSSP(23) puan türünden en az 70 puan almış olmak.",
+   "Giriş (sözlü) sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 tarihinden sonra doğanlar).",
+   "Görev yapılmasına engel bir halin olmadığına dair yazılı beyanda bulunmuş olmak."
+  ],
+  "genel_iz": "0d0e18834fbd"
+ }
 }

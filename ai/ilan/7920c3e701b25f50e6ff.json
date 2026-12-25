@@ -4,7 +4,7 @@
  "institution": "TARIM VE ORMAN BAKANLIĞI",
  "title": "2 SÖZLEŞMELİ GEMİ ADAMI ALACAK",
  "range": "21 Aralık - 27 Aralık",
- "read_at": "2026-12-21T11:15:09Z",
+ "read_at": "2026-12-25T16:06:03Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -55,6 +55,28 @@
      "Sınav tarihi itibarıyla 18 yaşını tamamlamış olmak"
     ],
     "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
     "other_conditions_ilan": [
      "Belge: En az Usta Gemici belgesi",
      "Belge: En az B sınıfı sürücü belgesi",
@@ -83,20 +105,271 @@
    "Sözleşmeli personel pozisyonlarında çalışanlar, Esaslar'ın Ek 1. maddesindeki istisnalar hariç, aynı pozisyonlara yerleşseler de atanamaz",
    "Sözleşmesi hizmet sözleşmesine aykırı davranış nedeniyle feshedilen veya sözleşme döneminde tek taraflı feshedenler için fesih tarihinden itibaren bir yıl geçmiş olmak",
    "Güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması",
-   "Adaylar ilan edilen pozisyonlardan yalnızca bir tercihte bulunabilir"
+   "Adaylar ilan edilen pozisyonlardan yalnızca bir tercihte bulunabilir",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
   ],
-  "notes": "Özel Nitelikler Tablosu ayrı bir PDF'de olup verilmedi; kadro bilgileri Kariyer Kapısı alt ilanından alındı. Yaş sınırı sınav tarihi itibarıyla sayılıyor, sınav tarihi verilmediği için age_ref_date boş. Kontenjan toplamı 2 olup başlıkla uyumlu. Tercih sebebi olan ekstra denizcilik belgeleri (Profesyonel Dalgıç Belgesi, iş tecrübesi vb.) şart değildir."
+  "notes": "Özel Nitelikler Tablosu ayrı bir PDF'de olup verilmedi; kadro bilgileri Kariyer Kapısı alt ilanından alındı. Yaş sınırı sınav tarihi itibarıyla sayılıyor, sınav tarihi verilmediği için age_ref_date boş. Kontenjan toplamı 2 olup başlıkla uyumlu. Tercih sebebi olan ekstra denizcilik belgeleri (Profesyonel Dalgıç Belgesi, iş tecrübesi vb.) şart değildir.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "yas",
+     "metin": "Sınav tarihi itibarıyla 18 yaşını tamamlamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_az": 18,
+        "gun": "sinav"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "Sınav tarihi itibarıyla 45 yaşını doldurmamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 44,
+        "gun": "sinav"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "65 yaşını doldurmamış olmak; 65 yaşını dolduranların ataması yapılmaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 64
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "En az Usta Gemici belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Usta Gemici belgesi",
+         "Usta Gemici üstü gemi adamı yeterlik belgesi"
+        ],
+        "kimlik": [
+         [
+          "gemiadami?"
+         ],
+         [
+          "gemiadami?"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ehliyet",
+     "metin": "En az B sınıfı sürücü belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "B"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Telsiz Cihazlarını Kullanma Yeterlilik Belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Telsiz Cihazlarını Kullanma Yeterlilik Belgesi"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "5 temel deniz emniyeti eğitimini içeren STCW uzmanlık belgelerine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "5 temel deniz emniyeti eğitimlerini içeren STCW uzmanlık belgeleri"
+        ],
+        "kimlik": [
+         [
+          "gemiadami?"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Gemi Adamı Sağlık Raporuna sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Gemi Adamı Sağlık Raporu"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "İstenen bütün belgelerin (usta gemici, telsiz, STCW, sağlık raporu, sürücü belgesi) güncel ve geçerlilik süresi dolmamış olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "emekli_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Halen kamuda sözleşmeli olarak aynı pozisyonda (gemi adamı) çalışmıyor olmak; Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların Ek 1. maddesindeki istisnalar saklıdır.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kamu_gorevlisi_degil",
+        "degerler": [
+         "SOZLESMELI"
+        ],
+        "ek": "aynı pozisyonda çalışanlar"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamuda sözleşmeli çalışırken sözleşmesi kurumca feshedilen veya sözleşmesini tek taraflı fesheden adayın, istisnalar dışında, fesih tarihinden itibaren bir yılı doldurmuş olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Kanunun genel şartlarını taşımak: kamu haklarından mahrum olmamak, memuriyete engel mahkûmiyeti bulunmamak, askerlik durumu ve sağlık yönünden engeli olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak (Bulgaristan’dan mecburi göç eden Türk soylular dahil); KKTC uyruklular, 2527 sayılı Kanun kapsamındakiler, mavi kartlılar ve yabancı uyruklular başvuramaz.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kanun Hükmünde Kararname (KHK) ile kamu görevinden çıkarılmamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Güvenlik soruşturması ve arşiv araştırması sonucunun olumlu olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Seyahate engel bir durumu olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini yapmasına engel olabilecek hastalık ve benzeri bir durumu bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Yalnızca bir birim ve pozisyona başvurmak; birden fazla başvuru yapanın hiçbir başvurusu kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az lise veya dengi okul mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM",
+         "ONLISANS",
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
+        ],
+        "her": true
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
  "kariyer_kapisi": "https://kariyerkapisi.gov.tr/IlanDetay?i=94601122-d801-4b92-903d-5af34ac94338",
+ "okuyucu_read_at": "2026-12-18T14:17:25Z",
  "sozluk": {
-  "tarih": "2026-12-21",
+  "tarih": "2026-12-25",
   "cevrilen_satir": 0,
   "geri_donulen": [],
   "olu": [],
   "kalip": [
    0
-  ]
- },
- "okuyucu_read_at": "2026-12-18T14:17:25Z"
+  ],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinin birinci fıkrasının (A) bendinin (4), (5), (6) ve (7) numaralı alt bentlerindeki koşulları taşımak",
+   "Türk vatandaşı olmak (Bulgaristan'dan Türkiye'ye mecburi göç eden Türk soyundan olanlar dahil)",
+   "KKTC uyruklu, 2527 sayılı Kanun kapsamındaki, mavi kartlılar kütüğüne kayıtlı mavi kart sahibi ve yabancı uyruklu adaylar tercih yapamaz",
+   "Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almamak",
+   "65 yaşını doldurmamış olmak",
+   "KHK ile kamu görevinden çıkarılmamış olmak",
+   "Sözleşmeli personel pozisyonlarında çalışanlar, Esaslar'ın Ek 1. maddesindeki istisnalar hariç, aynı pozisyonlara yerleşseler de atanamaz",
+   "Sözleşmesi hizmet sözleşmesine aykırı davranış nedeniyle feshedilen veya sözleşme döneminde tek taraflı feshedenler için fesih tarihinden itibaren bir yıl geçmiş olmak",
+   "Güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması",
+   "Adaylar ilan edilen pozisyonlardan yalnızca bir tercihte bulunabilir"
+  ],
+  "genel_iz": "be351fcbd85e"
+ }
 }

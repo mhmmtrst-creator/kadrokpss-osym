@@ -4,7 +4,7 @@
  "institution": "ŞIRNAK ÜNİVERSİTESİ",
  "title": "16 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "25 Aralık - 11 Ocak",
- "read_at": "2026-12-25T10:55:40Z",
+ "read_at": "2026-12-25T16:06:03Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 16,
@@ -42,7 +42,23 @@
      "Fakültelerin Makine Mühendisliği, Makine ve İmalat Mühendisliği, Makine ve Malzeme Mühendisliği lisans bölümlerinden birinden mezun olmak.",
      "2026 yılı Kamu Personeli Seçme Sınavından (P3) en az 70 puan almış olmak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
    },
    {
     "code": "M-2",
@@ -72,7 +88,23 @@
      "Fakültelerin Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği lisans bölümlerinden birinden mezun olmak.",
      "2026 yılı Kamu Personeli Seçme Sınavından (P3) en az 70 puan almış olmak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14
+    ]
    },
    {
     "code": "KG-1",
@@ -105,7 +137,42 @@
      "Boy uzunluğu 170 cm'den kısa olmamak; boy uzunluğunun santimetre cinsinden son iki rakamı ile kilosu arasındaki fark 15'ten fazla, 10'dan az olmamalı (örneğin 170 cm boyunda olan adayın kilosu 70+15=85'ten fazla, 70-10=60'tan az olmamalıdır).",
      "Üniversitenin merkez kampüs ile ilçe yerleşkelerinde görev yapmak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": "DP-1",
@@ -125,7 +192,7 @@
     "any_department": true,
     "gender": "ERKEK",
     "age_years": null,
-    "age_rule": null,
+    "age_rule": "31.12.2026 tarihi itibarıyla en az 27 yaşında olmak (1 Ocak 2000 öncesi doğumlu olmak)",
     "license_classes": [],
     "other_conditions": [
      "Ortaöğretim kurumlarından (lise ve dengi) mezun olmak.",
@@ -136,7 +203,43 @@
      "1 Ocak 2000 öncesi doğumlu olmak.",
      "Belge: Atanmaya hak kazananlardan Solunum Sistemi Rahatsızlıkları, Cilt Rahatsızlıkları ve Ortopedik Rahatsızlıkları bulunmadığını içeren sağlık raporu (atanmada istenecektir)."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     16,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ],
+    "age_rule_ilan": null,
+    "sozluk": {
+     "kalip": [
+      "dogum-oncesi"
+     ]
+    },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": "DP-2",
@@ -156,7 +259,7 @@
     "any_department": true,
     "gender": "KADIN",
     "age_years": null,
-    "age_rule": null,
+    "age_rule": "31.12.2026 tarihi itibarıyla en az 27 yaşında olmak (1 Ocak 2000 öncesi doğumlu olmak)",
     "license_classes": [],
     "other_conditions": [
      "Ortaöğretim kurumlarından (lise ve dengi) mezun olmak.",
@@ -167,7 +270,43 @@
      "1 Ocak 2000 öncesi doğumlu olmak.",
      "Belge: Atanmaya hak kazananlardan Solunum Sistemi Rahatsızlıkları, Cilt Rahatsızlıkları ve Ortopedik Rahatsızlıkları bulunmadığını içeren sağlık raporu (atanmada istenecektir)."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "age_rule_ilan": null,
+    "sozluk": {
+     "kalip": [
+      "dogum-oncesi"
+     ]
+    },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": "T-1",
@@ -198,12 +337,39 @@
      "Yapılacak görev gereği mesai saatleri dışında ve hafta sonları çalışmaya engel herhangi bir durumu olmamak."
     ],
     "experience": null,
+    "kural": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     16,
+     27,
+     34,
+     35
+    ],
     "sozluk": {
      "yapilamadi": "kapali",
      "olu": [
       "Endüstriyel Otomasyon Teknolojileri Alanı"
      ]
-    }
+    },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    }
   ],
   "general_conditions": [
@@ -222,9 +388,377 @@
    "Yurtdışında eğitim görenlerin mezuniyet belgelerinin denkliği ilgili makamlarca onaylanmış olmak.",
    "2026 yılı KPSS (B) grubu sınavına girmiş olmak; lisans mezunları için 2026 KPSS P3, önlisans mezunları için 2026 KPSS P93, ortaöğretim mezunları için 2026 KPSS P94 puanına sahip olmak.",
    "İlanda yer alan bölümler dışındaki bölümlerden veya yurtdışındaki üniversitelerin denk bölümlerinden mezun olanların başvurularının değerlendirilmesi için denklik gösterir belge gerekir.",
-   "Başvurulan kadronun öğrenim düzeyine ait puan türü esas alınır."
+   "Başvurulan kadronun öğrenim düzeyine ait puan türü esas alınır.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
   ],
-  "notes": "Düzeltme: DP-1 ve DP-2 (Destek Personeli) için ilan bölüm şartı koymuyor, sadece lise ve dengi mezuniyet istiyor; bu yüzden any_department true yapıldı (bölüm listesi boş). Yaş sınırı yok; '1 Ocak 2000 öncesi doğumlu olmak' şartı other_conditions'a yazıldı. T-1 Teknisyen için ilan 'Elektrik-Elektronik Teknolojisi Alanı ve Dalları' ile 'Endüstriyel Otomasyon Teknolojileri Alanı' mezunlarını istiyor; ilandaki ifade aynen korundu, sözlükte Endüstriyel Otomasyon Teknolojileri Alanı yoksa elle sözlüğe eklenmelidir. KG-1 boy/kilo şartı genel şartlar madde i'de Koruma ve Güvenlik Görevlisi için belirtilmiştir. Başvuru 25.12.2026 saat 09:00 – 11.01.2027 saat 13:00; sonuç açıklama tarihi 22.01.2027."
+  "notes": "Düzeltme: DP-1 ve DP-2 (Destek Personeli) için ilan bölüm şartı koymuyor, sadece lise ve dengi mezuniyet istiyor; bu yüzden any_department true yapıldı (bölüm listesi boş). Yaş sınırı yok; '1 Ocak 2000 öncesi doğumlu olmak' şartı other_conditions'a yazıldı. T-1 Teknisyen için ilan 'Elektrik-Elektronik Teknolojisi Alanı ve Dalları' ile 'Endüstriyel Otomasyon Teknolojileri Alanı' mezunlarını istiyor; ilandaki ifade aynen korundu, sözlükte Endüstriyel Otomasyon Teknolojileri Alanı yoksa elle sözlüğe eklenmelidir. KG-1 boy/kilo şartı genel şartlar madde i'de Koruma ve Güvenlik Görevlisi için belirtilmiştir. Başvuru 25.12.2026 saat 09:00 – 11.01.2027 saat 13:00; sonuç açıklama tarihi 22.01.2027.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS (B) grubu sınavından P3 puan türünde en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak ya da askerliğini yapmış, erteletmiş veya yedek sınıfa geçirilmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrencilik",
+     "metin": "Yükseköğretim kurumlarında örgün eğitime devam ediyor olmamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ogrenci_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "emekli_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türkiye Cumhuriyeti vatandaşı olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, zimmet, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, kaçakçılık gibi suçlardan mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Eşdeğer bir programdan veya yurt dışından mezun olanların, yetkili makamlarca onaylanmış eşdeğerlik ya da denklik belgesine sahip olması ve bunu başvuruda yüklemesi gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Güvenlik soruşturması ve/veya arşiv araştırması olumlu olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kanun hükmünde kararname (KHK) ile kamu görevinden çıkarılmamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Daha önce 4/B sözleşmesi kurumca feshedilen veya sözleşmesini istisnalar dışında tek taraflı fesheden adayların, fesih tarihinden itibaren bir yıl beklemiş olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Yalnızca tek bir unvan için, ilan numarası belirterek başvurmak; birden fazla ilan numarasına başvuranların bütün başvuruları geçersiz sayılır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Fakültelerin Makine Mühendisliği, Makine ve İmalat Mühendisliği veya Makine ve Malzeme Mühendisliği lisans bölümlerinin birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Makine Mühendisliği",
+         "Makine ve İmalat Mühendisliği",
+         "Makine ve Malzeme Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Fakültelerin Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği lisans bölümlerinin birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Elektrik Mühendisliği",
+         "Elektrik ve Elektronik Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS (B) grubu sınavından P93 puan türünde en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 70,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Bu kadroya yalnızca erkek adaylar başvurabilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Özel Güvenlik Görevlisi Kimlik Kartı"
+        ],
+        "kimlik": [
+         [
+          "ogg"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Özel Güvenlik Görevlisi Kimlik Kartının geçerlilik süresi, son başvuru tarihi olan 11.01.2027 itibarıyla en az 6 ay daha devam ediyor olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "belge",
+     "metin": "İstenen belge veya sertifikaya ilanın Resmî Gazete'de yayımlandığı tarihten önce sahip olmak; üzerinde düzenleme veya eğitim tarihi bulunmayan belgeler kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "170 cm'den kısa boylu olmamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "boy",
+        "en_az": 170
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Kilo, boyun santimetre cinsinden son iki rakamından en çok 15 fazla, en çok 10 eksik olmalıdır (örneğin 170 cm boyundaki aday 60-85 kg arasında olmalıdır).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kilo_farki",
+        "en_az": -10,
+        "en_cok": 15
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Boy uzunluğunu ve beden kitle endeksini gösteren, başvuru süresi içinde (25.12.2026-11.01.2027) sağlık kurumundan alınmış belgenin aslını sunmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun'un 10'uncu maddesinde sayılan özel güvenlik görevlisi olma şartlarını taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Üniversitenin merkez kampüsü ve ilçe yerleşkeleri dahil tüm birimlerinde, 24 saat esasına göre vardiyalı ve iç/dış mekânda çalışmaya engel durumu bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Özel Güvenlik Görevlileri Sağlık Şartları Yönetmeliği uyarınca güvenlik görevini yapmaya engel sağlık sorunu bulunmamak; sağlık kurulu raporu atanmaya hak kazanılırsa istenir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Herhangi bir önlisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "her": true,
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS (B) grubu sınavından P94 puan türünde en az 60 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 60,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "1 Ocak 2000 tarihinden önce doğmuş olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1999-12-31"
+        ],
+        "ek": "ve_once"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "7/24 saat esasına göre vardiyalı olarak kapalı ve açık alanlarda çalışmaya engel olabilecek sağlık sorunu ve benzeri engeli bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Temizlik ve hizmetli görevlerini devamlı yapmaya engel hastalığı veya engeli bulunmamak; atanmaya hak kazananlardan solunum, cilt ve ortopedik rahatsızlığı olmadığını gösteren sağlık raporu istenir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Hizmetli kadrosuna ait tüm görevleri (temizlik, taşıma, çevre düzenlemesi, yiyecek ve içecek servisi gibi) yerine getirmeyi kabul etmek.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Ortaöğretim kurumlarından (lise ve dengi) mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "her": true,
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Bu kadroya yalnızca kadın adaylar başvurabilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görev gereği mesai saatleri dışında ve hafta sonları çalışmaya engel bir durumu olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Ortaöğretim kurumlarının (lise) Elektrik-Elektronik Teknolojisi Alanı ve dallarından veya Endüstriyel Otomasyon Teknolojileri Alanından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "bolum": [
+         "Elektrik-Elektronik Teknolojisi Alanı",
+         "Endüstriyel Otomasyon Teknolojileri Alanı"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
  "denetlendi": true,
@@ -243,7 +777,12 @@
   "yapilamadi": [
    5
   ],
+  "kalip": [
+   3,
+   4
+  ],
   "genel": [
+   "askerlik",
    "puan-duzeyi"
   ],
   "genel_ilan": [
@@ -263,6 +802,6 @@
    "2026 yılı KPSS (B) grubu sınavına girmiş olmak; lisans mezunları için 2026 KPSS P3, önlisans mezunları için 2026 KPSS P93, ortaöğretim mezunları için 2026 KPSS P94 puanına sahip olmak.",
    "İlanda yer alan bölümler dışındaki bölümlerden veya yurtdışındaki üniversitelerin denk bölümlerinden mezun olanların başvurularının değerlendirilmesi için denklik gösterir belge gerekir."
   ],
-  "genel_iz": "446f976939c1"
+  "genel_iz": "fad0e1e39d9c"
  }
 }

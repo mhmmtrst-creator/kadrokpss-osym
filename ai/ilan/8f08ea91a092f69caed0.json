@@ -4,7 +4,7 @@
  "institution": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
  "title": "52 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "30 Aralık - 6 Ocak",
- "read_at": "2026-12-25T06:33:26Z",
+ "read_at": "2026-12-25T16:06:03Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 52,
@@ -140,7 +140,35 @@
      "Belge: C veya CE sınıfı sürücü belgesi.",
      "Kuruluşta son bir yıl içerisinde ARFF Memuru pozisyonunda görev yapmamış olmak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    }
   ],
   "general_conditions": [
@@ -150,9 +178,213 @@
    "Taksirli suçlar hariç olmak üzere, ağır hapis veya affa uğramış olsalar bile Devletin şahsiyetine karşı işlenen suçlarla, zimmet, ihtilas, irtikap, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, inancı kötüye kullanma, dolanlı iflas gibi yüz kızartıcı veya şeref ve haysiyeti kırıcı suçtan, istimal ve istihlak kaçakçılığı hariç kaçakçılık, resmi ihale ve alım satımlara fesat karıştırma, Devlet sırlarını açığa vurma suçlarından hükümlü bulunmamak.",
    "Son başvuru tarihi itibarıyla KPSS P93 puan türünden en az 70 puan almış olmak (4 Ekim 2026 tarihli KPSS, ön lisans).",
    "399 sayılı KHK'ye tabi sözleşmeli personel statüsünde görev yapanlar/yapmış olanlar, istisnalar hariç, bulunduğu pozisyondan son başvuru tarihi itibarıyla 3 yıllık hizmet süresini tamamlamış olmalıdır.",
+   "Merkezi yerleştirme sonucu B grubuna ait herhangi bir kadro veya pozisyona yerleştirilen adaylar, yerleştirmelerine esas alınan puanla başvuruda bulunamaz.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
+  ],
+  "notes": "Tek tür kadro (ARFF Memuru) 22 görev yerinde toplam 52 kişi; yer sayıları toplamı 52'dir. Yaş sınırı 07.01.1997 doğum tarihiyle verilmiş, yaşın hesaplandığı gün ilanda açıkça yazılmadığı için age_ref_date boş bırakıldı. Başvuru Kariyer Kapısı üzerinden yapılır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "4 Ekim 2026 tarihli KPSS Ön Lisans sınavında P93 puan türünden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 70,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "18 yaşını tamamlamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_az": 18
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "30 yaşını doldurmamış olmak; yani 07.01.1997 tarihinde veya bu tarihten sonra doğmuş olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1997-01-07"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak ya da askerliğini yapmış, ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ehliyet",
+     "metin": "C veya CE sınıfı sürücü belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "C",
+         "CE"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Aç karnına, soyunuk ve çıplak ayakla ölçüldüğünde erkekler için en az 1,65 metre, kadınlar için en az 1,60 metre boyunda olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       },
+       {
+        "alan": "boy",
+        "en_az": 165
+       }
+      ],
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ]
+       },
+       {
+        "alan": "boy",
+        "en_az": 160
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Boyun 1 metreden fazla olan kısmı (cm) ile kilo arasında artı veya eksi 10 kilogramdan fazla fark olmamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kilo_farki",
+        "en_az": -10,
+        "en_cok": 10
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Taksirli suçlar hariç, ağır hapis cezasından veya affa uğramış olsa bile Devletin şahsiyetine karşı suçlar, zimmet, rüşvet, hırsızlık, dolandırıcılık, sahtecilik gibi yüz kızartıcı suçlar, kaçakçılık, ihaleye fesat karıştırma ve Devlet sırlarını açığa vurma suçlarından hükümlü bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Aşırı psikolojik duyarlılık ve heyecan, davranış bozukluğu, kapalı alan, yükseklik veya karanlık korkusu, kan tutması ve benzeri psikolojik ve sinirsel rahatsızlıklardan hiçbirine yakalanmamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Astım, bronşit, nefes darlığı, epilepsi, renk körlüğü, kekemelik, sağırlık, ileri derecede görme bozukluğu ve benzeri biyolojik rahatsızlığı bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Yurdun her yerinde ARFF memuru olarak görev yapabileceğine dair tam teşekküllü devlet veya üniversite hastanesinden sağlık kurulu raporu almış olmak; rapor, yazılı sınavı geçen adaylardan uygulamalı sınav sırasında istenir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Devlet Hava Meydanları İşletmesinde son bir yıl içinde ARFF Memuru pozisyonunda görev yapmamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "399 sayılı KHK'ye tabi sözleşmeli personel olarak çalışan veya çalışmış olanlar, son başvuru tarihi olan 06.01.2027 itibarıyla pozisyonunda 3 hizmet yılını tamamlamadıkça başvuramaz; bulunduğu pozisyondan farklı ve öğrenimiyle kazandığı ünvanlı pozisyonlara atanma gibi istisnalar saklıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "Merkezi yerleştirme ile B grubu bir kadro veya pozisyona yerleştirilmiş olanlar, bu yerleştirmede kullanılan KPSS puanıyla başvuramaz.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu 30.12.2026 ile 06.01.2027 saat 17.00 arasında Kariyer Kapısı üzerinden, istenen bütün belgeleri eksiksiz yükleyerek tamamlamak; şahsen veya postayla başvuru kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "İtfaiyecilik ve Yangın Güvenliği, İtfaiyecilik ve Sivil Savunma ya da Sivil Savunma ve İtfaiyecilik ön lisans programlarından birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "İtfaiyecilik ve Yangın Güvenliği",
+         "İtfaiyecilik ve Sivil Savunma",
+         "Sivil Savunma ve İtfaiyecilik"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Kamu haklarından mahrum bulunmamak.",
+   "18 yaşını tamamlamış olmak.",
+   "Askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış, ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+   "Taksirli suçlar hariç olmak üzere, ağır hapis veya affa uğramış olsalar bile Devletin şahsiyetine karşı işlenen suçlarla, zimmet, ihtilas, irtikap, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, inancı kötüye kullanma, dolanlı iflas gibi yüz kızartıcı veya şeref ve haysiyeti kırıcı suçtan, istimal ve istihlak kaçakçılığı hariç kaçakçılık, resmi ihale ve alım satımlara fesat karıştırma, Devlet sırlarını açığa vurma suçlarından hükümlü bulunmamak.",
+   "Son başvuru tarihi itibarıyla KPSS P93 puan türünden en az 70 puan almış olmak (4 Ekim 2026 tarihli KPSS, ön lisans).",
+   "399 sayılı KHK'ye tabi sözleşmeli personel statüsünde görev yapanlar/yapmış olanlar, istisnalar hariç, bulunduğu pozisyondan son başvuru tarihi itibarıyla 3 yıllık hizmet süresini tamamlamış olmalıdır.",
    "Merkezi yerleştirme sonucu B grubuna ait herhangi bir kadro veya pozisyona yerleştirilen adaylar, yerleştirmelerine esas alınan puanla başvuruda bulunamaz."
   ],
-  "notes": "Tek tür kadro (ARFF Memuru) 22 görev yerinde toplam 52 kişi; yer sayıları toplamı 52'dir. Yaş sınırı 07.01.1997 doğum tarihiyle verilmiş, yaşın hesaplandığı gün ilanda açıkça yazılmadığı için age_ref_date boş bırakıldı. Başvuru Kariyer Kapısı üzerinden yapılır."
+  "genel_iz": "dd104a1a95a3"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-12-25T06:33:26Z"
 }

@@ -4,7 +4,7 @@
  "institution": "PAZAR (RİZE) BELEDİYE BAŞKANLIĞI",
  "title": "4 MEMUR ALACAK",
  "range": "27 Ocak - 29 Ocak",
- "read_at": "2026-12-23T11:32:14Z",
+ "read_at": "2026-12-25T16:06:03Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 4,
@@ -53,7 +53,24 @@
      "Boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak.",
      "Kadro derecesi 9, hizmet sınıfı GİH."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
    },
    {
     "code": "2",
@@ -94,7 +111,25 @@
      "Boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak.",
      "Kadro derecesi 8, hizmet sınıfı GİH."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
    }
   ],
   "general_conditions": [
@@ -108,9 +143,226 @@
    "Erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak.",
    "Boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak.",
    "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak.",
+   "En az (B) sınıfı sürücü belgesine sahip olmak.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
+  ],
+  "notes": "Sınav tarihi 09/02/2027 olduğu için yaş sınırının hesaplandığı gün (sınav tarihi) olarak belirtilmiştir; age_ref_date boş bırakıldı çünkü ilan 'sınavın yapıldığı tarihte' demektedir ve bu tarih kesin değildir (sınavlar ertesi günlere sarkabilir). Başvuru 27-29/01/2027 tarihleri arasında mesai günlerinde 08:00-16:00 saatleri arasında şahsen yapılır. Boy ve kilo ölçümü başvuru sırasında yapılır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ogrenim",
+     "metin": "Mezun olunan programın lisans düzeyinde eğitim veren bir fakülteye bağlı olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS'den P3 puan türünde en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Bu kadroya yalnızca kadın adaylar başvurabilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ehliyet",
+     "metin": "2918 sayılı Karayolları Trafik Kanunu hükümlerine göre verilmiş en az B sınıfı sürücü belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "B"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "Sınavın yapıldığı tarihte (9 Şubat 2027) 30 yaşını doldurmamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 29,
+        "gun": "2027-02-09"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Kadın adaylarda, çıplak ayakla ölçüldüğünde en az 1.60 metre boyunda olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "boy",
+        "en_az": 160
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Boyun 1 metreden fazla olan kısmı (cm) ile kilo arasında 10 kg'dan fazla (eksik veya fazla) fark olmamak; tartı aç karnına ve soyunuk yapılır, ölçüm başvuru sırasında belediyece yapılır.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kilo_farki",
+        "en_az": -10,
+        "en_cok": 10
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak; affa uğramış olsa bile devletin güvenliğine ve Anayasal düzene karşı suçlar ile zimmet, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, kaçakçılık gibi suçlardan mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 40. maddesi (memurluğa giriş yaşı) ile 48. maddesinin (A) bendindeki genel şartları taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Alım, memurluğa ilk defa ve açıktan atanacak adaylar için yapılmaktadır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu 27-29 Ocak 2027 tarihlerinde, mesai günlerinde 08:00-16:00 arasında, eksiksiz belgelerle ve boy-kilo ölçümü için şahsen Pazar Belediyesine yapmak; posta veya başka yolla başvuru kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Lisans düzeyinde işletme, iktisat, maliye, kamu yönetimi, siyaset bilimi ve kamu yönetimi, ekonometri, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler veya yönetim bilişim sistemleri programlarının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Ekonometri",
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Bu kadroya yalnızca erkek adaylar başvurabilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Erkek adaylarda, çıplak ayakla ölçüldüğünde en az 1.67 metre boyunda olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "boy",
+        "en_az": 167
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için: askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak ya da çağa gelmiş ise askerliğini yapmış, ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+     "sinif": "bilgi"
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Türk vatandaşı olmak.",
+   "Kamu haklarından mahrum bulunmamak.",
+   "Türk Ceza Kanunu'nun 53. maddesindeki süreler geçmiş olsa bile, kasten işlenen bir suçtan dolayı bir yıl veya daha fazla hapis cezası almamış olmak; affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+   "Erkek adaylar için askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak veya askerlik çağına gelmişse muvazzaf askerlik hizmetini yapmış, ertelenmiş ya da yedek sınıfa geçirilmiş olmak.",
+   "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+   "2026 yılı KPSS'den ilgili puan türünden en az 70 puan almış olmak.",
+   "Mezun olunan okul itibarıyla öğrenim şartını taşımak.",
+   "Erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak.",
+   "Boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak.",
+   "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak.",
    "En az (B) sınıfı sürücü belgesine sahip olmak."
   ],
-  "notes": "Sınav tarihi 09/02/2027 olduğu için yaş sınırının hesaplandığı gün (sınav tarihi) olarak belirtilmiştir; age_ref_date boş bırakıldı çünkü ilan 'sınavın yapıldığı tarihte' demektedir ve bu tarih kesin değildir (sınavlar ertesi günlere sarkabilir). Başvuru 27-29/01/2027 tarihleri arasında mesai günlerinde 08:00-16:00 saatleri arasında şahsen yapılır. Boy ve kilo ölçümü başvuru sırasında yapılır."
+  "genel_iz": "3570931652aa"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-12-23T11:32:14Z"
 }

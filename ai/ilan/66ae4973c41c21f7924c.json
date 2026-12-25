@@ -4,7 +4,7 @@
  "institution": "BURSA TEKNİK ÜNİVERSİTESİ",
  "title": "2 SÖZLEŞMELİ DESTEK PERSONELİ ALACAK",
  "range": "10 Aralık - 28 Aralık",
- "read_at": "2026-12-09T21:05:58Z",
+ "read_at": "2026-12-25T16:06:03Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -38,6 +38,33 @@
      "Görevini devamlı yapmasına engel teşkil edecek sağlık problemi bulunmadığını sağlık kurulu raporu ile belgelendirmek (atanmaya hak kazanma durumunda istenecektir).",
      "Yükseköğretim kurumlarının örgün eğitim programlarında aktif veya pasif öğrenci kaydı bulunmamak ya da bu programlardan mezun olmamak (açık öğretim ve uzaktan öğretim programlarında aktif veya pasif öğrenci kaydı bulunanlar başvurabilir).",
      "Destek personeli pozisyonu için belirtilen görevlerin (temizlik, taşıma, çevre düzenlemesi, yiyecek-içecek servisi, hizmetli kadrosuna ait görevlerin) tamamını yapmak."
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
     ]
    }
   ],
@@ -53,7 +80,158 @@
    "657 sayılı Kanun'un 4/B maddesi gereği, hizmet sözleşmesi esaslarına aykırı hareket nedeniyle sözleşmesi feshedilen veya sözleşme döneminde (Cumhurbaşkanı kararıyla belirlenen istisnalar hariç) sözleşmeyi tek taraflı fesheden kişinin fesih tarihinden itibaren bir yıl geçmiş olması.",
    "Yerleştirmeye hak kazanan adaylar için yapılacak arşiv araştırmasının olumlu sonuçlanması."
   ],
-  "notes": "Tek pozisyon: Destek Personeli, 2 kadro, yalnızca kadın, KPSS P94 en az 70 puan. Görev yeri belirtilmemiş (üniversitenin herhangi bir birimi)."
+  "notes": "Tek pozisyon: Destek Personeli, 2 kadro, yalnızca kadın, KPSS P94 en az 70 puan. Görev yeri belirtilmemiş (üniversitenin herhangi bir birimi).",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ogrencilik",
+     "metin": "Yükseköğretim kurumlarının örgün eğitim programlarında öğrenci kaydı bulunmamak. Açık öğretim ve uzaktan öğretim programlarında aktif veya pasif kaydı bulunanlar başvurabilir. Yükseköğretim kurumlarının örgün eğitim programlarında pasif öğrenci kaydı da (devam edilmeyen ama silinmemiş kayıt) bulunmamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ogrenci_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS (B) grubu sınavına girmiş ve P94 puan türünden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 70,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "Son başvuru tarihi olan 28.12.2026 itibarıyla 35 yaşından gün almamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 33,
+        "gun": "son_gun"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "18 yaşını doldurmuş olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_az": 18
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "18 yaşını doldurmamış olanlardan bir meslek veya sanat okulunu bitirenler, en az 15 yaşını doldurmuş olmak ve Türk Medeni Kanunu'nun 12. maddesine göre kazai rüşt kararı almak şartıyla atanabilir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Kadın olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "emekli_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak ve kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine ve Anayasal düzene karşı suçlar, zimmet, irtikap, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye veya edimin ifasına fesat karıştırma, suç gelirini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu görevinden çıkarılmamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Daha önce 4/B sözleşmeli çalışıp sözleşmesi kurumca feshedilmiş veya istisnalar dışında sözleşmesini tek taraflı feshetmiş olanlar için fesih tarihinden itibaren bir yıl geçmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel sağlık problemi bulunmamak; bu durum atanmaya hak kazanılınca tam teşekküllü bir sağlık kuruluşundan alınacak sağlık kurulu raporuyla belgelenir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Destek personeli görevlerinin tamamını yapmak: temizlik, atık toplama, eşya ve yük taşıma, çevre düzenlemesi ve bahçe bakımı, çatı temizliği, yiyecek-içecek servisi, basit bakım ve onarım gibi işler.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Pozisyon için aranan şartları son başvuru tarihi olan 28.12.2026 itibarıyla taşıyor olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Yerleştirmeye hak kazananlar için yapılacak arşiv araştırmasının sonucu olumlu olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Ortaöğretim (lise ve dengi) mezunu olmak. Yükseköğretim kurumlarının örgün eğitim programlarından (önlisans, lisans vb.) mezun olmamak; bu programlardan mezun olanlar başvuru yapamaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "her": true,
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
- "reading": 3
+ "reading": 3,
+ "okuyucu_read_at": "2026-12-09T21:05:58Z"
 }

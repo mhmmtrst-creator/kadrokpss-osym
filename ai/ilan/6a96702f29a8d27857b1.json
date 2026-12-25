@@ -4,7 +4,7 @@
  "institution": "SAFRANBOLU BELEDİYE BAŞKANLIĞI",
  "title": "1 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "25 Ocak - 27 Ocak",
- "read_at": "2026-12-07T08:16:46Z",
+ "read_at": "2026-12-25T16:06:03Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 1,
@@ -39,6 +39,18 @@
     ],
     "other_conditions": [
      "En az (B) sınıfı sürücü belgesine sahip olmak."
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
     ]
    }
   ],
@@ -51,9 +63,122 @@
    "İlan edilen pozisyon için aranan diğer başvuru şartlarını taşımak.",
    "Mezun olunan okul itibarıyla öğrenim şartını taşımak.",
    "2026 yılı KPSS (B grubu) sınavından, pozisyon karşısındaki puan türünden belirtilen asgari KPSS puanını almış olmak.",
+   "2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen, tabloda belirtilen en az (B) sınıfı sürücü belgesine sahip olmak.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
+  ],
+  "notes": "Tek pozisyon var (Şehir Plancısı, TH, 8. derece, 1 kadro, Kadın/Erkek). Yaş sınırı belirtilmemiş.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS (B grubu) sınavından P3 puan türünde en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ehliyet",
+     "metin": "En az B sınıfı sürücü belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "B"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak ya da askerlik çağına gelmişse askerliğini yapmış, erteletmiş veya yedek sınıfa geçirilmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak; affa uğramış olsa bile devletin güvenliğine ve Anayasal düzene karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye veya edimin ifasına fesat karıştırma, aklama ya da kaçakçılık suçlarından mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 40 ıncı maddesindeki memurluğa giriş yaşı şartı ile 48 inci maddesindeki genel şartları taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuru formunu ve istenen belgeleri 25/01/2027 - 27/01/2027 tarihleri arasında eksiksiz olarak e-posta, posta yoluyla veya şahsen belediyeye ulaştırmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Üniversitelerin Şehir ve Bölge Planlama lisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Şehir ve Bölge Planlama"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Türk vatandaşı olmak.",
+   "Kamu haklarından mahrum bulunmamak.",
+   "Türk Ceza Kanunu'nun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+   "Erkek adaylar için askerlik durumu itibariyle; askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş bulunmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+   "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+   "İlan edilen pozisyon için aranan diğer başvuru şartlarını taşımak.",
+   "Mezun olunan okul itibarıyla öğrenim şartını taşımak.",
+   "2026 yılı KPSS (B grubu) sınavından, pozisyon karşısındaki puan türünden belirtilen asgari KPSS puanını almış olmak.",
    "2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen, tabloda belirtilen en az (B) sınıfı sürücü belgesine sahip olmak."
   ],
-  "notes": "Tek pozisyon var (Şehir Plancısı, TH, 8. derece, 1 kadro, Kadın/Erkek). Yaş sınırı belirtilmemiş."
+  "genel_iz": "51151749e0e4"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-12-07T08:16:46Z"
 }

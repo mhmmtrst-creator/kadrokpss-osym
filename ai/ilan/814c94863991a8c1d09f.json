@@ -4,7 +4,7 @@
  "institution": "T.C.DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
  "title": "3 MÜFETTİŞ YARDIMCISI ALACAK",
  "range": "8 Aralık - 8 Ocak",
- "read_at": "2026-12-18T04:45:11Z",
+ "read_at": "2026-12-25T16:06:03Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 3,
@@ -62,7 +62,20 @@
        ]
       }
      ]
-    }
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
    }
   ],
   "general_conditions": [
@@ -70,7 +83,107 @@
    "2025 veya 2026 yıllarında yapılan KPSS A Grubu KPSSP48 puan türünden en az 70 puan almış olmak.",
    "Sınava katılma şartlarını taşıyan adaylar arasında en yüksek puan sıralamasına göre ilk 60 aday içinde bulunmak (60'ıncı adayla eşit puanlılar da sınava çağrılır)."
   ],
-  "notes": "Tek bir kadro türü var (3 Müfettiş Yardımcısı). Başvuru başlangıç tarihi ilanın yayımını takip eden gün olarak belirtilmiş, kesin tarih verilmemiş; bitiş 08.01.2027. Yaş sınırı 01.01.2027 itibarıyla 35'i doldurmamış olmak şeklindedir. Fakülte adları ilanda 'Hukuk, Siyasal, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri' olarak yazıldığı için fakülte adı olarak yazıldı."
+  "notes": "Tek bir kadro türü var (3 Müfettiş Yardımcısı). Başvuru başlangıç tarihi ilanın yayımını takip eden gün olarak belirtilmiş, kesin tarih verilmemiş; bitiş 08.01.2027. Yaş sınırı 01.01.2027 itibarıyla 35'i doldurmamış olmak şeklindedir. Fakülte adları ilanda 'Hukuk, Siyasal, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri' olarak yazıldığı için fakülte adı olarak yazıldı.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 48'inci maddesinde yazılı genel nitelikleri taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "yas",
+     "metin": "01.01.2027 tarihi itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 ve daha sonraki tarihlerde doğanlar).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "ÖSYM tarafından 2025 veya 2026 yılında yapılan KPSS A Grubu sınavında P48 puan türünden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P48"
+        ],
+        "en_az": 70,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adayların askerlikle ilişiği bulunmamak (askerliğini yapmış, muaf veya tecilli olmak); yazılı sınavı kazananlardan sözlü sınavdan önce yazılı beyan istenir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "TCDD Müfettiş Yardımcılığı giriş sınavına ilk veya ikinci defa giriyor olmak; bu sınava daha önce iki kez girmiş olanlar başvuramaz.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Yapılacak soruşturma sonunda sicil ve karakter bakımından müfettişliğe engel bir hâli bulunmamak; yalnızca yazılı sınavı kazananlar için sözlü sınavdan önce incelenir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Sağlık durumu yurdun her tarafına giderek görev yapmaya elverişli olmak, görevini devamlı yapmasına engel olabilecek vücut veya akıl hastalığı ya da vücut sakatlığı bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Temsil niteliği bakımından müfettişliğin gerektirdiği yeterlikte olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Sabıka kaydı bulunmamak; yazılı sınavı kazananlardan sözlü sınavdan önce bu konuda yazılı beyan istenir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu, istenen belgelerle birlikte eksiksiz olarak 08.01.2027 Cuma günü mesai saati sonuna kadar şahsen veya posta yoluyla TCDD Teftiş Kurulu Başkanlığına ulaştırmak; postadaki gecikmeler dikkate alınmaz.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Hukuk, Siyasal, İktisat, İşletme, İktisadi ve İdari Bilimler Fakültelerinden ya da en az 4 yıl eğitim veren ve bunlara denkliği yetkili makamlarca kabul edilen yurt içi veya yurt dışındaki öğrenim kurumlarından birini bitirmiş olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Hukuk",
+         "Siyasal Bilgiler Fakültesi",
+         "İktisat Fakültesi",
+         "İşletme Fakültesi",
+         "İktisadi ve İdari Bilimler Fakültesi"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
  "sozluk": {

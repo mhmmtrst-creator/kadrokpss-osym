@@ -4,7 +4,7 @@
  "institution": "BOĞAZİÇİ ÜNİVERSİTESİ",
  "title": "2 ÖĞRETİM ELEMANI ALACAK",
  "range": "16 Aralık - 30 Aralık",
- "read_at": "2026-12-19T22:34:13Z",
+ "read_at": "2026-12-25T16:06:03Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -58,7 +58,20 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
    },
    {
     "no": "",
@@ -86,7 +99,17 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     11,
+     12
+    ]
    }
   ],
   "notes": "Başvuru son günü için saat belirtilmemiş; posta başvurularında 'mesai bitimi' ifadesi var. ALES puan türü belirtilmemiş. İlan başlığı 2 kadro bildiriyor, tabloda 2 satır var. İlanda yaş sınırı yazılı değil.",
@@ -94,7 +117,505 @@
   "talimat": 2,
   "read_at": "2026-12-19T22:34:13Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel memurluk şartlarını taşımak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adayların askerliğini yapmış (terhis), tecilli veya muaf olması ve bunu belgelemesi gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten en az 70 puan almış olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL",
+         "SOZEL",
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES sonucu, açıklandığı tarihten itibaren 5 yıl geçerlidir; sonucun süresi geçmemiş olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yabancı dil sınavından (YDS veya eşdeğerliği kabul edilen bir sınav) en az 85 puan almış olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 85,
+        "ek": "YDS veya eşdeğeri"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuru belgelerinin eksiksiz olarak, şahsen veya posta ile en geç 30.12.2026 mesai bitimine kadar Personel Daire Başkanlığı'na ulaşması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az tezli yüksek lisans mezunu olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Veterinerlik",
+         "Veteriner Fakültesi",
+         "Veteriner Hekimliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yükseköğretim kurumlarında uluslararası ilişkiler ofisinde en az 1 yıl çalışmış olmak ve bunu belgelendirmek gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında uluslararası ilişkiler ofisinde çalışma"
+        ],
+        "en_az": 360,
+        "isler": [
+         "buro"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Uluslararası ilişkiler ofisindeki 1 yıllık deneyimin bir yükseköğretim kurumunda ve lisans mezuniyetinden sonra kazanılmış olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "dil",
+     "metin": "İkinci yabancı dil olarak Fransızca, Almanca veya İspanyolcadan birinde, YÖK'ün kabul ettiği merkezi yabancı dil sınavından en az 85 puan veya eşdeğer bir sınavdan muadili puan almış olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "Fransızca",
+         "Almanca",
+         "İspanyolca"
+        ],
+        "en_az": 85,
+        "ek": "YDS veya eşdeğeri"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Fransızca, Almanca veya İspanyolca ikinci yabancı dil olarak istenir; bu yüzden başka bir yabancı dilden de ayrıca en az 85 puanınız olmalıdır, tek dil iki şartı birden karşılamaz.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Fizik, Kimya, Biyoloji, Moleküler Biyoloji ve Genetik, Biyokimya veya Mühendislik alanlarından birinde en az tezli yüksek lisans derecesine sahip olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Fizik",
+         "Kimya",
+         "Biyoloji",
+         "Moleküler Biyoloji ve Genetik",
+         "Biyokimya",
+         "Mühendislik",
+         "Adli Bilişim Mühendisliği",
+         "Ağaç İşleri Endüstri Mühendisliği",
+         "Ağaç İşleri Endüstrisi Mühendisliği",
+         "Balıkçılık Teknolojisi Mühendisliği",
+         "Bilgi Güvenliği Mühendisliği",
+         "Bilgisayar Bilimi ve Mühendisliği",
+         "Bilgisayar Bilimleri Mühendisliği",
+         "Bilgisayar Bilimleri ve Mühendisliği",
+         "Bilgisayar Mühendisliği",
+         "Bilgisayar ve Enformatik Mühendisliği",
+         "Bilgisayar ve Yazılım Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Biyoloji Bilimleri ve Biyomühendislik",
+         "Biyomedikal Mühendisliği",
+         "Biyomühendislik",
+         "Biyomühendislik ve Genetik",
+         "Biyosistem Mühendisliği",
+         "Cevher Hazırlama Mühendisliği",
+         "Deniz Bilimleri ve Teknolojisi Mühendisliği",
+         "Deniz Teknolojisi Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Deri Mühendisliği",
+         "Elektrik Güç Mühendisliği",
+         "Elektrik Güç Mühendisliği ve Donanımı",
+         "Elektrik Mühendisliği",
+         "Elektrik ve Elektronik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "Endüstri Mühendisliği Programları",
+         "Endüstri Sistemleri Mühendisliği",
+         "Endüstri Yönetimi ve Mühendislik",
+         "Endüstri ve Sistem Mühendisliği",
+         "Endüstriyel Tasarım Mühendisliği",
+         "Enerji Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Enerji ve Malzeme Mühendisliği",
+         "Enformasyon Sistemleri Mühendisliği",
+         "Fizik Mühendisliği",
+         "Fizik Yüksek Mühendisliği",
+         "Gemi Makineleri Mühendisliği",
+         "Gemi Makineleri İşletme Mühendisliği",
+         "Gemi ve Deniz Teknolojisi Mühendisliği",
+         "Gemi İnşaat ve Gemi Makineleri Mühendisliği",
+         "Gemi İnşaatı Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Genetik ve Biyomühendislik",
+         "Geomatik Mühendisliği",
+         "Gıda Mühendisliği",
+         "Gıda İşleme Mühendisliği",
+         "Haberleşme Mühendisliği",
+         "Haberleşme Mühendisliği ve Teknolojisi",
+         "Harita Mühendisliği",
+         "Harita ve Kadastro Mühendisliği",
+         "Havacılık Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Hidrojeoloji Mühendisliği",
+         "Jeodezi ve Fotogrametri Mühendisliği",
+         "Jeodezi ve Haritacılık Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeoloji Mühendisliği - Maden",
+         "Kimya Mühendisliği",
+         "Kimya Mühendisliği ve Uygulamalı Kimya",
+         "Kimya Yüksek Mühendisliği",
+         "Kimya ve Proses Mühendisliği",
+         "Kimya ve Süreç Mühendisliği",
+         "Kimya-biyoloji Mühendisliği",
+         "Kontrol Mühendisliği",
+         "Kontrol ve Bilgisayar Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Kıyı ve Liman Mühendisliği",
+         "Lif ve Polimer Mühendisliği",
+         "Maden Mühendisliği",
+         "Maden ve Cevher Hazırlama Mühendisliği",
+         "Makine Mühendisliği",
+         "Makine Yapımı Mühendisliği ve Teknolojisi",
+         "Makine ve Malzeme Mühendisliği",
+         "Makine ve Üretim Mühendisliği",
+         "Makine ve İmalat Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Malzeme Bilimi ve Nano Mühendislik",
+         "Malzeme Bilimi ve Nano Mühendisliği",
+         "Malzeme Bilimi ve Nanoteknoloji Mühendisliği",
+         "Malzeme Mühendisliği",
+         "Malzeme ve Seramik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Mekatronik Sistemler Mühendisliği",
+         "Metalurji Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Mikroelektronik Mühendisliği",
+         "Moleküler Biyoloji, Genetik ve Biyomühendislik",
+         "Mücevherat Mühendisliği",
+         "Mühendislik Bilimleri",
+         "Mühendislik Programları",
+         "Mühendislik ve Doğa Bilimleri Programları",
+         "Nanoteknoloji Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Optik ve Akustik Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Orman Mühendisliği",
+         "Otomasyon, Bilgi ve Kontrol Mühendisliği",
+         "Otomobil Mühendisliği ve Teknolojileri",
+         "Otomotiv Mühendisliği",
+         "Petrol Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Polimer Malzeme Mühendisliği",
+         "Polimer Mühendisliği",
+         "Raylı Sistemler Mühendisliği",
+         "Robotik ve Otonom Sistemleri Mühendisliği",
+         "Sanayi Mühendisliği",
+         "Seramik Mühendisliği",
+         "Siber Güvenlik Mühendisliği",
+         "Sistem Mühendisliği",
+         "Su Bilimleri ve Mühendisliği",
+         "Su Ürünleri Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Tarım Makineleri ve Teknolojileri Mühendisliği",
+         "Tarımsal Genetik Mühendisliği",
+         "Tekstil Mühendisliği",
+         "Telekomünikasyon Mühendisliği",
+         "Termik ve Nükleer Güç Mühendisliği",
+         "Tütün Teknolojisi Mühendisliği",
+         "Tıp Mühendisliği",
+         "Ulaştırma Mühendisliği",
+         "Ulaştırma ve Trafik Mühendisliği",
+         "Ulaşım Mühendisliği",
+         "Uzay Mühendisliği",
+         "Uzay ve Uydu Mühendisliği",
+         "Uçak Elektrik Elektronik Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uçak Sistemleri Mühendisliği",
+         "Uçak ve Uzay Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Yapay Zeka ve Veri Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yer Bilimleri Mühendisliği Programları",
+         "Ziraat Mühendisliği",
+         "Ziraat Mühendisliği Programları",
+         "Çevre Mühendisliği",
+         "Üretim Mühendisliği",
+         "Üretim Sistemleri Mühendisliği",
+         "Üretim Sistemleri Mühendisliği Programları",
+         "İklim Bilimi ve Meteoroloji Mühendisliği",
+         "İmalat Mühendisliği",
+         "İnşaat Mühendisliği",
+         "İşletme Mühendisliği",
+         "Şehir Mühendisliği, Şehir Geliştirme ve Yönetimi"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Fizik",
+         "Kimya",
+         "Biyoloji",
+         "Moleküler Biyoloji ve Genetik",
+         "Biyokimya",
+         "Mühendislik",
+         "Adli Bilişim Mühendisliği",
+         "Ağaç İşleri Endüstri Mühendisliği",
+         "Ağaç İşleri Endüstrisi Mühendisliği",
+         "Balıkçılık Teknolojisi Mühendisliği",
+         "Bilgi Güvenliği Mühendisliği",
+         "Bilgisayar Bilimi ve Mühendisliği",
+         "Bilgisayar Bilimleri Mühendisliği",
+         "Bilgisayar Bilimleri ve Mühendisliği",
+         "Bilgisayar Mühendisliği",
+         "Bilgisayar ve Enformatik Mühendisliği",
+         "Bilgisayar ve Yazılım Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Biyoloji Bilimleri ve Biyomühendislik",
+         "Biyomedikal Mühendisliği",
+         "Biyomühendislik",
+         "Biyomühendislik ve Genetik",
+         "Biyosistem Mühendisliği",
+         "Cevher Hazırlama Mühendisliği",
+         "Deniz Bilimleri ve Teknolojisi Mühendisliği",
+         "Deniz Teknolojisi Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Deri Mühendisliği",
+         "Elektrik Güç Mühendisliği",
+         "Elektrik Güç Mühendisliği ve Donanımı",
+         "Elektrik Mühendisliği",
+         "Elektrik ve Elektronik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "Endüstri Mühendisliği Programları",
+         "Endüstri Sistemleri Mühendisliği",
+         "Endüstri Yönetimi ve Mühendislik",
+         "Endüstri ve Sistem Mühendisliği",
+         "Endüstriyel Tasarım Mühendisliği",
+         "Enerji Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Enerji ve Malzeme Mühendisliği",
+         "Enformasyon Sistemleri Mühendisliği",
+         "Fizik Mühendisliği",
+         "Fizik Yüksek Mühendisliği",
+         "Gemi Makineleri Mühendisliği",
+         "Gemi Makineleri İşletme Mühendisliği",
+         "Gemi ve Deniz Teknolojisi Mühendisliği",
+         "Gemi İnşaat ve Gemi Makineleri Mühendisliği",
+         "Gemi İnşaatı Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Genetik ve Biyomühendislik",
+         "Geomatik Mühendisliği",
+         "Gıda Mühendisliği",
+         "Gıda İşleme Mühendisliği",
+         "Haberleşme Mühendisliği",
+         "Haberleşme Mühendisliği ve Teknolojisi",
+         "Harita Mühendisliği",
+         "Harita ve Kadastro Mühendisliği",
+         "Havacılık Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Hidrojeoloji Mühendisliği",
+         "Jeodezi ve Fotogrametri Mühendisliği",
+         "Jeodezi ve Haritacılık Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeoloji Mühendisliği - Maden",
+         "Kimya Mühendisliği",
+         "Kimya Mühendisliği ve Uygulamalı Kimya",
+         "Kimya Yüksek Mühendisliği",
+         "Kimya ve Proses Mühendisliği",
+         "Kimya ve Süreç Mühendisliği",
+         "Kimya-biyoloji Mühendisliği",
+         "Kontrol Mühendisliği",
+         "Kontrol ve Bilgisayar Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Kıyı ve Liman Mühendisliği",
+         "Lif ve Polimer Mühendisliği",
+         "Maden Mühendisliği",
+         "Maden ve Cevher Hazırlama Mühendisliği",
+         "Makine Mühendisliği",
+         "Makine Yapımı Mühendisliği ve Teknolojisi",
+         "Makine ve Malzeme Mühendisliği",
+         "Makine ve Üretim Mühendisliği",
+         "Makine ve İmalat Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Malzeme Bilimi ve Nano Mühendislik",
+         "Malzeme Bilimi ve Nano Mühendisliği",
+         "Malzeme Bilimi ve Nanoteknoloji Mühendisliği",
+         "Malzeme Mühendisliği",
+         "Malzeme ve Seramik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Mekatronik Sistemler Mühendisliği",
+         "Metalurji Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Mikroelektronik Mühendisliği",
+         "Moleküler Biyoloji, Genetik ve Biyomühendislik",
+         "Mücevherat Mühendisliği",
+         "Mühendislik Bilimleri",
+         "Mühendislik Programları",
+         "Mühendislik ve Doğa Bilimleri Programları",
+         "Nanoteknoloji Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Optik ve Akustik Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Orman Mühendisliği",
+         "Otomasyon, Bilgi ve Kontrol Mühendisliği",
+         "Otomobil Mühendisliği ve Teknolojileri",
+         "Otomotiv Mühendisliği",
+         "Petrol Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Polimer Malzeme Mühendisliği",
+         "Polimer Mühendisliği",
+         "Raylı Sistemler Mühendisliği",
+         "Robotik ve Otonom Sistemleri Mühendisliği",
+         "Sanayi Mühendisliği",
+         "Seramik Mühendisliği",
+         "Siber Güvenlik Mühendisliği",
+         "Sistem Mühendisliği",
+         "Su Bilimleri ve Mühendisliği",
+         "Su Ürünleri Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Tarım Makineleri ve Teknolojileri Mühendisliği",
+         "Tarımsal Genetik Mühendisliği",
+         "Tekstil Mühendisliği",
+         "Telekomünikasyon Mühendisliği",
+         "Termik ve Nükleer Güç Mühendisliği",
+         "Tütün Teknolojisi Mühendisliği",
+         "Tıp Mühendisliği",
+         "Ulaştırma Mühendisliği",
+         "Ulaştırma ve Trafik Mühendisliği",
+         "Ulaşım Mühendisliği",
+         "Uzay Mühendisliği",
+         "Uzay ve Uydu Mühendisliği",
+         "Uçak Elektrik Elektronik Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uçak Sistemleri Mühendisliği",
+         "Uçak ve Uzay Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Yapay Zeka ve Veri Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yer Bilimleri Mühendisliği Programları",
+         "Ziraat Mühendisliği",
+         "Ziraat Mühendisliği Programları",
+         "Çevre Mühendisliği",
+         "Üretim Mühendisliği",
+         "Üretim Sistemleri Mühendisliği",
+         "Üretim Sistemleri Mühendisliği Programları",
+         "İklim Bilimi ve Meteoroloji Mühendisliği",
+         "İmalat Mühendisliği",
+         "İnşaat Mühendisliği",
+         "İşletme Mühendisliği",
+         "Şehir Mühendisliği, Şehir Geliştirme ve Yönetimi"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Şunlardan en az birini lisansüstü tezde ya da iş deneyiminde bizzat kullandığınızı belgelendirmeniz gerekir: SEM/ESEM-EDS, XRD, XPS, AFM, NMR, GC-MS, LC-MS/MS, TGA, DSC; akış sitometrisi, konfokal veya floresan mikroskopi, gerçek zamanlı PCR (qPCR), yeni nesil dizileme, HPLC/FPLC ile biyomolekül analizi veya saflaştırması.",
+     "sinif": "kontrol"
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-19T22:34:13Z"
 }

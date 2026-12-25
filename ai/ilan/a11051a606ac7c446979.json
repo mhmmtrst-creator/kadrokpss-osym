@@ -4,7 +4,7 @@
  "institution": "HAZİNE VE MALİYE BAKANLIĞI",
  "title": "100 VERGİ MÜFETTİŞ YARDIMCISI ALACAK",
  "range": "1 Mart - 12 Mart",
- "read_at": "2026-12-18T04:45:11Z",
+ "read_at": "2026-12-25T16:06:03Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 100,
@@ -58,6 +58,17 @@
      "Vergi Denetim Kurulu Yönetmeliği hükümlerinde belirtilen şartları taşımak."
     ],
     "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
     "departments_ilan": [
      "Hukuk fakültesi",
      "Siyasal bilgiler fakültesi",
@@ -120,7 +131,18 @@
      "Vergi Müfettişliği mesleğinin gerektirdiği nitelikleri haiz bulunmak.",
      "Vergi Denetim Kurulu Yönetmeliği hükümlerinde belirtilen şartları taşımak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10
+    ]
    }
   ],
   "general_conditions": [
@@ -130,16 +152,175 @@
    "Sağlıkla ilgili olarak görevini devamlı yapmaya engel bir durumu olmamak.",
    "Daha önce Vergi Müfettiş Yardımcılığı Giriş Sınavı'na katılmamış veya en fazla iki kez katılmış olmak.",
    "ÖSYM tarafından 2025 ve 2026 yıllarında yapılan KPSS'den ilgili puan türlerinin herhangi birinden en az 80 puan almış olmak.",
-   "Vergi Müfettişliği mesleğinin gerektirdiği nitelikleri haiz bulunmak."
+   "Vergi Müfettişliği mesleğinin gerektirdiği nitelikleri haiz bulunmak.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
   ],
-  "notes": "Toplam 100 kadronun 80'i hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri mezunları, 20'si mühendislik bölümleri mezunları arasından seçilecek. Başvuru 1 Mart 2027 saat 09.00'da başlayıp 12 Mart 2027 saat 17.30'da sona erer. KPSS yılı 2025 ve 2026 olduğundan kpss_year boş bırakıldı. Yaş sınırı için yazılı sınav 03-04 Nisan 2027'de yapılacağından referans tarih 2027-01-01 alındı. Görev yeri belirtilmemiş (sınav Ankara'da)."
+  "notes": "Toplam 100 kadronun 80'i hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri mezunları, 20'si mühendislik bölümleri mezunları arasından seçilecek. Başvuru 1 Mart 2027 saat 09.00'da başlayıp 12 Mart 2027 saat 17.30'da sona erer. KPSS yılı 2025 ve 2026 olduğundan kpss_year boş bırakıldı. Yaş sınırı için yazılı sınav 03-04 Nisan 2027'de yapılacağından referans tarih 2027-01-01 alındı. Görev yeri belirtilmemiş (sınav Ankara'da).",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "2025 veya 2026 yılında yapılan KPSS'de P17, P18, P22, P23, P27, P28, P47 veya P48 puan türlerinin herhangi birinden 80 ve üzeri puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P17",
+         "P18",
+         "P22",
+         "P23",
+         "P27",
+         "P28",
+         "P47",
+         "P48"
+        ],
+        "en_az": 80,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "1 Ocak 2027 itibarıyla 35 yaşını doldurmamış olmak; yani 01.01.1992 tarihinde veya bu tarihten sonra doğmuş olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adayların askerlikle ilişiği olmamak (askerliğini yapmış, muaf veya tecilli olmak).",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Daha önce Vergi Müfettiş Yardımcılığı Giriş Sınavı'na hiç katılmamış veya en fazla iki kez katılmış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesindeki devlet memuru olma genel şartlarını taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Sağlıkla ilgili olarak görevini devamlı yapmaya engel bir durumu olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Vergi Müfettişliği mesleğinin gerektirdiği nitelikleri ve Vergi Denetim Kurulu Yönetmeliği'ndeki şartları taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu 1 Mart 2027 saat 09.00 ile 12 Mart 2027 saat 17.30 arasında e-Devlet veya Kariyer Kapısı üzerinden, istenen belgeleri yükleyerek yapmış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık eğitim veren hukuk, siyasal bilgiler, iktisat, işletme veya iktisadi ve idari bilimler fakültelerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmiş yükseköğretim kurumlarından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Hukuk",
+         "Siyasal bilgiler fakültesi",
+         "İktisat fakültesi",
+         "İşletme fakültesi",
+         "İktisadi ve idari bilimler fakültesi"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2025 veya 2026 yılında yapılan KPSS'de P1, P2 veya P3 puan türlerinin herhangi birinden 80 ve üzeri puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P1",
+         "P2",
+         "P3"
+        ],
+        "en_az": 80,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık eğitim veren mühendislik bölümlerinden kabul edilen on iki bölümden birinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmiş yükseköğretim kurumlarından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Endüstri mühendisliği",
+         "Elektrik-elektronik mühendisliği",
+         "Elektrik mühendisliği",
+         "İnşaat mühendisliği",
+         "Makine mühendisliği",
+         "Bilgisayar mühendisliği",
+         "Yazılım mühendisliği",
+         "Bilişim sistemleri mühendisliği",
+         "Fizik mühendisliği",
+         "Kimya mühendisliği",
+         "İşletme mühendisliği",
+         "Matematik mühendisliği"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-17T07:16:21Z",
  "sozluk": {
-  "tarih": "2026-12-18",
+  "tarih": "2026-12-25",
   "cevrilen_satir": 1,
   "geri_donulen": [],
-  "olu": []
- },
- "okuyucu_read_at": "2026-12-17T07:16:21Z"
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinde yazılı nitelikleri taşımak.",
+   "Yazılı sınavın yapıldığı yılın Ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 veya sonrasında doğmuş olmak).",
+   "Erkek adaylar için askerlikle ilişiği olmamak.",
+   "Sağlıkla ilgili olarak görevini devamlı yapmaya engel bir durumu olmamak.",
+   "Daha önce Vergi Müfettiş Yardımcılığı Giriş Sınavı'na katılmamış veya en fazla iki kez katılmış olmak.",
+   "ÖSYM tarafından 2025 ve 2026 yıllarında yapılan KPSS'den ilgili puan türlerinin herhangi birinden en az 80 puan almış olmak.",
+   "Vergi Müfettişliği mesleğinin gerektirdiği nitelikleri haiz bulunmak."
+  ],
+  "genel_iz": "bddbf47379d3"
+ }
 }

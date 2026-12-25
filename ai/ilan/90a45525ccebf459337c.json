@@ -4,7 +4,7 @@
  "institution": "VAKIFLAR GENEL MÜDÜRLÜĞÜ",
  "title": "8 MÜFETTİŞ YARDIMCISI ALACAK",
  "range": "28 Aralık - 15 Ocak",
- "read_at": "2026-12-22T07:32:46Z",
+ "read_at": "2026-12-25T16:06:03Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 8,
@@ -49,6 +49,17 @@
      "Müfettişlik görevini yapmasına engel bir hâlinin bulunmadığını yazılı olarak beyan etmek."
     ],
     "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
     "sozluk": {
      "yapilamadi": "kapali",
      "olu": [
@@ -61,13 +72,123 @@
    "657 sayılı Devlet Memurları Kanununun 48 inci maddesinin birinci fıkrasının (A) bendinde belirtilen genel şartları taşımak.",
    "2025 ve 2026 yıllarında yapılan KPSS (A Grubu) sınavlarının birinden KPSSP48 puan türünde en az 80 puan almış olmak.",
    "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğanlar).",
-   "Müfettişlik görevini yapmasına engel bir hâlinin bulunmadığını yazılı olarak beyan etmek."
+   "Müfettişlik görevini yapmasına engel bir hâlinin bulunmadığını yazılı olarak beyan etmek.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
   ],
-  "notes": "Tek bir kadro türü vardır (8 Müfettiş Yardımcısı). KPSS yılı olarak 2025 ve 2026 yazıldığı için kpss_year boş bırakıldı. Yaş sınırı için sınav tarihi (yazılı sınav 20-21/03/2027) 2027 yılında olduğundan referans tarih 2027-01-01 alındı. Başvuru e-Devlet üzerinden Kariyer Kapısı'ndan yapılır; başlangıç 28/12/2026 saat 08.30."
+  "notes": "Tek bir kadro türü vardır (8 Müfettiş Yardımcısı). KPSS yılı olarak 2025 ve 2026 yazıldığı için kpss_year boş bırakıldı. Yaş sınırı için sınav tarihi (yazılı sınav 20-21/03/2027) 2027 yılında olduğundan referans tarih 2027-01-01 alındı. Başvuru e-Devlet üzerinden Kariyer Kapısı'ndan yapılır; başlangıç 28/12/2026 saat 08.30.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "ÖSYM'nin 2025 veya 2026 yılında yaptığı KPSS A Grubu sınavlarının birinden KPSSP48 puan türünde en az 80 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P48"
+        ],
+        "en_az": 80,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "YDS/e-YDS'den Almanca, Arapça, Fransızca veya İngilizce dillerinden birinde en az 50 puan ya da ÖSYM'nin eşdeğerliğini kabul ettiği uluslararası yabancı dil sınavlarından buna eşdeğer puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "Almanca",
+         "Arapça",
+         "Fransızca",
+         "İngilizce"
+        ],
+        "en_az": 50,
+        "ek": "YDS, e-YDS, ÖSYM'ce eşdeğerliği kabul edilen uluslararası yabancı dil sınavları",
+        "kodlar": [
+         "yokdil_haric"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yabancı dil puanının, son başvuru tarihi olan 15.01.2027 itibarıyla son beş yıl içinde yapılan bir sınavdan alınmış olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "yas",
+     "metin": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak; 01.01.1992 ve daha sonra doğanlar başvurabilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 48 inci maddesinin birinci fıkrasının (A) bendindeki devlet memurluğuna alınma genel şartlarını taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Müfettişlik görevini yapmasına engel bir hâlinin bulunmadığını yazılı olarak beyan etmek.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu 28.12.2026 saat 08.30 ile 15.01.2027 saat 23.59 arasında, istenen bilgi ve belgelerle birlikte e-Devlet üzerinden Kariyer Kapısı'ndan eksiksiz yapmak; şahsen veya postayla başvuru kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Müfettiş yardımcılığı sınavında düzeni bozma, kopya çekme veya başkasının yerine sınava girme nedeniyle sınavdan çıkarılmış olanlar bir daha bu sınava alınmaz.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme veya iktisadî ve idarî bilimler fakültelerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmiş yurt içindeki veya yurt dışındaki yükseköğretim kurumlarından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Hukuk",
+         "Siyasal Bilgiler Fakültesi",
+         "İktisat Fakültesi",
+         "İşletme Fakültesi",
+         "İktisadî ve İdarî Bilimler Fakültesi"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-22T07:32:45Z",
  "sozluk": {
-  "tarih": "2026-12-22",
+  "tarih": "2026-12-25",
   "cevrilen_satir": 0,
   "geri_donulen": [],
   "olu": [
@@ -75,7 +196,16 @@
   ],
   "yapilamadi": [
    0
-  ]
- },
- "okuyucu_read_at": "2026-12-22T07:32:45Z"
+  ],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanununun 48 inci maddesinin birinci fıkrasının (A) bendinde belirtilen genel şartları taşımak.",
+   "2025 ve 2026 yıllarında yapılan KPSS (A Grubu) sınavlarının birinden KPSSP48 puan türünde en az 80 puan almış olmak.",
+   "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğanlar).",
+   "Müfettişlik görevini yapmasına engel bir hâlinin bulunmadığını yazılı olarak beyan etmek."
+  ],
+  "genel_iz": "bbdca76633c9"
+ }
 }
