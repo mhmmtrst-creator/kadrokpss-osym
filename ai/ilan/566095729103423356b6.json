@@ -4,7 +4,7 @@
  "institution": "ANKARA KALKINMA AJANSI",
  "title": "2 SüREKLİ İŞÇİ ALACAK",
  "range": "25 Aralık - 11 Ocak",
- "read_at": "2026-12-21T21:03:20Z",
+ "read_at": "2026-12-25T16:05:23Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -46,6 +46,21 @@
     "other_conditions": [
      "Belge: YDS veya e-YDS İngilizce dilinden son başvuru tarihi itibarıyla son 5 yıl içinde en az 70 puan almış olmak veya buna denk kabul edilen, geçerlilik süresi dolmamış, uluslararası geçerliliği bulunan belgeye sahip olmak (ÖSYM denklik çizelgesi esas alınır, YÖKDİL belgesi geçerli değildir).",
      "KPSS puanı son başvuru tarihi itibarıyla geçerli olmalıdır."
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
     ]
    },
    {
@@ -95,6 +110,19 @@
     "other_conditions": [
      "KPSS puanı son başvuru tarihi itibarıyla geçerli olmalıdır."
     ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     11,
+     13,
+     14
+    ],
     "departments_ilan": [
      "Görsel İletişim Tasarımı",
      "Görsel Sanatlar",
@@ -135,16 +163,205 @@
    "Az tehlikeli işyerlerinde (bürolar, ofisler ve restoranlar) çalışanlar için gerekli işe giriş sağlık raporuna sahip olmak.",
    "Askerlikle ilgisi bulunmamak, askerlik çağına gelmişse muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
    "Türkiye'deki yükseköğretim kurumlarının veya denkliği YÖK tarafından kabul edilen yurt dışındaki yükseköğretim kurumlarının ilgili lisans bölümlerinden mezun olmak.",
-   "YÖK tarafından denkliği kabul edilen bölümlerden mezun olanlar denklik belgesine sahip olmalıdır."
+   "YÖK tarafından denkliği kabul edilen bölümlerden mezun olanlar denklik belgesine sahip olmalıdır.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
   ],
-  "notes": "İlan başlığında 'sürekli işçi' yazsa da metin Kalkınma Ajansları Personel Yönetmeliği kapsamında 1 Uzman ve 1 Destek Personeli alımını belirtmektedir. Yer olarak Ankara belirtilmiştir. KPSS yılı belirtilmemiştir. Tercih nedenleri (belgelenmiş çalışma alanları) şart değil, puanlamada dikkate alınır; bu yüzden eklenmedi."
+  "notes": "İlan başlığında 'sürekli işçi' yazsa da metin Kalkınma Ajansları Personel Yönetmeliği kapsamında 1 Uzman ve 1 Destek Personeli alımını belirtmektedir. Yer olarak Ankara belirtilmiştir. KPSS yılı belirtilmemiştir. Tercih nedenleri (belgelenmiş çalışma alanları) şart değil, puanlamada dikkate alınır; bu yüzden eklenmedi.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Affa uğramış olsa bile Devletin şahsiyetine karşı suçlardan, zimmet, rüşvet, hırsızlık, dolandırıcılık, sahtecilik gibi yüz kızartıcı suçlardan, kaçakçılık, ihaleye fesat karıştırma veya Devlet sırlarını açığa vurma suçlarından hükümlü bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Güvenlik soruşturması ve/veya arşiv araştırması yapılmış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak ve az tehlikeli işyerlerinde çalışanlar için gerekli işe giriş sağlık raporuna sahip olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adayların askerlikle ilgisi bulunmamalı; askerlik çağına gelmişlerse askerliğini yapmış, muaf, ertelenmiş veya yedek sınıfa geçirilmiş olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Diplomasını yurt dışındaki bir yükseköğretim kurumundan alanların denkliği YÖK tarafından kabul edilmiş olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "KPSS P3 puan türünden en az 80 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 80
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "KPSS puanı son başvuru tarihi olan 11.01.2027 itibarıyla geçerli olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "dil",
+     "metin": "İngilizce dilinde YDS veya e-YDS'den en az 70 puan ya da ÖSYM'nin buna denk kabul ettiği uluslararası bir sınavdan eşdeğer puan almış olmak; YÖKDİL kabul edilmez.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 70,
+        "ek": "YDS, e-YDS veya ÖSYM'ce denk kabul edilen uluslararası sınavlar",
+        "kodlar": [
+         "yokdil_haric"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "YDS veya e-YDS puanı, son başvuru tarihi olan 11.01.2027 itibarıyla son 5 yıl içinde alınmış olmalı; denk sınav belgesi kullanılıyorsa geçerlilik süresi dolmamış ve sınav ÖSYM'nin güncel eşdeğerlik listesinde yer alıyor olmalıdır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu ve zorunlu belgeleri 25.12.2026-11.01.2027 tarihleri arasında elektronik ortamda (e-Devlet veya Kariyer Kapısı) eksiksiz vermek.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Uzman kadrosu için kabul edilen istatistik, ekonomi, işletme, maliye ve sosyoloji alanlarındaki lisans bölümlerinden birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İstatistik",
+         "Ekonometri",
+         "İstatistik ve Bilgisayar Bilimleri",
+         "İşletme",
+         "İktisat",
+         "Ekonomi",
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Maliye",
+         "Sosyoloji"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "KPSS P3 puan türünden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Büro görevlisi kadrosu için kabul edilen iletişim, medya, grafik, görsel sanatlar, reklamcılık, sinema ve fotoğraf alanlarındaki lisans bölümlerinden birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Görsel İletişim Tasarımı",
+         "Görsel Sanatlar",
+         "Görsel Sanatlar ve İletişim Tasarımı",
+         "Grafik",
+         "Grafik Tasarımı",
+         "İletişim",
+         "İletişim Bilimleri",
+         "İletişim Sanatları",
+         "İletişim Tasarımı ve Yönetimi",
+         "İletişim ve Tasarımı",
+         "Medya ve İletişim",
+         "Medya ve Görsel Sanatlar",
+         "Radyo, Televizyon ve Sinema",
+         "Reklam Tasarımı ve İletişimi",
+         "Reklamcılık",
+         "Sinema ve Dijital Medya",
+         "Sinema ve Televizyon",
+         "Yeni Medya",
+         "Yeni Medya ve İletişim",
+         "Fotoğraf",
+         "Fotoğraf ve Video",
+         "Grafik Tasarım",
+         "İletişim ve Tasarım"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-04T21:05:01Z",
  "sozluk": {
-  "tarih": "2026-12-22",
+  "tarih": "2026-12-25",
   "cevrilen_satir": 0,
   "geri_donulen": [],
-  "olu": []
- },
- "okuyucu_read_at": "2026-12-04T21:05:01Z"
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Türk vatandaşı olmak.",
+   "Kamu haklarından mahrum bulunmamak.",
+   "Affa uğramış olsalar bile Devletin şahsiyetine karşı işlenen suçlarla, zimmet, ihtilas, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, inancı kötüye kullanma, dolanlı iflas gibi yüz kızartıcı veya şeref ve haysiyeti kırıcı suçtan veya istimal ve istihlak kaçakçılığı hariç kaçakçılık, resmî ihale ve alım satımlara fesat karıştırma, Devlet sırlarını açığa vurma suçlarından dolayı hükümlü bulunmamak.",
+   "Güvenlik soruşturması ve/veya arşiv araştırması yapılmış olmak.",
+   "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+   "Az tehlikeli işyerlerinde (bürolar, ofisler ve restoranlar) çalışanlar için gerekli işe giriş sağlık raporuna sahip olmak.",
+   "Askerlikle ilgisi bulunmamak, askerlik çağına gelmişse muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+   "Türkiye'deki yükseköğretim kurumlarının veya denkliği YÖK tarafından kabul edilen yurt dışındaki yükseköğretim kurumlarının ilgili lisans bölümlerinden mezun olmak.",
+   "YÖK tarafından denkliği kabul edilen bölümlerden mezun olanlar denklik belgesine sahip olmalıdır."
+  ],
+  "genel_iz": "1527bef1972b"
+ }
 }

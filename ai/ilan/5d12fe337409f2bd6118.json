@@ -4,7 +4,7 @@
  "institution": "SAMSUN ÜNİVERSİTESİ",
  "title": "8 ÖĞRETİM ÜYESİ ALACAK",
  "range": "17 Aralık - 31 Aralık",
- "read_at": "2026-12-19T22:34:13Z",
+ "read_at": "2026-12-25T16:05:24Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 8,
@@ -67,7 +67,17 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
    },
    {
     "no": "2026-10/2",
@@ -92,7 +102,17 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9
+    ]
    },
    {
     "no": "2026-10/3",
@@ -117,7 +137,18 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     10,
+     11,
+     12
+    ]
    },
    {
     "no": "2026-10/4",
@@ -138,7 +169,18 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     13,
+     14,
+     15
+    ]
    },
    {
     "no": "2026-10/5",
@@ -161,7 +203,16 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     16,
+     17
+    ]
    },
    {
     "no": "2026-10/6",
@@ -184,7 +235,16 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     16,
+     18
+    ]
    },
    {
     "no": "2026-10/7",
@@ -207,7 +267,18 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     19,
+     20,
+     21
+    ]
    },
    {
     "no": "2026-10/8",
@@ -232,7 +303,17 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     22,
+     23
+    ]
    }
   ],
   "notes": "Başvuru tarihleri yazılmamış; başvurular ilanın Resmî Gazete'de yayımlandığı tarihten itibaren 15 gün içinde yapılacak, tarih belirtilmemiş. Ön değerlendirme, sınav ve sonuç tarihleri belirtilmemiş. 2026-10/4 satırında alan belirtilmemiş, derece belirtilmemiş. 2026-10/7 için yandal uzmanlığı doktora düzeyi olarak yorumlanmıştır.",
@@ -240,7 +321,296 @@
   "talimat": 2,
   "read_at": "2026-12-19T22:34:13Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları ve 2547 sayılı Yükseköğretim Kanunu ile ilgili yönetmelikteki şartları taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Samsun Üniversitesi Akademik Yükseltme ve Atama Ölçütleri Yönergesi'ndeki başvuru şartlarını (asgari koşulları) sağlamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "İlandaki kadrolardan yalnızca birine başvurmak; birden çok kadroya başvuranların tüm başvuruları geçersiz sayılır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora veya doçentlik unvanı yurt dışından alınmışsa denkliğinin Üniversitelerarası Kurul tarafından onaylanmış olması.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Başvuruda yabancı dil belgesi sunmak (ilanda dil veya en az puan yazılmamıştır).",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçent unvanını almamış olmak; doçent unvanı olanlar Dr. Öğretim Üyesi kadrolarına başvuramaz.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Bilgisayar Mühendisliği veya Yazılım Mühendisliği alanında doktora yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Yazılım tanımlı ağlarda (SDN) dağıtık hizmet engelleme (DDoS) saldırılarının makine öğrenmesi ve derin öğrenme yöntemleriyle tespiti konularında SCI veya SCI-Expanded kapsamındaki dergilerde yayımlanmış çalışmaları olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Hesaplamalı Bilimler alanında doktora yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Hesaplamalı Bilimler"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Nesnelerin İnterneti (IoT) ve siber-fiziksel sistemlerde güvenlik, risk ve zafiyet analizi ile saldırı yolu tespiti konularında SCI veya SCI-Expanded kapsamındaki dergilerde yayımlanmış çalışmaları olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora derecesini İşletme, Uluslararası Ticaret veya Uluslararası Ticaret ve İşletmecilik alanlarının birinden almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İşletme",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve İşletmecilik"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Uluslararası ticaret ve işletmecilik konularında çalışmalar yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "TÜBİTAK destekli bilimsel araştırma projesinde yürütücü olarak görev almış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Üroloji Anabilim Dalındaki Dr. Öğretim Üyesi kadrosu için tıpta uzmanlık veya doktora derecesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK",
+         "DOKTORA"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Üreter yaralanması ve aşırı aktif mesane konularında SCI ve SCI-Expanded kapsamlı dergilerde yayımlanmış çalışmaları olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "belge",
+     "metin": "Avrupa Üroloji Kurulu tarafından verilen Fellow of the European Board of Urology (FEBU) unvanına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Fellow of the European Board of Urology (FEBU) ünvanı"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçentlik unvanını Aile Hekimliği alanında almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Aile Hekimliği"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Evde sağlık hizmetleri ve palyatif bakım konularında SCI veya SCI-Expanded kapsamlı dergilerde yayımlanmış çalışmaları olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Geleneksel ve tamamlayıcı tıp uygulamaları ve akılcı ilaç kullanımı konularında SCI veya SCI-Expanded kapsamındaki dergilerde yayımlanmış çalışmaları olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tıpta uzmanlık derecesine sahip olmak (kadro, Pediyatrik Endokrinoloji yan dal uzmanı istemektedir).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Pediyatrik Endokrinoloji"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çocuk Endokrinolojisi"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Uzmanlığın Pediyatrik Endokrinoloji yan dalında olması.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Çocukluk çağında hiperprolaktinemi ile prolaktinomaların tanı, izlem ve tedavisi konularında çalışmalar yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tıp Tarihi ve Etik, Deontoloji veya Sağlık alanında doktora yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Tıp Tarihi ve Etik",
+         "Deontoloji",
+         "Sağlık"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Sağlık"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Sağlıkta yapay zekâ ve sağlık okuryazarlığı konularında SSCI veya SCI-Expanded dergilerde yayımlanmış çalışmaları olmak.",
+     "sinif": "kontrol"
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-19T22:34:13Z"
 }

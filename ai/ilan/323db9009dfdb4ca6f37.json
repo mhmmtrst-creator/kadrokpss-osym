@@ -4,7 +4,7 @@
  "institution": "TARIM VE ORMAN BAKANLIĞI",
  "title": "24 TARIM VE ORMAN UZMAN YARDIMCISI ALACAK",
  "range": "14 Aralık - 31 Aralık",
- "read_at": "2026-12-07T06:32:17Z",
+ "read_at": "2026-12-25T16:05:23Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 24,
@@ -35,7 +35,18 @@
     "age_years": 35,
     "age_rule": "Yarışma sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğanlar)",
     "license_classes": [],
-    "other_conditions": []
+    "other_conditions": [],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
    },
    {
     "code": "2",
@@ -59,7 +70,18 @@
     "age_years": 35,
     "age_rule": "Yarışma sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğanlar)",
     "license_classes": [],
-    "other_conditions": []
+    "other_conditions": [],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9
+    ]
    },
    {
     "code": "3",
@@ -83,7 +105,18 @@
     "age_years": 35,
     "age_rule": "Yarışma sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğanlar)",
     "license_classes": [],
-    "other_conditions": []
+    "other_conditions": [],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10
+    ]
    },
    {
     "code": "4",
@@ -107,7 +140,18 @@
     "age_years": 35,
     "age_rule": "Yarışma sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğanlar)",
     "license_classes": [],
-    "other_conditions": []
+    "other_conditions": [],
+    "kural": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     11,
+     12
+    ]
    },
    {
     "code": "5",
@@ -142,6 +186,17 @@
     "license_classes": [],
     "other_conditions": [
      "Bölüme göre hangi KPSS puan türünün geçerli olduğu ilanda belirtilmemiştir; P14, P19, P24, P29 ve P39 puan türleri birlikte sıralanmıştır."
+    ],
+    "kural": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     13,
+     14
     ]
    },
    {
@@ -166,7 +221,18 @@
     "age_years": 35,
     "age_rule": "Yarışma sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğanlar)",
     "license_classes": [],
-    "other_conditions": []
+    "other_conditions": [],
+    "kural": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     15,
+     16
+    ]
    },
    {
     "code": "7",
@@ -190,7 +256,18 @@
     "age_years": 35,
     "age_rule": "Yarışma sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğanlar)",
     "license_classes": [],
-    "other_conditions": []
+    "other_conditions": [],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     17
+    ]
    }
   ],
   "general_conditions": [
@@ -198,9 +275,296 @@
    "Son başvuru tarihi itibarıyla 2025 ve 2026 yıllarında yapılan KPSS sonuçlarına göre, Nitelik Tablosunda her bölüm için belirtilen KPSS puan türünden en az 70 puan almış olmak.",
    "Son başvuru tarihi itibarıyla son beş yıl içinde İngilizce, Rusça veya Çince dillerinden YDS/e-YDS'den en az (D) düzeyinde puan almış olmak veya ÖSYM tarafından denkliği kabul edilen, uluslararası geçerliliği bulunan dil belgesine sahip olmak.",
    "Yarışma sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğanlar başvurabilir).",
+   "En az dört yıllık eğitim veren fakültelerin Nitelik Tablosunda belirtilen öğrenim dalından veya YÖK tarafından denkliği kabul edilen yurt içi ya da yurt dışı yükseköğretim kurumlarından mezun olmak.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
+  ],
+  "notes": "Toplam 24 kadro; satır toplamı (6+2+6+4+3+1+2) 24 ile uyumlu. KPSS yılı olarak 2025 ve 2026 yılları belirtildiği için kpss_year tek değer verilemedi, null bırakıldı. 5. sıradaki kadroda hangi bölümün hangi KPSS puan türüne bağlı olduğu ilanda açık yazılmadığı için department_kpss boş bırakıldı. Yabancı dil şartı (YDS en az D) tüm kadrolar için geçerlidir.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinin (A) bendindeki devlet memurluğuna alınmanın genel şartlarını taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Diploma başka bir yurt içi veya yurt dışı yükseköğretim kurumundan alınmışsa, denkliğinin Yükseköğretim Kurulu (YÖK) tarafından kabul edilmiş olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2025 veya 2026 yılında yapılan KPSS'den P3 puan türünde en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "İngilizce, Rusça veya Çince dillerinin birinden YDS ya da e-YDS'de en az (D) düzeyinde (60 puan) almış olmak veya buna denk, uluslararası geçerliliği olan bir dil belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce",
+         "Rusça",
+         "Çince"
+        ],
+        "en_az": 60,
+        "ek": "YDS, e-YDS veya ÖSYM'ce denkliği kabul edilen uluslararası geçerli belge"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Yabancı dil puanı, son başvuru tarihi olan 31 Aralık 2026 itibarıyla son beş yıl içinde alınmış olmalıdır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "YDS veya e-YDS dışında bir dil belgesi kullanılacaksa, bu belgenin denkliği ÖSYM tarafından kabul edilmiş ve belge uluslararası geçerliliğe sahip olmalıdır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "yas",
+     "metin": "Sınavın yapıldığı yılın 1 Ocak günü itibarıyla 35 yaşını doldurmamış olmak; 01.01.1992 ve daha sonra doğanlar başvurabilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Her aday, uzman yardımcılığı için ilan edilen alanlardan yalnızca birine başvurabilir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık eğitim veren fakültelerin Ziraat Mühendisliği lisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Ziraat Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık eğitim veren fakültelerin Gıda Mühendisliği lisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Gıda Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık eğitim veren fakültelerin Veteriner lisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Veteriner"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2025 veya 2026 yılında yapılan KPSS'den P12 puan türünde en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P12"
+        ],
+        "en_az": 70,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık eğitim veren fakültelerin İstatistik lisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İstatistik"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2025 veya 2026 yılında yapılan KPSS'den P14, P19, P24, P29 veya P39 puan türlerinin birinde en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P14",
+         "P19",
+         "P24",
+         "P29",
+         "P39"
+        ],
+        "en_az": 70,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık eğitim veren fakültelerin Kamu Yönetimi, İktisat, Maliye, İşletme, Çalışma Ekonomisi ve Endüstri İlişkileri veya Siyaset Bilimi ve Kamu Yönetimi lisans programlarının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Kamu Yönetimi",
+         "İktisat",
+         "Maliye",
+         "İşletme",
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Siyaset Bilimi ve Kamu Yönetimi"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2025 veya 2026 yılında yapılan KPSS'den P1 puan türünde en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P1"
+        ],
+        "en_az": 70,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık eğitim veren fakültelerin Matematik lisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Matematik"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık eğitim veren fakültelerin Bilgisayar Mühendisliği lisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Bilgisayar Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesinin birinci fıkrasının (A) bendindeki genel şartları taşımak.",
+   "Son başvuru tarihi itibarıyla 2025 ve 2026 yıllarında yapılan KPSS sonuçlarına göre, Nitelik Tablosunda her bölüm için belirtilen KPSS puan türünden en az 70 puan almış olmak.",
+   "Son başvuru tarihi itibarıyla son beş yıl içinde İngilizce, Rusça veya Çince dillerinden YDS/e-YDS'den en az (D) düzeyinde puan almış olmak veya ÖSYM tarafından denkliği kabul edilen, uluslararası geçerliliği bulunan dil belgesine sahip olmak.",
+   "Yarışma sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğanlar başvurabilir).",
    "En az dört yıllık eğitim veren fakültelerin Nitelik Tablosunda belirtilen öğrenim dalından veya YÖK tarafından denkliği kabul edilen yurt içi ya da yurt dışı yükseköğretim kurumlarından mezun olmak."
   ],
-  "notes": "Toplam 24 kadro; satır toplamı (6+2+6+4+3+1+2) 24 ile uyumlu. KPSS yılı olarak 2025 ve 2026 yılları belirtildiği için kpss_year tek değer verilemedi, null bırakıldı. 5. sıradaki kadroda hangi bölümün hangi KPSS puan türüne bağlı olduğu ilanda açık yazılmadığı için department_kpss boş bırakıldı. Yabancı dil şartı (YDS en az D) tüm kadrolar için geçerlidir."
+  "genel_iz": "3d57e1464862"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-12-07T06:32:17Z"
 }

@@ -4,7 +4,7 @@
  "institution": "MİLLİ SAVUNMA BAKANLIĞI",
  "title": "HAVA KUVVETLERİ KOMUTANLIĞINA EN AZ DÖRT YIL SÜRELİ FAKÜLTE VEYA YÜKSEKOKUL MEZUNLARINDAN 2026 YILI PİLOT SINIFI MUVAZZAF SUBAY ADAYI TEMİNİ",
  "range": "14 Aralık - 28 Aralık",
- "read_at": "2026-12-14T14:01:53Z",
+ "read_at": "2026-12-25T16:05:23Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 120,
@@ -93,7 +93,48 @@
      "Yerleştirildikleri kuvvet komutanlığına kesin kayıt öncesinde varsa siyasi parti ve/veya dernek üyeliklerini sonlandırmak.",
      "Kesin kayıt öncesinde yabancı ülke uyruğunun bulunması halinde bundan çıkıp yalnızca T.C. vatandaşlığını seçmek."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ]
    }
   ],
   "general_conditions": [
@@ -118,7 +159,404 @@
    "Çifte vatandaşlık durumunda yabancı uyruktan çıkıp yalnızca T.C. vatandaşlığını seçmek.",
    "Başvuru yalnızca 2.a maddesinde sayılan Lisans/Lisansüstü düzeyinde mezunlar için 27 yaş sınırıyla yapılır (üst yaş sınırı 27)."
   ],
-  "notes": "İlan tek tür kadro içerir: Pilot sınıfı muvazzaf subay adayı, toplam 120 kontenjan (112 erkek, 8 kadın). Cinsiyet ayrı kontenjanlı olduğundan tek kayıt olarak yazıldı. Lisansüstü mezunlar da başvurabildiği için YUKSEK_LISANS eklendi, ancak kaynak programlar lisans programlarıdır. Başvuru son tarihi ilanda 28 Aralık 2026 olarak yazılıdır; başlangıç tarihi belirtilmemiştir. KPSS aranmaz; YDS/E-YDS 60 puan şartı vardır. İş deneyimi şartı yoktur."
+  "notes": "İlan tek tür kadro içerir: Pilot sınıfı muvazzaf subay adayı, toplam 120 kontenjan (112 erkek, 8 kadın). Cinsiyet ayrı kontenjanlı olduğundan tek kayıt olarak yazıldı. Lisansüstü mezunlar da başvurabildiği için YUKSEK_LISANS eklendi, ancak kaynak programlar lisans programlarıdır. Başvuru son tarihi ilanda 28 Aralık 2026 olarak yazılıdır; başlangıç tarihi belirtilmemiştir. KPSS aranmaz; YDS/E-YDS 60 puan şartı vardır. İş deneyimi şartı yoktur.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "belge",
+     "metin": "Mezun olunan bölüme girişte kullanılan LYS MF4 veya YKS sayısal puanıyla, üniversiteye girilen yılda ilk 100.000 içinde yer almış olmak ve bunu gösteren belgeyi başvuruda sisteme yüklemek gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "belge",
+     "metin": "Lisans mezuniyet notunun 4 üzerinden en az 2,5 olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Öğrenimini yurt dışında tamamlayanların, mezun oldukları programın kabul edilen lisans programlarından birine denkliğini YÖK'ün onayladığı belgeyle göstermesi gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "yas",
+     "metin": "01 Ocak 2026 itibarıyla 27 yaşından büyük olmamak, yani 01 Ocak 1999 veya daha sonra doğmuş olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1999-01-01"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Yaş hesabında düzeltilmemiş nüfus kaydı esas alınır; doğum tarihi sonradan düzeltilmişse düzeltmeden önceki tarih geçerlidir.",
+     "sinif": "kontrol",
+     "yollar": [
+      [
+       {
+        "alan": "yas"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "İngilizce YDS veya e-YDS'den en az 60 puan ya da ÖSYM'nin eşdeğerlik tablosundaki bir yabancı dil sınavından buna denk puan almış olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 60,
+        "ek": "YDS, e-YDS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "YDS/e-YDS puanının 2024, 2025 veya 2026 yılında yapılan sınavdan alınmış olması gerekir; 2023 ve öncesinin puanları kabul edilmez.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "belge",
+     "metin": "Ticari pilot (CPL), hususi pilot (PPL) veya havayolu nakliye pilotu (ATPL) lisanslarından birine sahip olmak ve belgeyi başvuruda sisteme yüklemek gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Ticari Pilot Lisansı (CPL)",
+         "Hususi Pilot Lisansı (PPL)",
+         "Havayolu Nakliye Pilotu Lisansı (ATPL)"
+        ],
+        "kimlik": [
+         [],
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylardan askerliğini yapıp terhis olanlar, askerliği devam edenler ve öğrenim, tecil gibi kanuni sebeplerle henüz askerliğini yapmamış olanlar başvurabilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "TECILLI",
+         "YAPMADI",
+         "CAGI_GELMEMIS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Askerliğini henüz yapmamış erkek adaylarda bunun öğrenim veya tecil gibi kanuni bir sebebe dayanması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "belge",
+     "metin": "Hakkında \"yedek subay olamaz\" veya \"yedek astsubay olamaz\" kararı bulunanlar başvuramaz.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "belge",
+     "metin": "Askerliğini halen yedek subay, yedek astsubay, erbaş veya er olarak yapanların, birliğindeki üç sicil amirinden \"Muvazzaf Subay Olur\" nitelik belgesi almış olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "belge",
+     "metin": "Türk Silahlı Kuvvetlerinde istihdam edilenler ile askerliğini yedek subay veya yedek astsubay olarak yapanların sicil ortalamasının, sicil tam notunun en az %90'ı olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "belge",
+     "metin": "Silahlı Kuvvetlerde devlet memuru veya işçi olarak çalışırken başvuranların, üç disiplin amirinden \"Muvazzaf Subaylığa Layıktır\" kararlı nitelik belgesi alması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "belge",
+     "metin": "Herhangi bir kurum veya kuruluşa karşı mecburi hizmet yükümlülüğü bulunmamak gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kazandığı mesleki sıfat nedeniyle ileride sınıf değişikliği istemeyeceğini taahhüt etmek gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Kadın ve erkek adaylarda boyun en az 165 cm, en çok 190 cm olması gerekir; ölçüm ayakkabısız yapılır.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "boy",
+        "en_az": 165,
+        "en_cok": 190
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Kilonun, boya ve cinsiyete göre belirlenen alt ve üst sınırlar içinde olması gerekir (örneğin 170 cm boyunda erkek için 55-75 kg, kadın için 54-75 kg).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       },
+       {
+        "alan": "kilo_tablosu",
+        "degerler": [
+         "165:52-72",
+         "166:52-72",
+         "167:53-73",
+         "168:54-73",
+         "169:54-74",
+         "170:55-75",
+         "171:56-76",
+         "172:56-77",
+         "173:57-78",
+         "174:58-79",
+         "175:58-80",
+         "176:59-81",
+         "177:60-81",
+         "178:60-82",
+         "179:61-83",
+         "180:62-84",
+         "181:62-85",
+         "182:63-86",
+         "183:64-87",
+         "184:64-88",
+         "185:65-89",
+         "186:66-90",
+         "187:66-91",
+         "188:67-92",
+         "189:68-93",
+         "190:69-94"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ]
+       },
+       {
+        "alan": "kilo_tablosu",
+        "degerler": [
+         "165:51-70",
+         "166:52-70",
+         "167:53-71",
+         "168:53-73",
+         "169:54-74",
+         "170:54-75",
+         "171:55-75",
+         "172:56-76",
+         "173:56-77",
+         "174:57-78",
+         "175:58-79",
+         "176:58-80",
+         "177:59-81",
+         "178:60-82",
+         "179:60-83",
+         "180:61-84",
+         "181:62-85",
+         "182:62-86",
+         "183:63-87",
+         "184:64-88",
+         "185:64-88",
+         "186:65-89",
+         "187:66-90",
+         "188:67-91",
+         "189:67-92",
+         "190:68-93"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Askeri okullardan, Jandarma Genel Komutanlığına veya Sahil Güvenlik Komutanlığına bağlı okullardan herhangi bir sebeple ayrılmamış veya çıkarılmamış olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Diğer okullardan disiplinsizlik nedeniyle çıkarılmamış ve ortaöğretimde örgün öğretim dışına çıkarma cezası almamış olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "TSK, Jandarma veya Sahil Güvenlikte subay, astsubay, uzman jandarma, uzman erbaş veya bunların adayı ya da sözleşmeli er/erbaş adayıyken sözleşmesi idarece feshedilmemiş olmak ve daha önce sözleşmeli erbaş/er olarak çalışmamış olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Devlet memurluğundan veya kamu görevinden herhangi bir nedenle çıkarılmamış olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Taksirli suçlar dışında, affa uğramış, ertelenmiş veya adli sicilden silinmiş olsa bile herhangi bir suçtan hükümlü olmamak ve hakkında hükmün açıklanmasının geri bırakılması kararı bulunmamak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Devletin güvenliğine karşı suçlar, cinsel suçlar, hırsızlık, dolandırıcılık, rüşvet, uyuşturucu, kaçakçılık gibi suçlardan ceza almamış olmak, bu suçlardan süren soruşturma veya kovuşturması bulunmamak ve kovuşturması uzlaşmayla sonuçlanmamış olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Fuhuş yapılan yerlerde çalışmamış veya buna aracılık etmemiş olmak; genel ahlaka aykırı yayın üretmek, satmak veya kumar nedeniyle soruşturma, idari yaptırım ya da ceza almamış olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "TSK'nın manevi şahsiyetine gölge düşürmemiş, askerliğin şeref ve haysiyetiyle bağdaşmayan davranışlarda bulunmamış ve toplumca uygun görülmeyen kazanç yollarında çalışmamış olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Herhangi biriyle nikâhsız olarak karı-koca gibi birlikte yaşamamış ve yaşamıyor olmak, ilandaki ifadeyle \"gayritabii cinsi eğilimleri tespit edilmemiş\" olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Firar, amire veya üste fiilen taarruz, emre itaatsizlikte ısrar, üste hakaret, mukavemet, fesat, isyan ve Askerî Ceza Kanununun 148'inci maddesindeki suçlardan ceza almamış olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Silah taşımaya veya silahlı görev yapmaya hukuki bir engeli bulunmamak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Alkol, uyuşturucu veya uyarıcı madde kullanımı nedeniyle tedavi görmemiş ve görmüyor olmak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Terör örgütlerine veya Devletin millî güvenliğine karşı faaliyette bulunduğuna karar verilen yapılara üyeliği, mensubiyeti, iltisakı veya irtibatı olmamak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Daha önce bir işte çalışmış veya halen çalışıyor olanların, iş yerinden olumlu (müspet) belge alması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Seçim aşamasında sevk edilen hastaneden \"Muvazzaf Subay Olur\" ve \"Kategori-1 Hava Aracında Uçucu Yetiştirilmeye Elverişlidir\" kararlı sağlık kurulu raporu almak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Siyasi parti ve/veya dernek üyeliği bulunanlardan, kesin kayıttan önce bu üyeliklerini sonlandırmaları istenir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Çifte vatandaş olanlardan yabancı ülke uyruğundan çıkıp yalnızca T.C. vatandaşlığını seçmeleri istenir; bunu yapmayanlar hakkında yasal işlem başlatılır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Ön başvuruyu 28 Aralık 2026 saat 17.30'a kadar internetten eksiksiz yapmak, istenen belgeleri sisteme yüklemek ve 600 TL başvuru ücretini aynı gün saat 23.30'a kadar yatırmak gerekir; şehit/gazi eş ve çocukları ücret ödemez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıl süreli fakülte veya yüksekokulların kabul edilen mühendislik programlarından ya da Pilotaj lisans programından mezun olmak gerekir; eş değer programlar kabul edilmez.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "HAVACILIK VE UZAY MÜHENDİSLİĞİ",
+         "HAVACILIK MÜHENDİSLİĞİ",
+         "UÇAK MÜHENDİSLİĞİ",
+         "UÇAK SİSTEMLERİ MÜHENDİSLİĞİ",
+         "UZAY MÜHENDİSLİĞİ",
+         "UÇAK VE UZAY MÜHENDİSLİĞİ",
+         "MAKİNE MÜHENDİSLİĞİ",
+         "MAKİNE VE İMALAT MÜHENDİSLİĞİ",
+         "MAKİNE VE MALZEME MÜHENDİSLİĞİ",
+         "MALZEME BİLİMİ VE MÜHENDİSLİĞİ",
+         "MALZEME BİLİMİ VE NANOTEKNOLOJİ MÜHENDİSLİĞİ",
+         "MALZEME MÜHENDİSLİĞİ",
+         "MALZEME BİLİMİ VE NANO MÜHENDİSLİK",
+         "BİLGİSAYAR MÜHENDİSLİĞİ",
+         "BİLGİSAYAR BİLİMLERİ VE MÜHENDİSLİĞİ",
+         "YAZILIM MÜHENDİSLİĞİ",
+         "BİLGİSAYAR VE YAZILIM MÜHENDİSLİĞİ",
+         "BİLİŞİM SİSTEMLERİ MÜHENDİSLİĞİ",
+         "YAPAY ZEKÂ MÜHENDİSLİĞİ",
+         "YAPAY ZEKÂ VE VERİ MÜHENDİSLİĞİ",
+         "ELEKTRONİK MÜHENDİSLİĞİ",
+         "ELEKTRİK-ELEKTRONİK MÜHENDİSLİĞİ",
+         "ELEKTRONİK VE HABERLEŞME MÜHENDİSLİĞİ",
+         "MİKROELEKTRONİK MÜHENDİSLİĞİ",
+         "ELEKTRİK MÜHENDİSLİĞİ",
+         "KONTROL MÜHENDİSLİĞİ",
+         "KONTROL VE BİLGİSAYAR MÜHENDİSLİĞİ",
+         "KONTROL VE OTOMASYON MÜHENDİSLİĞİ",
+         "MEKATRONİK MÜHENDİSLİĞİ",
+         "MEKATRONİK SİSTEMLER MÜHENDİSLİĞİ",
+         "ENDÜSTRİ MÜHENDİSLİĞİ",
+         "ENDÜSTRİ SİSTEMLERİ MÜHENDİSLİĞİ",
+         "ENDÜSTRİ VE SİSTEM MÜHENDİSLİĞİ",
+         "İŞLETME MÜHENDİSLİĞİ",
+         "PİLOTAJ"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
- "reading": 3
+ "reading": 3,
+ "okuyucu_read_at": "2026-12-14T14:01:53Z"
 }

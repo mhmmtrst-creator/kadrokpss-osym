@@ -4,7 +4,7 @@
  "institution": "KONYA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
  "title": "100 İTFAİYE ERİ ALACAK",
  "range": "25 Ocak - 29 Ocak",
- "read_at": "2026-12-16T11:47:23Z",
+ "read_at": "2026-12-25T16:05:23Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 100,
@@ -46,7 +46,36 @@
      "Boy: erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre olmak; boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak.",
      "Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla itfaiye teşkilatının çalışma şartlarına uygun olmak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": "2",
@@ -83,7 +112,36 @@
      "Boy: erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre olmak; boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak.",
      "Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla itfaiye teşkilatının çalışma şartlarına uygun olmak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     18,
+     19
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": "3",
@@ -118,7 +176,36 @@
      "Boy: erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre olmak; boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak.",
      "Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla itfaiye teşkilatının çalışma şartlarına uygun olmak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     18,
+     20
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    }
   ],
   "general_conditions": [
@@ -132,9 +219,264 @@
    "Boy ve kilo şartı: aç karnına, soyunuk ve çıplak ayakla ölçülmek kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak; boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak.",
    "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak.",
    "Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla itfaiye teşkilatının çalışma şartlarına uygun olmak.",
+   "İlgili kadro için nitelikte belirtilen sürücü belgesi sınıfına sahip olmak.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
+  ],
+  "notes": "Sınav 22/02/2027 tarihinde yapılacağı için yaş sınırı günü 2027-02-22 olarak alındı. Başvuru şahsen, 29/01/2027 mesai bitiminde sona erer; saat belirtilmemiştir. İlan başlığı 100 kadro belirtiyor (91+6+3). Tabloda kadınlar için boy şartı yazılı olsa da kadrolar yalnızca erkek adaylara açıktır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS'den P93 puan türünde en az 65 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 65,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Erkek olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "Sınavın yapıldığı tarihte (22/02/2027) 30 yaşını doldurmamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 29,
+        "gun": "2027-02-22"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ehliyet",
+     "metin": "En az C sınıfı sürücü belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "C"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Aç karnına, soyunuk ve çıplak ayakla yapılan ölçümde en az 1.67 metre boyunda olmak (erkekler için).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "boy",
+        "en_az": 167
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Boyun 1 metreden fazla olan kısmı ile kilo arasında 10 kg'dan fazla (eksik veya fazla) fark olmamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kilo_farki",
+        "en_az": -10,
+        "en_cok": 10
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak ya da askerlik çağına gelmişse askerliğini yapmış, erteletmiş veya yedek sınıfa geçirilmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak; affa uğramış olsa bile devletin güvenliğine ve Anayasal düzene karşı suçlar ile zimmet, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, kaçakçılık gibi suçlardan mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak ve sağlık açısından itfaiye teşkilatının çalışma şartlarına uygun olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "yas",
+     "metin": "657 sayılı Devlet Memurları Kanununun 40'ıncı maddesindeki memurluğa giriş yaşı şartını taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ehliyet",
+     "metin": "Sürücü belgesi 2918 sayılı Karayolları Trafik Kanunu hükümlerine göre verilmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Şartları sağlanan kadrolardan yalnızca birine başvurmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "25/01/2027 - 29/01/2027 mesai bitimine kadar, istenen belgelerle ve boy-kilo ölçümü için Konya Selçuklu'daki Sancak İtfaiye Merkezi'ne şahsen başvurmak; posta veya başka yolla başvuru kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Memurluğa ilk defa atanacak olmak; alım açıktan atama yoluyla yapılır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "İtfaiyecilik ve Yangın Güvenliği, İtfaiyecilik ve Sivil Savunma veya Sivil Savunma ve İtfaiyecilik ön lisans programlarının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "İtfaiyecilik ve Yangın Güvenliği",
+         "İtfaiyecilik ve Sivil Savunma",
+         "Sivil Savunma ve İtfaiyecilik"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ehliyet",
+     "metin": "En az B sınıfı sürücü belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "B"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Mekatronik, Mekatronik Teknolojisi, Otomotiv Teknolojisi, Oto Elektrik-Elektronik, Motor veya Makine Motor ön lisans programlarının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Mekatronik",
+         "Mekatronik Teknolojisi",
+         "Otomotiv Teknolojisi",
+         "Oto Elektrik-Elektronik",
+         "Motor",
+         "Makine Motor"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Elektronik Haberleşme Teknolojisi, Elektronik Haberleşme, Haberleşme veya Haberleşme Teknolojisi ön lisans programlarının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Elektronik Haberleşme Teknolojisi",
+         "Elektronik Haberleşme",
+         "Haberleşme",
+         "Haberleşme Teknolojisi"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Türk vatandaşı olmak.",
+   "Kamu haklarından mahrum bulunmamak.",
+   "Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+   "Erkek adaylar için askerlik durumu itibariyle askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş bulunmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak.",
+   "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+   "2026 yılı KPSS'den ilgili kadronun puan türünden en az 65 puan almış olmak.",
+   "Öğrenim şartını mezun olunan okul itibarıyla taşımak.",
+   "Boy ve kilo şartı: aç karnına, soyunuk ve çıplak ayakla ölçülmek kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak; boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak.",
+   "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak.",
+   "Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla itfaiye teşkilatının çalışma şartlarına uygun olmak.",
    "İlgili kadro için nitelikte belirtilen sürücü belgesi sınıfına sahip olmak."
   ],
-  "notes": "Sınav 22/02/2027 tarihinde yapılacağı için yaş sınırı günü 2027-02-22 olarak alındı. Başvuru şahsen, 29/01/2027 mesai bitiminde sona erer; saat belirtilmemiştir. İlan başlığı 100 kadro belirtiyor (91+6+3). Tabloda kadınlar için boy şartı yazılı olsa da kadrolar yalnızca erkek adaylara açıktır."
+  "genel_iz": "eb09d31d94b2"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-12-16T11:47:23Z"
 }

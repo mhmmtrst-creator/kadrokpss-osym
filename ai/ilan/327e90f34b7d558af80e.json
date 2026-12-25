@@ -4,7 +4,7 @@
  "institution": "BALIKESİR ÜNİVERSİTESİ",
  "title": "2 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "23 Aralık - 6 Ocak",
- "read_at": "2026-12-22T21:02:13Z",
+ "read_at": "2026-12-25T16:05:23Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -51,7 +51,37 @@
      "Koruma ve Güvenlik Görevlisi pozisyonu için ilgili birimin yönetimi tarafından belirlenecek saatlerde (gece dahil) görev yapma şartını kabul etmek, vardiyalı ve nöbet usulü çalışmasına engel durumu bulunmamak.",
      "Üniversite Hastanesinde çalışacak olup çalışma şartlarını kabul etmek."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    }
   ],
   "general_conditions": [
@@ -60,9 +90,216 @@
    "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
    "657 sayılı Kanunun 4/B maddesi uyarınca, önceki sözleşmesini feshettiren veya tek taraflı fesheden ya da yenilemeyenlerin fesih/bitiş tarihinden itibaren 1 yıl geçmiş olması.",
    "Herhangi bir yükseköğretim kurumunda örgün eğitime devam eden (öğrenci) olmamak.",
+   "Sözleşme yapmaya hak kazananlar hakkında 7315 sayılı Kanun uyarınca güvenlik soruşturması ve arşiv araştırması olumlu olmak.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
+  ],
+  "notes": "Başvuru Kariyer Kapısı (kariyerkapisi.gov.tr/isealim) üzerinden 23.12.2026 saat 09:00 - 06.01.2027 saat 13:00 arasındadır. İlan yayım tarihi 23.12.2026 (belgede 12/23/2026). Yaş üst sınırı yoktur; yalnızca doğum tarihi aralığı (01.01.1992-01.01.2002) belirtilmiştir.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "2026 KPSS (B) grubu sınavına girmiş ve P93 puan türünden en az 60 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 60,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Erkek olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "01.01.1992 ile 01.01.2002 tarihleri arasında doğmuş olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01",
+         "2002-01-01"
+        ],
+        "ek": "arasi"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "18 yaşını doldurmuş olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_az": 18
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Silahlı veya silahsız özel güvenlik görevlisi kimlik kartına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Silahlı özel güvenlik görevlisi kimlik kartı",
+         "Silahsız özel güvenlik görevlisi kimlik kartı"
+        ],
+        "kimlik": [
+         [
+          "ogg_silahli"
+         ],
+         [
+          "ogg"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Özel güvenlik görevlisi kimlik kartının geçerlilik süresi, son başvuru tarihi olan 06.01.2027 itibarıyla dolmamış olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "belge",
+     "metin": "5188 sayılı Kanun'un 14. maddesinde belirtilen özel güvenlik temel eğitimini başarıyla tamamlamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "5188 sayılı Kanun gereği silahsız görev için en az sekiz yıllık ilköğretim veya ortaokul, silahlı görev için en az lise veya dengi okul mezunu olmak; önlisans mezunları bu şartı sağlar.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "emekli_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrencilik",
+     "metin": "Herhangi bir yükseköğretim kurumunda örgün eğitime devam eden öğrenci olmamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ogrenci_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinin (A) bendindeki genel memuriyet şartlarını taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türkiye Cumhuriyeti vatandaşı olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak; affa uğramış olsa bile devlet güvenliği, anayasal düzen, özel hayat, cinsel dokunulmazlık, uyuşturucu, zimmet, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, kaçakçılık, fuhuş ve benzeri suçlardan mahkûm olmamak ve bu suçlardan hakkında hükmün açıklanmasının geri bırakılması kararı bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Devletin güvenliğine, anayasal düzene, özel hayata ve cinsel dokunulmazlığa karşı suçlar ile uyuşturucu veya uyarıcı madde suçlarından dolayı hakkında devam eden bir kovuşturma bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevin yapılmasına engel olabilecek vücut ve akıl hastalığı ile engeli bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Üniversite hastanesinde 24 saat esasına göre, gece dahil vardiyalı ve nöbet usulü, iç ve dış mekânda çalışmaya engel durumu olmamak ve bu çalışma şartlarını kabul etmek.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Daha önce 4/B sözleşmeli çalışıp sözleşmesi kurumca feshedilen, istisnalar dışında sözleşmesini tek taraflı fesheden veya yenilemeyenler için fesih ya da bitiş tarihinden itibaren 1 yıl geçmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Herhangi bir önlisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "her": true,
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanununun 48. maddesinin (A) bendinde belirtilen şartları taşımak.",
+   "2026 KPSS (B) grubu sınavına girmiş olmak ve ön lisans mezunları için KPSS/P93 puan türünde en az 60 puana sahip olmak.",
+   "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+   "657 sayılı Kanunun 4/B maddesi uyarınca, önceki sözleşmesini feshettiren veya tek taraflı fesheden ya da yenilemeyenlerin fesih/bitiş tarihinden itibaren 1 yıl geçmiş olması.",
+   "Herhangi bir yükseköğretim kurumunda örgün eğitime devam eden (öğrenci) olmamak.",
    "Sözleşme yapmaya hak kazananlar hakkında 7315 sayılı Kanun uyarınca güvenlik soruşturması ve arşiv araştırması olumlu olmak."
   ],
-  "notes": "Başvuru Kariyer Kapısı (kariyerkapisi.gov.tr/isealim) üzerinden 23.12.2026 saat 09:00 - 06.01.2027 saat 13:00 arasındadır. İlan yayım tarihi 23.12.2026 (belgede 12/23/2026). Yaş üst sınırı yoktur; yalnızca doğum tarihi aralığı (01.01.1992-01.01.2002) belirtilmiştir."
+  "genel_iz": "77c8fdaefe09"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-12-22T21:02:13Z"
 }

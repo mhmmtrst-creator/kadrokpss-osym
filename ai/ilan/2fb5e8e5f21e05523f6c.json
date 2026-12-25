@@ -4,7 +4,7 @@
  "institution": "MERSİN BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
  "title": "40 İTFAİYE ERİ ALACAK",
  "range": "15 Şubat - 19 Şubat",
- "read_at": "2026-12-16T05:47:17Z",
+ "read_at": "2026-12-25T16:05:23Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 40,
@@ -48,7 +48,31 @@
      "Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak ve itfaiye teşkilatının çalışma şartlarına uygun olmak",
      "Erkek ve kadın adaylar başvurabilir"
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    }
   ],
   "general_conditions": [
@@ -58,9 +82,182 @@
    "Erkek adaylar için askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş olmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış, ertelenmiş veya yedek sınıfa geçirilmiş olmak",
    "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak",
    "2026 yılı KPSS (B grubu) sınavından ilgili puan türünden asgari 60 puan almış olmak",
+   "Öğrenim şartlarını mezun olunan okul itibarıyla taşımak",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
+  ],
+  "notes": "Başvuru, www.mersin.bel.tr üzerinden form doldurulup 15-19 Şubat 2027 tarihleri arasında mesai saatleri içinde (08.00-12.00 ve 13.00-17.00) İtfaiye Dairesi Başkanlığı Ata Eğitim Merkezi'ne şahsen yapılır. Son gün kapanış saati mesai bitimi olarak 17:00 alınmıştır. Yaş sınırı için sınav tarihi (yazılı sınav 16/03/2027) esas alınmıştır. Kadro hizmet sınıfı GİH, derece 10.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS (B grubu) sınavından P93 puan türünde en az 60 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 60,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "Sınavın yapıldığı tarihte (yazılı sınav 16/03/2027) 30 yaşını doldurmamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 29,
+        "gun": "2027-03-16"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ehliyet",
+     "metin": "En az C sınıfı sürücü belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "C"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Aç karnına, soyunuk ve çıplak ayakla ölçülmek kaydıyla boyu erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       },
+       {
+        "alan": "boy",
+        "en_az": 167
+       }
+      ],
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ]
+       },
+       {
+        "alan": "boy",
+        "en_az": 160
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Boyun 1 metreden fazla olan kısmı (santimetre) ile kilo arasında artı veya eksi 10 kilogramdan fazla fark olmamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kilo_farki",
+        "en_az": -10,
+        "en_cok": 10
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak ya da askerliğini yapmış, erteletmiş veya yedek sınıfa geçirilmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak ve sağlık açısından itfaiye teşkilatının çalışma şartlarına uygun olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak; affa uğramış olsa bile devletin güvenliğine ve Anayasal düzene karşı suçlar ile zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye veya edimin ifasına fesat karıştırma, aklama ya da kaçakçılıktan mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu 15/02/2027 - 19/02/2027 tarihleri arasında mesai saatlerinde, istenen belgelerle birlikte Toroslar/Mersin'deki İtfaiye Dairesi Başkanlığı Ata Eğitim Merkezine şahsen yapmak; posta ve e-posta ile başvuru kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "İtfaiyecilik ve Sivil Savunma, İtfaiyecilik ve Yangın Güvenliği ya da Sivil Savunma ve İtfaiyecilik önlisans programlarının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "İtfaiyecilik ve Sivil Savunma",
+         "İtfaiyecilik ve Yangın Güvenliği",
+         "Sivil Savunma ve İtfaiyecilik"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Türk vatandaşı olmak",
+   "Kamu haklarından mahrum bulunmamak",
+   "Türk Ceza Kanunu'nun 53. maddesinde belirtilen süreler geçmiş olsa bile, kasten işlenen bir suçtan dolayı bir yıl veya daha fazla hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak",
+   "Erkek adaylar için askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş olmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış, ertelenmiş veya yedek sınıfa geçirilmiş olmak",
+   "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak",
+   "2026 yılı KPSS (B grubu) sınavından ilgili puan türünden asgari 60 puan almış olmak",
    "Öğrenim şartlarını mezun olunan okul itibarıyla taşımak"
   ],
-  "notes": "Başvuru, www.mersin.bel.tr üzerinden form doldurulup 15-19 Şubat 2027 tarihleri arasında mesai saatleri içinde (08.00-12.00 ve 13.00-17.00) İtfaiye Dairesi Başkanlığı Ata Eğitim Merkezi'ne şahsen yapılır. Son gün kapanış saati mesai bitimi olarak 17:00 alınmıştır. Yaş sınırı için sınav tarihi (yazılı sınav 16/03/2027) esas alınmıştır. Kadro hizmet sınıfı GİH, derece 10."
+  "genel_iz": "e25e6dc78ae6"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-12-16T05:47:17Z"
 }

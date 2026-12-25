@@ -4,7 +4,7 @@
  "institution": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ",
  "title": "4 ÖĞRETİM ÜYESİ ALACAK",
  "range": "15 Aralık - 29 Aralık",
- "read_at": "2026-12-19T22:34:13Z",
+ "read_at": "2026-12-25T16:05:24Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 4,
@@ -66,7 +66,18 @@
     "foreign_language_post": true,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
    },
    {
     "no": "",
@@ -89,7 +100,17 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     9
+    ]
    },
    {
     "no": "",
@@ -112,7 +133,17 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     10
+    ]
    },
    {
     "no": "",
@@ -137,7 +168,17 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11
+    ]
    }
   ],
   "notes": "Başvuru başlangıç tarihi yazılmamış; süre Resmi Gazete yayın tarihinden itibaren 15 gün olup son gün 29.12.2026 olarak belirtilmiş. Ön değerlendirme, sınav ve sonuç tarihleri yazılmamış. Tabloda sıra numarası ve kadro derecesi yok. Alan sütunundaki ifadeler fields içine alındı. İngilizce eğitim yapıldığı belirtildiği için foreign_language_post yalnızca alanı yabancı dil olan satırda true işaretlendi. Doçentlik şartı belgede açıkça yazılmadığından degree boş bırakıldı.",
@@ -145,7 +186,195 @@
   "talimat": 2,
   "read_at": "2026-12-19T22:34:13Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (vatandaşlık, kamu haklarından mahrum olmamak, mahkûmiyet bulunmaması gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "2547 sayılı Kanun ve ilgili yönetmeliklerdeki öğretim üyeliği şartları ile ODTÜ'nün Öğretim Üyesi Atama ve Yükseltme Kriterleri'ndeki asgari kriterleri sağlamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "dil",
+     "metin": "İngilizceden YDS, ÜDS, KPDS veya YÖKDİL'den en az 85 puan ya da eşdeğerliği kabul edilen uluslararası bir sınavdan bunun karşılığı puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 85,
+        "ek": "YDS, ÜDS, KPDS, YÖKDİL veya eşdeğerliği kabul edilen uluslararası sınavlar"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "İngilizce sınav sonucunun geçerlilik süresi üç yıldır; sonuç bu süre içinde alınmış olmalıdır. Belgesinde üç yıldan kısa geçerlilik süresi yazan merkezi sınavlarda belgedeki süre esas alınır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "dil",
+     "metin": "İngilizce sınav puanı şartı, ODTÜ'de ilk kez öğretim üyesi olarak görev alacak adaylar içindir; ODTÜ öğretim üyesi kadrosu için bu dil şartını daha önce sağlamış olanlardan yeniden istenmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Eğitim ve araştırma yapacak ve yaptıracak düzeyde İngilizceye hâkim olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Bu ilandaki kadrolardan yalnızca birine başvurulabilir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "İngiliz Dili Eğitimi veya Uygulamalı Dil Bilimi alanında doçent ya da profesör unvanına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İngiliz Dili Eğitimi",
+         "Uygulamalı Dil Bilimi"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İngiliz Dili Eğitimi",
+         "Uygulamalı Dil Bilimi",
+         "Uygulamalı Dilbilimi"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Profesör kadrosu için 2547 sayılı Kanun gereği, doçentlik unvanını aldıktan sonra en az 5 yıl ilgili bilim alanında çalışmış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Eğitim Programları ve Öğretim alanında doçent unvanına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Eğitim Programları ve Öğretim"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Eğitim Programları ve Öğretim",
+         "Eğitim Programları ve Öğretim Anabilim Dalı"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Fizik Eğitimi alanında doçent unvanına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Fizik Eğitimi"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Şehir Planlama, Kentsel Tasarım veya Şehir ve Bölge Planlama Eğitimi alanında doçent unvanına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Şehir Planlama",
+         "Kentsel Tasarım",
+         "Şehir ve Bölge Planlama Eğitimi"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-19T22:34:13Z"
 }

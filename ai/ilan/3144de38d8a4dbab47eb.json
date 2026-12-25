@@ -4,7 +4,7 @@
  "institution": "KAPADOKYA ALAN BAŞKANLIĞI",
  "title": "15 SÜREKLİ İŞÇİ ALACAK",
  "range": "28 Aralık - 11 Ocak",
- "read_at": "2026-12-20T21:02:40Z",
+ "read_at": "2026-12-25T16:05:23Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 15,
@@ -56,7 +56,19 @@
      "cutoff_ref": null,
      "cutoff": null,
      "instead": null
-    }
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
    },
    {
     "code": "B",
@@ -98,7 +110,18 @@
      "cutoff_ref": null,
      "cutoff": null,
      "instead": null
-    }
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
    },
    {
     "code": "C",
@@ -141,7 +164,19 @@
      "cutoff_ref": null,
      "cutoff": null,
      "instead": null
-    }
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     11,
+     12
+    ]
    },
    {
     "code": "Ç",
@@ -183,7 +218,18 @@
      "cutoff_ref": null,
      "cutoff": null,
      "instead": null
-    }
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     6,
+     7,
+     8,
+     12,
+     13
+    ]
    },
    {
     "code": "D",
@@ -228,7 +274,19 @@
      "cutoff_ref": null,
      "cutoff": null,
      "instead": null
-    }
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     14,
+     15
+    ]
    },
    {
     "code": "E",
@@ -273,7 +331,18 @@
      "cutoff_ref": null,
      "cutoff": null,
      "instead": null
-    }
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     6,
+     7,
+     8,
+     16,
+     17
+    ]
    },
    {
     "code": "F",
@@ -317,6 +386,18 @@
      "cutoff": null,
      "instead": null
     },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     18,
+     19,
+     20
+    ],
     "departments_ilan": [
      "Hukuk Fakültesi"
     ],
@@ -356,7 +437,25 @@
     "other_conditions": [
      "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     8,
+     21,
+     22
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": "Ğ",
@@ -385,7 +484,26 @@
      "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak.",
      "Vardiyalı çalışma sisteminde görev yapmasına engel durumu bulunmamak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     3,
+     8,
+     23,
+     24,
+     25,
+     26
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": "H",
@@ -436,7 +554,28 @@
      "cutoff_ref": null,
      "cutoff": null,
      "instead": null
-    }
+    },
+    "kural": [
+     0,
+     1,
+     3,
+     8,
+     23,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": "I",
@@ -487,7 +626,27 @@
      "cutoff_ref": null,
      "cutoff": null,
      "instead": null
-    }
+    },
+    "kural": [
+     0,
+     1,
+     3,
+     23,
+     26,
+     29,
+     30,
+     31,
+     32
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": "İ",
@@ -539,7 +698,34 @@
      "cutoff_ref": null,
      "cutoff": null,
      "instead": null
-    }
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     6,
+     8,
+     25,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    },
    {
     "code": "J",
@@ -591,7 +777,34 @@
      "cutoff_ref": null,
      "cutoff": null,
      "instead": null
-    }
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     6,
+     8,
+     25,
+     33,
+     34,
+     35,
+     36,
+     37,
+     40,
+     41,
+     42,
+     43
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    }
   ],
   "general_conditions": [
@@ -599,16 +812,771 @@
    "Son başvuru tarihi itibarıyla başvurulan pozisyon için özel şartlarda belirtilen öğrenim şartını sağlamak.",
    "Yurt dışındaki yükseköğretim kurumlarından mezun olunmuşsa denkliği YÖK tarafından tanınmış diploma veya geçici mezuniyet belgesine sahip olmak.",
    "KPSS puanı esas alınan pozisyonlar için ÖSYM tarafından 2026 yılında yapılan KPSS (B Grubu) sınavına girmiş olmak; lisans için P3, ön lisans için P93, ortaöğretim için P94 puan türünden pozisyon için belirlenen asgari puanı almış olmak.",
-   "Tüm unvanlar için son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak."
+   "Tüm unvanlar için son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
   ],
-  "notes": "Toplam 15 pozisyon: Mimar (2), Şehir Plancısı (2) ve Makine Mühendisi için KPSS puanı aranmaz (sadece mesleki deneyim belgesi); diğerleri KPSS esaslıdır. Görev yeri ilanda ayrıca belirtilmemiştir (Kapadokya Alan Başkanlığı, Nevşehir). Mesleki deneyimde kamuda çalışanlar için kamu hizmet belgesi kabul edilir; deneyim için sektör HEPSI olarak işaretlendi. Başvuru bitiş saati belirtilmemiştir; yaş sınırı son başvuru tarihi itibarıyla sayılır."
+  "notes": "Toplam 15 pozisyon: Mimar (2), Şehir Plancısı (2) ve Makine Mühendisi için KPSS puanı aranmaz (sadece mesleki deneyim belgesi); diğerleri KPSS esaslıdır. Görev yeri ilanda ayrıca belirtilmemiştir (Kapadokya Alan Başkanlığı, Nevşehir). Mesleki deneyimde kamuda çalışanlar için kamu hizmet belgesi kabul edilir; deneyim için sektör HEPSI olarak işaretlendi. Başvuru bitiş saati belirtilmemiştir; yaş sınırı son başvuru tarihi itibarıyla sayılır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "Devlet memurluğuna girişteki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmama, belirli suçlardan mahkûm olmama, askerlikle ilişiği bulunmama gibi) taşımak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Öğrenim şartının son başvuru tarihi olan 11/01/2027 itibarıyla sağlanmış olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Yurt dışındaki yükseköğretim kurumlarından mezun olanların diploma veya geçici mezuniyet belgesinin denkliği YÖK tarafından tanınmış olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "yas",
+     "metin": "Son başvuru tarihi olan 11/01/2027 itibarıyla 35 yaşını doldurmamış olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 34,
+        "gun": "son_gun"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS (B Grubu) P3 puan türünden en az 70 puan almış olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Mimarlık alanında, Mimar (2161.01) meslek koduyla en az 3 yıl (fiilî 1.080 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Mimar"
+        ],
+        "en_az": 1080,
+        "isler": [
+         "diger"
+        ],
+        "kodlar": [
+         "2161.01"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "İstenen mesleki deneyim süresinin tamamı mezuniyet tarihinden sonra kazanılmış olmalıdır; mezuniyetten önceki çalışmalar sayılmaz.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Arazi ve şantiye şartlarında çalışmaya engel bir durumu bulunmamak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini yapmasına engel olabilecek hastalık ve benzeri bir durumu bulunmamak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Lisans düzeyinde Mimarlık programından mezun olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Mimarlık"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Mimarlık alanında, Mimar (2161.01) meslek koduyla en az 5 yıl (fiilî 1.800 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Mimar"
+        ],
+        "en_az": 1800,
+        "isler": [
+         "diger"
+        ],
+        "kodlar": [
+         "2161.01"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Şehir ve bölge planlama alanında, Şehir (Kent) Plancısı (2164.01) meslek koduyla en az 3 yıl (fiilî 1.080 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Şehir (Kent) Plancısı"
+        ],
+        "en_az": 1080,
+        "isler": [
+         "diger"
+        ],
+        "kodlar": [
+         "2164.01"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Lisans düzeyinde Şehir ve Bölge Planlama programından mezun olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Şehir ve Bölge Planlama"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Şehir ve bölge planlama alanında, Şehir (Kent) Plancısı (2164.01) meslek koduyla en az 5 yıl (fiilî 1.800 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Şehir (Kent) Plancısı"
+        ],
+        "en_az": 1800,
+        "isler": [
+         "diger"
+        ],
+        "kodlar": [
+         "2164.01"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "İnşaat mühendisliği alanında, 2142.04, 2142.02 veya 2142.08 meslek kodlarıyla en az 3 yıl (fiilî 1.080 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "İnşaat Mühendisi",
+         "İnşaat Mühendisi-Bina",
+         "İnşaat Mühendisi-Sıhhi Tesisler"
+        ],
+        "en_az": 1080,
+        "isler": [
+         "insaat",
+         "diger"
+        ],
+        "kodlar": [
+         "2142.04",
+         "2142.02",
+         "2142.08"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Lisans düzeyinde İnşaat Mühendisliği programından mezun olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İnşaat Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Makine mühendisliği alanında, 2144.06, 2144.18, 2144.01 veya 2144.08 meslek kodlarıyla en az 5 yıl (fiilî 1.800 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Makine Mühendisi",
+         "Makine Yüksek Mühendisi",
+         "Makine ve İmalat Mühendisi",
+         "Makine ve Teçhizat Mühendisi"
+        ],
+        "en_az": 1800,
+        "isler": [
+         "diger"
+        ],
+        "kodlar": [
+         "2144.06",
+         "2144.18",
+         "2144.01",
+         "2144.08"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Lisans düzeyinde Makine Mühendisliği programından mezun olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Makine Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Avukatlık alanında, Avukat (2611.02) meslek koduyla en az 3 yıl (fiilî 1.080 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Avukat"
+        ],
+        "en_az": 1080,
+        "isler": [
+         "diger"
+        ],
+        "kodlar": [
+         "2611.02"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Avukatlık ruhsatnamesine sahip olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Avukatlık ruhsatnamesi"
+        ],
+        "kimlik": [
+         [
+          "avukatlik"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Lisans düzeyinde eğitim veren Hukuk Fakültesinden mezun olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Hukuk"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS (B Grubu) P93 puan türünden en az 70 puan almış olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 70,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Ön lisans düzeyinde Büro Yönetimi ve Yönetici Asistanlığı programından mezun olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Büro Yönetimi ve Yönetici Asistanlığı"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS (B Grubu) P94 puan türünden en az 60 puan almış olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 60,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ehliyet",
+     "metin": "Son başvuru tarihi olan 11/01/2027 itibarıyla en az 3 yıllık D sınıfı sürücü belgesine sahip olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "D"
+        ],
+        "en_az": 3,
+        "gun": "son_gun"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Vardiyalı çalışma sisteminde görev yapmasına engel bir durumu bulunmamak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Lise veya dengi okul mezunu olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "her": true,
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Aşçılık ve yemek hizmetleri alanında, aşçı, aşçıbaşı veya aşçı yardımcısı gibi kabul edilen meslek kodlarıyla en az 3 yıl (fiilî 1.080 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Aşçı",
+         "Aşçı (Özel Hizmet)",
+         "Aşçı (Yöresel Mutfak)",
+         "Aşçıbaşı",
+         "Aşçıbaşı Yardımcısı",
+         "Aşçı Yardımcısı",
+         "Diğer Aşçılar",
+         "Tabldot Aşçısı",
+         "Sıcak Mutfak Aşçısı",
+         "Soğuk Mutfak Aşçısı"
+        ],
+        "en_az": 1080,
+        "isler": [
+         "asci"
+        ],
+        "kodlar": [
+         "5120.10",
+         "5120.03",
+         "5120.13",
+         "3434.01",
+         "3434.05",
+         "5120.22",
+         "5120.04",
+         "5120.08",
+         "5120.06",
+         "5120.07"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Millî Eğitim Bakanlığı onaylı aşçılık sertifikası, 3308 sayılı Kanuna göre alınmış aşçılık ustalık belgesi veya Mesleki Yeterlilik Kurumu (MYK) onaylı aşçılık belgesinden birine sahip olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Millî Eğitim Bakanlığı onaylı Aşçılık Sertifikası",
+         "Aşçılık Ustalık Belgesi",
+         "Mesleki Yeterlilik Kurumu (MYK) onaylı Aşçılık Belgesi"
+        ],
+        "kimlik": [
+         [
+          "ascilik"
+         ],
+         [
+          "ustalik?"
+         ],
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Millî Eğitim Bakanlığı (MEB) onaylı Hijyen Eğitimi Belgesine sahip olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Millî Eğitim Bakanlığı (MEB) onaylı Hijyen Eğitimi Belgesi"
+        ],
+        "kimlik": [
+         [
+          "hijyen"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Hijyen Eğitimi Belgesinin e-Devlet üzerinden sorgulanabilir olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yardımcı hizmetler, temizlik veya yemekhane servisi alanında, kabul edilen meslek kodlarıyla en az 3 yıl (fiilî 1.080 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Destek Personeli (Yardımcı Hizmetler)",
+         "Hizmetli (Kamu Kuruluşları)",
+         "Temizlik Görevlisi",
+         "Genel Alan Temizleme Görevlisi/Meydancı",
+         "Beden İşçisi (Temizlik)",
+         "Beden İşçisi (Genel)",
+         "Yemek Dağıtım Elemanı (Kepçeci)",
+         "Yemekhane İşçisi",
+         "Yemekhane Servis İşçisi",
+         "Aşçı Yamağı (Çırağı)"
+        ],
+        "en_az": 1080,
+        "isler": [
+         "temizlik",
+         "garson",
+         "asci"
+        ],
+        "kodlar": [
+         "9112.01",
+         "9112.04",
+         "9112.06",
+         "9112.12",
+         "9622.01",
+         "9622.02",
+         "9412.05",
+         "9412.10",
+         "9412.09",
+         "9412.01"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Her türlü temizlik, taşıma ve servis hizmetini yapmasına engel olabilecek hastalık ve benzeri bir durumu bulunmamak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS (B Grubu) P93 puan türünden en az 60 puan almış olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 60,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Koruma ve güvenlik hizmetleri alanında, kabul edilen güvenlik meslek kodlarıyla en az 3 yıl (fiilî 1.080 gün) mesleki deneyim sahibi olmak gerekir; kamuda çalışanlar bunu kamu hizmet belgesiyle gösterebilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Özel Güvenlik Görevlisi (Silahlı)",
+         "Özel Güvenlik Görevlisi (Silahsız)",
+         "Özel Güvenlik ve Koruma Meslek Elemanı",
+         "Koruyucu Güvenlik Memuru",
+         "Diğer Koruyucu Güvenlik Elemanları",
+         "Güvenlik Amiri/Sorumlusu"
+        ],
+        "en_az": 1080,
+        "isler": [
+         "guvenlik"
+        ],
+        "kodlar": [
+         "5414.09",
+         "5414.11",
+         "5414.12",
+         "5412.02",
+         "5419.03",
+         "5414.17"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Silahlı veya silahsız Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Silahlı özel güvenlik görevlisi kimlik kartı",
+         "Silahsız özel güvenlik görevlisi kimlik kartı"
+        ],
+        "kimlik": [
+         [
+          "ogg_silahli"
+         ],
+         [
+          "ogg"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Özel Güvenlik Görevlisi Kimlik Kartının geçerlilik süresi son başvuru tarihi olan 11/01/2027 itibarıyla dolmamış olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun'un özel güvenlik görevlileri için aradığı koşulları (vatandaşlık, belirli suçlardan mahkûm olmama, göreve engel sağlık sorunu bulunmama gibi) taşımak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Bu pozisyona yalnızca erkek adaylar başvurabilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Boyun en az 170 cm olması gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "boy",
+        "en_az": 170
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Kilo, boyun santimetre cinsinden son iki rakamının en çok 13 kg altında ve en çok 15 kg üstünde olmalıdır (örneğin 170 cm için 57-85 kg, 160 cm için 47-75 kg).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kilo_farki",
+        "en_az": -13,
+        "en_cok": 15
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Ön lisans düzeyinde Özel Güvenlik ve Koruma programından mezun olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Özel Güvenlik ve Koruma"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Bu pozisyona yalnızca kadın adaylar başvurabilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Boyun en az 160 cm olması gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "boy",
+        "en_az": 160
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-20T21:02:40Z",
  "sozluk": {
-  "tarih": "2026-12-21",
+  "tarih": "2026-12-25",
   "cevrilen_satir": 1,
   "geri_donulen": [],
-  "olu": []
- },
- "okuyucu_read_at": "2026-12-20T21:02:40Z"
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinin birinci fıkrasının (A) bendindeki (3) numaralı alt bent dışındaki genel şartları taşımak.",
+   "Son başvuru tarihi itibarıyla başvurulan pozisyon için özel şartlarda belirtilen öğrenim şartını sağlamak.",
+   "Yurt dışındaki yükseköğretim kurumlarından mezun olunmuşsa denkliği YÖK tarafından tanınmış diploma veya geçici mezuniyet belgesine sahip olmak.",
+   "KPSS puanı esas alınan pozisyonlar için ÖSYM tarafından 2026 yılında yapılan KPSS (B Grubu) sınavına girmiş olmak; lisans için P3, ön lisans için P93, ortaöğretim için P94 puan türünden pozisyon için belirlenen asgari puanı almış olmak.",
+   "Tüm unvanlar için son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak."
+  ],
+  "genel_iz": "e3f774ca1496"
+ }
 }

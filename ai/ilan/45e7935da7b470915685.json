@@ -4,7 +4,7 @@
  "institution": "HAZİNE VE MALİYE BAKANLIĞI",
  "title": "6 HAZİNE VE MALİYE MÜFETTİŞ YARDIMCISI ALACAKTIR",
  "range": "4 Ocak - 15 Ocak",
- "read_at": "2026-12-18T13:16:50Z",
+ "read_at": "2026-12-25T16:05:23Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 6,
@@ -46,7 +46,17 @@
      "2025 veya 2026 yıllarında yapılan KPSS sonuçlarına göre KPSSP48 puan türünden en az 80 puan almış olmak.",
      "Daha önce giriş sınavına katılmamış veya en fazla iki kez katılmış olmak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
    }
   ],
   "general_conditions": [
@@ -55,9 +65,113 @@
    "Giriş sınavının yazılı aşamasının yapıldığı yılın Ocak ayının birinci günü (1 Ocak 2027) itibarıyla 35 yaşını doldurmamış olmak (01/01/1992 tarihinde veya sonrasında doğmuş olmak).",
    "Daha önce giriş sınavına katılmamış veya en fazla iki kez katılmış olmak.",
    "Sağlıkla ilgili olarak görevini devamlı yapmaya engel bir durumu olmamak.",
+   "Erkek adaylar için askerlikle ilişiği olmamak.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
+  ],
+  "notes": "KPSS puanının 2025 veya 2026 yılından olması gerekir; şemadaki tek kpss_year alanı bu yüzden null bırakıldı. Başvuru sonrası başvuru puanına göre en yüksek ilk 120 aday (eşit puanlılar dahil) yazılı sınava çağrılır. Yazılı sınav 10 Nisan 2027'de Ankara'da yapılacaktır. Başvuru 04 Ocak 2027 saat 08.30'da başlar. Bakanlık başarılı aday sayısı az olursa daha az müfettiş yardımcısı alabilir.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, memuriyete engel mahkûmiyeti bulunmamak gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2025 veya 2026 yıllarında yapılan KPSS'de P48 puan türünden 80 ve üzerinde puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P48"
+        ],
+        "en_az": 80,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "1 Ocak 2027 itibarıyla 35 yaşını doldurmamış olmak (01/01/1992 tarihinde veya bu tarihten sonra doğmuş olmak).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Hazine ve Maliye Müfettiş Yardımcılığı giriş sınavına daha önce hiç katılmamış veya en fazla iki kez katılmış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Sağlıkla ilgili olarak görevini devamlı yapmaya engel bir durumu olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerlikle ilişiği olmamak (askerliğini yapmış, muaf ya da tecilli olmak).",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu 4 Ocak 2027 saat 08.30 ile 15 Ocak 2027 saat 23.59 arasında Kariyer Kapısı Platformu (e-Devlet) üzerinden, istenen belgeleri yükleyerek eksiksiz tamamlamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık lisans eğitimi veren iktisat, siyasal bilgiler, işletme, iktisadi ve idari bilimler fakültelerinden ya da bunlara denkliği YÖK tarafından kabul edilen yurt içi veya yurt dışındaki öğretim kurumlarından birini bitirmiş olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İktisat Fakültesi",
+         "Siyasal Bilgiler Fakültesi",
+         "İşletme Fakültesi",
+         "İktisadi ve İdari Bilimler Fakültesi"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-25",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesindeki genel şartları taşımak.",
+   "2025 veya 2026 yıllarında yapılan KPSS sonuçlarına göre KPSSP48 puan türünden en az 80 puan almış olmak.",
+   "Giriş sınavının yazılı aşamasının yapıldığı yılın Ocak ayının birinci günü (1 Ocak 2027) itibarıyla 35 yaşını doldurmamış olmak (01/01/1992 tarihinde veya sonrasında doğmuş olmak).",
+   "Daha önce giriş sınavına katılmamış veya en fazla iki kez katılmış olmak.",
+   "Sağlıkla ilgili olarak görevini devamlı yapmaya engel bir durumu olmamak.",
    "Erkek adaylar için askerlikle ilişiği olmamak."
   ],
-  "notes": "KPSS puanının 2025 veya 2026 yılından olması gerekir; şemadaki tek kpss_year alanı bu yüzden null bırakıldı. Başvuru sonrası başvuru puanına göre en yüksek ilk 120 aday (eşit puanlılar dahil) yazılı sınava çağrılır. Yazılı sınav 10 Nisan 2027'de Ankara'da yapılacaktır. Başvuru 04 Ocak 2027 saat 08.30'da başlar. Bakanlık başarılı aday sayısı az olursa daha az müfettiş yardımcısı alabilir."
+  "genel_iz": "63b001558644"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-12-18T13:16:50Z"
 }

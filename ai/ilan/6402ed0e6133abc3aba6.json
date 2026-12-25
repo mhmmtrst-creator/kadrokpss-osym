@@ -4,7 +4,7 @@
  "institution": "İÇİŞLERİ BAKANLIĞI",
  "title": "10 İL PLANLAMA UZMAN YARDIMCISI ALACAK",
  "range": "26 Mart - 2 Nisan",
- "read_at": "2026-12-24T21:10:59Z",
+ "read_at": "2026-12-25T16:05:24Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 20,
@@ -103,7 +103,14 @@
     "age_ref_date": "2027-01-01",
     "license_classes": [],
     "other_conditions": [],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
    },
    {
     "code": null,
@@ -151,6 +158,13 @@
     "license_classes": [],
     "other_conditions": [],
     "experience": null,
+    "kural": [
+     0,
+     1,
+     3,
+     5,
+     6
+    ],
     "departments_ilan": [
      "Hukuk Fakültesi"
     ],
@@ -170,16 +184,131 @@
    "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinin (A) fıkrasında sayılan şartları taşımak.",
    "Bakanlıkça talep edilen bölümlerden veya bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içi ve yurt dışındaki öğrenim kurumlarından birini bitirmiş olmak.",
    "Giriş (sözlü) sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 tarihinden sonra doğanlar).",
-   "2025-2026 yıllarına ait KPSS'den istenilen puan türünden en az 70 puan almış olmak."
+   "2025-2026 yıllarına ait KPSS'den istenilen puan türünden en az 70 puan almış olmak.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
   ],
-  "notes": "İlan başlığında 10 kadro yazıyor, ancak ilan metni ve Ek-1 tablosu 20 kadro gösteriyor; 20 esas alındı. Tablo başlığında 'KPSSP33' yazıyor, P33 olarak alındı. KPSS yılı '2025-2026' olarak yazıldığı için kpss_year boş bırakıldı. Giriş (sözlü) sınavı 06-07 Mayıs 2027 tarihlerinde Ankara'da yapılacak; yaş sınırı için 01.01.2027 esas alındı."
+  "notes": "İlan başlığında 10 kadro yazıyor, ancak ilan metni ve Ek-1 tablosu 20 kadro gösteriyor; 20 esas alındı. Tablo başlığında 'KPSSP33' yazıyor, P33 olarak alındı. KPSS yılı '2025-2026' olarak yazıldığı için kpss_year boş bırakıldı. Giriş (sözlü) sınavı 06-07 Mayıs 2027 tarihlerinde Ankara'da yapılacak; yaş sınırı için 01.01.2027 esas alındı.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesinin (A) fıkrasındaki genel memurluk şartlarını taşımak (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak, askerlikle ilişiği bulunmamak, göreve engel sağlık sorunu olmamak gibi).",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "yas",
+     "metin": "1 Ocak 2027 itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 tarihinden sonra doğmuş olmak).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-02"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2025 veya 2026 yılı KPSS'den P33 puan türünde en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P33"
+        ],
+        "en_az": 70,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu 26 Mart – 2 Nisan 2027 tarihleri arasında, son gün saat 16.00'ya kadar e-Devlet üzerinden eksiksiz tamamlamak ve istenen belgeleri sisteme yüklemek; posta ile veya şahsen başvuru kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Siyasal Bilgiler, İktisat, İşletme veya İktisadi ve İdari Bilimler Fakültesinden ya da denkliği Yükseköğretim Kurulunca kabul edilen yurt içi veya yurt dışı bir öğrenim kurumundan lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Siyasal Bilgiler Fakültesi",
+         "İktisat Fakültesi",
+         "İşletme Fakültesi",
+         "İktisadi ve İdari Bilimler Fakültesi"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2025 veya 2026 yılı KPSS'den P4 puan türünde en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P4"
+        ],
+        "en_az": 70,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Hukuk Fakültesinden ya da denkliği Yükseköğretim Kurulunca kabul edilen yurt içi veya yurt dışı bir öğrenim kurumundan lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Hukuk"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-24T21:10:59Z",
  "sozluk": {
   "tarih": "2026-12-25",
   "cevrilen_satir": 1,
   "geri_donulen": [],
-  "olu": []
- },
- "okuyucu_read_at": "2026-12-24T21:10:59Z"
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinin (A) fıkrasında sayılan şartları taşımak.",
+   "Bakanlıkça talep edilen bölümlerden veya bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içi ve yurt dışındaki öğrenim kurumlarından birini bitirmiş olmak.",
+   "Giriş (sözlü) sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 tarihinden sonra doğanlar).",
+   "2025-2026 yıllarına ait KPSS'den istenilen puan türünden en az 70 puan almış olmak."
+  ],
+  "genel_iz": "6e8aad18c44c"
+ }
 }

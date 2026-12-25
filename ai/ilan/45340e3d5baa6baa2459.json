@@ -4,7 +4,7 @@
  "institution": "SAĞLIK BAKANLIĞI",
  "title": "35 MÜFETTİŞ YARDIMCISI ALACAK",
  "range": "21 Aralık - 31 Aralık",
- "read_at": "2026-12-18T04:45:11Z",
+ "read_at": "2026-12-25T16:05:23Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 35,
@@ -40,6 +40,16 @@
     "license_classes": [],
     "other_conditions": [
      "Bu fakültelere denkliği yetkili makamlarca kabul edilmiş yurt içi veya yurt dışındaki en az lisans düzeyindeki öğretim kurumlarından mezun olmak da yeterlidir."
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
     ]
    },
    {
@@ -67,6 +77,16 @@
     "other_conditions": [
      "Hukuk Fakültesine denkliği yetkili makamlarca kabul edilmiş yurt içi veya yurt dışındaki en az lisans düzeyindeki öğretim kurumlarından mezun olmak da yeterlidir."
     ],
+    "kural": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9
+    ],
     "departments_ilan": [
      "Hukuk Fakültesi"
     ],
@@ -89,16 +109,147 @@
    "Sağlık durumu bakımından yurdun her yerinde görev ve yolculuk yapmaya elverişli olmak.",
    "Müfettişlik görevini yapmasına engel olabilecek herhangi bir hastalığı veya engeli olmamak.",
    "Birden fazla fakülte/bölüm mezunu olan adaylar sadece bir bölüm için başvurabilir.",
-   "Yarışma sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01/01/1992 veya sonrası doğumlu)."
+   "Yarışma sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01/01/1992 veya sonrası doğumlu).",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
   ],
-  "notes": "KPSS puan türü tabloda I. Grup için KPSSP48, II. Grup için KPSSP4 olarak verilmiştir; metinde 'puan türlerinin herhangi birinden' ifadesi geçse de tabloda her grup için tek puan türü vardır. KPSS yılı belirtilmemiştir. Gruplar arası kontenjan değişikliği yetkisi Sınav Komisyonundadır. Başvuru Kariyer Kapısı üzerinden yapılır."
+  "notes": "KPSS puan türü tabloda I. Grup için KPSSP48, II. Grup için KPSSP4 olarak verilmiştir; metinde 'puan türlerinin herhangi birinden' ifadesi geçse de tabloda her grup için tek puan türü vardır. KPSS yılı belirtilmemiştir. Gruplar arası kontenjan değişikliği yetkisi Sınav Komisyonundadır. Başvuru Kariyer Kapısı üzerinden yapılır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesindeki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, mahkûmiyet bulunmaması gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "yas",
+     "metin": "01/01/1992 tarihinde veya bu tarihten sonra doğmuş olmak (sınavın yapıldığı yılın 1 Ocak günü itibarıyla 35 yaşını doldurmamış olmak).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "KPSS P48 puan türünden en az 80 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P48"
+        ],
+        "en_az": 80
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "KPSS puanının son başvuru tarihi olan 31 Aralık 2026 itibarıyla geçerliliğinin devam ediyor olması.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Adli sicili yönünden müfettişliğe engel hali bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Sağlık durumu yurdun her yerinde görev ve yolculuk yapmaya elverişli olmak, müfettişlik görevini yapmasına engel olabilecek bir hastalığı veya engeli olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Birden fazla fakülte veya bölüm mezunu olan adaylar yalnızca bir bölüm için başvurabilir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "İktisadi ve idari bilimler, siyasal bilgiler, iktisat veya işletme fakültelerinden ya da bunlara denkliği yetkili makamlarca kabul edilmiş yurt içi veya yurt dışı öğretim kurumlarından en az lisans düzeyinde mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İktisadi ve İdari Bilimler Fakültesi",
+         "Siyasal Bilgiler Fakültesi",
+         "İktisat Fakültesi",
+         "İşletme Fakültesi"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "KPSS P4 puan türünden en az 80 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P4"
+        ],
+        "en_az": 80
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Hukuk fakültesinden ya da buna denkliği yetkili makamlarca kabul edilmiş yurt içi veya yurt dışı öğretim kurumlarından en az lisans düzeyinde mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Hukuk"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-11-30T07:46:16Z",
  "sozluk": {
-  "tarih": "2026-12-18",
+  "tarih": "2026-12-25",
   "cevrilen_satir": 1,
   "geri_donulen": [],
-  "olu": []
- },
- "okuyucu_read_at": "2026-11-30T07:46:16Z"
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinde belirtilen genel şartları taşımak.",
+   "Son başvuru tarihi itibarıyla geçerliliği devam eden KPSS'den, tabloda belirtilen puan türünden en az 80 puana sahip olmak.",
+   "Adli sicili yönünden Müfettişliğe engel hali bulunmamak.",
+   "Sağlık durumu bakımından yurdun her yerinde görev ve yolculuk yapmaya elverişli olmak.",
+   "Müfettişlik görevini yapmasına engel olabilecek herhangi bir hastalığı veya engeli olmamak.",
+   "Birden fazla fakülte/bölüm mezunu olan adaylar sadece bir bölüm için başvurabilir.",
+   "Yarışma sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01/01/1992 veya sonrası doğumlu)."
+  ],
+  "genel_iz": "e719ed3a114d"
+ }
 }
