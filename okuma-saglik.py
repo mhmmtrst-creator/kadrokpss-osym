@@ -5,11 +5,14 @@ Okuyucu (yapay_zeka/okuyucu.py) durumunu ai/saglik.json'a yazar; bu betik:
 - push (ai/saglik.json değişti): okuma "bozuk"a yeni döndüyse hata verir, hatanın metniyle;
 - schedule (2 saatte bir): Mac'in nabzı 4 saatten eskiyse (Mac kapalı, internetsiz ya da GitHub'a ulaşamıyor) ilk fark
   edildiğinde bir kez hata verir; sorun sürerse her sabah (06-07 UTC, Türkiye'de 09-10) bir kez daha hatırlatır.
-Dosyadaki "uyarilar" (2026-12-15: asıl ilanı seçilemeyen süre uzatım ilanları) ve "denetim" (denetim durdu) her çalışmada
+- push: bir ilanın okuması durduğu halde şartları kural olarak yazılamadıysa ("kural", kural_is.unruled; 2026-12-26) o ilan için bir kez
+  hata verir: telefonlar onu eski yolundan değerlendirir, bakılması gerekir.
+Dosyadaki "uyarilar" (2026-12-15: asıl ilanı seçilemeyen süre uzatım ilanları), "kural", "sinama" (yayından önceki deneme yapılamıyor) ve "denetim" (denetim durdu) her çalışmada
 uyarı olarak yazılır; e-posta göndermez, işi hata vermez.
 """
 import json
 import os
+import re
 import subprocess
 import sys
 from datetime import datetime, timezone
@@ -49,12 +52,19 @@ def previous() -> dict:
     return load(p.stdout) if p.returncode == 0 else {}
 
 
+def ruleless(h: dict) -> set:
+    """Şartları yazılamayan ilanların kimlikleri ("KURUM (a1b2c3d4): neden; …")."""
+    return set(re.findall(r"\((\w{8})\):", str(h.get("kural") or "")))
+
+
 cur = load(open(PATH, encoding="utf-8").read()) if os.path.exists(PATH) else {}
 problems = []
 error = f"{cur.get('hata') or 'hata metni yok'} (ilk hata: {cur.get('hata_baslangici') or '?'} UTC)"
 if os.environ.get("EVENT") == "push":
     if cur.get("durum") == "bozuk" and previous().get("durum") != "bozuk":
         problems.append(("Mac ilanları okuyamıyor", error))
+    if ruleless(cur) - ruleless(previous()):
+        problems.append(("Şartları yazılamayan ilan var", cur["kural"]))
 else:
     age = hours_since(cur.get("nabiz", ""))
     morning = NOW.hour in (6, 7)
@@ -65,7 +75,7 @@ else:
                              f" ulaşamıyor olabilir. Son başarılı okuma: {cur.get('son_okuma') or '?'} UTC"))
     elif cur.get("durum") == "bozuk" and morning:
         problems.append(("Mac hâlâ ilanları okuyamıyor", error))
-for text in [*(cur.get("uyarilar") or []), *([cur["denetim"]] if cur.get("denetim") else [])]:
+for text in [*(cur.get("uyarilar") or []), *(cur[k] for k in ("kural", "sinama", "denetim") if cur.get(k))]:
     print(f"::warning title=Mac okumasında elle bakılacak durum::{text}")
 for title, text in problems:
     print(f"::error title={title}::{text}")

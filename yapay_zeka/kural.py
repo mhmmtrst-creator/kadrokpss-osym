@@ -130,7 +130,7 @@ def request_params(rec: dict, content: list, model: str = None) -> dict:
     """content: ilk okumanın gönderdiği belge parçaları (okuyucu.request_params'ın belgeleri, son metin hariç)."""
     ask = (f"Kurum: {rec['institution']}\nİlan başlığı: {rec['title']}\nBaşvuru: {rec.get('range') or ''}\n\nKadrolar:\n{posts_text(rec)}\n\n"
            "Belgeyi baştan oku, her kadronun bütün şartlarını kurallara göre yaz.")
-    return {"model": model or MODEL, "max_tokens": 64000,
+    return {"model": model or MODEL, "max_tokens": 128000,
             "system": [{"type": "text", "text": SYSTEM, "cache_control": {"type": "ephemeral"}}],
             "output_config": {"effort": "high", "format": {"type": "json_schema", "schema": SCHEMA}},
             "messages": [{"role": "user", "content": list(content) + [{"type": "text", "text": ask}]}]}
@@ -1556,7 +1556,7 @@ class Witness:
 
     def __init__(self, clean: dict, posts: list):
         self.sartlar = {s["id"]: s for s in clean["sartlar"]}
-        self.rows = {i: clean["kadrolar"].get(i) for i, p in enumerate(posts) if p.get("kural")}
+        self.rows = {i: clean["kadrolar"].get(i) for i, p in enumerate(posts) if p.get("kural") or p.get("kural_denendi")}
 
     def of(self, i: int) -> list:
         return [self.sartlar[k] for k in self.rows.get(i) or [] if k in self.sartlar]

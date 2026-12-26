@@ -18,6 +18,7 @@ import time
 import duzeltme
 import kural
 import okuyucu
+import sinama
 import sozluk
 
 DIR = okuyucu.OUT / "kural"
@@ -73,6 +74,7 @@ def stripped(rec: dict) -> dict:
             if isinstance(p, dict):
                 p.pop("kural", None)
                 p.pop("okul", None)     # kural.NO_SCHOOL yazar
+                p.pop("kural_denendi", None)    # sinama.settled yazar
     return rec
 
 
@@ -187,8 +189,9 @@ def bound(rec: dict, a: dict | None, d=None, table: dict = None, fixes: list = (
     return (new if box["kurallar"]["sartlar"] else bare), apart + w1 + w2
 
 
-def bind(d=None, table: dict = None, dry: bool = False) -> tuple:
-    """Bütün okumalar: (değişenlerin kimlikleri, {kimlik: uyarılar}). Değişen okuma yeni read_at alır; telefon onu öyle indirir."""
+def bind(d=None, table: dict = None, dry: bool = False, tested: dict = None, untested: list = None) -> tuple:
+    """Bütün okumalar: (değişenlerin kimlikleri, {kimlik: uyarılar}). Değişen okuma yeni read_at alır; telefon onu öyle indirir.
+    tested: sınamanın kararları (sinama.load); içeriği henüz denenmemiş okumalar untested'a eklenir."""
     changed, told, recs = [], {}, {}
     for f in sorted(okuyucu.RESULTS.glob("*.json")) if okuyucu.RESULTS.exists() else []:
         try:
@@ -207,6 +210,8 @@ def bind(d=None, table: dict = None, dry: bool = False) -> tuple:
             new, warn = bound(rec, answer(f.stem), d, table, [(lid, bare[lid], answer(lid), hit) for lid, hit in fixes.get(f.stem, [])])
             # Kurallarla birlikte tanık da geldi ya da gitti: cümle çevirisi (kalip.py 11-13) aynı yazımda yenilenir, telefon okumayı bir kez indirir.
             new = d and sozluk.translate(new, d) or new
+            if tested is not None and rec.get("id") == f.stem:
+                new = sinama.settled(new, tested, [] if untested is None else untested)
         except Exception as e:  # noqa: BLE001 - bir okumanın hatası ötekileri durdurmaz, o okuma olduğu gibi kalır
             told[f.stem] = [f"derlenemedi: {type(e).__name__}: {e}"[:200]]
             continue
@@ -229,6 +234,30 @@ def bind(d=None, table: dict = None, dry: bool = False) -> tuple:
     return changed, told
 
 
+def unruled(listings: list, s: dict, tested: dict, told: dict) -> str:
+    """Portaldaki açık ilanlardan okuması üç saati geçtiği halde bir kadrosu bile kuralsız duranlar, nedeniyle; yoksa boş. Telefon o kadroyu
+    eski yolundan değerlendirir: sonucu yanlış değildir ama kimsenin haberi olmadan sürmesin. Elle yazılmış okumalar sayılmaz."""
+    out, now = [], dt.datetime.now(dt.timezone.utc)
+    for l in listings:
+        rec = okuyucu.stored(l["id"])
+        if not rec or not isinstance(rec.get("result"), dict) or rec.get("korunsun"):
+            continue
+        rows = [p for p in posts(rec) if isinstance(p, dict)]
+        left, why = sum(not p.get("kural") for p in rows), why_not(rec, l["id"], s)
+        try:
+            age = (now - dt.datetime.fromisoformat((rec.get("okuyucu_read_at") or rec["read_at"]).replace("Z", "+00:00"))).total_seconds() / 3600
+        except (KeyError, TypeError, ValueError):
+            age = 99
+        if not left or age < 3 or why == "başvurusu bitmiş":
+            continue
+        if ((tested.get("ilanlar") or {}).get(l["id"]) or {}).get("kuralsiz"):
+            why = "örnek kişilerle denemede bulgu çıktı"
+        elif why == "kuralları var":
+            why = next((w[:160] for w in told.get(l["id"]) or [] if "kuralsız" in w or "yazılmayan" in w or "derlenemedi" in w), "kurallar bağlanmadı")
+        out.append(f"{l['institution']} ({l['id'][:8]}): {left}/{len(rows)} kadro, {why or 'gönderilemedi'}")
+    return "; ".join(sorted(out))[:900]
+
+
 def step(client, listings: list, metas: dict) -> bool:
     """Okuyucunun her çalıştırmasındaki iş; okuma dosyası değiştiyse True (ai/liste.json yeniden yazılmalı). Hata yükseltmez."""
     if not kural.KURAL:
@@ -247,8 +276,13 @@ def step(client, listings: list, metas: dict) -> bool:
         d, why = sozluk.load()
         if d is None:
             raise ValueError(why)
-        changed, told = bind(d, sozluk.twins())
+        tested, untested = sinama.load(DIR), []
+        changed, told = bind(d, sozluk.twins(), tested=tested, untested=untested)
+        if sinama.step(DIR, untested, tested, d):        # yayından önce örnek kişilerle: bulgusu olan kadro kuralsız gider
+            changed += bind(d, sozluk.twins(), tested=tested)[0]
         okuyucu.write_atomic(DIR / "uyarilar.json", json.dumps(told, ensure_ascii=False, indent=1, sort_keys=True))
+        okuyucu.note_health("sinama", sinama.trouble(tested))
+        okuyucu.note_health("kural", unruled(listings, s, tested, told))      # GitHub yeni çıkan ilanı bir kez e-postayla bildirir (okuma-saglik.py)
         if changed:
             print(f"Kural: {len(changed)} okumanın kuralları yazıldı, {len(told)} okumada uyarı var")
         return bool(changed)

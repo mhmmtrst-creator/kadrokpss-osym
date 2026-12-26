@@ -1,4 +1,5 @@
 """kural_is.py testleri: python -I yapay_zeka/test_kural_is.py. Ağa çıkmaz; istemci sahtedir, dosyalar geçici klasördedir."""
+import datetime as dt
 import json
 import sys
 import tempfile
@@ -11,6 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import kural  # noqa: E402
 import kural_is  # noqa: E402
 import okuyucu  # noqa: E402
+import sinama  # noqa: E402
 import sozluk  # noqa: E402
 
 LID = "0123456789abcdef0123"
@@ -62,8 +64,9 @@ class Job(unittest.TestCase):
         root = Path(tmp.name)
         (root / "ilan").mkdir()
         web = mock.Mock()
-        for target, name, value in ((okuyucu, "RESULTS", root / "ilan"), (kural_is, "DIR", root / "kural"), (kural_is, "STATE", root / "kural/durum.json"),
-                                    (okuyucu, "opener", lambda: web), (kural, "documents", lambda *_: [{"type": "document", "source": {"data": "x"}}]), (kural, "KURAL", True), (kural_is, "PAUSE", 0), (kural_is, "POLL", 0)):
+        for target, name, value in ((okuyucu, "RESULTS", root / "ilan"), (kural_is, "DIR", root / "kural"), (kural_is, "STATE", root / "kural/durum.json"), (okuyucu, "HEALTH", root / "saglik.json"),
+                                    (okuyucu, "opener", lambda: web), (kural, "documents", lambda *_: [{"type": "document", "source": {"data": "x"}}]), (kural, "KURAL", True), (kural_is, "PAUSE", 0), (kural_is, "POLL", 0),
+                                    (sinama, "motor_dir", lambda: root / "motor-yok")):      # testler telefonun motorunu hiç çalıştırmaz
             p = mock.patch.object(target, name, value)
             p.start()
             self.addCleanup(p.stop)
@@ -205,6 +208,36 @@ class Job(unittest.TestCase):
         c = Client(json.dumps(raw()))
         self.assertFalse(kural_is.step(c, self.listings, {}))
         self.assertEqual([], c.sent)                                # ücretli okumaya hiç gitmez
+
+    def test_a_listing_left_without_rules_is_told(self):
+        """2026-12-26: yanıtı kesilen, belgesi gelmeyen ya da ayın sınırına takılan ilanın kuralsız kaldığını kimse görmüyordu."""
+        def told():
+            return json.loads(okuyucu.HEALTH.read_text(encoding="utf-8")).get("kural", "") if okuyucu.HEALTH.exists() else ""
+        c = Client(json.dumps(raw()), "max_tokens")
+        for _ in range(3):
+            kural_is.step(c, self.listings, {})
+        self.assertEqual(f"DENEME ({LID[:8]}): 1/1 kadro, okunamadı", told())
+        # Yeni okunmuş, elle yazılmış, süresi bitmiş ya da portaldan kalkmış ilan sayılmaz.
+        now = okuyucu.now_iso()
+        months = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
+        ended = " - ".join(f"{d.day} {months[d.month - 1]}" for d in (okuyucu.tr_now() - dt.timedelta(days=n) for n in (20, 15)))
+        for rec, rows in ((reading(read_at=now), self.listings), (reading(korunsun=True), self.listings), (reading(range=ended), self.listings), (reading(), [])):
+            self.write(rec)
+            kural_is.step(c, rows, {})
+            self.assertEqual("", told(), (rec.get("read_at"), rec.get("range"), len(rows)))
+            self.write(reading())
+            kural_is.step(c, self.listings, {})
+            self.assertIn("okunamadı", told())
+        kural_is.save_state({"pending": [], "attempts": {}, "spent": {okuyucu.month(): kural_is.MONTHLY_LIMIT_USD}})
+        kural_is.step(c, self.listings, {})
+        self.assertIn("gönderilemedi", told())
+        kural_is.STATE.unlink()
+        self.assertTrue(kural_is.step(Client(json.dumps(raw())), self.listings, {}))        # kuralları gelince uyarı kalkar
+        self.assertEqual("", told())
+        # Kuralları geldiği halde kadro kuralsız duruyorsa nedeni yazılır.
+        for tested, warned, why in (({"ilanlar": {LID: {"kuralsiz": {"0": [["kimse"]]}}}}, {}, "denemede bulgu"), ({}, {LID: ["kadro 0 kuralsız kaldı (ŞOFÖR): yaş"]}, "kuralsız kaldı (ŞOFÖR)"), ({}, {}, "bağlanmadı")):
+            self.write(kural_is.stripped(self.read()))
+            self.assertIn(why, kural_is.unruled(self.listings, kural_is.load_state(), tested, warned))
 
     def test_an_error_does_not_reach_the_reader(self):
         self.assertFalse(kural_is.step(NS(messages=None), self.listings, {}))

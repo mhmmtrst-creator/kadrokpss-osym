@@ -282,6 +282,43 @@ class Bookkeeping(Fake):
         self.assertTrue(okuyucu.stored("a2"))
 
 
+class Waiting(Fake):
+    def test_only_the_batch_of_this_run_is_waited_for(self):
+        """2026-12-26: Claude'da takılan bir toplu iş her çalıştırmayı 55 dakika bekletir, o arada açılan ilan görülmezdi."""
+        self.state["pending"] = [{"batch": "takilan", "ids": ["x1"], "sent": "2026-12-15T08:00:00Z"}]
+        self.batches.status["takilan"] = "in_progress"
+        naps = []
+        with mock.patch.object(okuyucu.time, "sleep", naps.append):
+            okuyucu.run(self.client, self.state, [], 30)
+            self.assertEqual([], naps)
+            sent = lambda: [p["batch"] for p in self.state["pending"] if p["batch"] != "takilan"]
+            def nap(_):
+                naps.append(1)
+                for b in sent():
+                    self.batches.status[b], self.batches.answers[b] = ("in_progress", []) if len(naps) < 3 else ("ended", [answer("yeni1")])
+            real = okuyucu.submit
+            def submit(*a, **k):
+                real(*a, **k)
+                for b in sent():
+                    self.batches.status[b] = "in_progress"
+            with mock.patch.object(okuyucu.time, "sleep", nap), mock.patch.object(okuyucu, "submit", submit):
+                okuyucu.run(self.client, self.state, [listing("yeni1")], 30)
+        self.assertEqual(3, len(naps))
+        self.assertEqual(["takilan"], [p["batch"] for p in self.state["pending"]])
+        self.assertTrue(okuyucu.stored("yeni1"))
+
+    def test_a_page_without_listings_is_a_failure(self):
+        """Portal açılıyor ama sayfasında ilan yoksa (yazılışı değişmiş) okuma sessizce durmuş olur."""
+        page = types.SimpleNamespace(open=lambda *a, **k: types.SimpleNamespace(read=lambda: "<html>Bakımdayız</html>".encode()))
+        with mock.patch.object(okuyucu, "opener", lambda: page), mock.patch.object(okuyucu, "run") as run:
+            for _ in range(okuyucu.FAILS_TO_ALERT):
+                okuyucu.read_and_publish(types.SimpleNamespace(sayfa=None, kuru=False, bekle=0))
+        run.assert_not_called()
+        h = self.health()
+        self.assertEqual("bozuk", h["durum"])
+        self.assertIn("ilan bulunamadı", h["hata"])
+
+
 class HealthComesBack(Fake):
     def setUp(self):
         super().setUp()

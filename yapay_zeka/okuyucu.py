@@ -1729,6 +1729,14 @@ def read_and_publish(a) -> None:
     listings = parse_timeline(html)
     print(f"Portalda {len(listings)} ilan")
     state = load_state()
+    if not listings and not a.sayfa and not a.kuru:
+        # Portal açıldı ama sayfasında tek ilan yok: sayfanın yazılışı değişmiş ya da yarım gelmiştir. Sessiz kalırsa yeni ilanlar günlerce
+        # okunmazdı (2026-12-26); açılmayan portal gibi sayılır, sürerse GitHub e-posta atar (okuma-saglik.yml).
+        print("Portal sayfasında ilan bulunamadı: bu çalıştırmada ilan okunamadı")
+        health(state, False, "kamuilan portalının sayfasında ilan bulunamadı (sayfa değişmiş olabilir)")
+        save_state(state)
+        write_health(state)
+        return
     if not a.sayfa and not a.kuru:
         # Önce bilinen durumla; okuma bitince (run) son durumla bir kez daha yazılır.
         write_portal(listings, state)
@@ -1799,10 +1807,13 @@ def run(client, state: dict, listings: list, wait_minutes: int, portal: bool = T
     global _run_failures
     _run_failures = 0
     collect(client, state)
+    before = {p.get("batch") for p in state["pending"]}
     submit(client, state, listings, dry=False)
-    # Günde iki kez çalışınca (Mac, 08:00 ve 14:00) sonuçlar aynı çalıştırmada toplanır; çoğu toplu iş birkaç dakikada biter.
+    # Yalnız bu çalıştırmada gönderilen iş beklenir, çoğu birkaç dakikada biter. Önceki çalıştırmadan kalan (Claude'da takılmış) iş
+    # beklenirken her çalıştırma sonuna kadar durur, o arada açılan ilan görülmezdi (2026-12-26); o iş her çalıştırmanın başında toplanır.
+    mine = {p.get("batch") for p in state["pending"]} - before
     deadline = time.time() + wait_minutes * 60
-    while state["pending"] and time.time() < deadline:
+    while any(p.get("batch") in mine for p in state["pending"]) and time.time() < deadline:
         time.sleep(30)
         collect(client, state, quiet=True)
     if portal:
