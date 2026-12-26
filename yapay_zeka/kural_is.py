@@ -68,6 +68,9 @@ def posts(rec: dict) -> list:
 def stripped(rec: dict) -> dict:
     """Okumanın kuralsız, düzeltmesiz, bölünmemiş hali (kopya)."""
     rec = json.loads(json.dumps(rec))
+    for r in (rec.get("akademik") or {}).get("rows") or []:
+        if "fields_ilan" in r:
+            r["fields"] = r.pop("fields_ilan")      # kural.compiled, alanı öteki yazılışlarıyla yazmış
     ikiz.undone(rec)        # satırlar yerine dönsün ki düzeltmenin satır sıraları tutsun
     duzeltme.undone(rec)
     for box in (rec["result"], rec.get("akademik") or {}):

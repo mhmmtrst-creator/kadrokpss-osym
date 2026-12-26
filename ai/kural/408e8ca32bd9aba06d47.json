@@ -2,7 +2,7 @@
  "imza": "6d251b64d974ea08",
  "model": "elle",
  "elle": true,
- "okundu": "2026-12-25T20:30:00Z",
+ "okundu": "2026-12-26T08:45:00Z",
  "maliyet": 0,
  "yanit": {
   "sartlar": [
@@ -62,7 +62,7 @@
     "id": 5,
     "baslik": "kpss",
     "metin": "2026 yılı KPSS P3 puan türünden en az 70 puan almış olmak.",
-    "kaynak": "2026 yılı KPSS (B) grubu sınavına girmiş olmak. KPSSP3 puanı esas alınacaktır",
+    "kaynak": "2026 yılında yapılan ... KPSS (B) Grubu için KPSSP3 puan türünden asgari 70 ... ve daha yukarı puan almak",
     "sinif": "karsilastir",
     "yollar": [
      {
@@ -73,6 +73,56 @@
          "P3"
         ],
         "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS P93 puan türünden en az 60 puan almış olmak.",
+    "kaynak": "2026 yılında yapılan ... KPSS (B) Grubu için KPSSP93 puan türünden asgari 60 ... ve daha yukarı puan almak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS P94 puan türünden en az 60 puan almış olmak.",
+    "kaynak": "2026 yılında yapılan ... KPSS (B) Grubu için KPSSP94 puan türünden asgari 60 ... ve daha yukarı puan almak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 60,
         "en_cok": null,
         "gun": "",
         "ek": "2026",
@@ -148,10 +198,34 @@
     ]
    },
    {
-    "id": 10,
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Yalnızca bir pozisyon ve bir il için başvurulabilir.",
+    "kaynak": "Adaylar sadece bir pozisyon ve bir il için başvuru yapabilir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Güvenlik soruşturması ve arşiv araştırması yapılır.",
+    "kaynak": "güvenlik soruşturması ve arşiv araştırması yapılacaktır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Öğrenim şartını son başvuru günü (31 Aralık 2026) itibarıyla sağlamış, yani mezun olmak.",
+    "kaynak": "son başvuru tarihi itibarıyla, pozisyonlar için belirlenen öğrenim ve bölüm mezunu olmaları gerekir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 30,
     "baslik": "ogrenim",
-    "metin": "En az dört yıllık eğitim veren İktisat, Siyasal Bilgiler, İşletme, İşletme ve Yönetim Bilimleri ile İktisadi ve İdari Bilimler fakültelerinin lisans programlarından mezun olmak.",
-    "kaynak": "İktisat, Siyasal Bilgiler, İşletme, İşletme ve Yönetim Bilimleri, İktisadi ve İdari Bilimler",
+    "metin": "Tarih Öğretmenliği veya Fars Dili ve Edebiyatı lisans bölümünden mezun olmak; başka bir lisans bölümünün mezunları kabul edilmez.",
+    "kaynak": "“Tarih Öğretmenliği” veya “Fars Dili ve Edebiyatı” bölümünden mezunu olmak. (Belirtilen iki bölümün haricinde başka bir lisans bölümü mezuniyeti ile başvuru kabul edilmeyecektir.)",
     "sinif": "karsilastir",
     "yollar": [
      {
@@ -171,27 +245,8 @@
        {
         "alan": "bolum",
         "degerler": [
-         "İktisat",
-         "İşletme",
-         "Kamu Yönetimi",
-         "Maliye",
-         "Uluslararası İlişkiler",
-         "Siyaset Bilimi ve Kamu Yönetimi",
-         "Siyaset Bilimi ve Uluslararası İlişkiler",
-         "Çalışma Ekonomisi ve Endüstri İlişkileri",
-         "Ekonometri",
-         "Ekonomi",
-         "Uluslararası Ticaret",
-         "Uluslararası Ticaret ve İşletmecilik",
-         "Uluslararası Ticaret ve Lojistik",
-         "Uluslararası Ticaret ve Finansman",
-         "Uluslararası İşletmecilik",
-         "Bankacılık ve Finans",
-         "Finans ve Bankacılık",
-         "Ekonomi ve Finans",
-         "Uluslararası Finans",
-         "İslam İktisadı ve Finans",
-         "Yönetim Bilişim Sistemleri"
+         "Tarih Öğretmenliği",
+         "Fars Dili ve Edebiyatı"
         ],
         "en_az": null,
         "en_cok": null,
@@ -201,7 +256,16 @@
         "kodlar": []
        }
       ]
-     },
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıllık eğitim veren İktisat, Siyasal Bilgiler, İşletme, İşletme ve Yönetim Bilimleri ile İktisadi ve İdari Bilimler fakültelerinin lisans programlarından mezun olmak.",
+    "kaynak": "İktisat, Siyasal Bilgiler, İşletme, İşletme ve Yönetim Bilimleri, İktisadi ve İdari Bilimler fakültelerinin lisans programlarından mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
      {
       "hepsi": [
        {
@@ -231,72 +295,39 @@
         "ek": "",
         "isler": [],
         "kodlar": []
-       },
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "ogrenim",
+    "metin": "Herhangi bir ön lisans programından mezun olmak.",
+    "kaynak": "Herhangi bir ön lisans programından mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
        {
-        "alan": "bolum",
+        "alan": "ogrenim",
         "degerler": [
-         "Tıp",
-         "Diş Hekimliği",
-         "Eczacılık",
-         "Veteriner",
-         "Hemşirelik",
-         "Ebelik",
-         "Beslenme ve Diyetetik",
-         "Fizyoterapi ve Rehabilitasyon",
-         "Odyoloji",
-         "Dil ve Konuşma Terapisi",
-         "Hukuk",
-         "İlahiyat",
-         "İslami İlimler",
-         "Mimarlık",
-         "İç Mimarlık",
-         "Peyzaj Mimarlığı",
-         "Şehir ve Bölge Planlama",
-         "Fizik",
-         "Kimya",
-         "Biyoloji",
-         "Moleküler Biyoloji ve Genetik",
-         "Bilgisayar Mühendisliği",
-         "Yazılım Mühendisliği",
-         "Elektrik Mühendisliği",
-         "Elektronik Mühendisliği",
-         "Elektrik-Elektronik Mühendisliği",
-         "Elektronik ve Haberleşme Mühendisliği",
-         "Makine Mühendisliği",
-         "Mekatronik Mühendisliği",
-         "Otomotiv Mühendisliği",
-         "İnşaat Mühendisliği",
-         "Harita Mühendisliği",
-         "Geomatik Mühendisliği",
-         "Çevre Mühendisliği",
-         "Kimya Mühendisliği",
-         "Gıda Mühendisliği",
-         "Jeoloji Mühendisliği",
-         "Jeofizik Mühendisliği",
-         "Maden Mühendisliği",
-         "Metalurji ve Malzeme Mühendisliği",
-         "Biyomedikal Mühendisliği",
-         "Enerji Sistemleri Mühendisliği",
-         "Nükleer Enerji Mühendisliği",
-         "Fizik Mühendisliği",
-         "Tekstil Mühendisliği",
-         "Uçak Mühendisliği",
-         "Ziraat Mühendisliği",
-         "Orman Mühendisliği",
-         "Su Ürünleri Mühendisliği",
-         "Sınıf Öğretmenliği",
-         "Okul Öncesi Öğretmenliği",
-         "İlköğretim Matematik Öğretmenliği",
-         "Fen Bilgisi Öğretmenliği",
-         "İngilizce Öğretmenliği",
-         "Türkçe Öğretmenliği",
-         "Beden Eğitimi ve Spor Öğretmenliği",
-         "Özel Eğitim Öğretmenliği"
+         "ONLISANS"
         ],
         "en_az": null,
         "en_cok": null,
         "gun": "",
-        "ek": "haric",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
         "isler": [],
         "kodlar": []
        }
@@ -305,23 +336,452 @@
     ]
    },
    {
-    "id": 11,
+    "id": 32,
+    "baslik": "belge",
+    "metin": "Son başvuru günü (31 Aralık 2026) itibarıyla geçerlilik süresi dolmamış, silahlı ibareli özel güvenlik görevlisi kimlik kartına sahip olmak.",
+    "kaynak": "Son başvuru tarihi itibarıyla geçerlilik süresi dolmamış özel güvenlik görevlisi kimlik kartına (silahlı ibareli) sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Silahlı özel güvenlik görevlisi kimlik kartı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 33,
     "baslik": "ozel",
-    "metin": "Yalnızca bir pozisyon ve bir il için başvurulabilir.",
-    "kaynak": "Adaylar sadece bir pozisyon ve bir il için başvuru yapabilir",
+    "metin": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanunun 10'uncu maddesindeki ve Uygulama Yönetmeliğinin 18'inci maddesindeki şartları taşımak.",
+    "kaynak": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun’un ... 10 uncu maddesinde yer alan şartları taşıyor olmak, ... Yönetmelik’in 18 inci Maddesinde belirtilen şartları taşıyor olmak",
     "sinif": "bilgi",
     "yollar": []
    },
    {
-    "id": 12,
-    "baslik": "ozel",
-    "metin": "Güvenlik soruşturması ve arşiv araştırması yapılır.",
-    "kaynak": "güvenlik soruşturması ve arşiv araştırması yapılacaktır",
-    "sinif": "bilgi",
-    "yollar": []
+    "id": 34,
+    "baslik": "cinsiyet",
+    "metin": "Erkek olmak.",
+    "kaynak": "Cinsiyeti erkek olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 35,
+    "baslik": "cinsiyet",
+    "metin": "Kadın olmak.",
+    "kaynak": "Cinsiyeti kadın olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "baslik": "ogrenim",
+    "metin": "İnşaat, İnşaat Teknikerliği veya İnşaat Teknolojisi ön lisans programlarının birinden mezun olmak.",
+    "kaynak": "İnşaat, İnşaat Teknikerliği, İnşaat Teknolojisi ön lisans programlarının birinden mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "İnşaat",
+         "İnşaat Teknikerliği",
+         "İnşaat Teknolojisi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 37,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının (lise) Ahşap Teknolojisi alanı ve dallarından ya da Mobilya ve İç Mekân Tasarımı alanı ve dallarından mezun olmak.",
+    "kaynak": "Ahşap Teknolojisi Alanı ve Dalları veya Mobilya ve İç Mekân Tasarımı Alanı ve Dallarından mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Ahşap Teknolojisi Alanı",
+         "Mobilya ve İç Mekân Tasarımı Alanı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 38,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının (lise) Metal Teknolojisi alanı ve dallarından mezun olmak.",
+    "kaynak": "Metal Teknolojisi Alanı ve Dallarından mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Metal Teknolojisi Alanı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 39,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının (lise) Elektrik-Elektronik Teknolojisi alanı ve dallarından ya da Endüstriyel Otomasyon Teknolojileri alanının Endüstriyel Elektronik veya Endüstriyel Kontrol dalından mezun olmak.",
+    "kaynak": "Elektrik-Elektronik Teknolojisi Alanı ve Dallarından, Endüstriyel Otomasyon Teknolojileri Alanı - Endüstriyel Elektronik Dalından veya Endüstriyel Otomasyon Teknolojileri Alanı - Endüstriyel Kontrol Dalından mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Elektrik-Elektronik Teknolojisi Alanı",
+         "Endüstriyel Otomasyon Teknolojileri Alanı - Endüstriyel Elektronik Dalı",
+         "Endüstriyel Otomasyon Teknolojileri Alanı - Endüstriyel Kontrol Dalı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 40,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının (lise) İnşaat Teknolojisi alanı ve dallarından ya da Ahşap Teknolojisi alanının Ahşap Yapı (Doğramacılık) dalından mezun olmak.",
+    "kaynak": "İnşaat Teknolojisi Alanı ve Dalları veya Ahşap Teknolojisi Alanı - Ahşap Yapı (Doğramacılık) Dalından mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "İnşaat Teknolojisi Alanı",
+         "Ahşap Teknolojisi Alanı - Ahşap Yapı (Doğramacılık) Dalı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 41,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının (lise) Tesisat Teknolojisi ve İklimlendirme alanı ve dallarından mezun olmak.",
+    "kaynak": "Tesisat Teknolojisi ve İklimlendirme Alanı ve Dallarından mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Tesisat Teknolojisi ve İklimlendirme Alanı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 42,
+    "baslik": "ogrenim",
+    "metin": "Aşçılık, Hazır Yemek ve Aşçılık, Mutfak Yönetimi, Yemek Pişirme Teknikleri, Gastronomi ve Mutfak Sanatları veya Gemi Aşçılığı ön lisans programlarının birinden mezun olmak.",
+    "kaynak": "Aşçılık, Hazır Yemek ve Aşçılık, Mutfak Yönetimi, Yemek Pişirme Teknikleri, Gastronomi ve Mutfak Sanatları, Gemi Aşçılığı ön lisans programlarının birinden mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Aşçılık",
+         "Hazır Yemek ve Aşçılık",
+         "Mutfak Yönetimi",
+         "Yemek Pişirme Teknikleri",
+         "Gastronomi ve Mutfak Sanatları",
+         "Gemi Aşçılığı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 43,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının (lise) herhangi bir alanından mezun olmak.",
+    "kaynak": "Ortaöğretim Kurumlarının herhangi bir alanından mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 44,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının (lise) Bahçecilik, Tarım Teknolojileri veya Tarım alanı ve dallarından mezun olmak.",
+    "kaynak": "Bahçecilik Alanı ve Dalları, Tarım Teknolojileri Alanı ve Dalları veya Tarım Alanı ve Dallarından mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Bahçecilik Alanı",
+         "Tarım Teknolojileri Alanı",
+         "Tarım Alanı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
    }
   ],
   "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     5,
+     30
+    ]
+   },
    {
     "no": 1,
     "sartlar": [
@@ -329,17 +789,222 @@
      2,
      3,
      4,
-     5,
      6,
      7,
      8,
      9,
-     10,
      11,
-     12
+     12,
+     13,
+     5,
+     10
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     20,
+     31,
+     32,
+     33,
+     34
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     20,
+     31,
+     32,
+     33,
+     35
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     20,
+     36
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     21,
+     37
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     21,
+     38
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     21,
+     39
+    ]
+   },
+   {
+    "no": 8,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     21,
+     40
+    ]
+   },
+   {
+    "no": 9,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     21,
+     41
+    ]
+   },
+   {
+    "no": 10,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     20,
+     42
+    ]
+   },
+   {
+    "no": 11,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     21,
+     43
+    ]
+   },
+   {
+    "no": 12,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     21,
+     44
     ]
    }
   ],
-  "notlar": "Elle: yalnız büro personeli kadrosu; öteki kadrolar ilk okumadan değerlendirilir."
+  "notlar": "Elle: resmî metinden yazıldı, on üç kadronun hepsi."
  }
 }

@@ -1,0 +1,184 @@
+{
+ "imza": "972f3be8d11ff913",
+ "model": "elle",
+ "elle": true,
+ "okundu": "2026-12-26T08:45:00Z",
+ "maliyet": 0,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48'inci maddesindeki genel şartları taşımak.",
+    "kaynak": "657 sayılı Devlet Memurlar Kanunu’nun 48’inci maddesinde belirtilen şartları taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar Mühendisliği lisans mezunu olmak.",
+    "kaynak": "Bilgisayar Mühendisliği Lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Bilgisayar Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "akademik",
+    "metin": "Tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Tezli Yüksek Lisans yapmış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "dil",
+    "metin": "Yükseköğretim Kurulunun geçerli saydığı bir İngilizce dil sınavından en az 85 puan almış olmak.",
+    "kaynak": "Yükseköğretim Kurulu tarafından geçerliliği kabul edilen İngilizce dil sınavından en az 85 puana sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "dil",
+    "metin": "Yükseköğretim Kurulunun geçerli saydığı bir Arapça dil sınavından da en az 70 puan almış olmak.",
+    "kaynak": "Yükseköğretim Kurulu tarafından geçerliliği kabul edilen Arapça dil sınavından en az 70 puana sahip olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "ALES sayısal puan türünden en az 70 almış olmak. Doktora ya da tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık veya sanatta yeterlik eğitimini tamamlamış olanlar ile yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz.",
+    "kaynak": "70 SAY ... Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda ... öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "notlar": "Elle: resmî metinden yazıldı."
+ }
+}

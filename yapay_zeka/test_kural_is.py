@@ -209,6 +209,12 @@ class Job(unittest.TestCase):
         self.assertFalse(kural_is.step(c, self.listings, {}))
         self.assertEqual([], c.sent)                                # ücretli okumaya hiç gitmez
 
+    def test_the_field_the_reading_named_comes_back(self):
+        """Derleme, satırın alanını öteki yazılışlarıyla yazar; kuralsız kopya ilk okumanın adını taşır, imza ve sonraki derleme ondan yapılır."""
+        rec = {"result": {"positions": []}, "akademik": {"rows": [{"rank": "DOCENT", "fields": ["Göz Hastalıkları / Oftalmoloji"], "fields_ilan": ["Göz Hastalıkları"], "kural": [0]}, {"rank": "DOCENT", "fields": ["Fizik"]}],
+                                                        "kurallar": {"sartlar": []}}}
+        self.assertEqual([{"rank": "DOCENT", "fields": ["Göz Hastalıkları"]}, {"rank": "DOCENT", "fields": ["Fizik"]}], kural_is.stripped(rec)["akademik"]["rows"])
+
     def test_a_listing_left_without_rules_is_told(self):
         """2026-12-26: yanıtı kesilen, belgesi gelmeyen ya da ayın sınırına takılan ilanın kuralsız kaldığını kimse görmüyordu."""
         def told():

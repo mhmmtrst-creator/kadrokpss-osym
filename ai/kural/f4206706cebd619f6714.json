@@ -1,0 +1,145 @@
+{
+ "imza": "e94e19e4eeca1385",
+ "model": "elle",
+ "elle": true,
+ "okundu": "2026-12-26T08:45:00Z",
+ "maliyet": 0,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48'inci maddesinin (A) bendindeki genel şartları taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanununun 48 inci maddesinin (A) bendinde yer alan genel şartları taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ozel",
+    "metin": "Türkiye Cumhuriyeti uyruklu olmak (Bulgaristan'dan göç edenler dâhil).",
+    "kaynak": "T.C. uyruklu olup (Bulgaristan’dan göç dâhil)",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "yas",
+    "metin": "1 Ocak 1992 tarihinde veya bu tarihten sonra doğmuş olmak (sınavın yapıldığı 2027 yılının 1 Ocak günü itibarıyla 35 yaşını doldurmamış olmak).",
+    "kaynak": "sınavın yapıldığı yılın Ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış ( 1 Ocak 1992 tarihinde veya bu tarihten sonra doğanlar) olanlar",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen dört yıllık fakültelerden birini bitirmiş olmak.",
+    "kaynak": "En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri ile bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen dört yıllık fakültelerden birini bitirmiş olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Hukuk Fakültesi",
+         "Siyasal Bilgiler Fakültesi",
+         "İktisat Fakültesi",
+         "İşletme Fakültesi",
+         "İktisadi ve İdari Bilimler Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 yılında yapılan KPSS'de P17, P18, P22, P23, P47 ve P48 puan türlerinin herhangi birinden en az 70 puan almış olmak.",
+    "kaynak": "ÖSYM tarafından 2025 veya 2026 yıllarında yapılan Kamu Personel Seçme Sınavında KPSSP17, KPSSP18, KPSSP22, KPSSP23, KPSSP47 ve KPSSP48 puan türlerinin herhangi birinden 70 (yetmiş) ve üzeri puan almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P17",
+         "P18",
+         "P22",
+         "P23",
+         "P47",
+         "P48"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "Ön başvuru sırasında mezun olmak; henüz mezun olmayan adayların başvurusunu sistem engeller.",
+    "kaynak": "henüz mezun olmayan adayların başvurusu sistem tarafından engellenecektir",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "notlar": "Elle: resmî metinden yazıldı."
+ }
+}

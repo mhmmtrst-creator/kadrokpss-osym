@@ -19,6 +19,7 @@ import akademik
 import duzeltme
 import kural
 
+SINAV = ("pre_eval_date", "exam_date", "result_date")
 SAYI = ("açıklanan toplam", "başlıktaki sayı")      # akademik.check'in sayı uyarıları: satırlar ayrılınca geçerliliği kalmaz
 SOZ = ((re.compile(r"ÖĞRET[İI]M\s+ÜYE", re.I), kural.FACULTY), (re.compile(r"ÖĞRET[İI]M\s+GÖREV", re.I), {"OGRETIM_GOREVLISI"}), (re.compile(r"ARAŞTIRMA\s+GÖREV", re.I), {"ARASTIRMA_GOREVLISI"}))
 
@@ -67,6 +68,10 @@ def split(rec: dict, yanit: dict | None, twins: list, keep: list) -> tuple:
     rec["ikiz"] = {"ilan": twins, "satirlar": {str(i): r for i, r in enumerate(rows) if i not in keep}, "uyarilar": ak.get("uyarilar") or [], "apply_end": ak.get("apply_end")}
     ak["rows"] = [rows[i] for i in keep]
     ak["uyarilar"] = [u for u in ak.get("uyarilar") or [] if not u.startswith(SAYI)]
+    # Öğretim üyesi sınavla alınmaz: ortak belgedeki ön değerlendirme, giriş sınavı ve sonuç günleri öteki ilanındır (51386b7e).
+    theirs = {k: ak[k] for k in SINAV if ak.get(k)} if all(r.get("rank") in kural.FACULTY for r in ak["rows"]) else {}
+    rec["ikiz"].update(theirs)
+    ak.update(dict.fromkeys(theirs, ""))
     # Ortak belgenin tek takvimi iki ilandan birinin son gününü yazar; portal her ilanınkini ayrı yazar. Erken olan yazılır.
     days = duzeltme.days(rec)
     if days and ak.get("apply_end") and days[1].isoformat() < ak["apply_end"]:
@@ -89,4 +94,4 @@ def undone(rec: dict) -> None:
     rows = duzeltme.rows(rec)
     for i, r in sorted(((int(i), r) for i, r in old["satirlar"].items()), key=lambda x: x[0]):
         rows.insert(i, r)
-    rec["akademik"].update({k: old[k] for k in ("uyarilar", "apply_end") if k in old})
+    rec["akademik"].update({k: old[k] for k in ("uyarilar", "apply_end", *SINAV) if k in old})

@@ -4184,13 +4184,17 @@
      {
       "hepsi": [
        {
-        "alan": "ogretim_elemani",
-        "degerler": [],
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında ders verme"
+        ],
         "en_az": null,
         "en_cok": null,
         "gun": "",
         "ek": "",
-        "isler": [],
+        "isler": [
+         "egitim"
+        ],
         "kodlar": []
        }
       ]
@@ -4562,6 +4566,14 @@
     "kaynak": "öğretim görevlisi kadrosuna başvuran ve doktorasını tamamlamış olan adaylar için ALES şartı aranmaz",
     "sinif": "kontrol",
     "yollar": []
+   },
+   {
+    "id": 178,
+    "baslik": "deneyim",
+    "metin": "Ders verme tecrübesi yükseköğretim kurumlarında kazanılmış olmalıdır; okul veya kurs öğretmenliği sayılmaz.",
+    "kaynak": "Yükseköğretim kurumlarında ders verme tecrübesi bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
    }
   ],
   "kadrolar": [
@@ -4705,7 +4717,8 @@
      81,
      63,
      127,
-     154
+     154,
+     178
     ]
    },
    {
@@ -5334,7 +5347,8 @@
      90,
      70,
      141,
-     154
+     154,
+     178
     ]
    },
    {
@@ -5420,7 +5434,8 @@
      125,
      154,
      155,
-     158
+     158,
+     178
     ]
    },
    {
@@ -5757,5 +5772,5 @@
   "eksik_kadro": [],
   "notlar": "Kadro numaraları listenin başındaki sıra numarasıdır (0-56); ilandaki S.No bunun bir fazlasıdır. Listede bölüm bilgisi yoktu, bölümler belgeden yazıldı. Kadro sayısı (57) ve kişi sayısı (61) belgeyle uyumlu. Şüpheler: (1) S.No 40 doktor öğretim üyesi kadrosu olduğu hâlde ilanda \"en az yüksek lisans\" yazıyor; doktora şartı kontrol olarak eklendi. (2) S.No 14, 15, 22, 23, 24, 43, 44, 46, 47, 56 öğretim görevlisi kadrolarında ilan yüksek lisans istemiyor, S.No 42 yüksek lisans öğrencisini kabul ediyor; MSÜ kendi yönetmeliğini uyguladığından bu kadrolara tezli yüksek lisans şartı eklenmedi, kuruma sorulmalı. (3) S.No 11, 12, 13, 20, 21, 45'te ilan yalnızca \"yüksek lisans\" diyor; öğretim görevlisi kadrosu olduğu için tezli kabul edildi. (4) ALES puan türü belirtilmemiş, üç tür de kabul edildi. (5) S.No 50'de \"doktora yapıyor olmak\" yazıyor; doktorasını bitirmiş olanların durumu belirsiz. (6) S.No 54'te Balkan dillerinin hangileri olduğu yazılmamış. (7) \"Alanında\" ifadesi, aynı satırdaki lisans bölümlerinin alanı olarak yorumlandı. (8) S.No 14, 22, 44'te öğretmenlik mezunlarının ayrıca formasyon belgesi sunup sunmayacağı belirtilmemiş. (9) Erkek adaylardan askerlik durum belgesi isteniyor, ancak askerlik şartı yazılmamış."
  },
- "duzeltildi": "Elle (2026-12-25): yalnız \"yüksek lisans\" isteyen satırlar tezsizi de kabul eder; \"en az doktora yapıyor olmak\" lisans mezununu almaz; ALES muafiyetinin yalnız doktoralı öğretim görevlisi adayı için olduğu ilanın sözüyle yazılır."
+ "duzeltildi": "Elle (2026-12-25): yalnız \"yüksek lisans\" isteyen satırlar tezsizi de kabul eder; \"en az doktora yapıyor olmak\" lisans mezununu almaz; ALES muafiyetinin yalnız doktoralı öğretim görevlisi adayı için olduğu ilanın sözüyle yazılır.; Elle (2026-12-26): süresi yazılmayan \"yükseköğretim kurumlarında ders verme tecrübesi\" (sıra 7, 37, 41) çalışma geçmişiyle karşılaştırılır; \"Yabancı dil\" başlığı altında durmaz."
 }

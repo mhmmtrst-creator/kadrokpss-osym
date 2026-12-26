@@ -107,6 +107,16 @@ class Match(unittest.TestCase):
         self.assertEqual("2027-01-06", ikiz.split(staff(), None, ["x"], [1])[0]["akademik"]["apply_end"])
         self.assertEqual("2027-01-06", ikiz.split({**members(), "range": "22 Aralık - 9 Ocak"}, None, ["x"], [0])[0]["akademik"]["apply_end"])     # geç olan yazılmaz
 
+    def test_the_exam_days_are_not_the_members(self):
+        """51386b7e: araştırma görevlilerinin ön değerlendirme ve sınav günleri, öğretim üyesi ilanının takviminde görünüyordu."""
+        days = {"pre_eval_date": "2027-01-12", "exam_date": "2027-01-19", "result_date": "2027-01-26"}
+        for r, keep, left in ((members(), [0, 2, 3], ["", "", ""]), (staff(), [1], [*days.values()]), (members(), [0, 1], [*days.values()])):
+            r["akademik"].update(days)
+            new = ikiz.split(r, None, ["x"], keep)[0]
+            self.assertEqual(left, [new["akademik"][k] for k in days])
+            ikiz.undone(new)
+            self.assertEqual(r, new)
+
     def test_a_row_read_again_starts_whole(self):
         old = ikiz.split(members(), None, [ELEMAN], [0, 2, 3])[0]
         old["akademik_yalniz"] = False
