@@ -4,7 +4,7 @@
  "institution": "DEVLET ARŞİVLERİ BAŞKANLIĞI",
  "title": "30 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "21 Aralık - 31 Aralık",
- "read_at": "2026-12-26T05:49:10Z",
+ "read_at": "2026-12-26T09:51:22Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 30,
@@ -40,7 +40,22 @@
     "other_conditions": [
      "Belirtilen iki bölümün haricinde başka bir lisans bölümü mezuniyeti ile başvuru kabul edilmez."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
    },
    {
     "code": null,
@@ -84,7 +99,8 @@
      8,
      9,
      10,
-     11
+     11,
+     13
     ]
    },
    {
@@ -122,6 +138,24 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     14,
+     15,
+     16,
+     17,
+     18
     ]
    },
    {
@@ -159,6 +193,24 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     14,
+     15,
+     16,
+     18,
+     19
     ]
    },
    {
@@ -195,6 +247,21 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     14,
+     20
     ]
    },
    {
@@ -230,6 +297,21 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     21,
+     22
     ]
    },
    {
@@ -264,6 +346,21 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     21,
+     23
     ]
    },
    {
@@ -300,6 +397,21 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     21,
+     24
     ]
    },
    {
@@ -335,6 +447,21 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     21,
+     25
     ]
    },
    {
@@ -369,6 +496,21 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     21,
+     26
     ]
    },
    {
@@ -417,6 +559,21 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     14,
+     27
     ]
    },
    {
@@ -451,6 +608,21 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     21,
+     28
     ]
    },
    {
@@ -487,6 +659,21 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     21,
+     29
     ]
    }
   ],
@@ -532,23 +719,6 @@
      "baslik": "ozel",
      "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
      "sinif": "bilgi"
-    },
-    {
-     "baslik": "kpss",
-     "metin": "2026 yılı KPSS P3 puan türünden en az 70 puan almış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "kpss",
-        "degerler": [
-         "P3"
-        ],
-        "en_az": 70,
-        "ek": "2026"
-       }
-      ]
-     ]
     },
     {
      "baslik": "ozel",
@@ -598,8 +768,30 @@
      "sinif": "bilgi"
     },
     {
+     "baslik": "ozel",
+     "metin": "Öğrenim şartını son başvuru günü (31 Aralık 2026) itibarıyla sağlamış, yani mezun olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS P3 puan türünden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
      "baslik": "ogrenim",
-     "metin": "En az dört yıllık eğitim veren İktisat, Siyasal Bilgiler, İşletme, İşletme ve Yönetim Bilimleri ile İktisadi ve İdari Bilimler fakültelerinin lisans programlarından mezun olmak.",
+     "metin": "Tarih Öğretmenliği veya Fars Dili ve Edebiyatı lisans bölümünden mezun olmak; başka bir lisans bölümünün mezunları kabul edilmez.",
      "sinif": "karsilastir",
      "yollar": [
       [
@@ -609,31 +801,18 @@
          "LISANS"
         ],
         "bolum": [
-         "İktisat",
-         "İşletme",
-         "Kamu Yönetimi",
-         "Maliye",
-         "Uluslararası İlişkiler",
-         "Siyaset Bilimi ve Kamu Yönetimi",
-         "Siyaset Bilimi ve Uluslararası İlişkiler",
-         "Çalışma Ekonomisi ve Endüstri İlişkileri",
-         "Ekonometri",
-         "Ekonomi",
-         "Uluslararası Ticaret",
-         "Uluslararası Ticaret ve İşletmecilik",
-         "Uluslararası Ticaret ve Lojistik",
-         "Uluslararası Ticaret ve Finansman",
-         "Uluslararası İşletmecilik",
-         "Bankacılık ve Finans",
-         "Finans ve Bankacılık",
-         "Ekonomi ve Finans",
-         "Uluslararası Finans",
-         "İslam İktisadı ve Finans",
-         "Yönetim Bilişim Sistemleri",
-         "Bankacılık Finans"
+         "Tarih Öğretmenliği",
+         "Fars Dili ve Edebiyatı"
         ]
        }
-      ],
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık eğitim veren İktisat, Siyasal Bilgiler, İşletme, İşletme ve Yönetim Bilimleri ile İktisadi ve İdari Bilimler fakültelerinin lisans programlarından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
       [
        {
         "alan": "egitim",
@@ -646,66 +825,35 @@
          "İşletme Fakültesi",
          "İşletme ve Yönetim Bilimleri Fakültesi",
          "İktisadi ve İdari Bilimler Fakültesi"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
         ],
-        "haric": [
-         "Tıp",
-         "Diş Hekimliği",
-         "Eczacılık",
-         "Veteriner",
-         "Hemşirelik",
-         "Ebelik",
-         "Beslenme ve Diyetetik",
-         "Fizyoterapi ve Rehabilitasyon",
-         "Odyoloji",
-         "Dil ve Konuşma Terapisi",
-         "Hukuk",
-         "İlahiyat",
-         "İslami İlimler",
-         "Mimarlık",
-         "İç Mimarlık",
-         "Peyzaj Mimarlığı",
-         "Şehir ve Bölge Planlama",
-         "Fizik",
-         "Kimya",
-         "Biyoloji",
-         "Moleküler Biyoloji ve Genetik",
-         "Bilgisayar Mühendisliği",
-         "Yazılım Mühendisliği",
-         "Elektrik Mühendisliği",
-         "Elektronik Mühendisliği",
-         "Elektrik-Elektronik Mühendisliği",
-         "Elektronik ve Haberleşme Mühendisliği",
-         "Makine Mühendisliği",
-         "Mekatronik Mühendisliği",
-         "Otomotiv Mühendisliği",
-         "İnşaat Mühendisliği",
-         "Harita Mühendisliği",
-         "Geomatik Mühendisliği",
-         "Çevre Mühendisliği",
-         "Kimya Mühendisliği",
-         "Gıda Mühendisliği",
-         "Jeoloji Mühendisliği",
-         "Jeofizik Mühendisliği",
-         "Maden Mühendisliği",
-         "Metalurji ve Malzeme Mühendisliği",
-         "Biyomedikal Mühendisliği",
-         "Enerji Sistemleri Mühendisliği",
-         "Nükleer Enerji Mühendisliği",
-         "Fizik Mühendisliği",
-         "Tekstil Mühendisliği",
-         "Uçak Mühendisliği",
-         "Ziraat Mühendisliği",
-         "Orman Mühendisliği",
-         "Su Ürünleri Mühendisliği",
-         "Sınıf Öğretmenliği",
-         "Okul Öncesi Öğretmenliği",
-         "İlköğretim Matematik Öğretmenliği",
-         "Fen Bilgisi Öğretmenliği",
-         "İngilizce Öğretmenliği",
-         "Türkçe Öğretmenliği",
-         "Beden Eğitimi ve Spor Öğretmenliği",
-         "Özel Eğitim Öğretmenliği",
-         "İç Mimari"
+        "bolum": [
+         "Ekonometri",
+         "Ekonomi",
+         "Ekonomi-maliye-işletme",
+         "Kamu Yönetimi",
+         "Kamu Yönetimi (açıköğretim)",
+         "Maliye",
+         "Maliye (açıköğretim)",
+         "Siyasal Bilgiler",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Uluslararası İlişkiler",
+         "Uluslararası, İktisat, İşletme Programları",
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Çalışma Ekonomisi ve Endüstri İlişkileri (açıköğretim)",
+         "İktisat",
+         "İktisat (açıköğretim)",
+         "İstatistik-ekonometri",
+         "İşletme (açıköğretim)",
+         "İşletme / İşletmecilik",
+         "İşletme-ekonomi / İşletme-iktisat",
+         "İşletme-maliye"
         ]
        }
       ],
@@ -716,19 +864,243 @@
          "LISANS"
         ],
         "bolum": [
-         "Uluslararası İşletmecilik ve Ticaret",
-         "Uluslararası İşletme",
          "Çalışma Ekonomisi",
-         "İş İdaresi",
-         "Yönetim Bilimi ve Bilişim Sistemleri",
-         "İşletme Bilgi Yönetimi",
-         "İşletme Enformatiği",
+         "İktisadi ve İdari Bilimler Programları"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Aile ve Tüketici Bilimleri",
+         "Aktüarya / Aktüerya",
+         "Aktüerya Bilimleri",
+         "Aktüerya ve Risk Yönetimi",
+         "Avrupa Birliği İlişkileri",
          "Bankacılık",
-         "Uluslararası Ticaret ve Finans",
+         "Bankacılık Finans",
+         "Bankacılık ve Finans",
+         "Bankacılık ve Finans / Bankacılık ve Finansman",
+         "Bankacılık ve Sigortacılık",
+         "Batı Avrupa İş İdaresi ve İktisat",
+         "Bilgi Teknolojileri",
+         "Bilgi Yönetimi ve İstihbarat",
+         "Bilgi İşlem Enformasyon",
+         "Bilgisayar Teknolojisi ve Bilişim Sistemleri",
+         "Bilgisayar Teknolojisi ve Büro Yönetimi",
+         "Bilgisayar Uygulamalı Ekonomi",
+         "Bilgisayar ve Enformasyon Sistemleri",
+         "Bilgisayar ve Enformatik / Bilgisayar-enformatik",
+         "Bilişim Sistemleri ve Teknolojileri",
+         "Bilişim Teknolojileri",
+         "Bölge Bilim",
+         "Bölge Bilim (almanya-alman Dili)",
+         "Bölge Bilim (amerika-ingiliz Dili)",
+         "Bölge Bilim (azerbaycan)",
+         "Bölge Bilim (fransa-fransız Dili)",
+         "Bölge Bilim (ingiltere-ingiliz Dili)",
+         "Bölge Bilim (iskandinavya)",
+         "Bölge Bilim (İSRAİL ve Yakın Doğu)",
+         "Büro Yönetimi ve Sekreterlik",
+         "Deniz ve Liman İşletme",
+         "Deniz İşletmeciliği ve Yöneticiliği / Deniz İşletmeciliği ve Yönetimi / Denizcilik İşletmeleri Yönetimi",
+         "Deniz İşletmeciliği ve Yönetimi",
+         "Denizcilik İşletmeleri Yönetimi",
+         "Dil Ağırlıklı Programlar",
+         "Diğer",
+         "Ekonometri ve Planlama",
+         "Ekonomi ve Finans",
+         "Ekonomi ve İdari Bilimler / Ekonomi ve İdari Bilimler Programları",
+         "Ekonomi-yönetim Bilimleri",
+         "Ekonomi-yönetim Bilimleri Programları",
+         "Elektronik Ticaret ve Teknoloji",
+         "Elektronik Ticaret ve Teknoloji Yönetimi",
+         "Elektronik Ticaret ve Yönetimi",
+         "Emlak ve Emlak Yönetimi",
+         "Endüstri",
+         "Endüstri Yönetimi",
+         "Endüstri Yönetimi ve Mühendislik",
+         "Enerji Yönetimi",
+         "Enerji İşletmeleri Yönetimi",
+         "Enformasyon Teknolojileri",
+         "Enformatik / Enformatik (ALMANCA)",
+         "Eşit Ağırlıklı Programlar",
+         "Finans Matematiği",
+         "Finans Yönetimi",
+         "Finans ve Bankacılık",
+         "Finans ve Muhasebe",
+         "Finans-sigorta",
+         "Finansal Ekonometri",
+         "Gayrimenkul Geliştirme ve Yönetimi",
+         "Gayrimenkul ve Varlık Değerlendirme / Gayrimenkul ve Varlık Değerleme",
+         "Girişimcilik",
+         "Gümrük İşletme",
+         "Gümrük İşletmeciliği",
+         "Güvenlik Bilimleri",
+         "Güvenlik Stratejileri",
+         "Güvenlik Yönetimi",
+         "Hava Ulaştırma",
+         "Havacılık Yönetimi",
+         "Havacılık İşletmeciliği",
+         "Kara Harp Okulu",
+         "Kara Ulaştırma",
+         "Konaklama ve Turizm İşletmeciliği",
+         "Konaklama İşletmeciliği",
+         "Kültür Yönetimi",
          "Küresel ve Uluslararası İlişkiler / Küresel Siyaset ve Uluslararası İlişkiler",
+         "Lojistik",
+         "Lojistik Yönetimi",
+         "Lojistik ve Taşımacılık",
+         "Mali İktisat",
+         "Maliye ve Ekonomi",
+         "Maliye-muhasebe",
+         "Muhasebe",
+         "Muhasebe - Finansman (açıköğretim)",
+         "Muhasebe Bilgi Sistemleri",
+         "Muhasebe ve Denetim",
+         "Muhasebe ve Finans Yönetimi",
+         "Muhasebe ve Finansal Yönetim / Muhasebe ve Finans Yönetimi",
+         "Muhasebe ve Finansman",
+         "Muhasebe ve Maliye",
+         "Mutfak Sanatları ve Yönetimi",
+         "Otel Yöneticiliği",
+         "Otel İşletmeciliği",
+         "Pazarlama",
+         "Pazarlama (açıköğretim)",
+         "Pazarlama ve Reklamcılık",
+         "Perakende Satış ve Mağazacılık",
+         "Politika ve Ekonomi",
+         "Sahne ve Gösteri Sanatları Yönetimi",
+         "Sanat (TASARIM) Yönetimi",
+         "Sanat Yönetimi",
+         "Sanat ve Kültür Yönetimi",
+         "Sanat ve Sosyal Bilimler Programları",
+         "Sanat ve Tasarım Yönetimi",
+         "Sanayi Ekonomisi",
+         "Savunma Yönetimi",
+         "Sayısal Programlar",
+         "Sağlık Kuruluşları Yöneticiliği",
+         "Sağlık Kurumları Yöneticiliği",
+         "Sağlık Kurumları Yönetimi",
+         "Sağlık Kurumları İşletmeciliği",
+         "Sağlık Yönetimi",
+         "Sağlık İdaresi",
+         "Sermaye Piyasaları ve Portföy Yönetimi",
+         "Sermaye Piyasası",
+         "Sermaye Piyasası Denetim Derecelendirme / Sermaye Piyasası Denetim ve Derecelendirme",
+         "Seyahat İşletmeciliği",
+         "Sigortacılık",
+         "Sigortacılık ve Aktüerya",
+         "Sigortacılık ve Aktüerya Bilimleri",
+         "Sigortacılık ve Risk Yönetimi",
+         "Sigortacılık ve Sosyal Güvenlik",
+         "Sistem Yönetimi",
+         "Sivil Hava Ulaştırma İşletmeciliği",
+         "Sivil Hava İşletmeciliği",
+         "Sivil Havacılık İşletmeciliği",
+         "Siyasal Bilimler",
+         "Siyaset Bilimi",
+         "Siyaset ve İdare",
+         "Siyasi İlimler",
+         "Sosyal",
+         "Sosyal Hizmetler",
+         "Sosyal Hizmetler / Sosyal Hizmet",
+         "Sosyal Politika",
+         "Sosyal Programlar",
+         "Sosyal Siyaset ve Maliye",
+         "Sosyal ve Siyasal Bilimler",
+         "Sosyal Çalışmalar",
+         "Sözel Programlar",
+         "Teknoloji ve Bilgi Yönetimi",
+         "Ticaret Ekonomisi",
+         "Ticaret, Turizm ve Hizmetler Ekonomisi",
+         "Ticari Bilimler",
+         "Toplumsal ve Siyasal Bilimler",
+         "Turist Rehberliği",
+         "Turizm",
+         "Turizm Animasyonu",
+         "Turizm ve Gastronomi Yönetimi Programları",
+         "Turizm ve Hizmetler",
+         "Turizm ve Otel Yöneticiliği",
+         "Turizm ve Otel İşletmeciliği",
+         "Turizm ve Otelcilik",
+         "Turizm ve Rehberlik",
+         "Turizm İşletmeciliği",
+         "Turizm İşletmeciliği ve Otelcilik / Turizm İşletmecilik ve Otelcilik",
+         "Turizmde Bilgisayar Teknolojisi",
+         "Turizmde Büro Yönetimi",
+         "Ulaştırma ve Lojistik",
+         "Ulaştırma ve Lojistik Yönetimi",
+         "Ulaştırma-işletme",
+         "Ulaşım ve Ulaşım Yönetimi",
+         "Uluslararası Ekonomi",
+         "Uluslararası Ekonomik İlişkiler",
+         "Uluslararası Finans",
+         "Uluslararası Finans ve Bankacılık",
+         "Uluslararası Girişimcilik",
+         "Uluslararası Güvenlik Bilimleri",
+         "Uluslararası Lojistik Yönetimi",
+         "Uluslararası Lojistik ve Taşımacılık",
+         "Uluslararası Lojistik ve Taşımacılık / Uluslararası Lojistik",
+         "Uluslararası Perakende Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Finans",
+         "Uluslararası Ticaret ve Finansman",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Lojistik Yönetimi",
+         "Uluslararası Ticaret ve Pazarlama",
+         "Uluslararası Ticaret ve İşletmecilik",
+         "Uluslararası Ticaret, Lojistik ve İşletmecilik",
+         "Uluslararası Ulaştırma Sistemleri",
+         "Uluslararası Çalışmalar",
          "Uluslararası İlişkiler ve Avrupa Birliği",
          "Uluslararası İlişkiler ve Avrupa Çalışmaları",
-         "Uluslararası İlişkiler ve Deniz Güvenliği"
+         "Uluslararası İlişkiler ve Deniz Güvenliği",
+         "Uluslararası İşletme",
+         "Uluslararası İşletme Yönetimi",
+         "Uluslararası İşletmecilik",
+         "Uluslararası İşletmecilik ve Ticaret",
+         "Veri Bilimi",
+         "Veri Bilimi ve Analitiği",
+         "Yapay Zeka ve Veri Analizi",
+         "Yapı/inşaat Ekonomisi",
+         "Yerel Yönetimler",
+         "Yiyecek İçecek İşletmeciliği / Yiyecek ve İçecek İşletmeciliği",
+         "Yöneticilik",
+         "Yönetim",
+         "Yönetim Bilimi ve Bilişim Sistemleri",
+         "Yönetim Bilimleri / Yönetim Bilimleri Programları",
+         "Yönetim Bilimleri ve Liderlik",
+         "Yönetim Bilişim Sistemleri",
+         "Yönetim ve Organizasyon",
+         "Çevre Bilimleri ve Yönetimi",
+         "Üretim",
+         "İdari Bilimler",
+         "İktisadi Programlar",
+         "İktisadi ve Ticari İlimler",
+         "İletişim Tasarımı ve Yönetimi",
+         "İletişim ve Toplumsal Dönüşüm",
+         "İnsan Kaynakları",
+         "İnsan Kaynakları Yönetimi",
+         "İnsan ve Toplum Bilimleri",
+         "İslam Ekonomisi ve Finans",
+         "İslam İktisadı ve Finans",
+         "İş İdaresi",
+         "İş İdaresi ve İktisat",
+         "İşletme Bilgi Yönetimi",
+         "İşletme Ekonomisi",
+         "İşletme Ekonomisi ve Finans",
+         "İşletme Enformatiği",
+         "İşletme Muhasebe",
+         "İşletme Mühendisliği",
+         "İşletme Yönetimi",
+         "İşletme ve Yapay Zeka",
+         "İşletme ve Yönetim Bilimleri",
+         "İşletme-muhasebe ve Denetim"
         ]
        },
        {
@@ -737,8 +1109,296 @@
          "LISANS"
         ],
         "bolum": [
-         "İşletme Uluslararası Ticaret ve İşletmecilik Bankacılık Finans Uluslararası İşletmecilik Çalışma Ekonomisi ve Endüstri İlişkileri Yönetim Bilişim Sistemleri Finans ve Bankacılık Uluslararası Ticaret ve Finansman Uluslararası İlişkiler Siyaset Bilimi ve Uluslararası İlişkiler Uluslararası İşletmecilik ve Ticaret Uluslararası İşletme Çalışma Ekonomisi İş İdaresi Yönetim Bilimi ve Bilişim Sistemleri İşletme Bilgi Yönetimi İşletme Enformatiği Bankacılık Uluslararası Ticaret ve Finans Küresel ve Uluslararası İlişkiler Küresel Siyaset ve Uluslararası İlişkiler Uluslararası İlişkiler ve Avrupa Birliği Uluslararası İlişkiler ve Avrupa Çalışmaları Uluslararası İlişkiler ve Deniz Güvenliği"
+         "İşletme Fakültesi"
         ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS P93 puan türünden en az 60 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 60,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Son başvuru günü (31 Aralık 2026) itibarıyla geçerlilik süresi dolmamış, silahlı ibareli özel güvenlik görevlisi kimlik kartına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Silahlı özel güvenlik görevlisi kimlik kartı"
+        ],
+        "kimlik": [
+         [
+          "ogg_silahli"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanunun 10'uncu maddesindeki ve Uygulama Yönetmeliğinin 18'inci maddesindeki şartları taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Erkek olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Herhangi bir ön lisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "her": true,
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Kadın olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "İnşaat, İnşaat Teknikerliği veya İnşaat Teknolojisi ön lisans programlarının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "İnşaat",
+         "İnşaat Teknikerliği",
+         "İnşaat Teknolojisi"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS P94 puan türünden en az 60 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 60,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Ortaöğretim kurumlarının (lise) Ahşap Teknolojisi alanı ve dallarından ya da Mobilya ve İç Mekân Tasarımı alanı ve dallarından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "bolum": [
+         "Ahşap Teknolojisi Alanı",
+         "Mobilya ve İç Mekân Tasarımı Alanı"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Ortaöğretim kurumlarının (lise) Metal Teknolojisi alanı ve dallarından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "bolum": [
+         "Metal Teknolojisi Alanı"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Ortaöğretim kurumlarının (lise) Elektrik-Elektronik Teknolojisi alanı ve dallarından ya da Endüstriyel Otomasyon Teknolojileri alanının Endüstriyel Elektronik veya Endüstriyel Kontrol dalından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "bolum": [
+         "Elektrik-Elektronik Teknolojisi Alanı",
+         "Endüstriyel Otomasyon Teknolojileri Alanı - Endüstriyel Elektronik Dalı",
+         "Endüstriyel Otomasyon Teknolojileri Alanı - Endüstriyel Kontrol Dalı"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Ortaöğretim kurumlarının (lise) İnşaat Teknolojisi alanı ve dallarından ya da Ahşap Teknolojisi alanının Ahşap Yapı (Doğramacılık) dalından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "bolum": [
+         "İnşaat Teknolojisi Alanı",
+         "Ahşap Teknolojisi Alanı - Ahşap Yapı (Doğramacılık) Dalı"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Ortaöğretim kurumlarının (lise) Tesisat Teknolojisi ve İklimlendirme alanı ve dallarından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "bolum": [
+         "Tesisat Teknolojisi ve İklimlendirme Alanı"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Aşçılık, Hazır Yemek ve Aşçılık, Mutfak Yönetimi, Yemek Pişirme Teknikleri, Gastronomi ve Mutfak Sanatları veya Gemi Aşçılığı ön lisans programlarının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Aşçılık",
+         "Hazır Yemek ve Aşçılık",
+         "Mutfak Yönetimi",
+         "Yemek Pişirme Teknikleri",
+         "Gastronomi ve Mutfak Sanatları",
+         "Gemi Aşçılığı"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Ortaöğretim kurumlarının (lise) herhangi bir alanından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "her": true,
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Ortaöğretim kurumlarının (lise) Bahçecilik, Tarım Teknolojileri veya Tarım alanı ve dallarından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "bolum": [
+         "Bahçecilik Alanı",
+         "Tarım Teknolojileri Alanı",
+         "Tarım Alanı"
+        ],
+        "ek": "ust_olmaz"
        }
       ]
      ]

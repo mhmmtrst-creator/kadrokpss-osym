@@ -4,7 +4,7 @@
  "institution": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ",
  "title": "5 UYGULAMALI BİRİM ÖĞRETİM ELEMANI ALACAK",
  "range": "15 Aralık - 29 Aralık",
- "read_at": "2026-12-26T08:16:31Z",
+ "read_at": "2026-12-26T09:51:21Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -55,7 +55,7 @@
     "grade": "",
     "conditions": "İnşaat Mühendisliği Bölümü lisans mezunu olmak. İnşaat Mühendisliği Anabilim Dalı tezli yüksek lisans ve doktora mezunu olmak. Lisans eğitimi sonrasında Yapı Malzemeleri alanında en az 3 yıl deneyim sahibi olmak ve bu deneyimini belgelendirmek. Teknoloji Transfer Ofisi görevleri hakkında bilgi sahibi olmak. İyi derecede İngilizce biliyor olmak.",
     "fields": [
-     "İnşaat Mühendisliği"
+     "İnşaat Mühendisliği / İnşaat Müh."
     ],
     "degree": "DOKTORA",
     "study": [],
@@ -84,6 +84,9 @@
      11,
      12,
      13
+    ],
+    "fields_ilan": [
+     "İnşaat Mühendisliği"
     ]
    },
    {
@@ -252,7 +255,7 @@
   "notes": "Başvuru son günü için saat belirtilmemiş, apply_end_hour boş bırakıldı. Kadro derecesi tabloda yok. Satırlardaki 'Görev Yeri' sütunu faculty alanına yazıldı. Tablo taranmış ve döndürülmüş olduğundan 2026/II-2 koşul metni kısmen okunması zor olabilir. Yabancı dil puanı tabloda 'İngilizce: 65' olarak yazılmıştır.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T08:16:31Z",
+  "read_at": "2026-12-26T09:51:21Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -350,13 +353,6 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "İnşaat Mühendisliği"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -372,13 +368,6 @@
         "degerler": [
          "DOKTORA"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "İnşaat Mühendisliği"
-        ],
-        "ek": "DOKTORA"
        }
       ]
      ]
@@ -408,7 +397,7 @@
      "sinif": "kontrol"
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "İnşaat Mühendisliği Bölümü lisans mezunu olmak.",
      "sinif": "karsilastir",
      "yollar": [
@@ -418,8 +407,134 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "İnşaat Mühendisliği"
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "İnşaat Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         []
         ]
        }
       ]
@@ -523,6 +638,147 @@
          "Metalurji ve Malzeme Mühendisliği Anabilim Dalı/Metalurji ve Malzeme Mühendisliği Ana Bilim Dalı/Metalurji ve Malzeme Mühendisliği Bilim Dalı/Metalurji ve Malzeme Mühendisliği ABD",
          "Metalurji ve Malzeme Mühendisliği Bölümü/Metalurji ve Malzeme Mühendisliği Lisans/Metalurji ve Malzeme Mühendisliği Yüksek Lisans/Metalurji ve Malzeme Mühendisliği Doktora"
         ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Maden Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Maden Mühendisliği Anabilim Dalı/Maden Mühendisliği Ana Bilim Dalı/Maden Mühendisliği Bilim Dalı/Maden Mühendisliği ABD/Maden Mühendisliği Bölümü/Maden Mühendisliği Lisans/Maden Mühendisliği Yüksek Lisans/Maden Mühendisliği Doktora",
+         "Metalurji ve Malzeme Mühendisliği Anabilim Dalı/Metalurji ve Malzeme Mühendisliği Ana Bilim Dalı/Metalurji ve Malzeme Mühendisliği Bilim Dalı/Metalurji ve Malzeme Mühendisliği ABD",
+         "Metalurji ve Malzeme Mühendisliği Bölümü/Metalurji ve Malzeme Mühendisliği Lisans/Metalurji ve Malzeme Mühendisliği Yüksek Lisans/Metalurji ve Malzeme Mühendisliği Doktora"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Maden Mühendisliği lisans diploması",
+         "Metalurji ve Malzeme Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         []
+        ]
        }
       ]
      ]
@@ -622,6 +878,126 @@
         "bolum": [
          "Uluslararası İlişkiler"
         ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Uluslararası İlişkiler"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Uluslararası İlişkiler lisans diploması"
+        ],
+        "kimlik": [
+         []
+        ]
        }
       ]
      ]
@@ -642,13 +1018,6 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Psikoloji"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -664,13 +1033,6 @@
         "degerler": [
          "DOKTORA"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Psikoloji"
-        ],
-        "ek": "DOKTORA"
        }
       ]
      ]
@@ -700,7 +1062,7 @@
      "sinif": "kontrol"
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Psikoloji Bölümü lisans mezunu olmak.",
      "sinif": "karsilastir",
      "yollar": [
@@ -710,8 +1072,118 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Psikoloji"
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Psikoloji lisans diploması"
+        ],
+        "kimlik": [
+         []
         ]
        }
       ]
@@ -803,6 +1275,142 @@
         ],
         "bolum": [
          "Gıda Mühendisliği"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Gıda Mühendisliği"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Gıda Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         []
         ]
        }
       ]

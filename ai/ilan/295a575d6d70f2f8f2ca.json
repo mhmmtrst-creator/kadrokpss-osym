@@ -4,7 +4,7 @@
  "institution": "BALIKESİR ÜNİVERSİTESİ",
  "title": "5 ÖĞRETİM ÜYESİ ALACAK",
  "range": "14 Aralık - 28 Aralık",
- "read_at": "2026-12-26T08:16:31Z",
+ "read_at": "2026-12-26T09:51:21Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -235,7 +235,7 @@
   "notes": "Başvuru son tarihi ilanın Resmi Gazete'de yayımlandığı tarihten itibaren 15 gün olarak yazılmış; Resmi Gazete tarihi belgede olmadığından başlangıç ve bitiş tarihleri boş bırakıldı. Satırlarda numara yok. Tıp Fakültesi'nin son satırında bölüm hücresinde 'Tıp Fakültesi' yazıyor, fakülte olarak birleşik hücreden alındı. Doçent satırı için 55 puan dil şartı yalnızca Doktor Öğretim Üyesi başvurusu için yazıldığından language_min 0 bırakıldı. Dr. Öğr. Üyesi satırlarında derece açıkça yazılmamış olanlar için uzmanlık/doktora şartından DOKTORA çıkarıldı. Fields için 'Tıp Fakültesi' ile 'Tıbbi Onkoloji' yan dal ayrıca belirtildi. Bunlardan Tıp Fakültesi satırlarındaki Hukuk/Tıp mezuniyeti şartı yalnızca Hukuk satırlarında açık yazılmıştır.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T08:16:31Z",
+  "read_at": "2026-12-26T09:51:21Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -391,6 +391,23 @@
         "alan": "akademik_alan",
         "degerler": [
          "Tıbbi Onkoloji"
+        ],
+        "ek": "DOKTORA"
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Medikal Onkoloji",
+         "Medikal Onkoloji Anabilim Dalı",
+         "Medikal Onkoloji Anabilim Dalı/Medikal Onkoloji Ana Bilim Dalı/Medikal Onkoloji Bilim Dalı/Medikal Onkoloji ABD/Medikal Onkoloji Bölümü/Medikal Onkoloji Lisans/Medikal Onkoloji Yüksek Lisans/Medikal Onkoloji Doktora"
         ],
         "ek": "DOKTORA"
        },

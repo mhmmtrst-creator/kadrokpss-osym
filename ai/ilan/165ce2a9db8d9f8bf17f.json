@@ -4,7 +4,7 @@
  "institution": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ",
  "title": "6 ÖĞRETİM ÜYESİ ALACAK",
  "range": "14 Aralık - 28 Aralık",
- "read_at": "2026-12-26T08:16:31Z",
+ "read_at": "2026-12-26T09:51:21Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 6,
@@ -137,7 +137,7 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
-     18,
+     19,
      0,
      1,
      2,
@@ -147,7 +147,8 @@
      14,
      15,
      16,
-     17
+     17,
+     18
     ]
    },
    {
@@ -173,7 +174,7 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
-     21,
+     22,
      0,
      1,
      2,
@@ -183,8 +184,9 @@
      14,
      15,
      17,
-     19,
-     20
+     18,
+     20,
+     21
     ]
    },
    {
@@ -210,17 +212,18 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
-     26,
+     27,
      0,
      1,
      2,
      3,
      4,
      5,
-     22,
+     18,
      23,
      24,
-     25
+     25,
+     26
     ]
    },
    {
@@ -246,24 +249,25 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
-     31,
+     32,
      0,
      1,
      2,
      3,
      4,
      5,
-     27,
+     18,
      28,
      29,
-     30
+     30,
+     31
     ]
    }
   ],
   "notes": "Başvuru süresi Resmî Gazete'de yayım tarihinden itibaren 15 gün olarak yazılmış, belirli tarih yok; başlangıç ve bitiş tarihleri boş bırakıldı. Son gün saati 17.30. Ön değerlendirme, sınav ve sonuç tarihleri belirtilmemiş. İlan başlığındaki toplam 6, tablodaki satır sayısıyla uyumlu. Belgede 'Süleymanan' yazım hatası var (başlıkta). Tıp Fakültesi mezunu olma şartı genel açıklamada yer alıyor, tabloda Tıp Fakültesi kadrosu yok.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T08:16:31Z",
+  "read_at": "2026-12-26T09:51:21Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -386,13 +390,6 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Fizyoterapi ve Rehabilitasyon"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -400,25 +397,7 @@
     {
      "baslik": "akademik",
      "metin": "Fizyoterapi ve Rehabilitasyon alanında doktora yapmış olmak gerekir.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Fizyoterapi ve Rehabilitasyon"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -426,7 +405,7 @@
      "sinif": "kontrol"
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Fizyoterapi ve Rehabilitasyon bölümü lisans mezunu olmak gerekir.",
      "sinif": "karsilastir",
      "yollar": [
@@ -436,8 +415,157 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Fizyoterapi ve Rehabilitasyon"
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Fizyoterapi ve Rehabilitasyon lisans diploması"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora, sanatta yeterlik veya uzmanlık",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
         ]
        }
       ]
@@ -487,13 +615,6 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "İktisat"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -501,25 +622,7 @@
     {
      "baslik": "akademik",
      "metin": "İktisat alanında doktora yapmış olmak gerekir.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "İktisat"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -527,7 +630,7 @@
      "sinif": "kontrol"
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "İktisat bölümü lisans mezunu olmak gerekir.",
      "sinif": "karsilastir",
      "yollar": [
@@ -537,8 +640,118 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "İktisat"
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "İktisat lisans diploması"
+        ],
+        "kimlik": [
+         []
         ]
        }
       ]
@@ -560,13 +773,6 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Sağlık Yönetimi"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -574,25 +780,7 @@
     {
      "baslik": "akademik",
      "metin": "Sağlık Yönetimi alanında doktora yapmış olmak gerekir.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Sağlık Yönetimi"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -600,7 +788,7 @@
      "sinif": "kontrol"
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Sağlık Yönetimi bölümü lisans mezunu olmak gerekir.",
      "sinif": "karsilastir",
      "yollar": [
@@ -610,8 +798,118 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Sağlık Yönetimi"
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Sağlık Yönetimi lisans diploması"
+        ],
+        "kimlik": [
+         []
         ]
        }
       ]

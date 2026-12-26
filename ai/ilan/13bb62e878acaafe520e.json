@@ -4,7 +4,7 @@
  "institution": "ANADOLU ÜNİVERSİTESİ",
  "title": "30 ÖĞRETİM ÜYESİ ALACAK",
  "range": "22 Aralık - 5 Ocak",
- "read_at": "2026-12-26T08:16:31Z",
+ "read_at": "2026-12-26T09:51:21Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 30,
@@ -187,7 +187,7 @@
     "grade": "",
     "conditions": "Doçentliğini Eğitim Bilimleri (Eğitim Yönetimi) bilim alanından almış olmak. Okullarda sosyal adalet liderliği, kapsayıcı liderlik, okullarda kayırmacı davranışlar ve olası benlikler konularında çalışmalar yapmış olmak.",
     "fields": [
-     "Eğitim Bilimleri (Eğitim Yönetimi)"
+     "Eğitim Bilimleri Eğitim Yönetimi / Eğitim Yönetimi / Eğitim Bilimleri"
     ],
     "degree": "DOCENTLIK",
     "study": [],
@@ -204,8 +204,12 @@
      1,
      2,
      3,
+     11,
      20,
      21
+    ],
+    "fields_ilan": [
+     "Eğitim Bilimleri (Eğitim Yönetimi)"
     ]
    },
    {
@@ -285,7 +289,7 @@
     "grade": "",
     "conditions": "Doçentliğini Rehberlik ve Psikolojik Danışmanlık bilim alanından almış olmak. İnternet tabanlı müdahaleler, ruh sağlığı okuryazarlığı ve bilişsel davranışçı terapiler konularında çalışmalar yapmış olmak.",
     "fields": [
-     "Rehberlik ve Psikolojik Danışmanlık"
+     "Rehberlik ve Psikolojik Danışmanlık / Psikolojik Danışma ve Rehberlik / Psikolojik Danışmanlık ve Rehberlik"
     ],
     "degree": "DOCENTLIK",
     "study": [],
@@ -305,6 +309,9 @@
      28,
      29,
      30
+    ],
+    "fields_ilan": [
+     "Rehberlik ve Psikolojik Danışmanlık"
     ]
    },
    {
@@ -318,7 +325,7 @@
     "grade": "",
     "conditions": "Doçentliğini Özel Eğitim (Otistik Engelliler Eğitimi) bilim alanından almış olmak. Otizm spektrum bozukluğu eğitimi, yardımcı teknolojiler, yapay zekâ ve robot destekli uygulamalar konularında çalışmalar yapmış olmak.",
     "fields": [
-     "Özel Eğitim (Otistik Engelliler Eğitimi)"
+     "Özel Eğitim Otistik Engelliler Eğitimi / Otistik Engelliler Eğitimi / Özel Eğitim"
     ],
     "degree": "DOCENTLIK",
     "study": [],
@@ -335,8 +342,12 @@
      1,
      2,
      3,
+     11,
      32,
      33
+    ],
+    "fields_ilan": [
+     "Özel Eğitim (Otistik Engelliler Eğitimi)"
     ]
    },
    {
@@ -350,7 +361,7 @@
     "grade": "",
     "conditions": "Doçentliğini Özel Eğitim (Zihin Engelliler Eğitimi) bilim alanından almış olmak. Özel eğitimde kapsayıcılık, sosyal beceri öğretimi, olumlu davranışsal destek ve özel eğitimde etik konularında çalışmalar yapmış olmak.",
     "fields": [
-     "Özel Eğitim (Zihin Engelliler Eğitimi)"
+     "Özel Eğitim Zihin Engelliler Eğitimi / Zihin Engelliler Eğitimi / Özel Eğitim"
     ],
     "degree": "DOCENTLIK",
     "study": [],
@@ -367,8 +378,12 @@
      1,
      2,
      3,
+     11,
      35,
      36
+    ],
+    "fields_ilan": [
+     "Özel Eğitim (Zihin Engelliler Eğitimi)"
     ]
    },
    {
@@ -1035,7 +1050,7 @@
   "notes": "Başvuru tarihleri yazılı değil; yalnızca ilanın yayımlandığı tarihten itibaren 15 gün içinde başvuru yapılacağı belirtiliyor, bu yüzden tarih alanları boş. Giriş sınavı ve sonuç tarihi yazılmamış. Tabloda 2026-2-30 satırının bölüm hücresi '-' olduğu için boş bırakıldı. İlanın altındaki notta 2547 sayılı Kanunun Ek 38. maddesi uyarınca %30'luk kota kapsamında başvurulabilecek Doktor Öğretim Üyesi kadrosu bulunmadığı belirtiliyor. 2026-2-29 satırındaki 'bulanık ITTEA analizi' ifadesi görüntüden okunduğu gibi alındı.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T08:16:31Z",
+  "read_at": "2026-12-26T09:51:21Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -1227,41 +1242,7 @@
     {
      "baslik": "akademik",
      "metin": "Doçentliğini Eğitim Bilimleri (Eğitim Yönetimi) bilim alanından almış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Eğitim Bilimleri Eğitim Yönetimi"
-        ],
-        "ek": "DOCENTLIK"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ],
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Eğitim Yönetimi"
-        ],
-        "ek": "DOCENTLIK"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -1339,41 +1320,7 @@
     {
      "baslik": "akademik",
      "metin": "Doçentliğini Özel Eğitim (Otistik Engelliler Eğitimi) bilim alanından almış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Özel Eğitim Otistik Engelliler Eğitimi"
-        ],
-        "ek": "DOCENTLIK"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ],
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Otistik Engelliler Eğitimi"
-        ],
-        "ek": "DOCENTLIK"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -1388,41 +1335,7 @@
     {
      "baslik": "akademik",
      "metin": "Doçentliğini Özel Eğitim (Zihin Engelliler Eğitimi) bilim alanından almış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Özel Eğitim Zihin Engelliler Eğitimi"
-        ],
-        "ek": "DOCENTLIK"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ],
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Zihin Engelliler Eğitimi"
-        ],
-        "ek": "DOCENTLIK"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",

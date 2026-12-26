@@ -4,7 +4,7 @@
  "institution": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ",
  "title": "4 ÖĞRETİM ÜYESİ ALACAK",
  "range": "15 Aralık - 29 Aralık",
- "read_at": "2026-12-26T08:16:31Z",
+ "read_at": "2026-12-26T09:51:23Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 4,
@@ -55,8 +55,7 @@
     "grade": "",
     "conditions": "",
     "fields": [
-     "İngiliz Dili Eğitimi",
-     "Uygulamalı Dil Bilimi"
+     "İngiliz Dili Eğitimi / Uygulamalı Dil Bilimi / Uygulamalı Dilbilimi / Uygulamalı Dilbilim"
     ],
     "degree": "",
     "study": [],
@@ -76,7 +75,12 @@
      5,
      6,
      7,
-     8
+     8,
+     9
+    ],
+    "fields_ilan": [
+     "İngiliz Dili Eğitimi",
+     "Uygulamalı Dil Bilimi"
     ]
    },
    {
@@ -109,7 +113,7 @@
      4,
      5,
      6,
-     9
+     10
     ]
    },
    {
@@ -142,8 +146,8 @@
      4,
      5,
      6,
-     10,
-     11
+     11,
+     12
     ]
    },
    {
@@ -178,15 +182,15 @@
      4,
      5,
      6,
-     11,
-     12
+     12,
+     13
     ]
    }
   ],
   "notes": "Başvuru başlangıç tarihi yazılmamış; süre Resmi Gazete yayın tarihinden itibaren 15 gün olup son gün 29.12.2026 olarak belirtilmiş. Ön değerlendirme, sınav ve sonuç tarihleri yazılmamış. Tabloda sıra numarası ve kadro derecesi yok. Alan sütunundaki ifadeler fields içine alındı. İngilizce eğitim yapıldığı belirtildiği için foreign_language_post yalnızca alanı yabancı dil olan satırda true işaretlendi. Doçentlik şartı belgede açıkça yazılmadığından degree boş bırakıldı.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T08:16:31Z",
+  "read_at": "2026-12-26T09:51:23Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -253,56 +257,35 @@
     {
      "baslik": "akademik",
      "metin": "İngiliz Dili Eğitimi veya Uygulamalı Dil Bilimi alanında doçent ya da profesör unvanına sahip olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "İngiliz Dili Eğitimi",
-         "Uygulamalı Dil Bilimi",
-         "İngiliz Dili Eğitimi Anabilim Dalı/İngiliz Dili Eğitimi Ana Bilim Dalı/İngiliz Dili Eğitimi Bilim Dalı/İngiliz Dili Eğitimi ABD/İngiliz Dili Eğitimi Bölümü/İngiliz Dili Eğitimi Lisans/İngiliz Dili Eğitimi Yüksek Lisans/İngiliz Dili Eğitimi Doktora",
-         "Uygulamalı Dil Bilimi Anabilim Dalı/Uygulamalı Dil Bilimi Ana Bilim Dalı/Uygulamalı Dil Bilimi Bilim Dalı/Uygulamalı Dil Bilimi ABD/Uygulamalı Dil Bilimi Bölümü/Uygulamalı Dil Bilimi Lisans/Uygulamalı Dil Bilimi Yüksek Lisans/Uygulamalı Dil Bilimi Doktora"
-        ],
-        "ek": "DOCENTLIK"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ],
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "İngiliz Dili Eğitimi",
-         "Uygulamalı Dil Bilimi",
-         "Uygulamalı Dilbilimi",
-         "Uygulamalı Dilbilim",
-         "İngiliz Dili Eğitimi Anabilim Dalı/İngiliz Dili Eğitimi Ana Bilim Dalı/İngiliz Dili Eğitimi Bilim Dalı/İngiliz Dili Eğitimi ABD/İngiliz Dili Eğitimi Bölümü/İngiliz Dili Eğitimi Lisans/İngiliz Dili Eğitimi Yüksek Lisans/İngiliz Dili Eğitimi Doktora",
-         "Uygulamalı Dil Bilimi Anabilim Dalı/Uygulamalı Dil Bilimi Ana Bilim Dalı/Uygulamalı Dil Bilimi Bilim Dalı/Uygulamalı Dil Bilimi ABD/Uygulamalı Dil Bilimi Bölümü/Uygulamalı Dil Bilimi Lisans/Uygulamalı Dil Bilimi Yüksek Lisans/Uygulamalı Dil Bilimi Doktora",
-         "Uygulamalı Dilbilimi Anabilim Dalı/Uygulamalı Dilbilimi Ana Bilim Dalı/Uygulamalı Dilbilimi Bilim Dalı/Uygulamalı Dilbilimi ABD/Uygulamalı Dilbilimi Bölümü/Uygulamalı Dilbilimi Lisans/Uygulamalı Dilbilimi Yüksek Lisans/Uygulamalı Dilbilimi Doktora",
-         "Uygulamalı Dilbilim Anabilim Dalı/Uygulamalı Dilbilim Ana Bilim Dalı/Uygulamalı Dilbilim Bilim Dalı/Uygulamalı Dilbilim ABD/Uygulamalı Dilbilim Bölümü/Uygulamalı Dilbilim Lisans/Uygulamalı Dilbilim Yüksek Lisans/Uygulamalı Dilbilim Doktora"
-        ],
-        "ek": "DOCENTLIK"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
      "metin": "Profesör kadrosu için 2547 sayılı Kanun gereği, doçentlik unvanını aldıktan sonra en az 5 yıl ilgili bilim alanında çalışmış olmak.",
      "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçentlik unvanı ve sonrasında en az 5 yıl",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
     },
     {
      "baslik": "akademik",

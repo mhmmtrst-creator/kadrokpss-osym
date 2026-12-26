@@ -4,7 +4,7 @@
  "institution": "KAFKAS ÜNİVERSİTESİ",
  "title": "KAFKAS ÜNİVERSİTESİ DÜZELTME İLANI",
  "range": "22 Aralık - 28 Aralık",
- "read_at": "2026-12-26T08:17:14Z",
+ "read_at": "2026-12-26T09:51:25Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -202,9 +202,7 @@
     "grade": "2",
     "conditions": "Veterinerlik veya Biyoloji bölümü lisans mezunu olup Biyoloji Anabilim Dalında tezli yüksek lisans yapmış olmak. Moleküler Biyoloji ve Biyokimya alanında SCI indekslerinde in vivo esaslı çalışmaları olmak. Belgelendirmek koşulu ile alanında en az 5 yıl iş deneyime sahip olmak.",
     "fields": [
-     "Veterinerlik",
-     "Biyoloji",
-     "Biyoloji Anabilim Dalı"
+     "Biyoloji"
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
     "study": [],
@@ -224,6 +222,11 @@
      7,
      8,
      9
+    ],
+    "fields_ilan": [
+     "Veterinerlik",
+     "Biyoloji",
+     "Biyoloji Anabilim Dalı"
     ]
    },
    {
@@ -267,7 +270,7 @@
   "notes": "Bu bir düzeltme ilanıdır; yalnızca 10, 12 ve 17 numaralı satırlar yeniden yayımlanmıştır. Başvuru tarihleri, yöntem ve genel şartlar bu metinde yoktur. İlk ilan 14.12.2026 tarihli ve 33460 sayılı Resmî Gazete'dedir. Yabancı dil puanı sütununda tireli (belirtilmemiş) değer vardır. 12 numaralı satırda 'Biyoloji Anabilim Dalı' yüksek lisans alanı olarak alınmıştır.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T08:17:14Z",
+  "read_at": "2026-12-26T09:51:25Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -382,13 +385,6 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Biyoloji"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -422,7 +418,7 @@
      ]
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Veterinerlik veya Biyoloji bölümü lisans mezunu olmak.",
      "sinif": "karsilastir",
      "yollar": [
@@ -432,17 +428,135 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Veterinerlik",
-         "Biyoloji",
-         "Biyoloji Anabilim Dalı",
-         "Veteriner",
-         "Veteriner Fakültesi",
-         "Veteriner Hekimliği",
-         "Veterinerlik Anabilim Dalı/Veterinerlik Ana Bilim Dalı/Veterinerlik Bilim Dalı/Veterinerlik ABD/Veterinerlik Bölümü/Veterinerlik Lisans/Veterinerlik Yüksek Lisans/Veterinerlik Doktora",
-         "Biyoloji Anabilim Dalı/Biyoloji Ana Bilim Dalı/Biyoloji Bilim Dalı/Biyoloji ABD/Biyoloji Bölümü/Biyoloji Lisans/Biyoloji Yüksek Lisans/Biyoloji Doktora",
-         "Veteriner Anabilim Dalı/Veteriner Ana Bilim Dalı/Veteriner Bilim Dalı/Veteriner ABD/Veteriner Bölümü/Veteriner Lisans/Veteriner Yüksek Lisans/Veteriner Doktora",
-         "Veteriner Hekimliği Anabilim Dalı/Veteriner Hekimliği Ana Bilim Dalı/Veteriner Hekimliği Bilim Dalı/Veteriner Hekimliği ABD/Veteriner Hekimliği Bölümü/Veteriner Hekimliği Lisans/Veteriner Hekimliği Yüksek Lisans/Veteriner Hekimliği Doktora"
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Veterinerlik lisans diploması",
+         "Biyoloji lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         []
         ]
        }
       ]
@@ -534,6 +648,134 @@
          "Acil Yardım ve Afet Yönetimi Bölümü/Acil Yardım ve Afet Yönetimi Lisans/Acil Yardım ve Afet Yönetimi Yüksek Lisans/Acil Yardım ve Afet Yönetimi Doktora",
          "Kamu Yönetimi Anabilim Dalı/Kamu Yönetimi Ana Bilim Dalı/Kamu Yönetimi Bilim Dalı/Kamu Yönetimi ABD/Kamu Yönetimi Bölümü/Kamu Yönetimi Lisans/Kamu Yönetimi Yüksek Lisans/Kamu Yönetimi Doktora",
          "Yönetim Bilişim Sistemleri Anabilim Dalı/Yönetim Bilişim Sistemleri Ana Bilim Dalı/Yönetim Bilişim Sistemleri Bilim Dalı/Yönetim Bilişim Sistemleri ABD/Yönetim Bilişim Sistemleri Bölümü/Yönetim Bilişim Sistemleri Lisans/Yönetim Bilişim Sistemleri Yüksek Lisans/Yönetim Bilişim Sistemleri Doktora"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Acil Yardım ve Afet Yönetimi",
+         "Kamu Yönetimi",
+         "Yönetim Bilişim Sistemleri",
+         "Acil Yardım ve Afet Yönetimi Anabilim Dalı/Acil Yardım ve Afet Yönetimi Ana Bilim Dalı/Acil Yardım ve Afet Yönetimi Bilim Dalı/Acil Yardım ve Afet Yönetimi ABD",
+         "Acil Yardım ve Afet Yönetimi Bölümü/Acil Yardım ve Afet Yönetimi Lisans/Acil Yardım ve Afet Yönetimi Yüksek Lisans/Acil Yardım ve Afet Yönetimi Doktora",
+         "Kamu Yönetimi Anabilim Dalı/Kamu Yönetimi Ana Bilim Dalı/Kamu Yönetimi Bilim Dalı/Kamu Yönetimi ABD/Kamu Yönetimi Bölümü/Kamu Yönetimi Lisans/Kamu Yönetimi Yüksek Lisans/Kamu Yönetimi Doktora",
+         "Yönetim Bilişim Sistemleri Anabilim Dalı/Yönetim Bilişim Sistemleri Ana Bilim Dalı/Yönetim Bilişim Sistemleri Bilim Dalı/Yönetim Bilişim Sistemleri ABD/Yönetim Bilişim Sistemleri Bölümü/Yönetim Bilişim Sistemleri Lisans/Yönetim Bilişim Sistemleri Yüksek Lisans/Yönetim Bilişim Sistemleri Doktora"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Acil Yardım ve Afet Yönetimi lisans diploması",
+         "Kamu Yönetimi lisans diploması",
+         "Yönetim Bilişim Sistemleri lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         [],
+         []
         ]
        }
       ]

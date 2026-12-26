@@ -4,7 +4,7 @@
  "institution": "ŞIRNAK ÜNİVERSİTESİ",
  "title": "6 ÖĞRETİM ÜYESİ ALACAK",
  "range": "14 Aralık - 28 Aralık",
- "read_at": "2026-12-26T08:16:31Z",
+ "read_at": "2026-12-26T09:51:23Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 6,
@@ -128,7 +128,7 @@
     "grade": "5",
     "conditions": "Petrol ve Doğal Gaz Mühendisliği alanında yüksek lisans ve doktora yapmış olmak. Çatlaklı rezervuarlarda, rezervuar simülasyonunda ve termal yöntemler ile ağır petrol üretimi konularında bilimsel araştırma yapmış olmak.",
     "fields": [
-     "Petrol ve Doğal Gaz Mühendisliği"
+     "Petrol ve Doğal Gaz Mühendisliği / Petrol ve Doğalgaz Mühendisliği / Petrol ve Doğal Gaz Müh."
     ],
     "degree": "DOKTORA",
     "study": [],
@@ -140,7 +140,7 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
-     20,
+     21,
      0,
      1,
      2,
@@ -149,7 +149,11 @@
      16,
      17,
      18,
-     19
+     19,
+     20
+    ],
+    "fields_ilan": [
+     "Petrol ve Doğal Gaz Mühendisliği"
     ]
    },
    {
@@ -163,7 +167,7 @@
     "grade": "3",
     "conditions": "Lisans ve lisansüstü eğitimini Bilgisayar Mühendisliği alanında yapmış olmak. Uygulamalı yapay zeka konusunda bilimsel yayınlar yapmış olmak.",
     "fields": [
-     "Bilgisayar Mühendisliği"
+     "Bilgisayar Mühendisliği / Bilgisayar Müh."
     ],
     "degree": "DOKTORA",
     "study": [],
@@ -175,17 +179,21 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
-     25,
+     26,
      0,
      1,
      2,
      3,
      4,
      16,
-     21,
+     20,
      22,
      23,
-     24
+     24,
+     25
+    ],
+    "fields_ilan": [
+     "Bilgisayar Mühendisliği"
     ]
    },
    {
@@ -212,17 +220,17 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
-     29,
+     31,
      0,
      1,
      2,
      3,
      4,
      16,
-     17,
-     26,
      27,
-     28
+     28,
+     29,
+     30
     ]
    },
    {
@@ -236,7 +244,7 @@
     "grade": "4",
     "conditions": "Makine Mühendisliği alanında doktora yapmış olmak. Alternatif yakıt teknolojileri ve batarya termal yönetimi konularında bilimsel çalışmalar yapmış olmak.",
     "fields": [
-     "Makine Mühendisliği"
+     "Makine Mühendisliği / Makina Mühendisliği / Makine Müh."
     ],
     "degree": "DOKTORA",
     "study": [],
@@ -248,22 +256,26 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
-     32,
+     34,
      0,
      1,
      2,
      3,
      4,
      16,
-     30,
-     31
+     20,
+     32,
+     33
+    ],
+    "fields_ilan": [
+     "Makine Mühendisliği"
     ]
    }
   ],
   "notes": "Başvuru bitiş saati 'mesai bitimi' olarak yazılmış, belirli bir saat verilmemiştir; bu nedenle apply_end_hour boş bırakıldı. Ön değerlendirme, sınav ve sonuç tarihleri belgede yazılı değil. Duyurular üniversitenin web sayfasından (www.sirnak.edu.tr) yapılacak olup ayrıca yazılı tebligat yapılmayacaktır. İlan metninde geçen 'ilan metninin sonunda belirtilen' başvuru yeri satırı, Doçent kadroları için Personel Daire Başkanlığı, Dr. Öğr. Üyesi kadroları için ilgili birimdir. Başlıkta 6 öğretim üyesi yazılıdır ve tabloda 6 kadro vardır. Doçent kadrolarında doçentlik unvanı istendiği için degree DOCENTLIK olarak girildi. Dr. Öğr. Üyesi satırlarında doktora istendiği için degree DOKTORA olarak girildi.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T08:16:31Z",
+  "read_at": "2026-12-26T09:51:23Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -380,6 +392,127 @@
         "bolum": [
          "Gastronomi ve Mutfak Sanatları"
         ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Gastronomi ve Mutfak Sanatları"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Gastronomi ve Mutfak Sanatları lisans diploması"
+        ],
+        "kimlik": [
+         []
+        ]
        }
       ]
      ]
@@ -466,29 +599,6 @@
          "TEZLI_YUKSEK_LISANS",
          "TEZSIZ_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Petrol ve Doğal Gaz Mühendisliği"
-        ],
-        "ek": "YUKSEK_LISANS"
-       }
-      ],
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "TEZLI_YUKSEK_LISANS",
-         "TEZSIZ_YUKSEK_LISANS"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Petrol ve Doğalgaz Mühendisliği"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -496,46 +606,35 @@
     {
      "baslik": "akademik",
      "metin": "Petrol ve Doğal Gaz Mühendisliği alanında doktora yapmış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Petrol ve Doğal Gaz Mühendisliği"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ],
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Petrol ve Doğalgaz Mühendisliği"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
      "metin": "Çatlaklı rezervuarlar, rezervuar simülasyonu ve termal yöntemler ile ağır petrol üretimi konularında bilimsel araştırma yapmış olmak.",
      "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora, sanatta yeterlik veya uzmanlık",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
     },
     {
      "baslik": "akademik",
@@ -554,13 +653,6 @@
          "TEZLI_YUKSEK_LISANS",
          "TEZSIZ_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Bilgisayar Mühendisliği"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -568,25 +660,7 @@
     {
      "baslik": "akademik",
      "metin": "Doktorasını Bilgisayar Mühendisliği alanında yapmış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Bilgisayar Mühendisliği"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -594,7 +668,7 @@
      "sinif": "kontrol"
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Lisans eğitimini Bilgisayar Mühendisliği alanında yapmış olmak.",
      "sinif": "karsilastir",
      "yollar": [
@@ -604,8 +678,134 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Bilgisayar Mühendisliği"
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Bilgisayar Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         []
         ]
        }
       ]
@@ -615,6 +815,45 @@
      "baslik": "akademik",
      "metin": "Resmî ilandaki kadro numarası: ÖÜ2026/39",
      "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Petrol ve Doğal Gaz Mühendisliği alanında yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Petrol ve Doğal Gaz Mühendisliği"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Petrol ve Doğalgaz Mühendisliği"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
     },
     {
      "baslik": "akademik",
@@ -692,6 +931,122 @@
          "Petrol ve Doğal Gaz Mühendisliği Anabilim Dalı/Petrol ve Doğal Gaz Mühendisliği Ana Bilim Dalı/Petrol ve Doğal Gaz Mühendisliği Bilim Dalı/Petrol ve Doğal Gaz Mühendisliği ABD",
          "Petrol ve Doğal Gaz Mühendisliği Bölümü/Petrol ve Doğal Gaz Mühendisliği Lisans/Petrol ve Doğal Gaz Mühendisliği Yüksek Lisans/Petrol ve Doğal Gaz Mühendisliği Doktora"
         ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
        }
       ],
       [
@@ -702,6 +1057,167 @@
         ],
         "bolum": [
          "Petrol ve Doğalgaz Mühendisliği"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Petrol ve Doğal Gaz Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği Anabilim Dalı/Petrol ve Doğalgaz Mühendisliği Ana Bilim Dalı/Petrol ve Doğalgaz Mühendisliği Bilim Dalı/Petrol ve Doğalgaz Mühendisliği ABD",
+         "Petrol ve Doğalgaz Mühendisliği Bölümü/Petrol ve Doğalgaz Mühendisliği Lisans/Petrol ve Doğalgaz Mühendisliği Yüksek Lisans/Petrol ve Doğalgaz Mühendisliği Doktora",
+         "Petrol ve Doğal Gaz Mühendisliği Anabilim Dalı/Petrol ve Doğal Gaz Mühendisliği Ana Bilim Dalı/Petrol ve Doğal Gaz Mühendisliği Bilim Dalı/Petrol ve Doğal Gaz Mühendisliği ABD",
+         "Petrol ve Doğal Gaz Mühendisliği Bölümü/Petrol ve Doğal Gaz Mühendisliği Lisans/Petrol ve Doğal Gaz Mühendisliği Yüksek Lisans/Petrol ve Doğal Gaz Mühendisliği Doktora"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Petrol ve Doğal Gaz Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Petrol ve Doğalgaz Mühendisliği"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Petrol ve Doğal Gaz Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         []
         ]
        }
       ]
@@ -715,41 +1231,7 @@
     {
      "baslik": "akademik",
      "metin": "Makine Mühendisliği alanında doktora yapmış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Makine Mühendisliği"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ],
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Makina Mühendisliği"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",

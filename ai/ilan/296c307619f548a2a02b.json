@@ -4,7 +4,7 @@
  "institution": "GEBZE TEKNİK ÜNİVERSİTESİ",
  "title": "5 ADET ÖĞRETİM ÜYESİ ALACAK",
  "range": "25 Aralık - 11 Ocak",
- "read_at": "2026-12-26T08:16:31Z",
+ "read_at": "2026-12-26T09:51:21Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -54,8 +54,7 @@
     "grade": "",
     "conditions": "- Bilgisayar Mühendisliği veya Elektrik-Elektronik Mühendisliği bölümlerinin birinden lisans mezunu olmak. -İlgili mühendislik alanlarının birinden doktora mezunu olmak -Doktora derecesini, derecenin alındığı yıla ait Times Higher Education (THE) World University Rankings veya QS World University Rankings genel sıralamalarında ilk 100 içinde yer alan bir üniversiteden almış olmak ya da bu nitelikteki bir üniversitede en az bir (1) yıl süreyle doktora sonrası araştırmacı olarak görev yapmış olmak. -Makine öğrenmesi veya donanım hızlandırmalı yapay zekâ konularında çalışmaları bulunmak. (*)",
     "fields": [
-     "Bilgisayar Mühendisliği",
-     "Elektrik-Elektronik Mühendisliği"
+     "Bilgisayar Mühendisliği / Bilgisayar Müh. / Elektrik-Elektronik Mühendisliği / Elektrik ve Elektronik Mühendisliği / Elektrik-Elektronik Müh."
     ],
     "degree": "DOKTORA",
     "study": [],
@@ -67,7 +66,7 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
-     8,
+     9,
      0,
      1,
      2,
@@ -75,7 +74,12 @@
      4,
      5,
      6,
-     7
+     7,
+     8
+    ],
+    "fields_ilan": [
+     "Bilgisayar Mühendisliği",
+     "Elektrik-Elektronik Mühendisliği"
     ]
    },
    {
@@ -101,14 +105,15 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
-     13,
+     14,
      4,
      5,
      6,
-     9,
+     8,
      10,
      11,
-     12
+     12,
+     13
     ]
    },
    {
@@ -122,7 +127,7 @@
     "grade": "",
     "conditions": "- Makro İktisat alanında Doçent unvanına sahip olmak - Merkez bankası iletişimi, finansal piyasa dinamikleri ve konut piyasaları üzerine yayınlar yapmış olmak. (*)",
     "fields": [
-     "Makro İktisat"
+     "Makro İktisat / Makroiktisat"
     ],
     "degree": "DOCENTLIK",
     "study": [],
@@ -134,13 +139,17 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
-     16,
+     18,
      4,
      5,
      6,
-     11,
-     14,
-     15
+     12,
+     15,
+     16,
+     17
+    ],
+    "fields_ilan": [
+     "Makro İktisat"
     ]
    },
    {
@@ -154,7 +163,7 @@
     "grade": "",
     "conditions": "-Makroiktisat alanında Doçent unvanına sahip olmak -Yapay Öğrenme, Veri Bilimi ve Doğal Dil İşleme, Yakınsama konularında çalışmalar yapmış olmak (*)",
     "fields": [
-     "Makroiktisat"
+     "Makro İktisat / Makroiktisat"
     ],
     "degree": "DOCENTLIK",
     "study": [],
@@ -166,13 +175,17 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
-     19,
+     20,
      4,
      5,
      6,
-     11,
+     12,
+     15,
      17,
-     18
+     19
+    ],
+    "fields_ilan": [
+     "Makroiktisat"
     ]
    },
    {
@@ -203,7 +216,7 @@
      4,
      5,
      6,
-     20,
+     8,
      21,
      22,
      23
@@ -213,7 +226,7 @@
   "notes": "Başvuru süresi Resmî Gazete'de yayımlandığı tarihten itibaren 15 gün olarak yazılmış; belgede Resmî Gazete yayım tarihi ve kesin başvuru tarihleri yer almadığından apply_start ve apply_end boş bırakıldı. Ön değerlendirme, sınav ve sonuç tarihleri yazılmamış. (*) işaretli satırlar İngilizce ders verebiliyor olmayı gerektirdiğinden yabancı dilde öğretim kabul edilip foreign_language_post true işaretlendi. 20261215'te lisans için Bilgisayar veya Elektrik-Elektronik Mühendisliği, doktora için 'ilgili mühendislik alanları' yazıyor. Doçent satırlarında Makro İktisat/Makroiktisat doçentlik alanı alan olarak alındı. Satır 20261216'da 'doktora mezunu olmak' şartı Ana Bilim Dalı olarak geçiyor.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T08:16:31Z",
+  "read_at": "2026-12-26T09:51:21Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -222,29 +235,7 @@
     {
      "baslik": "akademik",
      "metin": "Bilgisayar Mühendisliği veya Elektrik-Elektronik Mühendisliği alanlarının birinden doktora mezunu olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Bilgisayar Mühendisliği",
-         "Elektrik-Elektronik Mühendisliği",
-         "Bilgisayar Mühendisliği Anabilim Dalı/Bilgisayar Mühendisliği Ana Bilim Dalı/Bilgisayar Mühendisliği Bilim Dalı/Bilgisayar Mühendisliği ABD/Bilgisayar Mühendisliği Bölümü/Bilgisayar Mühendisliği Lisans/Bilgisayar Mühendisliği Yüksek Lisans/Bilgisayar Mühendisliği Doktora",
-         "Elektrik-Elektronik Mühendisliği Anabilim Dalı/Elektrik-Elektronik Mühendisliği Ana Bilim Dalı/Elektrik-Elektronik Mühendisliği Bilim Dalı/Elektrik-Elektronik Mühendisliği ABD",
-         "Elektrik-Elektronik Mühendisliği Bölümü/Elektrik-Elektronik Mühendisliği Lisans/Elektrik-Elektronik Mühendisliği Yüksek Lisans/Elektrik-Elektronik Mühendisliği Doktora"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "ozel",
@@ -277,7 +268,7 @@
      "sinif": "bilgi"
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Bilgisayar Mühendisliği veya Elektrik-Elektronik Mühendisliği bölümlerinin birinden lisans mezunu olmak.",
      "sinif": "karsilastir",
      "yollar": [
@@ -287,12 +278,156 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Bilgisayar Mühendisliği",
-         "Elektrik-Elektronik Mühendisliği",
-         "Bilgisayar Mühendisliği Anabilim Dalı/Bilgisayar Mühendisliği Ana Bilim Dalı/Bilgisayar Mühendisliği Bilim Dalı/Bilgisayar Mühendisliği ABD/Bilgisayar Mühendisliği Bölümü/Bilgisayar Mühendisliği Lisans/Bilgisayar Mühendisliği Yüksek Lisans/Bilgisayar Mühendisliği Doktora",
-         "Elektrik-Elektronik Mühendisliği Anabilim Dalı/Elektrik-Elektronik Mühendisliği Ana Bilim Dalı/Elektrik-Elektronik Mühendisliği Bilim Dalı/Elektrik-Elektronik Mühendisliği ABD",
-         "Elektrik-Elektronik Mühendisliği Bölümü/Elektrik-Elektronik Mühendisliği Lisans/Elektrik-Elektronik Mühendisliği Yüksek Lisans/Elektrik-Elektronik Mühendisliği Doktora"
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Bilgisayar Mühendisliği lisans diploması",
+         "Elektrik-Elektronik Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora, sanatta yeterlik veya uzmanlık",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
         ]
        }
       ]
@@ -306,25 +441,7 @@
     {
      "baslik": "akademik",
      "metin": "Şehir ve Bölge Planlama Ana Bilim Dalı doktora mezunu olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Şehir ve Bölge Planlama"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -337,7 +454,7 @@
      "sinif": "kontrol"
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Şehir ve Bölge Planlama Bölümü lisans mezunu olmak.",
      "sinif": "karsilastir",
      "yollar": [
@@ -347,8 +464,134 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Şehir ve Bölge Planlama"
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Şehir ve Bölge Planlama lisans diploması"
+        ],
+        "kimlik": [
+         []
         ]
        }
       ]
@@ -362,41 +605,7 @@
     {
      "baslik": "akademik",
      "metin": "Makro İktisat alanında Doçent unvanına sahip olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Makro İktisat"
-        ],
-        "ek": "DOCENTLIK"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ],
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Makroiktisat"
-        ],
-        "ek": "DOCENTLIK"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -405,50 +614,31 @@
     },
     {
      "baslik": "akademik",
-     "metin": "Resmî ilandaki kadro numarası: 20261217",
-     "sinif": "kontrol"
-    },
-    {
-     "baslik": "akademik",
-     "metin": "Makro İktisat alanında Doçent unvanına sahip olmak.",
+     "metin": "Doçentlik unvanı",
      "sinif": "karsilastir",
      "yollar": [
       [
        {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Makro İktisat",
-         "Makroiktisat",
-         "Makro İktisat Anabilim Dalı/Makro İktisat Ana Bilim Dalı/Makro İktisat Bilim Dalı/Makro İktisat ABD/Makro İktisat Bölümü/Makro İktisat Lisans/Makro İktisat Yüksek Lisans/Makro İktisat Doktora",
-         "Makroiktisat Anabilim Dalı/Makroiktisat Ana Bilim Dalı/Makroiktisat Bilim Dalı/Makroiktisat ABD/Makroiktisat Bölümü/Makroiktisat Lisans/Makroiktisat Yüksek Lisans/Makroiktisat Doktora"
-        ],
-        "ek": "DOCENTLIK"
-       },
-       {
         "alan": "egitim",
         "degerler": [
          "DOKTORA"
         ],
         "her": true
-       }
-      ],
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Makro İktisat"
-        ],
-        "ek": "DOCENTLIK"
        },
        {
-        "alan": "egitim",
+        "alan": "akademik_derece",
         "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
        }
       ]
      ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 20261217",
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -474,29 +664,6 @@
      "baslik": "ozel",
      "metin": "Doktora sonrasında 2 yıl yurtdışı tecrübesine sahip olmak.",
      "sinif": "kontrol"
-    },
-    {
-     "baslik": "akademik",
-     "metin": "Doktora, sanatta yeterlik veya uzmanlık",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       },
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "LISANS",
-         "TEZSIZ_YUKSEK_LISANS"
-        ]
-       }
-      ]
-     ]
     },
     {
      "baslik": "akademik",

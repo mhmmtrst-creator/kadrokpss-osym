@@ -4,7 +4,7 @@
  "institution": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ",
  "title": "2 ÖĞRETİM ELEMANI ALACAK",
  "range": "22 Aralık - 6 Ocak",
- "read_at": "2026-12-26T08:16:31Z",
+ "read_at": "2026-12-26T09:51:23Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -55,10 +55,7 @@
     "grade": "5",
     "conditions": "Adayların; 2547 sayılı Kanunun 50/d maddesi uyarınca atanmak üzere, havacılık ve uzay mühendisliği, uçak mühendisliği, uçak ve uzay mühendisliği veya uzay mühendisliği bölümü lisans mezunu olması ve bu alanların birinde tezli yüksek lisans yapıyor olması gerekmektedir.",
     "fields": [
-     "Havacılık ve Uzay Mühendisliği",
-     "Uçak Mühendisliği",
-     "Uçak ve Uzay Mühendisliği",
-     "Uzay Mühendisliği"
+     "Havacılık ve Uzay Mühendisliği / Havacılık ve Uzay Müh. / Uçak Mühendisliği / Uçak Müh. / Uçak ve Uzay Mühendisliği / Uçak ve Uzay Müh. / Uzay Mühendisliği / Uzay Müh."
     ],
     "degree": "LISANS",
     "study": [
@@ -83,6 +80,12 @@
      6,
      7,
      8
+    ],
+    "fields_ilan": [
+     "Havacılık ve Uzay Mühendisliği",
+     "Uçak Mühendisliği",
+     "Uçak ve Uzay Mühendisliği",
+     "Uzay Mühendisliği"
     ]
    },
    {
@@ -96,9 +99,7 @@
     "grade": "5",
     "conditions": "Adayların; 2547 sayılı Kanunun 50/d maddesi uyarınca atanmak üzere, bilgisayar mühendisliği veya yazılım mühendisliği ya da elektrik-elektronik mühendisliği bölümü lisans mezunu olması ve bu alanların birinde tezli yüksek lisans yapıyor olması gerekmektedir.",
     "fields": [
-     "Bilgisayar Mühendisliği",
-     "Yazılım Mühendisliği",
-     "Elektrik-Elektronik Mühendisliği"
+     "Bilgisayar Mühendisliği / Bilgisayar Müh. / Yazılım Mühendisliği / Yazılım Müh. / Elektrik-Elektronik Mühendisliği / Elektrik ve Elektronik Mühendisliği / Elektrik-Elektronik Müh."
     ],
     "degree": "LISANS",
     "study": [
@@ -123,13 +124,18 @@
      6,
      9,
      10
+    ],
+    "fields_ilan": [
+     "Bilgisayar Mühendisliği",
+     "Yazılım Mühendisliği",
+     "Elektrik-Elektronik Mühendisliği"
     ]
    }
   ],
   "notes": "Tabloda 19 satır var; ilan başlığındaki '2 ÖĞRETİM ELEMANI ALACAK' ifadesi tablodaki toplamla uyuşmuyor, declared_total başlığa göre 2 yazıldı. Son başvuru günü için saat belirtilmemiş. Başvuru başlangıç tarihi olarak duyuru ilanı tarihi (22.12.2026) alındı. Satırlarda numara yok. Dr. Öğretim Üyesi kadrolarında ek 38. madde kapsamındaki %30 kota için başvuru yapılabilecek kadro bulunmadığı belirtilmiş. Yüksek lisans öğrencisi olma şartı yalnızca Araştırma Görevlisi satırlarında var. ALES ve yabancı dil şartları genel şartlardan alınmıştır.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T08:16:31Z",
+  "read_at": "2026-12-26T09:51:23Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -210,27 +216,12 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Havacılık ve Uzay Mühendisliği",
-         "Uçak Mühendisliği",
-         "Uçak ve Uzay Mühendisliği",
-         "Uzay Mühendisliği",
-         "Havacılık ve Uzay Mühendisliği Anabilim Dalı/Havacılık ve Uzay Mühendisliği Ana Bilim Dalı/Havacılık ve Uzay Mühendisliği Bilim Dalı/Havacılık ve Uzay Mühendisliği ABD",
-         "Havacılık ve Uzay Mühendisliği Bölümü/Havacılık ve Uzay Mühendisliği Lisans/Havacılık ve Uzay Mühendisliği Yüksek Lisans/Havacılık ve Uzay Mühendisliği Doktora",
-         "Uçak Mühendisliği Anabilim Dalı/Uçak Mühendisliği Ana Bilim Dalı/Uçak Mühendisliği Bilim Dalı/Uçak Mühendisliği ABD/Uçak Mühendisliği Bölümü/Uçak Mühendisliği Lisans/Uçak Mühendisliği Yüksek Lisans/Uçak Mühendisliği Doktora",
-         "Uçak ve Uzay Mühendisliği Anabilim Dalı/Uçak ve Uzay Mühendisliği Ana Bilim Dalı/Uçak ve Uzay Mühendisliği Bilim Dalı/Uçak ve Uzay Mühendisliği ABD/Uçak ve Uzay Mühendisliği Bölümü/Uçak ve Uzay Mühendisliği Lisans/Uçak ve Uzay Mühendisliği Yüksek Lisans/Uçak ve Uzay Mühendisliği Doktora",
-         "Uzay Mühendisliği Anabilim Dalı/Uzay Mühendisliği Ana Bilim Dalı/Uzay Mühendisliği Bilim Dalı/Uzay Mühendisliği ABD/Uzay Mühendisliği Bölümü/Uzay Mühendisliği Lisans/Uzay Mühendisliği Yüksek Lisans/Uzay Mühendisliği Doktora"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Havacılık ve uzay mühendisliği, uçak mühendisliği, uçak ve uzay mühendisliği veya uzay mühendisliği bölümü lisans mezunu olmak.",
      "sinif": "karsilastir",
      "yollar": [
@@ -240,16 +231,138 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Havacılık ve Uzay Mühendisliği",
-         "Uçak Mühendisliği",
-         "Uçak ve Uzay Mühendisliği",
-         "Uzay Mühendisliği",
-         "Havacılık ve Uzay Mühendisliği Anabilim Dalı/Havacılık ve Uzay Mühendisliği Ana Bilim Dalı/Havacılık ve Uzay Mühendisliği Bilim Dalı/Havacılık ve Uzay Mühendisliği ABD",
-         "Havacılık ve Uzay Mühendisliği Bölümü/Havacılık ve Uzay Mühendisliği Lisans/Havacılık ve Uzay Mühendisliği Yüksek Lisans/Havacılık ve Uzay Mühendisliği Doktora",
-         "Uçak Mühendisliği Anabilim Dalı/Uçak Mühendisliği Ana Bilim Dalı/Uçak Mühendisliği Bilim Dalı/Uçak Mühendisliği ABD/Uçak Mühendisliği Bölümü/Uçak Mühendisliği Lisans/Uçak Mühendisliği Yüksek Lisans/Uçak Mühendisliği Doktora",
-         "Uçak ve Uzay Mühendisliği Anabilim Dalı/Uçak ve Uzay Mühendisliği Ana Bilim Dalı/Uçak ve Uzay Mühendisliği Bilim Dalı/Uçak ve Uzay Mühendisliği ABD/Uçak ve Uzay Mühendisliği Bölümü/Uçak ve Uzay Mühendisliği Lisans/Uçak ve Uzay Mühendisliği Yüksek Lisans/Uçak ve Uzay Mühendisliği Doktora",
-         "Uzay Mühendisliği Anabilim Dalı/Uzay Mühendisliği Ana Bilim Dalı/Uzay Mühendisliği Bilim Dalı/Uzay Mühendisliği ABD/Uzay Mühendisliği Bölümü/Uzay Mühendisliği Lisans/Uzay Mühendisliği Yüksek Lisans/Uzay Mühendisliği Doktora"
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Havacılık ve Uzay Mühendisliği lisans diploması",
+         "Uçak Mühendisliği lisans diploması",
+         "Uçak ve Uzay Mühendisliği lisans diploması",
+         "Uzay Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         [],
+         [],
+         []
         ]
        }
       ]
@@ -266,25 +379,12 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Bilgisayar Mühendisliği",
-         "Yazılım Mühendisliği",
-         "Elektrik-Elektronik Mühendisliği",
-         "Bilgisayar Mühendisliği Anabilim Dalı/Bilgisayar Mühendisliği Ana Bilim Dalı/Bilgisayar Mühendisliği Bilim Dalı/Bilgisayar Mühendisliği ABD/Bilgisayar Mühendisliği Bölümü/Bilgisayar Mühendisliği Lisans/Bilgisayar Mühendisliği Yüksek Lisans/Bilgisayar Mühendisliği Doktora",
-         "Yazılım Mühendisliği Anabilim Dalı/Yazılım Mühendisliği Ana Bilim Dalı/Yazılım Mühendisliği Bilim Dalı/Yazılım Mühendisliği ABD/Yazılım Mühendisliği Bölümü/Yazılım Mühendisliği Lisans/Yazılım Mühendisliği Yüksek Lisans/Yazılım Mühendisliği Doktora",
-         "Elektrik-Elektronik Mühendisliği Anabilim Dalı/Elektrik-Elektronik Mühendisliği Ana Bilim Dalı/Elektrik-Elektronik Mühendisliği Bilim Dalı/Elektrik-Elektronik Mühendisliği ABD",
-         "Elektrik-Elektronik Mühendisliği Bölümü/Elektrik-Elektronik Mühendisliği Lisans/Elektrik-Elektronik Mühendisliği Yüksek Lisans/Elektrik-Elektronik Mühendisliği Doktora"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Bilgisayar mühendisliği, yazılım mühendisliği veya elektrik-elektronik mühendisliği bölümü lisans mezunu olmak.",
      "sinif": "karsilastir",
      "yollar": [
@@ -294,14 +394,134 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Bilgisayar Mühendisliği",
-         "Yazılım Mühendisliği",
-         "Elektrik-Elektronik Mühendisliği",
-         "Bilgisayar Mühendisliği Anabilim Dalı/Bilgisayar Mühendisliği Ana Bilim Dalı/Bilgisayar Mühendisliği Bilim Dalı/Bilgisayar Mühendisliği ABD/Bilgisayar Mühendisliği Bölümü/Bilgisayar Mühendisliği Lisans/Bilgisayar Mühendisliği Yüksek Lisans/Bilgisayar Mühendisliği Doktora",
-         "Yazılım Mühendisliği Anabilim Dalı/Yazılım Mühendisliği Ana Bilim Dalı/Yazılım Mühendisliği Bilim Dalı/Yazılım Mühendisliği ABD/Yazılım Mühendisliği Bölümü/Yazılım Mühendisliği Lisans/Yazılım Mühendisliği Yüksek Lisans/Yazılım Mühendisliği Doktora",
-         "Elektrik-Elektronik Mühendisliği Anabilim Dalı/Elektrik-Elektronik Mühendisliği Ana Bilim Dalı/Elektrik-Elektronik Mühendisliği Bilim Dalı/Elektrik-Elektronik Mühendisliği ABD",
-         "Elektrik-Elektronik Mühendisliği Bölümü/Elektrik-Elektronik Mühendisliği Lisans/Elektrik-Elektronik Mühendisliği Yüksek Lisans/Elektrik-Elektronik Mühendisliği Doktora"
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Bilgisayar Mühendisliği lisans diploması",
+         "Yazılım Mühendisliği lisans diploması",
+         "Elektrik-Elektronik Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         [],
+         []
         ]
        }
       ]

@@ -4,7 +4,7 @@
  "institution": "TEKİRDAĞ NAMIK KEMAL ÜNİVERSİTESİ",
  "title": "28 ÖĞRETİM ÜYESİ ALACAK",
  "range": "25 Aralık - 8 Ocak",
- "read_at": "2026-12-26T08:17:14Z",
+ "read_at": "2026-12-26T09:51:24Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 28,
@@ -219,7 +219,7 @@
     "grade": "1",
     "conditions": "Enfeksiyon Hastalıkları Uzmanı olmak ve COVID-19 hastalığı ve aşıları ile ilgili çalışmaları olmak.",
     "fields": [
-     "Enfeksiyon Hastalıkları"
+     "Enfeksiyon Hastalıkları / Enfeksiyon Hastalıkları ve Klinik Mikrobiyoloji"
     ],
     "degree": "DOCENTLIK",
     "study": [],
@@ -238,6 +238,9 @@
      17,
      18,
      19
+    ],
+    "fields_ilan": [
+     "Enfeksiyon Hastalıkları"
     ]
    },
    {
@@ -344,7 +347,7 @@
     "grade": "1",
     "conditions": "Doçent unvanını Anesteziyoloji ve Reanimasyon alanında almış olmak. Trakeostomi İşleminde Rejyonel Anestezinin Etkileri ile ilgili çalışma yapmış olmak.",
     "fields": [
-     "Anesteziyoloji ve Reanimasyon"
+     "Anesteziyoloji ve Reanimasyon / Anestezi ve Reanimasyon"
     ],
     "degree": "DOCENTLIK",
     "study": [],
@@ -363,6 +366,9 @@
      25,
      26,
      27
+    ],
+    "fields_ilan": [
+     "Anesteziyoloji ve Reanimasyon"
     ]
    },
    {
@@ -666,7 +672,7 @@
     "grade": "1",
     "conditions": "Kadın Hastalıkları ve Doğum uzmanı olmak. Epizyotomi, Normal Vajinal Doğum ve Sezeryan Operasyonu hakkında çalışması olmak.",
     "fields": [
-     "Kadın Hastalıkları ve Doğum"
+     "Kadın Hastalıkları ve Doğum / Kadın Doğum"
     ],
     "degree": "DOKTORA",
     "study": [],
@@ -685,6 +691,9 @@
      47,
      48,
      49
+    ],
+    "fields_ilan": [
+     "Kadın Hastalıkları ve Doğum"
     ]
    },
    {
@@ -698,7 +707,7 @@
     "grade": "1",
     "conditions": "Beyin ve Sinir Cerrahisi uzmanı olmak. Spinal ve Kraniyal alanda travma için deneysel çalışmalar yapmış olmak.",
     "fields": [
-     "Beyin ve Sinir Cerrahisi"
+     "Beyin ve Sinir Cerrahisi / Nöroşirürji / Nöroşirurji"
     ],
     "degree": "DOKTORA",
     "study": [],
@@ -717,6 +726,9 @@
      49,
      50,
      51
+    ],
+    "fields_ilan": [
+     "Beyin ve Sinir Cerrahisi"
     ]
    },
    {
@@ -921,7 +933,7 @@
     "grade": "1",
     "conditions": "Çocuk Gastroenteroloji Yan Dal Uzmanı olmak. Çölyak hastalığı konusunda uluslararası çalışmaları olmak.",
     "fields": [
-     "Çocuk Gastroenteroloji"
+     "Çocuk Gastroenteroloji / Çocuk Gastroenterolojisi / Pediatrik Gastroenteroloji"
     ],
     "degree": "DOKTORA",
     "study": [],
@@ -940,13 +952,16 @@
      49,
      62,
      63
+    ],
+    "fields_ilan": [
+     "Çocuk Gastroenteroloji"
     ]
    }
   ],
   "notes": "İlanda başvuru tarihleri, ön değerlendirme, sınav ve sonuç tarihleri yazılı değil; bu alanlar boş bırakıldı. Tablodaki satırlarda numara yok. Sayfa 2-4'te 'Kadro Der.' ve 'Adet' sütunları '11' olarak okundu (derece 1, adet 1); Kardiyoloji satırında derece 3, adet 1. Toplam 28 satır sayıldı ve başlıktaki 28 ile uyuşuyor. Kadın Hastalıkları ve Doğum ile ilk Tıbbi Patoloji satırlarındaki '*' işareti sayfa 4'teki dipnota gönderiyor: Tıp ve Diş Hekimliği Fakültelerinde yönergedeki puan ve diğer şartları sağlamayan adaylar da başvurabilir, şartları sağlayan aday bulunmazsa bunların başvurusu değerlendirilir. Yıldız işareti division alanından çıkarıldı. Tablodaki yazım hataları (almışolmak, veMühendisliği, tairihi) conditions alanında olduğu gibi bırakıldı. Mikrobiyoloji satırında 'Tibbi' ve 'Tıbbi' yazımları farklı; fields alanında 'Tıbbi Mikrobiyoloji' kullanıldı. Yabancı dil ve ALES asgari puanı ilanda belirtilmediği için 0 bırakıldı. Tablo sütunu 'Kadro Unvanı' Doçent satırlarında Doçent olarak okundu; Doçent ve Profesör satırlarında doçentlik şartı genel kısımdaki Doçentlik Başarı Belgesi isteğine dayanıyor.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T08:17:14Z",
+  "read_at": "2026-12-26T09:51:24Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [
    "24. satır bir önceki satırla birebir aynı"
@@ -1391,41 +1406,7 @@
     {
      "baslik": "akademik",
      "metin": "Kadın Hastalıkları ve Doğum uzmanı olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Kadın Hastalıkları ve Doğum"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       }
-      ],
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Kadın Doğum",
-         "Kadın Doğum Anabilim Dalı",
-         "Kadın Doğum Anabilim Dalı/Kadın Doğum Ana Bilim Dalı/Kadın Doğum Bilim Dalı/Kadın Doğum ABD/Kadın Doğum Bölümü/Kadın Doğum Lisans/Kadın Doğum Yüksek Lisans/Kadın Doğum Doktora"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -1457,58 +1438,7 @@
     {
      "baslik": "akademik",
      "metin": "Beyin ve Sinir Cerrahisi uzmanı olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Beyin ve Sinir Cerrahisi"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       }
-      ],
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Nöroşirürji",
-         "Nöroşirürji Anabilim Dalı",
-         "Nöroşirürji Anabilim Dalı/Nöroşirürji Ana Bilim Dalı/Nöroşirürji Bilim Dalı/Nöroşirürji ABD/Nöroşirürji Bölümü/Nöroşirürji Lisans/Nöroşirürji Yüksek Lisans/Nöroşirürji Doktora"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       }
-      ],
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Nöroşirurji",
-         "Nöroşirurji Anabilim Dalı",
-         "Nöroşirurji Anabilim Dalı/Nöroşirurji Ana Bilim Dalı/Nöroşirurji Bilim Dalı/Nöroşirurji ABD/Nöroşirurji Bölümü/Nöroşirurji Lisans/Nöroşirurji Yüksek Lisans/Nöroşirurji Doktora"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -1581,54 +1511,7 @@
     {
      "baslik": "akademik",
      "metin": "Çocuk Gastroenteroloji yan dal uzmanı olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Çocuk Gastroenteroloji"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       }
-      ],
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Çocuk Gastroenterolojisi"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       }
-      ],
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Pediatrik Gastroenteroloji"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
