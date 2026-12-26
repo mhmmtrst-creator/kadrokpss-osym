@@ -260,8 +260,25 @@
     "baslik": "ozel",
     "metin": "399 sayılı KHK'ye tabi sözleşmeli personel olarak görev yapan veya yapmış olanların, mevzuattaki istisnalar dışında, bulundukları pozisyonda 06.01.2027 itibarıyla 3 yıllık hizmet süresini tamamlamış olması.",
     "kaynak": "belirtilen istisnalar hariç olmak üzere bulunduğu pozisyondan son başvuru tarihi itibarıyla üç (3) yıllık hizmet süresini tamamlamadıkça başvuruları geçersiz sayılarak",
-    "sinif": "bilgi",
-    "yollar": []
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kamu_gorevlisi_degil",
+        "degerler": [
+         "SOZLESMELI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "399 sayılı KHK'ye tabi sözleşmeli personel olarak çalışan, pozisyonunda 3 yılını doldurmamış olanlar",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
    },
    {
     "id": 17,
@@ -326,5 +343,6 @@
   ],
   "eksik_kadro": [],
   "notlar": "Listede kişi sayıları yok ve görev yerleri eksik: belgede Asistan için 10 yerde 11, Stajyer için 13 yerde 19 pozisyon var. Dil şartı belgede yalnızca 'en az C düzeyi' olarak yazılı; YDS karşılığı 70 puan olarak alındı. YÖKDİL'in kabul edilip edilmediği belgede açıkça yazmıyor, yalnızca ÖSYM eşdeğerlik tablosuna atıf var. 18 yaş şartının hangi gün itibarıyla aranacağı belirtilmemiş. Asistan kadrosu için üst yaş sınırı yazılmamış."
- }
+ },
+ "duzeltildi": "Elle (2026-12-25): 399 sayılı KHK'ye tabi sözleşmeli olarak çalışan aday 3 yıl şartını kontrol etsin diye uyarılır; ötekilere bilgi olarak bile yük olmaz."
 }

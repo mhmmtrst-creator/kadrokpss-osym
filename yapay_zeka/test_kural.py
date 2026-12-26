@@ -94,7 +94,7 @@ class Compile(unittest.TestCase):
         r = one([m("ogrenim", "ORTAOGRETIM", "ONLISANS"), m("lise_turu", "MESLEK")], baslik="ogrenim")
         self.assertEqual([{"alan": "egitim", "degerler": ["ORTAOGRETIM"], "her": True, "lise": "MESLEK"}, {"alan": "egitim", "degerler": ["ONLISANS"], "her": True}], [w[0] for w in r["yollar"]])
         r = one([m("ogrenim", "ORTAOGRETIM", "ONLISANS"), m("lise_alani", "Adalet"), m("bolum", "Adalet")], baslik="ogrenim")
-        self.assertEqual([["ORTAOGRETIM"], ["ONLISANS"]], [w[0]["degerler"] for w in r["yollar"]])
+        self.assertEqual([["ORTAOGRETIM"], ["ONLISANS"], ["ONLISANS"]], [w[0]["degerler"] for w in r["yollar"]])      # sonuncusu yakın ad: Adalet Meslek Yüksekokulu
         self.assertEqual("kontrol", one([m("ogrenim", "LISANS"), m("lise_turu", "MESLEK")], baslik="ogrenim")["sinif"])
 
     def test_programs_shut_out(self):
@@ -105,12 +105,16 @@ class Compile(unittest.TestCase):
         self.assertEqual("kontrol", one([m("ogrenim", "LISANS")], [m("ogrenim", "LISANS"), m("ogrenim", "ONLISANS")], baslik="ogrenim")["sinif"])
         # Düzeyi ayrı iki cümlenin birbirini tutmayan birleşimleri olağandır; her yol bir birleşimde kaldığı sürece kural kurulur.
         rules, _ = out(s(1, [m("ogrenim", "LISANS")], [m("ogrenim", "ONLISANS")]), s(2, [m("ogrenim", "LISANS"), m("bolum", "Hukuk")], [m("ogrenim", "ONLISANS"), m("bolum", "Adalet")]))
-        self.assertEqual([["Hukuk"], ["Adalet"]], [w[0]["bolum"] for w in rules[0]["yollar"]])
+        self.assertEqual([["Hukuk"], ["Adalet"]], [w[0]["bolum"] for w in rules[0]["yollar"][:2]])
 
     def test_engineering_as_a_whole_takes_every_engineering_programme(self):
         """İpekyolu Kalkınma Ajansı eafff0ab: listede "Mühendislik Bölümleri" yazınca adı "Mühendisliği" ile bitmeyen mühendislik bölümü dışarıda kalıyordu."""
         listed = lambda *v: one([m("ogrenim", "LISANS"), m("bolum", *v)], baslik="ogrenim")["yollar"][0][0]["bolum"]
-        self.assertEqual(["Mühendislik Bölümleri", "İşletme", *kural.MUHENDISLIKLER], listed("Mühendislik Bölümleri", "İşletme"))
+        for whole in ("Mühendislik Bölümleri", "Mühendislik Fakültesi"):          # Emniyet 457ed8f1: Biyomühendislik mezunu eleniyordu
+            got = listed(whole, "İşletme")
+            self.assertEqual([whole, "İşletme"], got[:2])
+            self.assertLessEqual({"Biyomühendislik", "Genetik ve Biyomühendislik", "Malzeme Bilimi ve Nano Mühendislik", "Mühendislik Bilimleri", "Mühendislik Programları"}, set(got))
+            self.assertFalse([n for n in got[2:] if n.endswith("Mühendisliği") or "Öğretmenliği" in n])
         self.assertEqual(["Makine Mühendisliği", "İşletme"], listed("Makine Mühendisliği", "İşletme"))
 
     def test_religious_studies_are_the_faculties_of_the_regulation(self):
@@ -118,8 +122,172 @@ class Compile(unittest.TestCase):
         level = s("a", [m("ogrenim", "LISANS")], baslik="ogrenim", metin="En az dört yıllık yükseköğrenim (lisans) mezunu olmak.")
         ask = lambda metin: out(level, s("b", sinif="kontrol", baslik="ogrenim", metin=metin))[0]
         r = ask("Mezun olunan en az dört yıllık programın dini yükseköğrenim programı olması gerekir.")
-        self.assertEqual([("karsilastir", kural.DINI_FAKULTE)], [(x["sinif"], x["yollar"][0][0]["bolum"]) for x in r])
+        self.assertEqual([("karsilastir", kural.DINI_BOLUM)], [(x["sinif"], x["yollar"][0][0]["bolum"]) for x in r])
+        # Yönetmeliğin adını saymadığı din programları ayrı yoldadır (kontrol edin); fakülte adı yazılmaz, telefon bütün listeyi "kontrol"e çevirirdi.
+        self.assertEqual(kural.DINI_YAKIN, r[0]["yollar"][1][0]["bolum"])
+        self.assertFalse([n for n in kural.DINI_BOLUM if "Fakülte" in n])
         self.assertEqual({"karsilastir", "kontrol"}, {x["sinif"] for x in ask("Mezun olunan programın denizcilikle ilgili olması gerekir.")})
+
+    def ways_of(self, *names, **k):
+        r = one([m("ogrenim", "LISANS"), m("bolum", *names)], baslik="ogrenim")
+        return [[x["bolum"] for x in w] for w in r["yollar"]]
+
+    def test_a_name_close_to_the_one_asked_is_checked_not_refused(self):
+        """2026-12-25: "Harita Mühendisliği" yazan kadro Geomatik mezununu eliyordu. Yakın adın yolu o mezunlara açılır, sonucu "kontrol edin"dir."""
+        first, second = self.ways_of("Harita Mühendisliği")
+        self.assertEqual([["Harita Mühendisliği"]], first)
+        self.assertIn("Geomatik Mühendisliği", second[0])
+        self.assertNotIn("Harita Mühendisliği", second[0])
+        self.assertEqual(1, len(second[1]))
+        for n in ("Harita Mühendisliği", "Geomatik Mühendisliği"):
+            self.assertIn(n, second[1][0])
+        self.assertNotRegex(second[1][0], r"[,;/()\-]")         # telefon tek satırı noktalamadan böler
+        # İki ad da ilanda yazıyorsa ayrı yola gerek yoktur.
+        self.assertEqual(1, len(self.ways_of("Kamu Yönetimi", "Siyaset Bilimi ve Kamu Yönetimi", "Fizik")))
+        self.assertEqual(["Siyaset Bilimi ve Kamu Yönetimi"], self.ways_of("Kamu Yönetimi", "Fizik")[1][0][:1])
+        self.assertEqual(1, len(self.ways_of("Çevre Mühendisliği", "Fizik")))
+
+    def test_a_renamed_programme_is_checked_not_refused(self):
+        """2026-12-25: YÖK'ün adını değiştirdiği program. ÖSYM iki adı aynı nitelik kodunda sayar; ilan yenisini yazınca eski adın mezunu eleniyordu."""
+        for level, asked, mine in (("LISANS", "İç Mimarlık", "İç Mimarlık ve Çevre Tasarımı"), ("LISANS", "İktisat", "Ekonomi"), ("LISANS", "Fizyoterapi ve Rehabilitasyon", "Fizik Tedavi ve Rehabilitasyon"),
+                                   ("LISANS", "Sağlık Yönetimi", "Sağlık Kurumları Yöneticiliği"), ("ONLISANS", "Büro Yönetimi ve Yönetici Asistanlığı", "Büro Yönetimi ve Sekreterlik"),
+                                   ("ONLISANS", "İlk ve Acil Yardım", "Paramedik"), ("ONLISANS", "Yerel Yönetimler", "Mahalli İdareler"), ("ONLISANS", "Tıbbi Görüntüleme Teknikleri", "Radyoloji")):
+            for a, b in ((asked, mine), (mine, asked)):
+                r = one([m("ogrenim", level), m("bolum", a, "Fizik")], baslik="ogrenim")
+                first, second = r["yollar"][0], r["yollar"][1]
+                self.assertNotIn(b, first[0]["bolum"])
+                self.assertIn(b, second[0]["bolum"])
+                self.assertEqual(([level], 1), (second[1]["degerler"], len(second[1]["bolum"])))
+        # Ad düzeyinde kalır: lisans adı önlisans mezununa yol açmaz.
+        self.assertNotIn("Paramedik", str(one([m("ogrenim", "LISANS"), m("bolum", "İlk ve Acil Yardım", "Fizik")], baslik="ogrenim")))
+        words = {lv: {kural.phone_name(p) for n in D.vocab.names[lv] for p in n.split(" / ")} for lv in kural.YAKIN}
+        self.assertEqual([], [n for lv, groups in kural.YAKIN.items() for g in groups for n in g for p in n.split(" / ") if kural.phone_name(p) not in words[lv]])
+
+    def test_a_single_name_with_a_comma_is_not_torn(self):
+        """2026-12-25: telefon tek yazılan adı virgülden ve tireden böler; "Radyo, Televizyon ve Sinema" mezunu kendi kadrosunda eleniyordu."""
+        for level, name, *line in (("LISANS", "Radyo, Televizyon ve Sinema", "Radyo Televizyon ve Sinema"), ("LISANS", "Maliye-Muhasebe", "Maliye Muhasebe"),
+                                   ("ONLISANS", "Doğalgaz, Isıtma ve Sıhhi Tesisat", "Doğalgaz Isıtma ve Sıhhi Tesisat"),
+                                   # Yedi sözcükten uzun tek satırı telefon şart saymaz, ilgisiz bölüme de "kontrol edin" derdi.
+                                   ("LISANS", "Petrol-gaz Boru Hatlarının ve Depolarının Projelendirilmesi, İnşaası ve İşletilmesi")):
+            ways = one([m("ogrenim", level), m("bolum", name)], baslik="ogrenim")["yollar"]
+            self.assertEqual([[[name, name + " Programı"]], *([[x]] for x in line)], [[x["bolum"] for x in w] for w in ways if len(w) == 1])
+        # Birkaç bölümü tek adda sayan yazım, ayraçlı ad ve telefonun tanıdığı ad olduğu gibi kalır; liste zaten bütün adları karşılaştırır.
+        for names in (["İktisat, İşletme, Maliye"], ["Harita Mühendisliği (Geomatik Mühendisliği)"], ["Elektrik-Elektronik Mühendisliği"], ["Radyo, Televizyon ve Sinema", "Fizik"]):
+            self.assertEqual([names], self.ways_of(*names)[0])
+        r = one([m("ogrenim", "ORTAOGRETIM"), m("lise_alani", "Elektrik-Elektronik Teknolojisi")], baslik="ogrenim")
+        self.assertEqual([["Elektrik-Elektronik Teknolojisi"]], [x["bolum"] for w in r["yollar"] for x in w])
+
+    def test_the_single_line_is_one_name(self):
+        """39c7a74d.8, 2026-12-25: telefon tek satırı "Fakülte", "Programları", "Kurumları" gibi sözlerde böler; ardındaki ad yalnız kalıp bire
+        bir sayılıyor, o bölümün mezunu "kontrol edin" yerine "Uygun" görüyordu."""
+        self.assertEqual("Adalet Meslek Yerel Yönetimler", kural.lone(["Adalet Meslek Yüksekokulu", "Yerel Yönetimler", "Yerel ve Yönetimler"]).replace(" ve ", " "))
+        self.assertEqual("Mühendislik Endüstri ve Sistem Mühendisliği", kural.lone(["Mühendislik Programları", "Endüstri ve Sistem Mühendisliği"]))
+        self.assertEqual("Adalet Meslek benzeri", kural.lone(["Adalet Meslek Yüksekokulu"]))       # tek ad kalsaydı o adın mezunu bire bir tutardı
+        for lv in kural.YAKIN:
+            for g in kural.YAKIN[lv]:
+                line = kural.lone(g).split()
+                self.assertGreaterEqual(len(line), 2, g)
+                self.assertFalse([w for w in line if kural.CERCEVE.fullmatch(kural.phone_name(w))], g)
+
+    def test_a_program_the_phone_lists_under_two_names(self):
+        """Telefonun "A / B" kaydı tek programdır: ilan A'yı yazınca B'nin sözcükleriyle yazılmış bölümün mezunu elenmez, ona sorulur."""
+        vocab = tuple(sorted(D.vocab.names["LISANS"]))
+        for asked, mine in (("Deniz İşletmeciliği ve Yöneticiliği", "Denizcilik İşletmeleri Yönetimi"), ("Muhasebe ve Finansal Yönetim", "Muhasebe ve Finans Yönetimi"),
+                            ("Malzeme Bilimi ve Nanoteknoloji Mühendisliği", "Malzeme Bilimi ve Nano Mühendislik")):
+            [(names, line)] = kural.near([asked, "Fizik"], [], "LISANS", vocab)
+            self.assertIn(mine, names)
+            self.assertIn(kural.phone_name(mine), kural.phone_name(line))
+
+    def test_close_names_do_not_change_from_run_to_run(self):
+        """Telefonun listesi bir kümedir; yakın adların sırası çalıştırmadan çalıştırmaya değişince okuma boşuna yenileniyor, telefon onu yeniden
+        indiriyordu (56609572, 2026-12-25)."""
+        names, got = D.vocab.names["LISANS"], []
+        for back in (False, True):
+            with mock.patch.dict(D.vocab.names, {"LISANS": sorted(names, reverse=back)}):
+                got.append(self.ways_of("Peyzaj Mimarlığı ve Kentsel Tasarım", "Bankacılık ve Finansman", "Cam ve Seramik Tasarımı"))
+        self.assertGreater(len(got[0]), 1)
+        self.assertEqual(got[0], got[1])
+
+    def test_the_department_is_asked_once(self):
+        """28c551aa.7: puan türü bölüme bağlı kadroda aynı bölüm adı sorusu hem öğrenimde hem KPSS'de puan düşürüyordu."""
+        school = [m("ogrenim", "LISANS"), m("bolum", "Kamu Yönetimi", "Hukuk")]
+        rules, _ = out(s(1, school, baslik="ogrenim"), s(2, [m("kpss", "P3", en_az=70), *school], baslik="kpss"))
+        kpss, edu = sorted(rules, key=lambda r: r["baslik"] != "kpss")
+        self.assertEqual([1, 2], [sum(x["alan"] == "egitim" for x in w) for w in edu["yollar"]])
+        self.assertEqual([1, 1], [sum(x["alan"] == "egitim" for x in w) for w in kpss["yollar"]])
+        self.assertIn("Siyaset Bilimi ve Kamu Yönetimi", str(kpss["yollar"][1]))
+        # Öğrenim şartı bölüm saymıyorsa soruyu KPSS satırı sorar.
+        rules, _ = out(s(1, [m("ogrenim", "LISANS")], baslik="ogrenim"), s(2, [m("kpss", "P3", en_az=70), *school], baslik="kpss"))
+        self.assertEqual([1, 2], [sum(x["alan"] == "egitim" for x in w) for r in rules if r["baslik"] == "kpss" for w in r["yollar"]])
+
+    def test_an_agriculture_faculty_makes_agricultural_engineers(self):
+        ways = self.ways_of("Ziraat Mühendisliği")
+        self.assertIn("Zootekni", ways[1][0])
+        self.assertEqual(1, len(self.ways_of("Zootekni")))                              # tersi doğru değil
+        self.assertNotIn("Zootekni", str(self.ways_of("Ziraat Mühendisliği", "Bahçe Bitkileri")))   # ilan bölümleri kendisi saymış
+
+    def test_the_same_words_in_another_order_are_checked_not_refused(self):
+        """2026-12-25: telefon bir listede yalnız bire bir aynı adı alır. Sırası ya da eki başka yazılmış ad 110 çiftte "Uygun Değil"di."""
+        for asked, mine in (("Halkla İlişkiler ve Reklamcılık", "Reklamcılık ve Halkla İlişkiler"), ("Fotoğraf ve Grafik Sanatlar", "Fotoğraf ve Grafik Sanatları"),
+                            ("Uluslararası İşletmecilik", "Uluslararası İşletme"), ("Radyo, Tv ve Sinema", "Radyo, Sinema ve Televizyon / Radyo, Televizyon ve Sinema / Radyo-televizyon, Sinema")):
+            for a, b in ((asked, mine), (mine, asked)):
+                ways = self.ways_of(a, "Fizik")
+                self.assertEqual(2, len(ways), a)
+                self.assertNotIn(b, ways[0][0])          # "Tam Uygun" değil
+                self.assertIn(b, ways[1][0])
+                for name in b.split(" / "):
+                    self.assertIn(kural.phone_name(name), kural.phone_name(ways[1][1][0]))
+                self.assertNotIn("Fizik", ways[1][0])
+        self.assertEqual(1, len(self.ways_of("Fizik", "Kimya")))
+        # Önlisans adları önlisans yoluna girer; üst mezuna kapalı kadro bu yolda da kapalıdır.
+        r = one([m("ogrenim", "ONLISANS", ek="ust_olmaz"), m("bolum", "Turizm ve Seyahat İşletmeciliği", "Muhasebe")], baslik="ogrenim")
+        self.assertEqual([("ONLISANS", "ust_olmaz")] * 3, [(x["degerler"][0], x.get("ek")) for w in r["yollar"] for x in w])
+        self.assertIn("Seyahat ve Turizm İşletmeciliği", r["yollar"][1][0]["bolum"])
+
+    def test_a_close_name_the_post_shuts_out_stays_out(self):
+        r = one([m("ogrenim", "LISANS"), m("bolum", "Kamu Yönetimi", "Fizik"), m("bolum", "Siyaset Bilimi ve Kamu Yönetimi", ek="haric")], baslik="ogrenim")
+        self.assertEqual(1, len(r["yollar"]))
+
+    def test_close_names_never_cost_the_rule(self):
+        """Yol sayısı sınırı aşılıyorsa yakın adlar bırakılır, kural kalır."""
+        ways = [[m("ogrenim", "LISANS"), m("bolum", "Harita Mühendisliği"), m("belge", f"Belge {n}")] for n in range(kural.MAX_WAYS)]
+        self.assertEqual(("karsilastir", kural.MAX_WAYS), (lambda r: (r["sinif"], len(r["yollar"])))(one(*ways, baslik="belge")))
+
+    def test_a_translator_keeps_the_language(self):
+        """2026-12-25: "İngilizce Mütercim ve Tercümanlık" kadrosunda Almanca mütercim "Tam Uygun" görüyordu; telefon ayraç içini okumaz."""
+        ways = self.ways_of("İngilizce Mütercim ve Tercümanlık", "Mütercim-tercümanlık (ingilizce)")
+        self.assertEqual("İngilizce Mütercim ve Tercümanlık", ways[0][0][0])
+        self.assertFalse([n for n in ways[0][0] if "(" in n])
+        self.assertEqual(["Mütercim-tercümanlık (ingilizce)", "Mütercim Tercümanlık", "Çeviribilim", "Çeviribilimi"], ways[1][0])
+        # İki dilli ad ikizler sözlüğünden gelmediyse (ilk okumanın listesi) yakın addır: aranan dil içinde yazıyor.
+        both = "İngilizce, Fransızca Mütercim ve Tercümanlık"
+        read = lambda *v: kural.Compiler.translators(list(v), {*v})[1][0][0]
+        self.assertIn(both, read("İngilizce Mütercim ve Tercümanlık", "Mütercim-tercümanlık (ingilizce)"))
+        self.assertNotIn(both, read("Almanca Mütercim ve Tercümanlık", "Mütercim-tercümanlık (ALMANCA)"))
+        self.assertEqual(["Almanca Mütercim ve Tercümanlık"], self.ways_of("Mütercim-tercümanlık (ALMANCA)")[0][0])
+        self.assertNotIn("İngilizce, Fransızca Mütercim ve Tercümanlık", str(self.ways_of("Mütercim-tercümanlık (ALMANCA)")))
+        many = self.ways_of("Mütercim-tercümanlık (ingilizce-fransızca)", "Fizik")
+        self.assertEqual((1, ["Mütercim-tercümanlık (ingilizce-fransızca)", "Fizik"]), (len(many), many[0][0][:2]))
+        # Yanında başka bölüm de sayılınca o bölümün yakın adı atlanmaz (26a56a30 zabıta: "Turizm İşletmeciliği ve Otelcilik").
+        self.assertIn("Turizm İşletmeciliği ve Otelcilik", str(self.ways_of("Mütercim-tercümanlık (ingilizce)", "Turizm ve Otel İşletmeciliği")[2]))
+
+    def test_the_years_of_a_score_that_must_be_valid(self):
+        """2026-12-25: "KPSS puanı son başvuru günü geçerli olmalı" cümlesinde 2025 puanı da 2022 puanı da aynı "kontrol edin"i görüyordu."""
+        score = s(1, [m("kpss", "P3", en_az=70)], baslik="kpss", metin="KPSS P3 puan türünden en az 70 puan almış olmak.")
+        valid = s(2, sinif="kontrol", baslik="kpss", metin="KPSS puanının son başvuru tarihi itibarıyla geçerlilik süresi dolmamış olmalıdır.")
+        def years(rng, *sartlar):
+            rec = {"read_at": "2026-12-25T00:00:00Z", "range": rng, "result": {"positions": [post(kpss_types=["P3"], min_score=70)]}}
+            with mock.patch.object(kural, "differences", lambda *_: []):
+                done, _ = kural.compiled(rec, kural.check(raw(*sartlar), 1)[0], D, TABLE)
+            return [(r["sinif"], [x.get("ek") for w in r.get("yollar") or [] for x in w]) for r in done["result"]["kurallar"]["sartlar"]]
+        self.assertEqual([("karsilastir", ["2025,2026"]), ("bilgi", [])], years("22 Aralık - 31 Aralık", score, valid))
+        self.assertEqual([("karsilastir", ["2025,2026"]), ("bilgi", [])], years("28 Aralık - 11 Ocak", score, valid))
+        self.assertEqual([("karsilastir", [None])], years("22 Aralık - 31 Aralık", score))                # geçerlilikten söz etmiyor
+        self.assertEqual(("karsilastir", [None]), years("", score, valid)[0])                              # son gün bilinmiyor
+        said = s(1, [m("kpss", "P3", en_az=70, ek="2026")], baslik="kpss", metin="2026 KPSS P3 en az 70.")
+        self.assertEqual(("karsilastir", ["2026"]), years("22 Aralık - 31 Aralık", said, valid)[0])        # yılı ilan yazmış
+        self.assertEqual("", kural.valid_years(kural.dt.date(2027, 9, 10)))
+        self.assertEqual("2025,2026", kural.valid_years(kural.dt.date(2027, 7, 31)))
 
     def test_a_score_type_left_out_is_the_first_reading_s(self):
         """İŞKUR d0c9ef57: "KPSS puan sıralaması; puan türü yazmıyor": tür ilk okumada varsa karşılaştırılır, yoksa sorulur."""
@@ -230,6 +398,24 @@ class Compile(unittest.TestCase):
         self.assertEqual(["guvenlik"], work(en_az=720, isler=["guvenlik"])["isler"])
         self.assertNotIn("isler", work(en_az=360))
 
+    def test_technical_maintenance_is_not_the_care_of_people(self):
+        # Telefonun "bakim" başlığı hasta, yaşlı ve çocuk bakımıdır (2026-12-25, 39c7a74d: hasta bakıcının yılları veri merkezi işine sayılıyordu).
+        jobs = lambda text, *isler: one([m("deneyim", text, en_az=1080, isler=list(isler))], baslik="deneyim")["yollar"][0][0]["isler"]
+        self.assertEqual(["elektrik"], jobs("Kesintisiz güç kaynaklarının bakım ve onarımı", "elektrik", "bakim"))
+        self.assertEqual(["diger"], jobs("Asansör bakım ve onarımı", "bakim"))
+        for care in ("Hasta bakımı", "Yaşlı ve engelli bakım personeli", "Evde bakım hizmetleri", "Çocuk bakıcılığı"):
+            self.assertEqual(["saglik", "bakim"], jobs(care, "saglik", "bakim"), care)
+
+    def test_a_post_that_asks_no_school_says_so_to_the_phone(self):
+        # Telkari Ustası (a6777a43): söz yazılmazsa telefon ilkokul mezununa "bu kadro ilköğretim mezuniyeti istiyor" diyordu.
+        every = [m("ogrenim", "ILKOGRETIM", "ORTAOGRETIM", "ONLISANS", "LISANS", "YUKSEK_LISANS", "DOKTORA"), m("bolum", ek="her")]
+        def okul(metin):
+            rec = {"result": {"positions": [post(education=[], departments=[], okul="ORTAOKUL")]}}
+            with mock.patch.object(kural, "differences", lambda *_: []):
+                return kural.compiled(rec, kural.check(raw(s(1, every, baslik="ogrenim", metin=metin)), 1)[0], D, TABLE)[0]["result"]["positions"][0].get("okul")
+        self.assertEqual("YOK", okul("Bu kadro için ilanda öğrenim şartı yazmıyor."))
+        self.assertIsNone(okul("En az ilköğretim mezunu olmak."))
+
     def test_the_reading_itself_is_not_changed_and_the_live_apps_keys_stay(self):
         rec = {"result": {"positions": [post(code="1")]}}
         before = json.dumps(rec, ensure_ascii=False)
@@ -284,17 +470,55 @@ class Guard(unittest.TestCase):
         done, _ = kural.compiled(rec, kural.check(raw(*sartlar), 1)[0], D, TABLE)
         return [s.get("yollar") for s in done["akademik"]["kurallar"]["sartlar"]]
 
+    def test_the_military_university_follows_its_own_regulation(self):
+        """Milli Savunma Üniversitesi, efc05ca3, 2026-12-25: "Urdu Dili ve Edebiyatı lisans mezunu olmak" isteyen öğretim görevlisi
+        kadrosunda telefon YÖK'ün tezli yüksek lisans şartını ekleyip lisans mezununu eliyordu."""
+        def rules(rank, institution, *sartlar, **row):
+            rec = {"institution": institution, "result": {"positions": []}, "akademik": {"rows": [{"rank": rank, "fields": ["Urdu Dili ve Edebiyatı"], **row}]}}
+            return kural.compiled(rec, kural.check(raw(*sartlar), 1)[0], D, TABLE)[0]["akademik"]["kurallar"]["sartlar"]
+        MSU, level = "MİLLİ SAVUNMA ÜNİVERSİTESİ", s(1, [m("ogrenim", "LISANS"), m("bolum", "Urdu Dili ve Edebiyatı")], baslik="ogrenim")
+        asked = lambda r: [[x["degerler"] for x in w if x["alan"] in ("akademik_derece", "akademik_ogrenci")] for w in r[0]["yollar"]]
+        self.assertTrue(all(["LISANS", "TEZSIZ_YUKSEK_LISANS"] in w for w in asked(rules("OGRETIM_GOREVLISI", MSU, level, degree="LISANS"))))
+        self.assertFalse(any(asked(rules("OGRETIM_GOREVLISI", "ANKARA ÜNİVERSİTESİ", level, degree="LISANS"))))
+        master = s(1, [m("akademik_derece", "TEZLI_YUKSEK_LISANS"), m("akademik_alan", "Urdu Dili ve Edebiyatı", ek="YUKSEK_LISANS")], baslik="akademik")
+        ways = rules("ARASTIRMA_GOREVLISI", MSU, master)[0]["yollar"]
+        self.assertEqual([False] * (len(ways) - 1) + [True], [any(x["alan"] == "akademik_ogrenci" for x in w) for w in ways])
+
+    def test_two_names_of_one_medical_branch(self):
+        """2026-12-25: ilan "Fiziksel Tıp ve Rehabilitasyon", uzmanın profili "Fizik Tedavi ve Rehabilitasyon": kendi kadrosunda "alan uymuyor"du."""
+        self.assertIn("Fizik Tedavi ve Rehabilitasyon", kural.also("Fiziksel Tıp ve Rehabilitasyon"))
+        self.assertIn("Psikiyatri", kural.also("Ruh Sağlığı ve Hastalıkları Anabilim Dalı"))
+        self.assertIn("Kulak Burun Boğaz Hastalıkları", kural.also("Kulak Burun, Boğaz Hastalıkları"))
+        self.assertEqual([], kural.also("Tarih"))
+        ways = self.academic(s(1, [m("akademik_derece", "TIPTA_UZMANLIK"), m("akademik_alan", "Göz Hastalıkları", ek="DOKTORA")], baslik="akademik"), fields=["Göz Hastalıkları"])
+        self.assertTrue(any("Oftalmoloji" in x["degerler"] for w in ways[0] for x in w if x["alan"] == "akademik_alan"))
+
     def test_the_branch_of_a_medical_specialist(self):
         """Ağrı, Kırklareli, Gaziantep … 2026-12-25: "Radyoloji alanında tıpta uzmanlık". Yalnız derece kalırsa doktoralı veteriner de geçer."""
-        branch = {"alan": "akademik_alan", "degerler": ["Radyoloji"], "ek": "DOKTORA"}
-        for extra in ([], [m("belge", "Radyoloji yan dal uzmanlık belgesi")]):
-            ways = self.academic(s(1, [m("akademik_derece", "TIPTA_UZMANLIK"), *extra], baslik="akademik"), fields=["Radyoloji"])
+        branch = {"alan": "akademik_alan", "degerler": ["Kardiyoloji"], "ek": "DOKTORA"}
+        for extra in ([], [m("belge", "Kardiyoloji yan dal uzmanlık belgesi")]):
+            ways = self.academic(s(1, [m("akademik_derece", "TIPTA_UZMANLIK"), *extra], baslik="akademik"), fields=["Kardiyoloji"])
             self.assertEqual([[[{"alan": "akademik_derece", "degerler": ["TIPTA_UZMANLIK"]}, branch]]], ways)
         # Doktora yolunun alanı kendi yazdığıdır; ALES'ten muaf uzmanın dalı sorulmaz.
         ways = self.academic(s(1, [m("akademik_derece", "TIPTA_UZMANLIK")], [m("akademik_derece", "DOKTORA"), m("akademik_alan", "Farmakoloji", ek="DOKTORA")], baslik="akademik"), fields=["Tıbbi Farmakoloji", "Farmakoloji"])[0]
         self.assertEqual([["Tıbbi Farmakoloji", "Farmakoloji"], ["Farmakoloji"]], [y[1]["degerler"] for y in ways])
         ales = s(1, [m("ales", "SAYISAL", en_az=70)], [m("akademik_derece", "TIPTA_UZMANLIK")], baslik="akademik")
         self.assertEqual([{"alan": "akademik_derece", "degerler": ["TIPTA_UZMANLIK"]}], self.academic(ales, fields=["Radyoloji"])[0][1])
+
+    def test_physical_medicine_is_not_physiotherapy(self):
+        """64b2ce67.a82, db0ba078.a26: uzmanlığın günlük adı "Fizik Tedavi ve Rehabilitasyon" fizyoterapistin de lisans bölümüdür; bu ad yalnız
+        profilinde Tıp yazana yeter."""
+        ways = self.academic(s(1, [m("akademik_derece", "DOCENTLIK"), m("akademik_alan", "Fiziksel Tıp ve Rehabilitasyon", ek="DOCENTLIK")], baslik="akademik"))[0]
+        self.assertEqual([["Fiziksel Tıp ve Rehabilitasyon"]], [x["degerler"] for x in ways[0][1:]])
+        self.assertEqual([["Fizik Tedavi ve Rehabilitasyon", "Fizik Tedavi ve Rehabilitasyon Anabilim Dalı"], ["Tıp", "Tıp Doktorluğu"]], [x["degerler"] for x in ways[1][1:]])
+        self.assertEqual(2, len(ways))
+        # f0271708.a16: ilan günlük adı kendisi yazıp uzmanlık belgesi istiyor; telefon doktorayı uzmanlıktan ayıramaz. Fizyoterapistin doktora kadrosu açık kalır.
+        for degree, gate in (("TIPTA_UZMANLIK", [["Tıp", "Tıp Doktorluğu"]]), ("DOKTORA", [])):
+            ways = self.academic(s(1, [m("akademik_derece", degree), m("akademik_alan", "Fizik Tedavi ve Rehabilitasyon", ek="DOKTORA")], baslik="akademik"))[0]
+            self.assertEqual([["Fizik Tedavi ve Rehabilitasyon"]] + gate, [x["degerler"] for x in ways[0][1:]])
+            self.assertTrue(all("Fiziksel Tıp ve Rehabilitasyon" in w[1]["degerler"] and len(w) == 2 for w in ways[1:]), ways)
+        # Lisans bölümü olarak uzmanlığın adı yazılmaz, fizyoterapistin kendi kadrosu olduğu gibi kalır.
+        self.assertEqual([[["Fiziksel Tıp ve Rehabilitasyon"]]], [[x["bolum"] for x in w] for w in self.academic(s(1, [m("bolum", "Fiziksel Tıp ve Rehabilitasyon")], baslik="ogrenim"))[0]])
 
     def test_which_branch_a_post_asks(self):
         """Ankara 64b2ce67, 2026-12-25: iki alanlı satırda alanlardan birini yazan herkes uzmanlığı da var sayılıyordu."""
@@ -336,11 +560,14 @@ class Guard(unittest.TestCase):
         self.assertEqual([("kontrol", "akademik")], self.heads("DOCENT", "Nöroloji uzmanı olmak.", fields=["Nöroloji"]))
 
     def test_a_branch_written_in_brackets(self):
-        """"Felsefe ve Din Bilimleri (Mantık)": alanına "Mantık" yazan aday "alan adı birebir değil" görüyordu (eae62ef8)."""
+        """Telefon ayraç içini atar: "İç Hastalıkları (Hematoloji)" kadrosunda dalı olmayan iç hastalıkları doçenti "Tam Uygun"du (64b2ce67,
+        2026-12-25). Dal adın kendi sözü olur, dıştaki alan "kontrol edin" görür; dalı yazan aday kendi yolundan tutar (eae62ef8)."""
         def names(*asked):
             return [y[1]["degerler"] for y in self.academic(s(1, [m("akademik_derece", "DOKTORA"), m("akademik_alan", *asked, ek="DOKTORA")], baslik="akademik"))[0]]
-        self.assertEqual([["Felsefe ve Din Bilimleri (Mantık)"], ["Mantık"]], names("Felsefe ve Din Bilimleri (Mantık)"))
-        for whole in (["İşletme (İngilizce)"], ["İktisat (Tezli)"], ["Hadis"], ["Temel İslam Bilimleri (Hadis)", "Hadis"], ["Kimya (%30 İngilizce)"]):
+        self.assertEqual([["Felsefe ve Din Bilimleri Mantık"], ["Mantık"]], names("Felsefe ve Din Bilimleri (Mantık)"))
+        self.assertEqual([["İç Hastalıkları Hematoloji"], ["Hematoloji"]], names("İç Hastalıkları (Hematoloji)"))        # "Dahiliye" de "İç Hastalıkları" da yetmez
+        self.assertEqual([["Temel İslam Bilimleri Hadis", "Hadis"], ["Temel İslam Bilimleri Hadis"]], names("Temel İslam Bilimleri Bölümü (Hadis)", "Hadis"))
+        for whole in (["İşletme (İngilizce)"], ["İktisat (Tezli)"], ["Hadis"], ["Tezhip (SÜSLEME)"], ["Kimya (%30 İngilizce)"]):
             self.assertEqual([whole], names(*whole))
 
     def test_other_spellings_of_a_field(self):
@@ -358,8 +585,9 @@ class Guard(unittest.TestCase):
         self.assertEqual([["Tıp Tarihi ve Etik", "Sağlık"], ["Sağlık"]], names("Tıp Tarihi ve Etik", "Sağlık"))
         self.assertEqual([["Makro İktisat", "Makroiktisat"], ["Makro İktisat"]], names("Makro İktisat", fields=["Makroiktisat"]))
         # Telefon tek adı tireden böler: "Matematik-Bilgisayar" tek ad olarak yazılırsa Matematik mezunu da "Tam Uygun" çıkardı.
-        self.assertEqual([], kural.spellings(["Matematik-Bilgisayar", "Matematik ve Bilgisayar"], True))
-        for plain in (["Kardiyoloji"], ["Çocuk Cerrahisi"], ["Tarih"], ["Kamu Hukuku", "Özel Hukuk"], ["Coğrafya Öğretmenliği"]):
+        two = ["Matematik-Bilgisayar", "Matematik ve Bilgisayar"]
+        self.assertEqual([two], kural.spellings(two, True))
+        for plain in (["Kardiyoloji"], ["Genel Cerrahi"], ["Tarih"], ["Kamu Hukuku", "Özel Hukuk"], ["Coğrafya Öğretmenliği"]):
             self.assertEqual([plain], names(*plain))
 
     def test_the_same_field_asked_twice_in_one_way(self):

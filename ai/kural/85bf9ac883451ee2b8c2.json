@@ -1,0 +1,570 @@
+{
+ "imza": "13a396a99d18fc2e",
+ "model": "elle",
+ "elle": true,
+ "okundu": "2026-12-25T20:30:00Z",
+ "maliyet": 0,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "Türk vatandaşı olmak ve kamu haklarından mahrum bulunmamak.",
+    "kaynak": "Türk vatandaşı olmak, ... Kamu haklarından mahrum bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ozel",
+    "metin": "Türk Ceza Kanununun 53'üncü maddesindeki süreler geçmiş olsa bile; kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış, affa uğramış olsa bile devletin güvenliğine ve anayasal düzene karşı suçlar ile zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+    "kaynak": "kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş, askerliğini yapmış, ertelenmiş (tecilli) veya yedek sınıfa geçirilmiş olmak.",
+    "kaynak": "askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş bulunmak ya da askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI",
+         "CAGI_GELMEMIS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ozel",
+    "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+    "kaynak": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "yas",
+    "metin": "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak (sözlü sınav 5–6 Nisan 2027, uygulamalı sınav 7–8 Nisan 2027).",
+    "kaynak": "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak ... 05/04/2027 – 06/04/2027 ... 07/04/2027 – 08/04/2027",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 30,
+        "gun": "2027-04-05",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 30,
+        "gun": "2027-04-08",
+        "ek": "bitirmemis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "boy_kilo",
+    "metin": "Boyun 1 metreden fazla olan kısmı (cm) ile kilo arasında artı veya eksi 10 kilogramdan fazla fark olmamak (aç karnına, soyunuk ve çıplak ayakla ölçülür).",
+    "kaynak": "boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg’dan fazla fark olmamak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kilo_farki",
+        "degerler": [],
+        "en_az": -10,
+        "en_cok": 10,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Şartları sağlanan yalnızca bir kadroya başvurulabilir; başvuru şahsen yapılır.",
+    "kaynak": "Adaylar şartlarını sağladığı yalnızca bir kadroya başvuru yapabileceklerdir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ogrenim",
+    "metin": "Mesleki ve teknik anadolu lisesinin ya da teknik ve endüstri meslek lisesinin herhangi bir alanından mezun olmak.",
+    "kaynak": "Mesleki ve teknik anadolu liseleri ya da teknik ve endüstri meslek liselerinin herhangi bir alanından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_turu",
+        "degerler": [
+         "MESLEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "ogrenim",
+    "metin": "Herhangi bir önlisans programından mezun olmak.",
+    "kaynak": "Herhangi bir önlisans programından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "ogrenim",
+    "metin": "İktisat, işletme, maliye, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, kamu yönetimi, yerel yönetimler, siyaset bilimi ve kamu yönetimi veya siyaset bilimi ve uluslararası ilişkiler lisans programından mezun olmak.",
+    "kaynak": "lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "İktisat",
+         "İşletme",
+         "Maliye",
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Uluslararası İlişkiler",
+         "Kamu Yönetimi",
+         "Yerel Yönetimler",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Siyaset Bilimi ve Uluslararası İlişkiler"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "ehliyet",
+    "metin": "En az B sınıfı sürücü belgesine sahip olmak.",
+    "kaynak": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "B"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "ehliyet",
+    "metin": "En az A2 sınıfı sürücü belgesine sahip olmak.",
+    "kaynak": "En az (A2) sınıfı sürücü belgesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "A2"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "cinsiyet",
+    "metin": "Erkek olmak.",
+    "kaynak": "Cinsiyeti: Erkek",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "cinsiyet",
+    "metin": "Kadın olmak.",
+    "kaynak": "Cinsiyeti: Kadın",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "boy_kilo",
+    "metin": "En az 1,67 metre boyunda olmak.",
+    "kaynak": "erkeklerde en az 1.67 metre",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "boy",
+        "degerler": [],
+        "en_az": 167,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "boy_kilo",
+    "metin": "En az 1,60 metre boyunda olmak.",
+    "kaynak": "kadınlarda en az 1.60 metre boyunda olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "boy",
+        "degerler": [],
+        "en_az": 160,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS P94 puan türünden en az 65 puan almış olmak.",
+    "kaynak": "2026 yılı Kamu Personel Seçme Sınavından (KPSS) alım yapılacak kadroların karşısındaki puan türünden, belirtilen asgari KPSS puanını almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 65,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS P93 puan türünden en az 65 puan almış olmak.",
+    "kaynak": "2026 yılı Kamu Personel Seçme Sınavından (KPSS) alım yapılacak kadroların karşısındaki puan türünden, belirtilen asgari KPSS puanını almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 65,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS P3 puan türünden en az 65 puan almış olmak.",
+    "kaynak": "2026 yılı Kamu Personel Seçme Sınavından (KPSS) alım yapılacak kadroların karşısındaki puan türünden, belirtilen asgari KPSS puanını almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 65,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10,
+     13,
+     15,
+     17,
+     20
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10,
+     13,
+     16,
+     18,
+     20
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     11,
+     14,
+     15,
+     17,
+     21
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     11,
+     13,
+     16,
+     18,
+     21
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     12,
+     13,
+     15,
+     17,
+     22
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     12,
+     13,
+     16,
+     18,
+     22
+    ]
+   }
+  ],
+  "notlar": "Elle: resmî metinden yazıldı; yaş sınav günlerinde sayılır."
+ }
+}

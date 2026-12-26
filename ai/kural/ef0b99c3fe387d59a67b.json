@@ -1491,7 +1491,8 @@
         "gun": "",
         "ek": "",
         "isler": [
-         "elektrik"
+         "elektrik",
+         "bilisim"
         ],
         "kodlar": []
        }
@@ -1872,7 +1873,9 @@
         "gun": "",
         "ek": "",
         "isler": [
-         "bilisim"
+         "bilisim",
+         "elektrik",
+         "tesisat"
         ],
         "kodlar": []
        }
@@ -2024,6 +2027,94 @@
     "kaynak": "ISO/IEC 27001, PCI DSS, COBIT, ISO 22301, ITIL, GDPR, KVKK ve NIST konularına hâkim olmak",
     "sinif": "kontrol",
     "yollar": []
+   },
+   {
+    "id": 121,
+    "baslik": "deneyim",
+    "metin": "Yazılım, yazılım tasarımı ve geliştirilmesi ile bu sürecin yönetimi veya büyük ölçekli ağ sistemlerinin kurulumu ve yönetimi konusunda, 29.12.2026 itibarıyla en az 5 yıl mesleki tecrübe gerekir.",
+    "kaynak": "son başvuru tarihi itibarıyla ücret tavanı iki katını geçmeyecekler için en az 3 (üç) yıllık, diğerleri için en az 5 (beş) yıllık mesleki tecrübeye sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yazılım, yazılım tasarımı ve geliştirilmesi ile bu sürecin yönetimi",
+         "Büyük ölçekli ağ sistemlerinin kurulumu ve yönetimi"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "bilisim",
+         "elektrik"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 122,
+    "baslik": "deneyim",
+    "metin": "Yazılım, yazılım tasarımı ve geliştirilmesi ile bu sürecin yönetimi veya büyük ölçekli ağ sistemlerinin kurulumu ve yönetimi konusunda, 29.12.2026 itibarıyla en az 3 yıl mesleki tecrübe gerekir.",
+    "kaynak": "son başvuru tarihi itibarıyla ücret tavanı iki katını geçmeyecekler için en az 3 (üç) yıllık",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yazılım, yazılım tasarımı ve geliştirilmesi ile bu sürecin yönetimi",
+         "Büyük ölçekli ağ sistemlerinin kurulumu ve yönetimi"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "bilisim",
+         "elektrik"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 123,
+    "baslik": "deneyim",
+    "metin": "Yazılım, yazılım tasarımı ve geliştirilmesi ile bu sürecin yönetimi veya büyük ölçekli ağ sistemlerinin kurulumu ve yönetimi konusunda, 29.12.2026 itibarıyla en az 3 yıl mesleki tecrübe gerekir.",
+    "kaynak": "son başvuru tarihi itibarıyla ücret tavanı iki katını geçmeyecekler için en az 3 (üç) yıllık",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yazılım, yazılım tasarımı ve geliştirilmesi ile bu sürecin yönetimi",
+         "Büyük ölçekli ağ sistemlerinin kurulumu ve yönetimi"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "bilisim",
+         "elektrik",
+         "tesisat"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
    }
   ],
   "kadrolar": [
@@ -2276,7 +2367,7 @@
      2,
      5,
      7,
-     8,
+     121,
      10,
      11,
      12,
@@ -2303,7 +2394,7 @@
      2,
      5,
      7,
-     8,
+     121,
      10,
      11,
      12,
@@ -2386,7 +2477,7 @@
      2,
      5,
      7,
-     9,
+     122,
      10,
      11,
      12,
@@ -2409,7 +2500,7 @@
      2,
      6,
      7,
-     9,
+     123,
      10,
      11,
      12,
@@ -2445,5 +2536,6 @@
   ],
   "eksik_kadro": [],
   "notlar": "Pozisyon sayısı, mahal ve brüt ücret tavan katını gösteren ekli liste belgede yok. Genel mesleki tecrübe süresi ücret tavanına bağlı olduğundan (iki katı geçmeyenler 3 yıl, diğerleri 5 yıl) B1, B2, C1, C2 için 5 yıl, D1, D2 için 3 yıl alındı; C1 için belge 5 yılı Test Uzmanı şartında doğruluyor, diğer gruplarda özel şartlardaki sürelerden çıkarıldı, ekli listeden doğrulanmalı. İlan 22 pozisyon diyor, listede 21 unvan var; bir unvanda birden fazla kişi alınacağı anlaşılıyor. KPSS P3 (2025 veya 2026) ve yabancı dil puanı başvuru şartı değil, sıralamada kullanılıyor: KPSS puanı olmayan veya 70'in altında olan 70, dil puanı olmayan 0 sayılıyor. 'Tercihen' ibareli nitelikler şart olarak yazılmadı. Aynı türden teknik bilgi ve tecrübe şartları kontrol sınıfında gruplandırıldı. Bilgi Güvenliği Uzmanı (D2) için belge yalnızca CEH eğitiminin tamamlandığını arıyor; eğitim almadan CEH sertifikası olanların durumu açık değil. Bölüm listeleri belgeyle uyumlu; yaş, cinsiyet ve ehliyet şartı yok. İptal veya düzeltme notu görülmedi."
- }
+ },
+ "duzeltildi": "Elle (2026-12-25): veri merkezi altyapısı kadroları (14, 15, 19, 20): genel deneyim şartında elektrik işi de, 20. kadronun soğutma ve yangın sistemlerinde tesisat işi de sayılır; telefon \"bu alanda olduğunu kontrol edin\" der. 15. kadronun işletme sorumluluğunda bilişim işi de sayılır."
 }

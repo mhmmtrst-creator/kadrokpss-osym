@@ -154,8 +154,16 @@ KPSS_OF = {"ORTAOGRETIM": "P94", "ONLISANS": "P93", "LISANS": "P3", "YUKSEK_LISA
 
 def with_kpss(rec: dict, j: dict) -> dict:
     """KPSS sıralamasıyla alımda e-Şube puan türünü yazmıyorsa: işçi alım yönetmeliği gereği ortaöğretim P94, ön lisans P93,
-    lisans P3. Öğrenim düzeyi okunamadıysa dokunulmaz (telefon 'kontrol edin' der). Saklanan okuma değişmez: kopyası döner."""
+    lisans P3. Öğrenim düzeyi okunamadıysa dokunulmaz (telefon 'kontrol edin' der). Saklanan okuma değişmez: kopyası döner.
+    Engelli alımının puanı EKPSS'dir: tür boş kalır. Telefon "EKPSSP2"yi KPSS P2 sayıp EKPSS puanı olan adayı eliyor, tür boşken EKPSS
+    puanını kendisi karşılaştırıyor (Kayseri Karayolları 9942580, 2026-12-25)."""
     posts = (rec.get("result") or {}).get("positions") or []
+    if len(posts) == 1 and "ekpss" in low(" ".join(s for s in [*(posts[0].get("other_conditions") or []), *(rec["result"].get("general_conditions") or [])] if isinstance(s, str))) \
+            and (j.get("kind") == "DISABLED" or any("EKPSS" in str(t) for t in posts[0].get("kpss_types") or [])):
+        if posts[0].get("kpss_types"):
+            rec = json.loads(json.dumps(rec))
+            rec["result"]["positions"][0]["kpss_types"] = []
+        return rec
     if j.get("method") != "KPSS" or len(posts) != 1 or posts[0].get("kpss_types"):
         return rec
     levels = posts[0].get("education") or []

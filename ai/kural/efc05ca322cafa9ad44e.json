@@ -2439,7 +2439,7 @@
    {
     "id": 93,
     "baslik": "akademik",
-    "metin": "Endüstri Mühendisliği alanında en az yüksek lisans yapmış olmak gerekir; öğretim görevlisi kadrosu için tezli yüksek lisans esas alınır.",
+    "metin": "Endüstri Mühendisliği alanında en az yüksek lisans yapmış olmak gerekir.",
     "kaynak": "Alanında en az yüksek lisans yapmış olmak.",
     "sinif": "karsilastir",
     "yollar": [
@@ -2448,7 +2448,8 @@
        {
         "alan": "akademik_derece",
         "degerler": [
-         "TEZLI_YUKSEK_LISANS"
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
         ],
         "en_az": null,
         "en_cok": null,
@@ -2504,7 +2505,7 @@
    {
     "id": 94,
     "baslik": "akademik",
-    "metin": "Matematik veya Matematik Öğretmenliği alanında en az yüksek lisans yapmış olmak gerekir; öğretim görevlisi kadrosu için tezli yüksek lisans esas alınır.",
+    "metin": "Matematik veya Matematik Öğretmenliği alanında en az yüksek lisans yapmış olmak gerekir.",
     "kaynak": "Alanında en az yüksek lisans yapmış olmak.",
     "sinif": "karsilastir",
     "yollar": [
@@ -2513,7 +2514,8 @@
        {
         "alan": "akademik_derece",
         "degerler": [
-         "TEZLI_YUKSEK_LISANS"
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
         ],
         "en_az": null,
         "en_cok": null,
@@ -2571,7 +2573,7 @@
    {
     "id": 95,
     "baslik": "akademik",
-    "metin": "Kimya veya Kimya Öğretmenliği alanında en az yüksek lisans yapmış olmak gerekir; öğretim görevlisi kadrosu için tezli yüksek lisans esas alınır.",
+    "metin": "Kimya veya Kimya Öğretmenliği alanında en az yüksek lisans yapmış olmak gerekir.",
     "kaynak": "Alanında en az yüksek lisans yapmış olmak.",
     "sinif": "karsilastir",
     "yollar": [
@@ -2580,7 +2582,8 @@
        {
         "alan": "akademik_derece",
         "degerler": [
-         "TEZLI_YUKSEK_LISANS"
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
         ],
         "en_az": null,
         "en_cok": null,
@@ -2842,7 +2845,7 @@
    {
     "id": 99,
     "baslik": "akademik",
-    "metin": "Türk Dili ve Edebiyatı veya Çağdaş Türk Lehçeleri ve Edebiyatları alanında en az yüksek lisans yapmış olmak gerekir; öğretim görevlisi kadrosu için tezli yüksek lisans esas alınır.",
+    "metin": "Türk Dili ve Edebiyatı veya Çağdaş Türk Lehçeleri ve Edebiyatları alanında en az yüksek lisans yapmış olmak gerekir.",
     "kaynak": "Aynı alanların birinde en az yüksek lisans yapmış olmak.",
     "sinif": "karsilastir",
     "yollar": [
@@ -2851,7 +2854,8 @@
        {
         "alan": "akademik_derece",
         "degerler": [
-         "TEZLI_YUKSEK_LISANS"
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
         ],
         "en_az": null,
         "en_cok": null,
@@ -3781,6 +3785,18 @@
         "ek": "DOKTORA",
         "isler": [],
         "kodlar": []
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
        }
       ]
      },
@@ -4538,6 +4554,14 @@
     "kaynak": "Özbek Türkçesi alanında dinleme ve konuşma becerilerine sahip olmak.",
     "sinif": "kontrol",
     "yollar": []
+   },
+   {
+    "id": 177,
+    "baslik": "akademik",
+    "metin": "ALES şartı yalnızca, öğretim görevlisi kadrosuna başvuran ve doktorasını tamamlamış olan adaylar için aranmaz.",
+    "kaynak": "öğretim görevlisi kadrosuna başvuran ve doktorasını tamamlamış olan adaylar için ALES şartı aranmaz",
+    "sinif": "kontrol",
+    "yollar": []
    }
   ],
   "kadrolar": [
@@ -4761,6 +4785,7 @@
      11,
      13,
      14,
+     177,
      16,
      23,
      93
@@ -4780,6 +4805,7 @@
      11,
      13,
      14,
+     177,
      16,
      24,
      94
@@ -4799,6 +4825,7 @@
      11,
      13,
      14,
+     177,
      16,
      25,
      95
@@ -4818,6 +4845,7 @@
      11,
      13,
      14,
+     177,
      16,
      26,
      173,
@@ -4840,6 +4868,7 @@
      11,
      13,
      14,
+     177,
      16,
      27,
      174
@@ -4859,6 +4888,7 @@
      11,
      13,
      15,
+     177,
      16,
      17,
      28,
@@ -4880,6 +4910,7 @@
      11,
      13,
      15,
+     177,
      16,
      17,
      21,
@@ -4943,6 +4974,7 @@
      11,
      13,
      14,
+     177,
      16,
      29,
      87,
@@ -4964,6 +4996,7 @@
      11,
      13,
      14,
+     177,
      16,
      24,
      94
@@ -4983,6 +5016,7 @@
      11,
      13,
      14,
+     177,
      16,
      26,
      170,
@@ -5005,6 +5039,7 @@
      11,
      13,
      14,
+     177,
      16,
      26,
      173
@@ -5024,6 +5059,7 @@
      11,
      13,
      14,
+     177,
      16,
      27,
      174
@@ -5043,6 +5079,7 @@
      11,
      13,
      15,
+     177,
      16,
      17,
      30,
@@ -5148,6 +5185,7 @@
      11,
      13,
      14,
+     177,
      16,
      32,
      96
@@ -5167,6 +5205,7 @@
      11,
      13,
      15,
+     177,
      16,
      17,
      32,
@@ -5187,6 +5226,7 @@
      11,
      13,
      15,
+     177,
      16,
      17,
      33,
@@ -5207,6 +5247,7 @@
      11,
      13,
      15,
+     177,
      16,
      17,
      34,
@@ -5227,6 +5268,7 @@
      11,
      13,
      14,
+     177,
      16,
      35,
      97,
@@ -5395,6 +5437,7 @@
      11,
      13,
      14,
+     177,
      16,
      38,
      109
@@ -5414,6 +5457,7 @@
      11,
      13,
      14,
+     177,
      16,
      39
     ]
@@ -5432,6 +5476,7 @@
      11,
      13,
      14,
+     177,
      16,
      26,
      170,
@@ -5454,6 +5499,7 @@
      11,
      13,
      14,
+     177,
      16,
      40,
      99,
@@ -5475,6 +5521,7 @@
      11,
      13,
      14,
+     177,
      16,
      41
     ]
@@ -5493,6 +5540,7 @@
      11,
      13,
      14,
+     177,
      16,
      26,
      173
@@ -5512,6 +5560,7 @@
      11,
      13,
      14,
+     177,
      16,
      42,
      110,
@@ -5553,6 +5602,7 @@
      11,
      13,
      15,
+     177,
      16,
      17,
      20,
@@ -5573,6 +5623,7 @@
      11,
      13,
      15,
+     177,
      16,
      17,
      20,
@@ -5675,6 +5726,7 @@
      11,
      13,
      14,
+     177,
      16,
      44,
      164
@@ -5694,6 +5746,7 @@
      11,
      13,
      15,
+     177,
      16,
      17,
      21,
@@ -5703,5 +5756,6 @@
   ],
   "eksik_kadro": [],
   "notlar": "Kadro numaraları listenin başındaki sıra numarasıdır (0-56); ilandaki S.No bunun bir fazlasıdır. Listede bölüm bilgisi yoktu, bölümler belgeden yazıldı. Kadro sayısı (57) ve kişi sayısı (61) belgeyle uyumlu. Şüpheler: (1) S.No 40 doktor öğretim üyesi kadrosu olduğu hâlde ilanda \"en az yüksek lisans\" yazıyor; doktora şartı kontrol olarak eklendi. (2) S.No 14, 15, 22, 23, 24, 43, 44, 46, 47, 56 öğretim görevlisi kadrolarında ilan yüksek lisans istemiyor, S.No 42 yüksek lisans öğrencisini kabul ediyor; MSÜ kendi yönetmeliğini uyguladığından bu kadrolara tezli yüksek lisans şartı eklenmedi, kuruma sorulmalı. (3) S.No 11, 12, 13, 20, 21, 45'te ilan yalnızca \"yüksek lisans\" diyor; öğretim görevlisi kadrosu olduğu için tezli kabul edildi. (4) ALES puan türü belirtilmemiş, üç tür de kabul edildi. (5) S.No 50'de \"doktora yapıyor olmak\" yazıyor; doktorasını bitirmiş olanların durumu belirsiz. (6) S.No 54'te Balkan dillerinin hangileri olduğu yazılmamış. (7) \"Alanında\" ifadesi, aynı satırdaki lisans bölümlerinin alanı olarak yorumlandı. (8) S.No 14, 22, 44'te öğretmenlik mezunlarının ayrıca formasyon belgesi sunup sunmayacağı belirtilmemiş. (9) Erkek adaylardan askerlik durum belgesi isteniyor, ancak askerlik şartı yazılmamış."
- }
+ },
+ "duzeltildi": "Elle (2026-12-25): yalnız \"yüksek lisans\" isteyen satırlar tezsizi de kabul eder; \"en az doktora yapıyor olmak\" lisans mezununu almaz; ALES muafiyetinin yalnız doktoralı öğretim görevlisi adayı için olduğu ilanın sözüyle yazılır."
 }

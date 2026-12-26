@@ -1,0 +1,441 @@
+{
+ "imza": "e7ab2f4ae4233a51",
+ "model": "elle",
+ "elle": true,
+ "okundu": "2026-12-25T20:30:00Z",
+ "maliyet": 0,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "Türk vatandaşı olmak.",
+    "kaynak": "Türk Vatandaşı olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 yılı içinde yapılan KPSS P3 puan türünden en az 65 puan almış olmak.",
+    "kaynak": "2025 veya 2026 yılı içinde yapılan Kamu Personeli Seçme Sınavlarından (KPSS) P3 puan türünden (65,00) ve üzeri puan almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 65,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "yas",
+    "metin": "1 Ocak 1999 ve sonrasında doğmuş olmak (sınavın yapıldığı yılın 1 Ocak günü yirmi sekiz yaşından gün almamış olmak); 18 yaşından sonra yapılan yaş düzeltmelerinde önceki yaş esas alınır.",
+    "kaynak": "01 Ocak 1999 ve daha sonraki tarihlerde doğmuş olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1999-01-01"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ozel",
+    "metin": "Silah taşımaya veya silahlı görev yapmaya hukuki bir engeli bulunmamak.",
+    "kaynak": "Silah taşımaya veya silahlı görev yapmaya hukuki bir engeli bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Emniyet Teşkilatı Sağlık Şartları Yönetmeliğinde belirtilen şartları taşımak.",
+    "kaynak": "Emniyet Teşkilatı Sağlık Şartları Yönetmeliğinde belirtilen şartları taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "Genel ahlaka karşı suçlar ile kumar, uyuşturucu veya uyarıcı madde nedeniyle hakkında soruşturma ya da kovuşturma sürmüyor olmak, idari yaptırım uygulanmamış ve hüküm giymemiş olmak.",
+    "kaynak": "Genel Ahlaka Karşı Suçlar başlıklı yedinci bölümündeki suçları işlememiş olmak ... Kumar, uyuşturucu veya uyarıcı madde nedeniyle",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Türk Ceza Kanununun 53'üncü maddesindeki süreler geçmiş ve hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa bile, kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak.",
+    "kaynak": "5237 sayılı Kanunun 53'üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa dahi bir yıl veya daha fazla süreyle hapis cezasına mahkûm olmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "Affa uğramış veya hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa bile; Devletin güvenliğine, anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama, kaçakçılık veya cinsel dokunulmazlığa karşı suçlardan mahkûm olmamak; bu suçlardan süren bir soruşturma veya kovuşturması bulunmamak, kovuşturması uzlaşma ile sonuçlanmamış olmak.",
+    "kaynak": "cinsel dokunulmazlığa karşı suçlardan dolayı mahkûm olmamak veya bu suçlardan dolayı hakkında devam etmekte olan bir soruşturma veya kovuşturma bulunmamak veya kovuşturması uzlaşma ile neticelenmemiş olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Alkol, uyuşturucu veya uyarıcı madde kullanımı nedeniyle tedavi görmüş veya görüyor olmamak.",
+    "kaynak": "Alkol, uyuşturucu veya uyarıcı madde kullanımı nedeniyle tedavi görmüş veya görüyor olmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Kamu haklarını kullanmaktan yoksun bırakılmış olmamak.",
+    "kaynak": "Kamu haklarını kullanmaktan yoksun bırakılmış olmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Sağlık şartları dışında herhangi bir nedenle polis eğitim kurumlarından çıkarılmış olmamak.",
+    "kaynak": "herhangi bir nedenle polis eğitim kurumlarından çıkarılmış olmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Terör örgütleriyle ve bunların eylem, toplantı ve yürüyüşleriyle ilişkisi olmamak.",
+    "kaynak": "Terör örgütleri ile bu örgütlerin eylemlerine, toplantılarına, yürüyüş ve mitinglerine karışmamış, desteklememiş, katılmamış olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Başvuru tarihinde herhangi bir siyasi partiye veya siyasi partilerin yan kuruluşlarına üye olmamak.",
+    "kaynak": "Başvuru tarihinde herhangi bir siyasi partiye veya siyasi partilerin yan kuruluşlarına üye olmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Güvenlik soruşturması ve arşiv araştırması olumlu olmak.",
+    "kaynak": "Güvenlik soruşturması ve arşiv araştırması, ilgili mevzuat hükümlerine göre olumlu olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıl süreli Hukuk Fakültesinden mezun olmak.",
+    "kaynak": "Hukuk Fakültesi, 15",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Hukuk Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıl süreli Mühendislik Fakültesinden mezun olmak.",
+    "kaynak": "Mühendislik Fakültesi, 15",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Mühendislik Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Ziraat Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "haric",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıl süreli Siyasal Bilgiler ya da İktisadi ve İdari Bilimler Fakültesinden mezun olmak.",
+    "kaynak": "Siyasal Bilgiler/İktisadi ve İdari Bilimler Fakültesi, 15",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Siyasal Bilgiler Fakültesi",
+         "İktisadi ve İdari Bilimler Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "baslik": "ogrenim",
+    "metin": "Hukuk, Mühendislik, Siyasal Bilgiler ile İktisadi ve İdari Bilimler dışındaki fakültelerin en az dört yıllık bölümlerinden mezun olmak (tablodaki adı: Diğer Fakülteler/Bölümler).",
+    "kaynak": "Diğer Fakülteler/Bölümler, 30",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Hukuk",
+         "Hukuk Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "haric",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "ogrenim",
+    "metin": "Üniversitenin örgün eğitim vermesi gerekir.",
+    "kaynak": "Örgün eğitim veren üniversitelerin Genel Müdürlükçe belirlenen ve aşağıdaki tabloda yer alan, en az dört (4) yıl süreli fakültelerin bölümlerinden mezun olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 25,
+    "baslik": "ogrenim",
+    "metin": "Üniversitenin örgün eğitim vermesi, bölümün Genel Müdürlükçe belirlenen bölümlerden olması gerekir; ilanda bölümlerin tek tek listesi yok.",
+    "kaynak": "Örgün eğitim veren üniversitelerin Genel Müdürlükçe belirlenen ve aşağıdaki tabloda yer alan, en az dört (4) yıl süreli fakültelerin bölümlerinden mezun olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 26,
+    "baslik": "ogrenim",
+    "metin": "Üniversitenin örgün eğitim vermesi, bölümün Genel Müdürlükçe belirlenen bölümlerden olması gerekir.",
+    "kaynak": "Örgün eğitim veren üniversitelerin Genel Müdürlükçe belirlenen ve aşağıdaki tabloda yer alan, en az dört (4) yıl süreli fakültelerin bölümlerinden mezun olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 27,
+    "baslik": "ogrenim",
+    "metin": "Tabloda Hukuk, Mühendislik ve Siyasal Bilgiler/İktisadi ve İdari Bilimler fakültelerinin kendi satırları var; diplomasında bu fakültelerden biri yazan aday o satırdan başvurur. Üniversitenin örgün eğitim vermesi, bölümün Genel Müdürlükçe belirlenen bölümlerden olması da gerekir; ilanda bölümlerin tek tek listesi yok.",
+    "kaynak": "Diğer Fakülteler/Bölümler, 30 ... Örgün eğitim veren üniversitelerin Genel Müdürlükçe belirlenen ve aşağıdaki tabloda yer alan, en az dört (4) yıl süreli fakültelerin bölümlerinden mezun olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     14,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     20,
+     24
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     14,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     21,
+     26
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     14,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     22,
+     25
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     14,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     23,
+     27
+    ]
+   }
+  ],
+  "notlar": "Elle: taranmış belge, resmî metinden yazıldı."
+ }
+}

@@ -15,6 +15,7 @@ import datetime as dt
 import json
 import time
 
+import duzeltme
 import kural
 import okuyucu
 import sozluk
@@ -63,13 +64,15 @@ def posts(rec: dict) -> list:
 
 
 def stripped(rec: dict) -> dict:
-    """Okumanın kuralsız hali (kopya)."""
+    """Okumanın kuralsız, düzeltmesiz hali (kopya)."""
     rec = json.loads(json.dumps(rec))
+    duzeltme.undone(rec)
     for box in (rec["result"], rec.get("akademik") or {}):
         box.pop("kurallar", None)
         for p in (box.get("positions") or []) + (box.get("rows") or []):
             if isinstance(p, dict):
                 p.pop("kural", None)
+                p.pop("okul", None)     # kural.NO_SCHOOL yazar
     return rec
 
 
@@ -162,28 +165,46 @@ def collect(client, s: dict) -> int:
     return got
 
 
-def bound(rec: dict, a: dict | None, d=None, table: dict = None) -> tuple:
-    """(okumanın olması gereken hali, uyarılar). Yanıt yoksa ya da başka bir kadro listesi içinse kuralsız hali."""
+def bound(rec: dict, a: dict | None, d=None, table: dict = None, fixes: list = ()) -> tuple:
+    """(okumanın olması gereken hali, uyarılar). Yanıt yoksa ya da başka bir kadro listesi içinse kuralsız hali.
+    fixes: ilanın düzeltmeleri, [(kimlik, kuralsız okuma, yanıt, satırlar)] (duzeltme.pairs).
+    Elle yazılmış okuma ("korunsun") yalnız elle yazılmış yanıtla ("elle") kural alır."""
     bare = stripped(rec)
-    if not kural.KURAL or not a or rec.get("korunsun") or a.get("imza") != kural.fingerprint(bare):
+    if not kural.KURAL or not a or rec.get("korunsun") and not a.get("elle") or a.get("imza") != kural.fingerprint(bare):
         return bare, []
-    clean, w1 = kural.check(a["yanit"], len(posts(bare)))
+    said, apart = a["yanit"], []
+    for lid, fix, b, hit in fixes:
+        if b and b.get("imza") == kural.fingerprint(fix):
+            try:
+                bare, said = duzeltme.merged(bare, said, lid, fix, b["yanit"], hit)
+            except (ValueError, KeyError, TypeError, IndexError) as e:      # düzeltme bağlanamasa da ilan kendi kurallarını alır
+                apart.append(f"düzeltme ilanı {lid[:8]} bağlanmadı: {e}"[:200])
+    clean, w1 = kural.check(said, len(posts(bare)))
     new, w2 = kural.compiled(bare, clean, d, table)
     new = kural.typed_names(new)
     box = new["akademik"] if (new.get("akademik") or {}).get("rows") else new["result"]
     # Hiçbir kadroya kural bağlanmadıysa okuma olduğu gibi kalır.
-    return (new if box["kurallar"]["sartlar"] else bare), w1 + w2
+    return (new if box["kurallar"]["sartlar"] else bare), apart + w1 + w2
 
 
 def bind(d=None, table: dict = None, dry: bool = False) -> tuple:
     """Bütün okumalar: (değişenlerin kimlikleri, {kimlik: uyarılar}). Değişen okuma yeni read_at alır; telefon onu öyle indirir."""
-    changed, told = [], {}
+    changed, told, recs = [], {}, {}
     for f in sorted(okuyucu.RESULTS.glob("*.json")) if okuyucu.RESULTS.exists() else []:
         try:
             rec = json.loads(f.read_text(encoding="utf-8"))
-            if not isinstance(rec, dict) or not isinstance(rec.get("result"), dict):
-                continue
-            new, warn = bound(rec, answer(f.stem), d, table)
+            if isinstance(rec, dict) and isinstance(rec.get("result"), dict):
+                recs[f] = rec, stripped(rec)
+        except Exception as e:  # noqa: BLE001 - bir okumanın hatası ötekileri durdurmaz, o okuma olduğu gibi kalır
+            told[f.stem] = [f"derlenemedi: {type(e).__name__}: {e}"[:200]]
+    bare = {f.stem: b for f, (_, b) in recs.items()}
+    try:
+        fixes = duzeltme.pairs(bare)
+    except Exception as e:  # noqa: BLE001 - düzeltmeler bağlanamasa da ilanlar kendi kurallarını alır
+        fixes, told["duzeltme"] = {}, [f"{type(e).__name__}: {e}"[:200]]
+    for f, (rec, _) in recs.items():
+        try:
+            new, warn = bound(rec, answer(f.stem), d, table, [(lid, bare[lid], answer(lid), hit) for lid, hit in fixes.get(f.stem, [])])
             # Kurallarla birlikte tanık da geldi ya da gitti: cümle çevirisi (kalip.py 11-13) aynı yazımda yenilenir, telefon okumayı bir kez indirir.
             new = d and sozluk.translate(new, d) or new
         except Exception as e:  # noqa: BLE001 - bir okumanın hatası ötekileri durdurmaz, o okuma olduğu gibi kalır
@@ -191,12 +212,19 @@ def bind(d=None, table: dict = None, dry: bool = False) -> tuple:
             continue
         if warn:
             told[f.stem] = warn
-        if new == rec or len(changed) >= BIND_PER_RUN:
+        # Yalnız akademik okuması olan ilanı telefon ai/akademik.json'daki zamana göre indirir (Repository.academicDue): üstteki read_at
+        # tek başına yenilenince kurallar, ilanı önceden indirmiş telefona hiç ulaşmıyordu (2026-12-25, bağımsız inceleme).
+        ak = new.get("akademik") or {}
+        unseen = bool(new.get("akademik_yalniz") and ak.get("rows")) and (ak.get("read_at") or "") < (rec.get("read_at") or "")
+        if new == rec and not unseen or len(changed) >= BIND_PER_RUN:
             continue
         changed.append(f.stem)
         if not dry:
+            now = okuyucu.now_iso()
             new["okuyucu_read_at"] = rec.get("okuyucu_read_at") or rec.get("read_at")
-            new["read_at"] = okuyucu.now_iso()
+            new["read_at"] = now
+            if ak.get("rows"):
+                ak["read_at"] = now
             okuyucu.write_atomic(f, json.dumps(new, ensure_ascii=False, indent=1))
     return changed, told
 

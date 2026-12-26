@@ -304,8 +304,25 @@
     "baslik": "ozel",
     "metin": "399 sayılı KHK'ye tabi sözleşmeli personel olarak çalışan veya çalışmış olanlar, son başvuru tarihi olan 06.01.2027 itibarıyla pozisyonunda 3 hizmet yılını tamamlamadıkça başvuramaz; bulunduğu pozisyondan farklı ve öğrenimiyle kazandığı ünvanlı pozisyonlara atanma gibi istisnalar saklıdır.",
     "kaynak": "bulunduğu pozisyondan son başvuru tarihi itibarıyla üç (3) yıllık hizmet süresini tamamlamadıkça başvuruları geçersiz sayılarak atamaları yapılmayacak",
-    "sinif": "bilgi",
-    "yollar": []
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kamu_gorevlisi_degil",
+        "degerler": [
+         "SOZLESMELI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "399 sayılı KHK'ye tabi sözleşmeli personel olarak çalışan, pozisyonunda 3 yılını doldurmamış olanlar",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
    },
    {
     "id": 16,
@@ -350,5 +367,6 @@
   ],
   "eksik_kadro": [],
   "notlar": "Listede yalnızca 4 havalimanı (Adıyaman, Ağrı, Bingöl, Elazığ) yazılı ve kişi sayısı yok; belgede aynı ARFF Memuru pozisyonu için 22 havalimanına dağıtılan toplam 52 kişi var, şartlar hepsinde aynı. 18 yaşın hangi tarihte tamamlanmış olması gerektiği belgede yazmıyor. Belgede (h) bendi iki kez kullanılmış; ikincisi son bir yılda ARFF Memuru olarak çalışmamış olma şartıdır. DHMİ'de yakın zamanda ARFF Memuru olarak çalışanlar ile 399 sayılı KHK'ye tabi sözleşmeli personel 14 ve 15 numaralı şartları ayrıca kontrol etmelidir."
- }
+ },
+ "duzeltildi": "Elle (2026-12-25): 399 sayılı KHK'ye tabi sözleşmeli olarak çalışan aday 3 yıl şartını kontrol etsin diye uyarılır; ötekilere bilgi olarak bile yük olmaz."
 }

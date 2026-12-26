@@ -255,6 +255,7 @@ def record(lid: str, meta: dict, clean: dict, problems: list, model: str, old, n
     ak = dict(clean, surum=SURUM, talimat=TALIMAT, read_at=now, model=model, uyarilar=list(problems))
     if isinstance(old, dict) and isinstance(old.get("result"), dict) and not old.get("akademik_yalniz"):
         out = copy.deepcopy(old)
+        out.pop("duzeltme", None)       # eski satırların asılları (duzeltme.undone): yeni okumanın satırlarına yazılmaz
         out["akademik"] = ak
         return out
     return {

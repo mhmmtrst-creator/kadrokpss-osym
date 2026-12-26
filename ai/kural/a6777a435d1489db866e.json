@@ -280,6 +280,46 @@
       ]
      }
     ]
+   },
+   {
+    "id": 20,
+    "baslik": "ogrenim",
+    "metin": "Bu kadro için ilanda öğrenim şartı yazmıyor; yalnızca uygulama sınavına tabi tutulur.",
+    "kaynak": "",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ILKOGRETIM",
+         "ORTAOGRETIM",
+         "ONLISANS",
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
    }
   ],
   "kadrolar": [
@@ -299,7 +339,8 @@
      11,
      12,
      13,
-     14
+     14,
+     20
     ]
    },
    {
@@ -327,5 +368,6 @@
   ],
   "eksik_kadro": [],
   "notlar": "Telkari Ustası için belgede öğrenim düzeyi yazılmamış; KPSS'den muaf, uygulamalı sınavla alınacak. Eğitmenlik şartı (iki kadro) ve Tespihçilik Ustalık Yeterlilik Belgesi yalnızca Özel Şartlar bölümünde var, sondaki tabloda yok; yine de şart olarak yazıldı. \"Eğitmenlik\" öğretim elemanlığı ile aynı olmayabileceğinden kontrol olarak bırakıldı. Belgelerin Resmî Gazete yayım tarihinden önce alınmış olması isteniyor, ancak yayım tarihi belgede yok. Belgede yaş şartı yazılı değil."
- }
+ },
+ "duzeltildi": "Elle (2026-12-25): Telkari Ustası için ilan öğrenim şartı yazmıyor (yalnız iş tecrübesi ve uygulama sınavı); kadro kurallarını böylece alır."
 }

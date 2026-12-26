@@ -288,6 +288,23 @@ class Kpss(unittest.TestCase):
             u.apply(doc, None, full=False, today=TODAY, reader=Reads(), gate=lambda r, d: {}, store=Path(t), log=lambda *_: None)
             self.assertEqual(doc["readings"][j["reading"]]["result"]["positions"][0]["kpss_types"], ["P94"])
 
+    def test_the_score_of_a_disabled_recruitment_is_ekpss(self):
+        """Kayseri Karayolları 9942580, 2026-12-25: telefon "EKPSSP2"yi KPSS P2 sayıyor, EKPSS puanı olan engelli aday "Uygun Değil" görüyordu."""
+        def types(kind, told, *said):
+            j = job(1, method="KPSS", kind=kind)
+            r = raw(j)
+            r["result"]["positions"][0].update(education=["ONLISANS"], kpss_types=list(told), other_conditions=list(said))
+            before = json.dumps(r)
+            out = u.with_kpss(r, j)["result"]["positions"][0]["kpss_types"]
+            self.assertEqual(before, json.dumps(r))
+            return out
+        asked = "EKPSS'ye girmiş olmak (puan türü EKPSSP2)."
+        self.assertEqual([], types("DISABLED", ["EKPSSP2"], asked))
+        self.assertEqual([], types(None, ["EKPSSP2"], asked))
+        self.assertEqual([], types("DISABLED", [], asked))                       # düzeyin KPSS türü yazılmaz
+        self.assertEqual(["P93"], types("DISABLED", [], "KPSS puanı en az 60."))    # EKPSS'den söz etmeyen ilan eskisi gibi
+        self.assertEqual(["P93"], types("GENERAL", ["P93"], "EKPSS ile atanmış olanlar başvuramaz."))
+
 
 def measure(alan, *v, **k):
     return {"alan": alan, "degerler": list(v), "en_az": None, "en_cok": None, "gun": "", "ek": "", "isler": [], "kodlar": [], **k}

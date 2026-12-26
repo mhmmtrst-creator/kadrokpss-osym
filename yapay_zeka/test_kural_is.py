@@ -191,6 +191,21 @@ class Job(unittest.TestCase):
         self.assertEqual("okuması ya da kadrosu yok", kural_is.why_not(None, LID, s))
         self.assertEqual("", kural_is.why_not(reading(), LID, s))
 
+    def test_a_hand_written_reading_takes_only_a_hand_written_answer(self):
+        """2026-12-25: taranmış belgeli ilanın (Emniyet, Trabzon, Kadıköy) okuması elle yazıldı; kuralları da elle yazılınca bağlanır."""
+        self.write(reading(korunsun=True))
+        a = {"imza": kural.fingerprint(kural_is.stripped(self.read())), "yanit": raw()}
+        f = kural_is.DIR / f"{LID}.json"
+        f.write_text(json.dumps(a), encoding="utf-8")
+        self.assertEqual([], kural_is.bind(D, TABLE)[0])
+        f.write_text(json.dumps({**a, "elle": True}), encoding="utf-8")
+        self.assertEqual([LID], kural_is.bind(D, TABLE)[0])
+        self.assertEqual([0, 1], sorted(self.read()["result"]["positions"][0]["kural"]))
+        self.assertTrue(self.read()["korunsun"])
+        c = Client(json.dumps(raw()))
+        self.assertFalse(kural_is.step(c, self.listings, {}))
+        self.assertEqual([], c.sent)                                # ücretli okumaya hiç gitmez
+
     def test_an_error_does_not_reach_the_reader(self):
         self.assertFalse(kural_is.step(NS(messages=None), self.listings, {}))
 
