@@ -4,7 +4,7 @@
  "institution": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
  "title": "6 ÖĞRETİM ELEMANI ALACAK",
  "range": "21 Aralık - 4 Ocak",
- "read_at": "2026-12-26T05:50:15Z",
+ "read_at": "2026-12-26T08:17:15Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 6,
@@ -66,6 +66,7 @@
     "age_limit": 35,
     "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak",
     "kural": [
+     12,
      0,
      1,
      2,
@@ -106,6 +107,7 @@
     "age_limit": 35,
     "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak",
     "kural": [
+     16,
      0,
      1,
      2,
@@ -115,9 +117,9 @@
      7,
      8,
      9,
-     12,
      13,
-     14
+     14,
+     15
     ]
    },
    {
@@ -146,6 +148,7 @@
     "age_limit": 35,
     "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak",
     "kural": [
+     19,
      0,
      1,
      2,
@@ -156,8 +159,8 @@
      7,
      8,
      9,
-     15,
-     16
+     17,
+     18
     ]
    },
    {
@@ -183,6 +186,7 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     24,
      0,
      2,
      3,
@@ -190,11 +194,11 @@
      7,
      8,
      9,
-     12,
-     17,
-     18,
-     19,
-     20
+     13,
+     20,
+     21,
+     22,
+     23
     ]
    },
    {
@@ -221,6 +225,7 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     31,
      0,
      2,
      3,
@@ -228,14 +233,14 @@
      7,
      8,
      9,
-     12,
-     17,
-     21,
-     22,
-     23,
-     24,
+     13,
+     20,
      25,
-     26
+     26,
+     27,
+     28,
+     29,
+     30
     ]
    },
    {
@@ -266,6 +271,7 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     34,
      0,
      2,
      3,
@@ -273,17 +279,17 @@
      7,
      8,
      9,
-     12,
-     17,
-     27,
-     28
+     13,
+     20,
+     32,
+     33
     ]
    }
   ],
   "notes": "Başvuru bitiş saati ilanda yazılı değil. Başvuru bitiş tarihi 04.01.2027. Taramada bazı yerler okunaklı değil; ALES puan türü belirtilmemiş. Genel şartlarda 35 yaş sınırı yalnızca Araştırma Görevlisi kadrosu için geçerlidir. Yabancı dil puanları satırlarda belirtilen değerlerdir (85 veya 65). Öğretim Görevlisi (DV)* satırındaki yıldız (*) açıklaması okunamadı; (UB)/(DV) ibareleri ilanda açıklanmamıştır. ÖE2026/3-5 satırında 'Yabancı Dil Olarak Türkçe Öğretimi' sertifikası istendiği için yabancı dil kadrosu olarak işaretlenmedi.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T05:50:15Z",
+  "read_at": "2026-12-26T08:17:15Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -433,6 +439,11 @@
      ]
     },
     {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: ÖE2026/3-1",
+     "sinif": "kontrol"
+    },
+    {
      "baslik": "dil",
      "metin": "Yabancı dil sınavından en az 65 puan almış olmak.",
      "sinif": "karsilastir",
@@ -487,6 +498,11 @@
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: ÖE2026/3-2",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "İşletme veya Pazarlama alanlarından birinde tezli yüksek lisans yapıyor olmak.",
      "sinif": "karsilastir",
      "yollar": [
@@ -527,6 +543,11 @@
        }
       ]
      ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: ÖE2026/3-3",
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -618,6 +639,11 @@
        }
       ]
      ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: ÖE2026/3-4",
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -745,6 +771,11 @@
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: ÖE2026/3-5",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Bilgisayar, yazılım, yapay zekâ veya elektrik-elektronik mühendisliği, bilgisayar bilimleri ya da bilgisayar ve öğretim teknolojileri eğitimi alanlarının birinde tezli yüksek lisans yapmış olmak.",
      "sinif": "karsilastir",
      "yollar": [
@@ -808,6 +839,11 @@
        }
       ]
      ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: ÖE2026/3-6",
+     "sinif": "kontrol"
     }
    ]
   }

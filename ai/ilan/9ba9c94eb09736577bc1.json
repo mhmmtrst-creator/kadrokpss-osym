@@ -4,7 +4,7 @@
  "institution": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
  "title": "6 ÖĞRETİM ÜYESİ ALACAK",
  "range": "21 Aralık - 4 Ocak",
- "read_at": "2026-12-26T05:50:14Z",
+ "read_at": "2026-12-26T08:17:14Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 6,
@@ -68,6 +68,7 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     11,
      0,
      1,
      2,
@@ -77,7 +78,8 @@
      6,
      7,
      8,
-     9
+     9,
+     10
     ]
    },
    {
@@ -104,6 +106,7 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     17,
      2,
      3,
      4,
@@ -111,11 +114,11 @@
      7,
      8,
      9,
-     10,
-     11,
      12,
      13,
-     14
+     14,
+     15,
+     16
     ]
    },
    {
@@ -141,6 +144,7 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     22,
      2,
      3,
      4,
@@ -149,9 +153,10 @@
      7,
      8,
      9,
-     15,
-     16,
-     17
+     18,
+     19,
+     20,
+     21
     ]
    },
    {
@@ -177,6 +182,7 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     27,
      2,
      3,
      4,
@@ -184,9 +190,10 @@
      7,
      8,
      9,
-     18,
-     19,
-     20
+     23,
+     24,
+     25,
+     26
     ]
    },
    {
@@ -212,6 +219,7 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     31,
      2,
      3,
      4,
@@ -219,9 +227,10 @@
      7,
      8,
      9,
-     13,
-     21,
-     22
+     15,
+     28,
+     29,
+     30
     ]
    },
    {
@@ -248,6 +257,7 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     36,
      2,
      3,
      4,
@@ -255,18 +265,18 @@
      7,
      8,
      9,
-     13,
-     23,
-     24,
-     25,
-     26
+     15,
+     32,
+     33,
+     34,
+     35
     ]
    }
   ],
   "notes": "Başvuru kapanış saati belirtilmemiş. Tarihler sayfa 3'te 21.12.2026 ve 04.01.2027 olarak yazılıdır. Satır 2 ve 6'da lisans ve yüksek lisans ile doktora birlikte geçtiğinden en düşük derece konusunda belirsizlik vardır. İlan başlığındaki toplam 6 ile satır adetleri toplamı uyumludur.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T05:50:14Z",
+  "read_at": "2026-12-26T08:17:14Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -275,24 +285,7 @@
     {
      "baslik": "akademik",
      "metin": "Doçentliğini Müzik alanından almış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOCENTLIK"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Müzik"
-        ],
-        "ek": "DOCENTLIK"
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -341,6 +334,33 @@
     },
     {
      "baslik": "akademik",
+     "metin": "Doçentlik unvanı ve sonrasında en az 5 yıl",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: A2026/4-1",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Kamu Hukuku alanında tezli yüksek lisans derecesine sahip olmak.",
      "sinif": "karsilastir",
      "yollar": [
@@ -368,17 +388,18 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Kamu Hukuku"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
@@ -413,25 +434,13 @@
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: A2026/4-2",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Doçentliğini Şehir ve Bölge Planlama alanından almış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOCENTLIK"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Şehir ve Bölge Planlama"
-        ],
-        "ek": "DOCENTLIK"
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -445,25 +454,36 @@
     },
     {
      "baslik": "akademik",
-     "metin": "Doçentliğini Rekreasyon alanından almış olmak.",
+     "metin": "Doçentlik unvanı ve sonrasında en az 5 yıl",
      "sinif": "karsilastir",
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
+        "alan": "egitim",
         "degerler": [
-         "DOCENTLIK"
-        ]
+         "DOKTORA"
+        ],
+        "her": true
        },
        {
-        "alan": "akademik_alan",
+        "alan": "akademik_derece",
         "degerler": [
-         "Rekreasyon"
-        ],
-        "ek": "DOCENTLIK"
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
        }
       ]
      ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: A2026/4-3",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçentliğini Rekreasyon alanından almış olmak.",
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -477,29 +497,67 @@
     },
     {
      "baslik": "akademik",
-     "metin": "Doktorasını Cerrahi Hastalıklar Hemşireliği alanından almış olmak.",
+     "metin": "Doçentlik unvanı",
      "sinif": "karsilastir",
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
+        "alan": "egitim",
         "degerler": [
          "DOKTORA"
-        ]
+        ],
+        "her": true
        },
        {
-        "alan": "akademik_alan",
+        "alan": "akademik_derece",
         "degerler": [
-         "Cerrahi Hastalıklar Hemşireliği"
-        ],
-        "ek": "DOKTORA"
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
        }
       ]
      ]
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: A2026/4-4",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktorasını Cerrahi Hastalıklar Hemşireliği alanından almış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Organ nakli ve yanık bakımı alanlarında çalışmalar yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora, sanatta yeterlik veya uzmanlık",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: A2026/4-5",
      "sinif": "kontrol"
     },
     {
@@ -542,12 +600,6 @@
       ],
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Nöroloji Fizyoterapistliği",
@@ -556,21 +608,29 @@
          "Nörolojik Fizyoterapi Anabilim Dalı/Nörolojik Fizyoterapi Ana Bilim Dalı/Nörolojik Fizyoterapi Bilim Dalı/Nörolojik Fizyoterapi ABD/Nörolojik Fizyoterapi Bölümü/Nörolojik Fizyoterapi Lisans/Nörolojik Fizyoterapi Yüksek Lisans/Nörolojik Fizyoterapi Doktora"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ],
       [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
        {
         "alan": "akademik_alan",
         "degerler": [
          "Nöroloji Fizyoterapistliği"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
@@ -582,9 +642,17 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
+        "alan": "egitim",
         "degerler": [
          "DOKTORA"
+        ],
+        "her": true
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
         ]
        }
       ]
@@ -612,6 +680,11 @@
        }
       ]
      ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: A2026/4-6",
+     "sinif": "kontrol"
     }
    ]
   }

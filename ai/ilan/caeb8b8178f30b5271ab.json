@@ -4,7 +4,7 @@
  "institution": "BURSA TEKNİK ÜNİVERSİTESİ",
  "title": "1 ÖĞRETİM ÜYESİ ALACAK",
  "range": "18 Aralık - 1 Ocak",
- "read_at": "2026-12-26T05:50:15Z",
+ "read_at": "2026-12-26T08:17:14Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 1,
@@ -60,17 +60,19 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     5,
      0,
      1,
      2,
-     3
+     3,
+     4
     ]
    }
   ],
   "notes": "Tabloda K/D sütunu 3 (kadro derecesi), Ad sütunu 1 (adet). Ön değerlendirme, sınav ve sonuç tarihleri ilanda yazılmamıştır. Başvuru süresi ilanda Resmî Gazete'den 15 gün olarak da belirtilmiştir; tarihler ilandaki başlama ve bitiş tarihlerinden alınmıştır. Rektörlük gerekli gördüğü takdirde ilanın her aşamasını iptal edebilir.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T05:50:15Z",
+  "read_at": "2026-12-26T08:17:14Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -79,24 +81,7 @@
     {
      "baslik": "akademik",
      "metin": "Doçentlik unvanını Uluslararası İlişkiler alanında almış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOCENTLIK"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Uluslararası İlişkiler"
-        ],
-        "ek": "DOCENTLIK"
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -112,6 +97,34 @@
      "baslik": "akademik",
      "metin": "Bursa Teknik Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi'ndeki ölçütleri sağlamak.",
      "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçentlik unvanı",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: A26-04/01",
+     "sinif": "kontrol"
     }
    ]
   }

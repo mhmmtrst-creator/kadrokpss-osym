@@ -4,7 +4,7 @@
  "institution": "GEBZE TEKNİK ÜNİVERSİTESİ",
  "title": "5 ADET ÖĞRETİM ÜYESİ ALACAK",
  "range": "21 Aralık - 5 Ocak",
- "read_at": "2026-12-26T05:50:15Z",
+ "read_at": "2026-12-26T08:17:14Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -67,6 +67,7 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     8,
      0,
      1,
      2,
@@ -100,13 +101,15 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     13,
      3,
      4,
      5,
      6,
-     8,
      9,
-     10
+     10,
+     11,
+     12
     ]
    },
    {
@@ -132,13 +135,15 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     17,
      3,
      4,
      5,
      6,
-     11,
      12,
-     13
+     14,
+     15,
+     16
     ]
    },
    {
@@ -165,13 +170,14 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     22,
      4,
      5,
      6,
-     14,
-     15,
-     16,
-     17
+     18,
+     19,
+     20,
+     21
     ]
    },
    {
@@ -197,21 +203,22 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     27,
      3,
      4,
      5,
      6,
-     18,
-     19,
-     20,
-     21
+     23,
+     24,
+     25,
+     26
     ]
    }
   ],
   "notes": "Başvuru tarihleri yazılmamış; süre Resmî Gazete'de yayımlandığı tarihten itibaren 15 gün olarak belirtilmiş, bu yüzden başlangıç ve bitiş tarihi boş bırakıldı. Ön değerlendirme, sınav ve sonuç tarihleri belgede yok. İlk üç satırdaki (*) işareti İngilizce ders verebilme şartını gösterir; 20261214 satırında da (*) vardır. 20261210 satırında (*) yalnızca 20. yüzyıl mimarlığı şartının sonunda yer alıyor, ancak genel olarak satır için geçerli sayıldı. İlan 5 kadro içeriyor; başlıkta '5 ADET' yazıyor.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T05:50:15Z",
+  "read_at": "2026-12-26T08:17:14Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -224,17 +231,18 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Mimarlık Tarihi"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
@@ -246,17 +254,18 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOCENTLIK"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Mimarlık"
         ],
         "ek": "DOCENTLIK"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
@@ -306,25 +315,13 @@
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 20261210",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Malzeme ve Metalurji Mühendisliği bilim/sanat alanında doçent unvanına sahip olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOCENTLIK"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Malzeme ve Metalurji Mühendisliği"
-        ],
-        "ek": "DOCENTLIK"
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -338,25 +335,36 @@
     },
     {
      "baslik": "akademik",
-     "metin": "Elektrik-Elektronik ve Haberleşme Mühendisliği alanında doçent unvanına sahip olmak.",
+     "metin": "Doçentlik unvanı",
      "sinif": "karsilastir",
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
+        "alan": "egitim",
         "degerler": [
-         "DOCENTLIK"
-        ]
+         "DOKTORA"
+        ],
+        "her": true
        },
        {
-        "alan": "akademik_alan",
+        "alan": "akademik_derece",
         "degerler": [
-         "Elektrik-Elektronik ve Haberleşme Mühendisliği"
-        ],
-        "ek": "DOCENTLIK"
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
        }
       ]
      ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 20261211",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Elektrik-Elektronik ve Haberleşme Mühendisliği alanında doçent unvanına sahip olmak.",
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -370,15 +378,27 @@
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 20261212",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Profesör kadrosuna başvurmak için 2547 sayılı Kanunun 26. maddesi gereği doçentlik unvanını almış olmak.",
      "sinif": "karsilastir",
      "yollar": [
       [
        {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
+       },
+       {
         "alan": "akademik_derece",
         "degerler": [
-         "DOCENTLIK",
-         "PROFESORLUK"
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
         ]
        }
       ]
@@ -417,22 +437,28 @@
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 20261213",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Matematik alanında doktora yapmış olmak.",
      "sinif": "karsilastir",
      "yollar": [
       [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
        {
         "alan": "akademik_alan",
         "degerler": [
          "Matematik"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
@@ -464,6 +490,11 @@
        }
       ]
      ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 20261214",
+     "sinif": "kontrol"
     }
    ]
   }

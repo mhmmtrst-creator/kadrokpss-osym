@@ -4,7 +4,7 @@
  "institution": "SİİRT ÜNİVERSİTESİ",
  "title": "DÜZELTME İLANI",
  "range": "24 Aralık - 5 Ocak",
- "read_at": "2026-12-25T16:35:29Z",
+ "read_at": "2026-12-26T08:17:14Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -131,8 +131,10 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     3,
      0,
-     1
+     1,
+     2
     ]
    },
    {
@@ -156,8 +158,9 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
-     2,
-     3
+     6,
+     4,
+     5
     ]
    },
    {
@@ -184,18 +187,19 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
-     4,
-     5,
-     6,
+     12,
      7,
-     8
+     8,
+     9,
+     10,
+     11
     ]
    }
   ],
   "notes": "Siirt Üniversitesi düzeltme ilanı: yalnızca 2026-14, 2026-15 ve 2026-56/57/58 numaralı ilanların açıklama kısmı düzeltilmiştir. Başvurular devam etmektedir, ancak başvuru tarihleri, yöntemi ve genel şartlar bu metinde yoktur. Toplam kadro sayısı belirtilmemiştir (tablodaki adetlerin toplamı 5). Üçüncü satır 2026-56, 57 ve 58 numaralı üç ilanı tek satırda birleştirir (derece 5, adet 3). ALES türü belirtilmemiştir, yalnızca 70 puan yazılıdır. Yabancı dil sütunu boştur.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-24T07:46:01Z",
+  "read_at": "2026-12-26T08:17:14Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -204,28 +208,39 @@
     {
      "baslik": "akademik",
      "metin": "Sosyoloji alanında doktora yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tepkisel sekülerleşme ile dijitalleşme ve ailenin dönüşümü konularında çalışmaları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora, sanatta yeterlik veya uzmanlık",
      "sinif": "karsilastir",
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
+        "alan": "egitim",
         "degerler": [
          "DOKTORA"
-        ]
+        ],
+        "her": true
        },
        {
-        "alan": "akademik_alan",
+        "alan": "akademik_derece",
         "degerler": [
-         "Sosyoloji"
-        ],
-        "ek": "DOKTORA"
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
        }
       ]
      ]
     },
     {
      "baslik": "akademik",
-     "metin": "Tepkisel sekülerleşme ile dijitalleşme ve ailenin dönüşümü konularında çalışmaları bulunmak.",
+     "metin": "Resmî ilandaki kadro numarası: 2026-14",
      "sinif": "kontrol"
     },
     {
@@ -235,17 +250,18 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOCENTLIK"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "İslam Tarihi"
         ],
         "ek": "DOCENTLIK"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
@@ -253,6 +269,11 @@
     {
      "baslik": "akademik",
      "metin": "Haçlı seferlerinde Almanlar ve onlar tarafından kurulan şövalye tarikatları hakkında çalışmaları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026-15",
      "sinif": "kontrol"
     },
     {
@@ -349,6 +370,11 @@
        }
       ]
      ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026-56 57 ve 58",
+     "sinif": "kontrol"
     }
    ]
   }

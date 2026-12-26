@@ -4,7 +4,7 @@
  "institution": "KAFKAS ÜNİVERSİTESİ",
  "title": "KAFKAS ÜNİVERSİTESİ DÜZELTME İLANI",
  "range": "22 Aralık - 28 Aralık",
- "read_at": "2026-12-26T05:49:11Z",
+ "read_at": "2026-12-26T08:17:14Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -183,6 +183,7 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     5,
      0,
      1,
      2,
@@ -217,11 +218,12 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     10,
      3,
-     5,
      6,
      7,
-     8
+     8,
+     9
     ]
    },
    {
@@ -253,18 +255,19 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
-     9,
-     10,
+     16,
      11,
      12,
-     13
+     13,
+     14,
+     15
     ]
    }
   ],
   "notes": "Bu bir düzeltme ilanıdır; yalnızca 10, 12 ve 17 numaralı satırlar yeniden yayımlanmıştır. Başvuru tarihleri, yöntem ve genel şartlar bu metinde yoktur. İlk ilan 14.12.2026 tarihli ve 33460 sayılı Resmî Gazete'dedir. Yabancı dil puanı sütununda tireli (belirtilmemiş) değer vardır. 12 numaralı satırda 'Biyoloji Anabilim Dalı' yüksek lisans alanı olarak alınmıştır.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T05:49:11Z",
+  "read_at": "2026-12-26T08:17:14Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -365,6 +368,11 @@
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 10",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Biyoloji Anabilim Dalında tezli yüksek lisans yapmış olmak.",
      "sinif": "karsilastir",
      "yollar": [
@@ -439,6 +447,11 @@
        }
       ]
      ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 12",
+     "sinif": "kontrol"
     },
     {
      "baslik": "deneyim",
@@ -525,6 +538,11 @@
        }
       ]
      ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 17",
+     "sinif": "kontrol"
     }
    ]
   }

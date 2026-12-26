@@ -4,7 +4,7 @@
  "institution": "TARSUS ÜNİVERSİTESİ",
  "title": "7 ÖĞRETİM ÜYESİ ALACAK",
  "range": "21 Aralık - 5 Ocak",
- "read_at": "2026-12-26T05:49:11Z",
+ "read_at": "2026-12-26T08:17:14Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 7,
@@ -65,6 +65,7 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     8,
      0,
      1,
      2,
@@ -99,15 +100,17 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     13,
      0,
      1,
      2,
      3,
      4,
      5,
-     8,
      9,
-     10
+     10,
+     11,
+     12
     ]
    },
    {
@@ -133,14 +136,16 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     17,
      0,
      1,
      2,
      3,
      4,
      5,
-     11,
-     12
+     14,
+     15,
+     16
     ]
    },
    {
@@ -166,14 +171,16 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     19,
      0,
      1,
      2,
      3,
      4,
      5,
-     11,
-     13
+     14,
+     16,
+     18
     ]
    },
    {
@@ -199,14 +206,16 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     22,
      0,
      1,
      2,
      3,
      4,
      5,
-     14,
-     15
+     16,
+     20,
+     21
     ]
    },
    {
@@ -232,14 +241,16 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     25,
      0,
      1,
      2,
      3,
      4,
      5,
-     16,
-     17
+     12,
+     23,
+     24
     ]
    },
    {
@@ -265,21 +276,23 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     28,
      0,
      1,
      2,
      3,
      4,
      5,
-     18,
-     19
+     12,
+     26,
+     27
     ]
    }
   ],
   "notes": "Son başvuru günü için 'Mesai Bitimi' yazıyor, saat belirtilmemiş; apply_end_hour boş bırakıldı. Ön değerlendirme, sınav ve sonuç tarihleri belgede yok. 2026ÖÜ18 satırında İngilizce ders verebilme yeterliliği isteniyor, ancak eğitim dilinin yabancı dil olduğu açıkça belirtilmediği için foreign_language_post false bırakıldı. Dil puanı için asgari puan belgede yazmıyor (Yönerge'ye atıf var). Resmi Gazete ilan tarihi 21.12.2026.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T05:49:11Z",
+  "read_at": "2026-12-26T08:17:14Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -322,17 +335,18 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Uçak Mühendisliği"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
@@ -344,46 +358,31 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOCENTLIK"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Uçak-Havacılık-Uzay Mühendisliği"
         ],
         "ek": "DOCENTLIK"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026ÖÜ17",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Doktora derecesini Elektrik-Elektronik Mühendisliği veya Elektrik Mühendisliği alanında almış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Elektrik-Elektronik Mühendisliği",
-         "Elektrik Mühendisliği",
-         "Elektrik-Elektronik Mühendisliği Anabilim Dalı/Elektrik-Elektronik Mühendisliği Ana Bilim Dalı/Elektrik-Elektronik Mühendisliği Bilim Dalı/Elektrik-Elektronik Mühendisliği ABD",
-         "Elektrik-Elektronik Mühendisliği Bölümü/Elektrik-Elektronik Mühendisliği Lisans/Elektrik-Elektronik Mühendisliği Yüksek Lisans/Elektrik-Elektronik Mühendisliği Doktora",
-         "Elektrik Mühendisliği Anabilim Dalı/Elektrik Mühendisliği Ana Bilim Dalı/Elektrik Mühendisliği Bilim Dalı/Elektrik Mühendisliği ABD/Elektrik Mühendisliği Bölümü/Elektrik Mühendisliği Lisans/Elektrik Mühendisliği Yüksek Lisans/Elektrik Mühendisliği Doktora"
-        ],
-        "ek": "DOKTORA"
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -397,29 +396,68 @@
     },
     {
      "baslik": "akademik",
-     "metin": "Doçentliğini Ebelik alanında almış olmak.",
+     "metin": "Doktora, sanatta yeterlik veya uzmanlık",
      "sinif": "karsilastir",
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
+        "alan": "egitim",
         "degerler": [
-         "DOCENTLIK"
-        ]
+         "DOKTORA"
+        ],
+        "her": true
        },
        {
-        "alan": "akademik_alan",
+        "alan": "akademik_derece",
         "degerler": [
-         "Ebelik"
-        ],
-        "ek": "DOCENTLIK"
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
        }
       ]
      ]
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026ÖÜ18",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçentliğini Ebelik alanında almış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Doğuma İlişkin Psikolojik Travma, Perinatal Ruh Sağlığı veya Ebelik Bakım Modelleri üzerine çalışmaları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçentlik unvanı",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026ÖÜ19",
      "sinif": "kontrol"
     },
     {
@@ -429,25 +467,13 @@
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026ÖÜ20",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Doçentliğini Cerrahi Hastalıklar Hemşireliği alanında almış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOCENTLIK"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Cerrahi hastalıklar hemşireliği"
-        ],
-        "ek": "DOCENTLIK"
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -456,25 +482,13 @@
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026ÖÜ21",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Doktora derecesini Dil ve Konuşma Terapisi alanında almış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Dil ve Konuşma Terapisi"
-        ],
-        "ek": "DOKTORA"
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -483,29 +497,22 @@
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026ÖÜ22",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Doktora derecesini Sosyal Hizmet alanında almış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Sosyal Hizmet"
-        ],
-        "ek": "DOKTORA"
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
      "metin": "Yaşlı Refahı, Grup ve Toplumla Sosyal Hizmet, Afet Sosyal Hizmeti veya Klinik Sosyal Hizmet üzerine çalışmaları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026ÖÜ23",
      "sinif": "kontrol"
     }
    ]
