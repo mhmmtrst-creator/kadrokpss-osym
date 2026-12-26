@@ -4,7 +4,7 @@
  "institution": "GİRESUN ÜNİVERSİTESİ",
  "title": "23 ÖĞRETİM ÜYESİ ALACAK",
  "range": "24 Aralık - 8 Ocak",
- "read_at": "2026-12-25T16:35:10Z",
+ "read_at": "2026-12-26T05:50:15Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 23,
@@ -808,7 +808,7 @@
   "notes": "Tabloda 'DER.' sütunu kadro derecesi, 'AD.' sütunu kadro adedi olarak okundu; tüm satırlarda adet 1. Başvuru bitiş saati, ön değerlendirme, sınav ve sonuç tarihleri ilanda yazılı değil. Profesör satırlarında doçentlik gerektiği için derece DOCENTLIK yazıldı (2. satırda yalnızca uzmanlık/doktora geçse de). Yabancı dil sınav belgesi Doktor Öğretim Üyesi için istenmiş ancak asgari puan yazılı değil. ALES ve yaş sınırı belirtilmemiş. Metindeki bozuk karakterler (Ģ, Ġ vb.) Türkçe karşılıklarıyla düzeltilerek yazıldı.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-23T21:02:33Z",
+  "read_at": "2026-12-26T05:50:15Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -1435,7 +1435,7 @@
        {
         "alan": "akademik_alan",
         "degerler": [
-         "İnşaat Mühendisliği (Hidrolik)"
+         "İnşaat Mühendisliği Hidrolik"
         ],
         "ek": "DOKTORA"
        }
@@ -1828,6 +1828,23 @@
         "alan": "akademik_alan",
         "degerler": [
          "İç Hastalıkları"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Dahiliye",
+         "Dahiliye Anabilim Dalı",
+         "Dahiliye Anabilim Dalı/Dahiliye Ana Bilim Dalı/Dahiliye Bilim Dalı/Dahiliye ABD/Dahiliye Bölümü/Dahiliye Lisans/Dahiliye Yüksek Lisans/Dahiliye Doktora"
         ],
         "ek": "DOKTORA"
        }

@@ -4,7 +4,7 @@
  "institution": "DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ",
  "title": "3 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "21 Aralık - 4 Ocak",
- "read_at": "2026-12-25T16:06:03Z",
+ "read_at": "2026-12-26T05:50:14Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 3,
@@ -62,6 +62,15 @@
      "cutoff": null,
      "instead": null
     },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -84,15 +93,6 @@
      18,
      19,
      20
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -139,6 +139,15 @@
      "cutoff": null,
      "instead": null
     },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -157,15 +166,6 @@
      25,
      26,
      27
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -216,6 +216,15 @@
      "cutoff": null,
      "instead": null
     },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -237,15 +246,6 @@
      32,
      33,
      34
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    }
   ],
@@ -483,6 +483,29 @@
         ],
         "bolum": [
          "Özel Güvenlik ve Koruma"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Güvenlik ve Koruma",
+         "Güvenlik ve Koruma Programı"
+        ],
+        "ek": "ust_olmaz"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Özel Güvenlik ve Koruma Güvenlik ve Koruma"
         ],
         "ek": "ust_olmaz"
        }

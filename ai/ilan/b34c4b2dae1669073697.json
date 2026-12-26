@@ -4,7 +4,7 @@
  "institution": "KÜLTÜR VE TURİZM BAKANLIĞI",
  "title": "7 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "25 Aralık - 8 Ocak",
- "read_at": "2026-12-25T16:06:48Z",
+ "read_at": "2026-12-26T05:50:15Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 7,
@@ -126,6 +126,15 @@
      "cutoff": null,
      "instead": null
     },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -147,15 +156,6 @@
      22,
      23,
      24
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -205,6 +205,15 @@
      "cutoff": null,
      "instead": null
     },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -229,15 +238,6 @@
      27,
      28,
      29
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -487,6 +487,28 @@
          "Siyaset Bilimi ve Kamu Yönetimi"
         ]
        }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Ekonomi",
+         "Çalışma Ekonomisi",
+         "İş İdaresi"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İktisat İşletme Çalışma Ekonomisi ve Endüstri İlişkileri Ekonomi Çalışma Ekonomisi İş İdaresi"
+        ]
+       }
       ]
      ]
     },
@@ -681,6 +703,28 @@
         ],
         "bolum": [
          "Kimya Mühendisliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Kimya ve Süreç Mühendisliği",
+         "Kimya ve Proses Mühendisliği",
+         "Kimya Mühendisliği ve Uygulamalı Kimya"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Kimya Mühendisliği Kimya ve Süreç Mühendisliği Kimya ve Proses Mühendisliği Kimya Mühendisliği ve Uygulamalı Kimya"
         ]
        }
       ]

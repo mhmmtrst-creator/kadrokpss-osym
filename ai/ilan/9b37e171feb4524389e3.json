@@ -4,7 +4,7 @@
  "institution": "ŞIRNAK ÜNİVERSİTESİ",
  "title": "16 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "25 Aralık - 11 Ocak",
- "read_at": "2026-12-25T16:06:03Z",
+ "read_at": "2026-12-26T05:50:14Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 16,
@@ -138,6 +138,15 @@
      "Üniversitenin merkez kampüs ile ilçe yerleşkelerinde görev yapmak."
     ],
     "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      1,
      2,
@@ -163,15 +172,6 @@
      24,
      25,
      26
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -204,6 +204,21 @@
      "Belge: Atanmaya hak kazananlardan Solunum Sistemi Rahatsızlıkları, Cilt Rahatsızlıkları ve Ortopedik Rahatsızlıkları bulunmadığını içeren sağlık raporu (atanmada istenecektir)."
     ],
     "experience": null,
+    "age_rule_ilan": null,
+    "sozluk": {
+     "kalip": [
+      "dogum-oncesi"
+     ]
+    },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      1,
      2,
@@ -224,21 +239,6 @@
      30,
      31,
      32
-    ],
-    "age_rule_ilan": null,
-    "sozluk": {
-     "kalip": [
-      "dogum-oncesi"
-     ]
-    },
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -271,6 +271,21 @@
      "Belge: Atanmaya hak kazananlardan Solunum Sistemi Rahatsızlıkları, Cilt Rahatsızlıkları ve Ortopedik Rahatsızlıkları bulunmadığını içeren sağlık raporu (atanmada istenecektir)."
     ],
     "experience": null,
+    "age_rule_ilan": null,
+    "sozluk": {
+     "kalip": [
+      "dogum-oncesi"
+     ]
+    },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      1,
      2,
@@ -291,21 +306,6 @@
      31,
      32,
      33
-    ],
-    "age_rule_ilan": null,
-    "sozluk": {
-     "kalip": [
-      "dogum-oncesi"
-     ]
-    },
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -337,6 +337,21 @@
      "Yapılacak görev gereği mesai saatleri dışında ve hafta sonları çalışmaya engel herhangi bir durumu olmamak."
     ],
     "experience": null,
+    "sozluk": {
+     "yapilamadi": "kapali",
+     "olu": [
+      "Endüstriyel Otomasyon Teknolojileri Alanı"
+     ]
+    },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      1,
      2,
@@ -354,21 +369,6 @@
      27,
      34,
      35
-    ],
-    "sozluk": {
-     "yapilamadi": "kapali",
-     "olu": [
-      "Endüstriyel Otomasyon Teknolojileri Alanı"
-     ]
-    },
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    }
   ],
@@ -501,6 +501,27 @@
          "Makine Mühendisliği",
          "Makine ve İmalat Mühendisliği",
          "Makine ve Malzeme Mühendisliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Makine ve Üretim Mühendisliği",
+         "Makine ve Üretim Mühendisliği Programı"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Makine Mühendisliği Makine ve İmalat Mühendisliği Makine ve Malzeme Mühendisliği Makine ve Üretim Mühendisliği"
         ]
        }
       ]

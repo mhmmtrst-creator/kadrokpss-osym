@@ -4,7 +4,7 @@
  "institution": "MARDİN ARTUKLU ÜNİVERSİTESİ",
  "title": "2 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "15 Aralık - 29 Aralık",
- "read_at": "2026-12-25T16:06:48Z",
+ "read_at": "2026-12-26T05:50:15Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -46,7 +46,25 @@
      "cutoff_ref": null,
      "cutoff": null,
      "instead": null
-    }
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "okul": "YOK"
    },
    {
     "code": "DP-T",
@@ -86,25 +104,6 @@
      "cutoff": null,
      "instead": null
     },
-    "kural": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14,
-     15,
-     16
-    ],
     "other_conditions_ilan": [
      "Belge: Tespihçilik Ustalık Yeterlilik Belgesi",
      "İlgili alanda Yükseköğretim Kurumlarında eğitmenlik yaptığını belgelemek.",
@@ -123,6 +122,25 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     15,
+     16,
+     17,
+     18,
+     19
     ]
    }
   ],
@@ -211,6 +229,51 @@
      "baslik": "belge",
      "metin": "Başvuru için istenen belge ve sertifikalara, ilanın Resmî Gazete'de yayımlandığı tarihten önce sahip olmak.",
      "sinif": "bilgi"
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Altın-gümüş işlemeciliği konusunda en az 5 yıllık tecrübe sahibi olmak ve bunu barkodlu SGK Hizmet Dökümü veya Çalışma Belgesi ile belgelemek.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Altın-gümüş işlemeciliği"
+        ],
+        "en_az": 1800,
+        "isler": [
+         "diger"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Telkari (altın-gümüş işlemeciliği) ile ilgili alanda yükseköğretim kurumlarında eğitmenlik yaptığını belgelemek.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Bu kadro için ilanda öğrenim şartı yazmıyor; yalnızca uygulama sınavına tabi tutulur.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ILKOGRETIM",
+         "ORTAOGRETIM",
+         "ONLISANS",
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
+        ],
+        "her": true
+       }
+      ]
+     ]
     },
     {
      "baslik": "kpss",

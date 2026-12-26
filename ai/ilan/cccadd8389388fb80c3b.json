@@ -4,7 +4,7 @@
  "institution": "TRABZON ÜNİVERSİTESİ",
  "title": "4 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "21 Aralık - 4 Ocak",
- "read_at": "2026-12-25T16:00:12Z",
+ "read_at": "2026-12-26T05:50:15Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 4,
@@ -55,6 +55,27 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
     ]
    }
   ],
@@ -73,7 +94,271 @@
    "Atama için yapılacak arşiv araştırmasının olumlu sonuçlanması gerekir",
    "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
   ],
-  "notes": "Başvuru saatleri: başlangıç günü 09:00, bitiş günü 13:00. Ön değerlendirme sonuçları 18.01.2027, nihai değerlendirme sonuçları 25.01.2027; kazanan adayların evrak teslimi 25.01.2027–08.02.2027. Yaş sınırı için ilk başvuru günü (21.12.2026) esas alınmıştır. Yedek aday sayısı 10 katıdır."
+  "notes": "Başvuru saatleri: başlangıç günü 09:00, bitiş günü 13:00. Ön değerlendirme sonuçları 18.01.2027, nihai değerlendirme sonuçları 25.01.2027; kazanan adayların evrak teslimi 25.01.2027–08.02.2027. Yaş sınırı için ilk başvuru günü (21.12.2026) esas alınmıştır. Yedek aday sayısı 10 katıdır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "Türkiye Cumhuriyeti vatandaşı olmak ve kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk Ceza Kanununun 53'üncü maddesindeki süreler geçmiş olsa bile; kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış, affa uğramış olsa bile devletin güvenliğine ve anayasal düzene karşı suçlar ile zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş, askerlik hizmetini yapmış ya da ertelenmiş (tecilli) olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel olabilecek akıl/ruh sağlığı ve vücut hastalığı ile ilgili özrü bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "4/B'li çalışırken sözleşmesi kurumca feshedilen ya da sözleşmesini istisnalar dışında tek taraflı fesheden adayın, fesih tarihinden itibaren bir yıl beklemiş olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "emekli_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kanun hükmünde kararname ile kamu görevinden çıkarılmamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Arşiv araştırmasının sonucu olumlu olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "belge",
+     "metin": "İlk başvuru günü olan 21.12.2026 itibarıyla geçerli, silahlı ya da silahsız özel güvenlik görevlisi kimlik kartına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Silahlı özel güvenlik görevlisi kimlik kartı",
+         "Silahsız özel güvenlik görevlisi kimlik kartı"
+        ],
+        "kimlik": [
+         [
+          "ogg_silahli"
+         ],
+         [
+          "ogg"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "İlk başvuru günü olan 21.12.2026 itibarıyla 30 yaşını doldurmamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 29,
+        "gun": "2026-12-21"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS P93 puan türünden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 70,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Erkek olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Boyu 170 cm'den kısa olmamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "boy",
+        "en_az": 170
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Beden kitle endeksi 18 (dâhil) ile 27 (dâhil) arasında olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kilo_tablosu",
+        "degerler": [
+         "170:53-78",
+         "171:53-78",
+         "172:54-79",
+         "173:54-80",
+         "174:55-81",
+         "175:56-82",
+         "176:56-83",
+         "177:57-84",
+         "178:58-85",
+         "179:58-86",
+         "180:59-87",
+         "181:59-88",
+         "182:60-89",
+         "183:61-90",
+         "184:61-91",
+         "185:62-92",
+         "186:63-93",
+         "187:63-94",
+         "188:64-95",
+         "189:65-96",
+         "190:65-97",
+         "191:66-98",
+         "192:67-99",
+         "193:68-100",
+         "194:68-101",
+         "195:69-102",
+         "196:70-103",
+         "197:70-104",
+         "198:71-105",
+         "199:72-106",
+         "200:72-108",
+         "201:73-109",
+         "202:74-110",
+         "203:75-111",
+         "204:75-112",
+         "205:76-113",
+         "206:77-114",
+         "207:78-115",
+         "208:78-116",
+         "209:79-117",
+         "210:80-119",
+         "211:81-120",
+         "212:81-121",
+         "213:82-122",
+         "214:83-123",
+         "215:84-124",
+         "216:84-125",
+         "217:85-127",
+         "218:86-128",
+         "219:87-129",
+         "220:88-130",
+         "221:88-131",
+         "222:89-133",
+         "223:90-134",
+         "224:91-135",
+         "225:92-136",
+         "226:92-137",
+         "227:93-139",
+         "228:94-140",
+         "229:95-141",
+         "230:96-142"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel olabilecek psikiyatrik hastalığı bulunmamak, bedensel engeli olmamak; şaşılık, körlük, topallık, işitme kaybı, çehrede sabit eser, uzuv noksanlığı, kekemelik ve benzeri engelleri bulunmamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "grup_degil",
+        "degerler": [
+         "ENGELLI"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Nöbet usulü çalışmaya engel bir durumu bulunmamak; vardiyalı çalışmayı kabul etmek.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanunun 10'uncu maddesindeki şartları taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrencilik",
+     "metin": "İlk başvuru günü itibarıyla devam zorunluluğu bulunan örgün eğitim öğrencisi olmamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ogrenci_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Herhangi bir ön lisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "her": true,
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
  "korunsun": true,
