@@ -420,7 +420,10 @@ class Compile(unittest.TestCase):
             with mock.patch.object(kural, "differences", lambda *_: []):
                 return kural.compiled(rec, kural.check(raw(s(1, every, baslik="ogrenim", metin=metin)), 1)[0], D, TABLE)[0]["result"]["positions"][0].get("okul")
         self.assertEqual("YOK", okul("Bu kadro için ilanda öğrenim şartı yazmıyor."))
-        self.assertIsNone(okul("En az ilköğretim mezunu olmak."))
+        self.assertEqual("ILKOGRETIM", okul("Piyade Branşı için en az ilköğretim okulu veya yurt dışındaki dengi okul mezunu olmak gerekir."))
+        self.assertEqual("ILKOKUL", okul("En az ilkokul mezunu olmak."))
+        self.assertIsNone(okul("En az lise mezunu olmak."))
+        self.assertEqual("ILKOGRETIM", okul("En az ilköğretim mezunu olmak."))
 
     def test_the_reading_itself_is_not_changed_and_the_live_apps_keys_stay(self):
         rec = {"result": {"positions": [post(code="1")]}}

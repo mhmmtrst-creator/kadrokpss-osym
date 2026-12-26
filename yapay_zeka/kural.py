@@ -1848,6 +1848,9 @@ def differences(p: dict, sartlar: list, kpss_free: bool = False) -> list:
 # Öğrenimi hiç yazmayan kadro (Telkari Ustası, a6777a43) ilkokul mezununa da açıktır. Kural dilinde "ilköğretim"in altı yok; telefon bunu
 # kadronun "okul" sözünden okur (AiReading.minSchool), söz yoksa "ilköğretim istiyor, ilkokul yetiyor mu bakın" der.
 NO_SCHOOL = re.compile(r"öğrenim\s+şartı\s+(?:yazm[ıi]yor|aranm|yok)")
+# "En az ilköğretim mezunu olmak" (Sözleşmeli Er, Uzman Erbaş): okulun adı yazılmayınca kadro satırı "Lise" diyordu (2026-12-26).
+LOW_SCHOOL = re.compile(r"en\s+az\s+(ilkokul|ilköğretim|ortaokul)")
+SCHOOLS = {"ilkokul": "ILKOKUL", "ilköğretim": "ILKOGRETIM", "ortaokul": "ORTAOKUL"}
 
 
 def compiled(rec: dict, clean: dict, d=None, table: dict = None) -> tuple:
@@ -1882,8 +1885,12 @@ def compiled(rec: dict, clean: dict, d=None, table: dict = None) -> tuple:
         no = str(p.get("no") or "").strip() if ak else ""
         if no and no != str(i + 1):
             p["kural"] = [c.add({"baslik": "akademik", "metin": f"Resmî ilandaki kadro numarası: {no}", "sinif": "kontrol"}), *p["kural"]]
-        if not ak and any(s["baslik"] == "ogrenim" and s["sinif"] == "karsilastir" and NO_SCHOOL.search(kalip.lower(s["metin"])) for s in (c.clean[k] for k in ids)):
+        school = [s for s in (c.clean[k] for k in ids) if s["baslik"] == "ogrenim" and s["sinif"] == "karsilastir"] if not ak else []
+        low = [LOW_SCHOOL.search(kalip.lower(s["metin"])) for s in school if any(m["alan"] == "ogrenim" and "ILKOGRETIM" in m["degerler"] for y in s["yollar"] for m in y["hepsi"])]
+        if any(NO_SCHOOL.search(kalip.lower(s["metin"])) for s in school):
             p["okul"] = "YOK"
+        elif len(low) == 1 and low[0]:
+            p["okul"] = SCHOOLS[low[0][1]]
         if free and not any(s["baslik"] == "kpss" for s in (c.clean[k] for k in ids)):
             p["kural"] = sorted({*p["kural"], c.add({"baslik": "kpss", "metin": KPSS_SARTSIZ, "sinif": "bilgi"})})
     (rec["akademik"] if ak else rec["result"])["kurallar"] = {"surum": SURUM, "sartlar": c.rules}

@@ -21,6 +21,7 @@ import kural
 import okuyucu
 import sinama
 import sozluk
+import yama
 
 DIR = okuyucu.OUT / "kural"
 STATE = DIR / "durum.json"
@@ -66,7 +67,7 @@ def posts(rec: dict) -> list:
 
 
 def stripped(rec: dict) -> dict:
-    """Okumanın kuralsız, düzeltmesiz, bölünmemiş hali (kopya)."""
+    """Okumanın kuralsız, düzeltme ilansız, bölünmemiş hali (kopya); elle düzeltilen bilgileri yerinde (yama.py)."""
     rec = json.loads(json.dumps(rec))
     for r in (rec.get("akademik") or {}).get("rows") or []:
         if "fields_ilan" in r:
@@ -80,7 +81,7 @@ def stripped(rec: dict) -> dict:
                 p.pop("kural", None)
                 p.pop("okul", None)     # kural.NO_SCHOOL yazar
                 p.pop("kural_denendi", None)    # sinama.settled yazar
-    return rec
+    return yama.apply(rec)
 
 
 def why_not(rec: dict | None, lid: str, s: dict) -> str:
