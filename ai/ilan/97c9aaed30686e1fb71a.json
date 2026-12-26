@@ -4,7 +4,7 @@
  "institution": "GAZİ ÜNİVERSİTESİ",
  "title": "20 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "14 Aralık - 29 Aralık",
- "read_at": "2026-12-25T16:06:03Z",
+ "read_at": "2026-12-26T10:14:16Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 20,
@@ -40,6 +40,15 @@
      "'Hizmetli' kadrosuna ait görevlerin tamamını yürütecektir."
     ],
     "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -55,15 +64,6 @@
      11,
      12,
      13
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -93,6 +93,15 @@
      "'Hizmetli' kadrosuna ait görevlerin tamamını yürütecektir."
     ],
     "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -108,15 +117,6 @@
      11,
      12,
      13
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -239,6 +239,27 @@
      "7/24 saat esasına göre vardiyalı olarak kapalı ve açık alanlarda çalışmasına engel durumu olmamak."
     ],
     "experience": null,
+    "departments_ilan": [
+     "Özel Güvenlik ve Koruma",
+     "Savunma ve Güvenlik",
+     "Güvenlik",
+     "Kamu Güvenlik ve Asayişin Sağlanması",
+     "Güvenlik ve Koruma"
+    ],
+    "sozluk": {
+     "ikiz": [
+      "Kamu Güvenliği ve Asayişin Sağlanması"
+     ]
+    },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -260,27 +281,6 @@
      24,
      25,
      26
-    ],
-    "departments_ilan": [
-     "Özel Güvenlik ve Koruma",
-     "Savunma ve Güvenlik",
-     "Güvenlik",
-     "Kamu Güvenlik ve Asayişin Sağlanması",
-     "Güvenlik ve Koruma"
-    ],
-    "sozluk": {
-     "ikiz": [
-      "Kamu Güvenliği ve Asayişin Sağlanması"
-     ]
-    },
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -309,6 +309,15 @@
     "license_classes": [],
     "other_conditions": [],
     "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -320,15 +329,6 @@
      7,
      17,
      27
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -363,19 +363,6 @@
      "Vardiyalı sistemde çalışmasına engel bir durumu bulunmamak."
     ],
     "experience": null,
-    "kural": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     12,
-     17,
-     28
-    ],
     "departments_ilan": [
      "Acil Bakım Teknikerliği",
      "Acil Yardım Teknikerliği",
@@ -403,6 +390,19 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     12,
+     17,
+     28
     ]
    }
   ],
@@ -421,6 +421,7 @@
    "Adaylar ilan edilen pozisyonlardan yalnızca birine başvurabilir."
   ],
   "notes": "Genel şartlarda 'başvuru sırasında e-Devlet'ten alınan belgeler' dışarıda bırakıldı. Pozisyon 2 için 'Herhangi bir ortaöğretim kurumundan mezun olmak' olarak yazıldı; 1 ve 2 numaralı pozisyonlarda doğum tarihi şartı (01.01.1991 ve sonrası) yaş sınırı olarak ayrıca age_rule'a yazılmadı, other_conditions'a yazıldı. Görev yeri belirtilmemiştir.",
+  "apply_end_hour": "13:00",
   "kurallar": {
    "surum": 1,
    "sartlar": [

@@ -4,7 +4,7 @@
  "institution": "ATATÜRK ÜNİVERSİTESİ",
  "title": "5 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "14 Aralık - 28 Aralık",
- "read_at": "2026-12-25T16:03:41Z",
+ "read_at": "2026-12-26T10:14:11Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -82,6 +82,15 @@
      "Üniversite Sağlık Araştırma ve Uygulama Merkezi Müdürlüğü (Hastane) emrinde görevlendirilecektir."
     ],
     "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      2,
      3,
@@ -96,15 +105,6 @@
      13,
      14,
      15
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    }
   ],
@@ -124,6 +124,7 @@
    "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
   ],
   "notes": "Her iki pozisyon için 2026 KPSS'den en az 60 puan şartı ilan tablosundaki satırlarda yer almaktadır. Görev yeri olarak hastane birimi alınmıştır.",
+  "apply_end_hour": "13:00",
   "kurallar": {
    "surum": 1,
    "sartlar": [

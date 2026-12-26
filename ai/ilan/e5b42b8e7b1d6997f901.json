@@ -4,7 +4,7 @@
  "institution": "ZEYTİNBURNU BELEDİYE BAŞKANLIĞI",
  "title": "30 ZABITA MEMURU ALACAK",
  "range": "11 Ocak - 13 Ocak",
- "read_at": "2026-12-25T16:07:28Z",
+ "read_at": "2026-12-26T10:14:18Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 30,
@@ -40,6 +40,15 @@
      "Tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla yapılmak kaydıyla en az 1.67 metre boyunda olmak.",
      "Boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak."
     ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -54,15 +63,6 @@
      10,
      11,
      12
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -89,6 +89,15 @@
      "Tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla yapılmak kaydıyla en az 1.60 metre boyunda olmak.",
      "Boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak."
     ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      3,
@@ -102,15 +111,6 @@
      12,
      13,
      14
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    }
   ],
@@ -126,6 +126,7 @@
    "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
   ],
   "notes": "Kadro derecesi 8, GİH sınıfı. Boy/kilo ölçümü başvuru sırasında Belediyece yapılır. Toplam 27+3=30 kadro ilan başlığı ve satırlarla uyumlu.",
+  "apply_end_hour": "16:30",
   "kurallar": {
    "surum": 1,
    "sartlar": [
@@ -244,7 +245,7 @@
     },
     {
      "baslik": "ozel",
-     "metin": "Başvuruyu 11/01/2027 - 13/01/2027 tarihleri arasında, istenen belgelerle birlikte Zeytinburnu Belediye Başkanlığı Yazı İşleri Müdürlüğüne şahsen yapmak; posta veya diğer yollarla yapılan başvurular kabul edilmez.",
+     "metin": "Başvuruyu 11/01/2027 - 13/01/2027 tarihleri arasında, mesai günlerinde 09.30-12.00 ve 13.00-16.30 saatlerinde, istenen belgelerle birlikte Zeytinburnu Belediye Başkanlığı Yazı İşleri Müdürlüğüne şahsen yapmak; posta veya diğer yollarla yapılan başvurular kabul edilmez.",
      "sinif": "bilgi"
     },
     {

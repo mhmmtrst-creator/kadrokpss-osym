@@ -4,7 +4,7 @@
  "institution": "BURSA TEKNİK ÜNİVERSİTESİ",
  "title": "2 SÖZLEŞMELİ DESTEK PERSONELİ ALACAK",
  "range": "10 Aralık - 28 Aralık",
- "read_at": "2026-12-25T16:06:03Z",
+ "read_at": "2026-12-26T10:14:14Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -39,6 +39,15 @@
      "Yükseköğretim kurumlarının örgün eğitim programlarında aktif veya pasif öğrenci kaydı bulunmamak ya da bu programlardan mezun olmamak (açık öğretim ve uzaktan öğretim programlarında aktif veya pasif öğrenci kaydı bulunanlar başvurabilir).",
      "Destek personeli pozisyonu için belirtilen görevlerin (temizlik, taşıma, çevre düzenlemesi, yiyecek-içecek servisi, hizmetli kadrosuna ait görevlerin) tamamını yapmak."
     ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -56,15 +65,6 @@
      13,
      14,
      15
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    }
   ],
@@ -81,6 +81,7 @@
    "Yerleştirmeye hak kazanan adaylar için yapılacak arşiv araştırmasının olumlu sonuçlanması."
   ],
   "notes": "Tek pozisyon: Destek Personeli, 2 kadro, yalnızca kadın, KPSS P94 en az 70 puan. Görev yeri belirtilmemiş (üniversitenin herhangi bir birimi).",
+  "apply_end_hour": "13:00",
   "kurallar": {
    "surum": 1,
    "sartlar": [

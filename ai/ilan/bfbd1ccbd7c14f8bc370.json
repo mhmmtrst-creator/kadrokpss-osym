@@ -4,7 +4,7 @@
  "institution": "ORMAN GENEL MÜDÜRLÜĞÜ",
  "title": "76 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "14 Aralık - 28 Aralık",
- "read_at": "2026-12-25T16:06:48Z",
+ "read_at": "2026-12-26T10:14:17Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 76,
@@ -45,6 +45,15 @@
      "İlanda belirtilen öğrenim düzeyinin üstünde bir öğrenim programından mezun olmamak."
     ],
     "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -62,15 +71,6 @@
      13,
      14,
      15
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -105,6 +105,15 @@
      "İlanda belirtilen öğrenim düzeyinin üstünde bir öğrenim programından mezun olmamak."
     ],
     "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -122,15 +131,6 @@
      15,
      16,
      17
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    }
   ],
@@ -149,6 +149,7 @@
    "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
   ],
   "notes": "İlan 70 erkek ve 6 kadın olmak üzere iki kadro satırı içerir; yedek kontenjan ayrıca (70 erkek, 6 kadın) belirtilmiştir ve kadro sayısına eklenmemiştir. Yaş şartı 29/12/1991 ve sonrası doğumlu olmak şeklinde yazılmıştır (alt/üst yaş sınırı yerine doğum tarihi).",
+  "apply_end_hour": "23:59",
   "kurallar": {
    "surum": 1,
    "sartlar": [
