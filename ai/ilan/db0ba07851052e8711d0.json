@@ -4,7 +4,7 @@
  "institution": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ",
  "title": "44 ÖĞRETİM ÜYESİ ALACAK",
  "range": "22 Aralık - 6 Ocak",
- "read_at": "2026-12-25T16:35:29Z",
+ "read_at": "2026-12-26T05:50:55Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 44,
@@ -1522,7 +1522,7 @@
   "notes": "Toplam 44 satır tabloda sayılmıştır ve ilan başlığıyla uyumludur. Başvuru bitiş saati yalnızca 'mesai bitimi' olarak yazıldığından saat boş bırakılmıştır. Ön değerlendirme, sınav ve sonuç tarihleri ilanda yoktur. ALES, yabancı dil puanı ve yaş sınırı ilanda yazılmamıştır; Doktor Öğretim Üyesi adayları için yalnızca yabancı dil belgesi istenmektedir. Tabloda 'KADRO ADET' ve 'KADRO DRC' sütunları bitişik okunmuştur (ör. '13' = adet 1, derece 3). 'Doğubayazıt Ahmed-i Yüksekokulu' satırı ilanda bu şekilde yazılmıştır; meslek yüksekokulu olup olmadığı belirtilmediğinden vocational false bırakılmıştır. 'Pr.' (program) bilgisi division alanına, bölüm bilgisi department alanına yazılmıştır.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-21T21:03:19Z",
+  "read_at": "2026-12-26T05:50:55Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [
    "24. satır bir önceki satırla birebir aynı",
@@ -1955,7 +1955,7 @@
        {
         "alan": "akademik_alan",
         "degerler": [
-         "Dünya Dilleri ve Edebiyatları (İngiliz Dili ve Edebiyatı)"
+         "Dünya Dilleri ve Edebiyatları İngiliz Dili ve Edebiyatı"
         ],
         "ek": "DOCENTLIK"
        }
@@ -2362,7 +2362,20 @@
          "LISANS"
         ],
         "bolum": [
-         "Uçak Gövde-Motor Bakım"
+         "Uçak Gövde-Motor Bakım",
+         "Uçak Gövde-Motor Bakım Programı",
+         "Uçak Gövde-Motor Bakım Anabilim Dalı/Uçak Gövde-Motor Bakım Ana Bilim Dalı/Uçak Gövde-Motor Bakım Bilim Dalı/Uçak Gövde-Motor Bakım ABD/Uçak Gövde-Motor Bakım Bölümü/Uçak Gövde-Motor Bakım Lisans/Uçak Gövde-Motor Bakım Yüksek Lisans/Uçak Gövde-Motor Bakım Doktora"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Uçak Gövde Motor Bakım"
         ]
        }
       ]
@@ -2411,6 +2424,23 @@
         "alan": "akademik_alan",
         "degerler": [
          "Göz Hastalıkları"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Oftalmoloji",
+         "Oftalmoloji Anabilim Dalı",
+         "Oftalmoloji Anabilim Dalı/Oftalmoloji Ana Bilim Dalı/Oftalmoloji Bilim Dalı/Oftalmoloji ABD/Oftalmoloji Bölümü/Oftalmoloji Lisans/Oftalmoloji Yüksek Lisans/Oftalmoloji Doktora"
         ],
         "ek": "DOKTORA"
        }
@@ -2468,6 +2498,23 @@
         ],
         "ek": "DOKTORA"
        }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Pediatri",
+         "Pediatri Anabilim Dalı",
+         "Pediatri Anabilim Dalı/Pediatri Ana Bilim Dalı/Pediatri Bilim Dalı/Pediatri ABD/Pediatri Bölümü/Pediatri Lisans/Pediatri Yüksek Lisans/Pediatri Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
       ]
      ]
     },
@@ -2522,6 +2569,33 @@
         ],
         "ek": "DOKTORA"
        }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Fizik Tedavi ve Rehabilitasyon",
+         "Fizik Tedavi ve Rehabilitasyon Anabilim Dalı",
+         "Fizik Tedavi ve Rehabilitasyon Anabilim Dalı/Fizik Tedavi ve Rehabilitasyon Ana Bilim Dalı/Fizik Tedavi ve Rehabilitasyon Bilim Dalı/Fizik Tedavi ve Rehabilitasyon ABD",
+         "Fizik Tedavi ve Rehabilitasyon Bölümü/Fizik Tedavi ve Rehabilitasyon Lisans/Fizik Tedavi ve Rehabilitasyon Yüksek Lisans/Fizik Tedavi ve Rehabilitasyon Doktora"
+        ],
+        "ek": "DOKTORA"
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Tıp",
+         "Tıp Doktorluğu",
+         "Tıp Anabilim Dalı/Tıp Ana Bilim Dalı/Tıp Bilim Dalı/Tıp ABD/Tıp Bölümü/Tıp Lisans/Tıp Yüksek Lisans/Tıp Doktora",
+         "Tıp Doktorluğu Anabilim Dalı/Tıp Doktorluğu Ana Bilim Dalı/Tıp Doktorluğu Bilim Dalı/Tıp Doktorluğu ABD/Tıp Doktorluğu Bölümü/Tıp Doktorluğu Lisans/Tıp Doktorluğu Yüksek Lisans/Tıp Doktorluğu Doktora"
+        ]
+       }
       ]
      ]
     },
@@ -2573,6 +2647,23 @@
         "alan": "akademik_alan",
         "degerler": [
          "İç Hastalıkları"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Dahiliye",
+         "Dahiliye Anabilim Dalı",
+         "Dahiliye Anabilim Dalı/Dahiliye Ana Bilim Dalı/Dahiliye Bilim Dalı/Dahiliye ABD/Dahiliye Bölümü/Dahiliye Lisans/Dahiliye Yüksek Lisans/Dahiliye Doktora"
         ],
         "ek": "DOKTORA"
        }
@@ -2654,6 +2745,23 @@
         "alan": "akademik_alan",
         "degerler": [
          "Radyoloji"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Radyodiagnostik",
+         "Radyodiagnostik Anabilim Dalı",
+         "Radyodiagnostik Anabilim Dalı/Radyodiagnostik Ana Bilim Dalı/Radyodiagnostik Bilim Dalı/Radyodiagnostik ABD/Radyodiagnostik Bölümü/Radyodiagnostik Lisans/Radyodiagnostik Yüksek Lisans/Radyodiagnostik Doktora"
         ],
         "ek": "DOKTORA"
        }

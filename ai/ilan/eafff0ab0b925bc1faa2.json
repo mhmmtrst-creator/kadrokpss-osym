@@ -4,7 +4,7 @@
  "institution": "İPEKYOLU KALKINMA AJANSI",
  "title": "2 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "6 Ocak - 20 Ocak",
- "read_at": "2026-12-25T16:07:28Z",
+ "read_at": "2026-12-26T05:50:55Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -271,6 +271,12 @@
      "Tablo 2'de belirtilen puan türlerinden birinden mezun olunan öğrenim dalına göre en az 80 KPSS puanı almış olmak."
     ],
     "experience": null,
+    "sozluk": {
+     "yapilamadi": "kapali",
+     "olu": [
+      "Mühendislik Bölümleri"
+     ]
+    },
     "kural": [
      0,
      1,
@@ -287,13 +293,7 @@
      12,
      13,
      14
-    ],
-    "sozluk": {
-     "yapilamadi": "kapali",
-     "olu": [
-      "Mühendislik Bölümleri"
-     ]
-    }
+    ]
    },
    {
     "code": null,
@@ -431,9 +431,27 @@
         ],
         "bolum": [
          "Mühendislik Bölümleri",
+         "Biyoloji Bilimleri ve Biyomühendislik",
+         "Biyomühendislik",
+         "Biyomühendislik ve Genetik",
+         "Elektrik Güç Mühendisliği ve Donanımı",
+         "Endüstri Mühendisliği Programları",
+         "Endüstri Yönetimi ve Mühendislik",
+         "Genetik ve Biyomühendislik",
+         "Haberleşme Mühendisliği ve Teknolojisi",
+         "Jeoloji Mühendisliği - Maden",
+         "Kimya Mühendisliği ve Uygulamalı Kimya",
+         "Makine Yapımı Mühendisliği ve Teknolojisi",
          "Malzeme Bilimi ve Nano Mühendislik",
+         "Moleküler Biyoloji, Genetik ve Biyomühendislik",
          "Mühendislik Bilimleri",
-         "Mühendislik Programları"
+         "Mühendislik Programları",
+         "Mühendislik ve Doğa Bilimleri Programları",
+         "Otomobil Mühendisliği ve Teknolojileri",
+         "Yer Bilimleri Mühendisliği Programları",
+         "Ziraat Mühendisliği Programları",
+         "Üretim Sistemleri Mühendisliği Programları",
+         "Şehir Mühendisliği, Şehir Geliştirme ve Yönetimi"
         ]
        },
        {
@@ -465,6 +483,70 @@
          "Siyaset Bilimi ve Kamu Yönetimi",
          "Uluslararası İlişkiler",
          "Siyaset Bilimi ve Uluslararası İlişkiler"
+        ]
+       },
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P1",
+         "P2",
+         "P3",
+         "P12",
+         "P13",
+         "P14",
+         "P19",
+         "P24",
+         "P25",
+         "P26",
+         "P29",
+         "P34",
+         "P39"
+        ],
+        "en_az": 80,
+        "ek": "2025,2026"
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Endüstri Mühendisliği",
+         "Malzeme Bilimi ve Nanoteknoloji Mühendisliği / Malzeme Bilimi ve Nano Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Üretim Sistemleri Mühendisliği",
+         "Kimya Mühendisliği",
+         "Kimya ve Süreç Mühendisliği",
+         "Kimya ve Proses Mühendisliği"
+        ]
+       },
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P1",
+         "P2",
+         "P3"
+        ],
+        "en_az": 80,
+        "ek": "2025,2026"
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Ekonomi",
+         "Çalışma Ekonomisi",
+         "İş İdaresi",
+         "Küresel ve Uluslararası İlişkiler / Küresel Siyaset ve Uluslararası İlişkiler",
+         "Uluslararası İlişkiler ve Avrupa Birliği",
+         "Uluslararası İlişkiler ve Avrupa Çalışmaları",
+         "Uluslararası İlişkiler ve Deniz Güvenliği"
         ]
        },
        {
@@ -549,9 +631,60 @@
          "Siyaset Bilimi ve Kamu Yönetimi",
          "Uluslararası İlişkiler",
          "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Biyoloji Bilimleri ve Biyomühendislik",
+         "Biyomühendislik",
+         "Biyomühendislik ve Genetik",
+         "Elektrik Güç Mühendisliği ve Donanımı",
+         "Endüstri Mühendisliği Programları",
+         "Endüstri Yönetimi ve Mühendislik",
+         "Genetik ve Biyomühendislik",
+         "Haberleşme Mühendisliği ve Teknolojisi",
+         "Jeoloji Mühendisliği - Maden",
+         "Kimya Mühendisliği ve Uygulamalı Kimya",
+         "Makine Yapımı Mühendisliği ve Teknolojisi",
          "Malzeme Bilimi ve Nano Mühendislik",
+         "Moleküler Biyoloji, Genetik ve Biyomühendislik",
          "Mühendislik Bilimleri",
-         "Mühendislik Programları"
+         "Mühendislik Programları",
+         "Mühendislik ve Doğa Bilimleri Programları",
+         "Otomobil Mühendisliği ve Teknolojileri",
+         "Yer Bilimleri Mühendisliği Programları",
+         "Ziraat Mühendisliği Programları",
+         "Üretim Sistemleri Mühendisliği Programları",
+         "Şehir Mühendisliği, Şehir Geliştirme ve Yönetimi"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Endüstri Mühendisliği",
+         "Malzeme Bilimi ve Nanoteknoloji Mühendisliği / Malzeme Bilimi ve Nano Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Üretim Sistemleri Mühendisliği",
+         "Ekonomi",
+         "Çalışma Ekonomisi",
+         "İş İdaresi",
+         "Küresel ve Uluslararası İlişkiler / Küresel Siyaset ve Uluslararası İlişkiler",
+         "Uluslararası İlişkiler ve Avrupa Birliği",
+         "Uluslararası İlişkiler ve Avrupa Çalışmaları",
+         "Uluslararası İlişkiler ve Deniz Güvenliği",
+         "Kimya Mühendisliği",
+         "Kimya ve Süreç Mühendisliği",
+         "Kimya ve Proses Mühendisliği"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İşletme Endüstri Mühendisliği Malzeme Bilimi ve Nano Mühendislik Ziraat Mühendisliği Üretim Sistemleri Mühendisliği İktisat Çalışma Ekonomisi ve Endüstri İlişkileri Uluslararası İlişkiler Siyaset Bilimi ve Uluslararası İlişkiler Kimya Mühendisliği ve Uygulamalı Kimya Malzeme Bilimi ve Nanoteknoloji Mühendisliği Malzeme Bilimi ve Nano Mühendisliği Ekonomi Çalışma Ekonomisi İş İdaresi Küresel ve Uluslararası İlişkiler Küresel Siyaset ve Uluslararası İlişkiler Uluslararası İlişkiler ve Avrupa Birliği Uluslararası İlişkiler ve Avrupa Çalışmaları Uluslararası İlişkiler ve Deniz Güvenliği Kimya Mühendisliği Kimya ve Süreç Mühendisliği Kimya ve Proses Mühendisliği"
         ]
        }
       ]
@@ -611,6 +744,27 @@
          "Maliye",
          "Kamu Yönetimi",
          "Siyaset Bilimi ve Kamu Yönetimi"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Ekonomi",
+         "İş İdaresi"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İşletme İktisat Ekonomi İş İdaresi"
         ]
        }
       ]

@@ -4,7 +4,7 @@
  "institution": "ZONGULDAK BÜLENT ECEVİT ÜNİVERSİTESİ",
  "title": "95 ÖĞRETİM ÜYESİ ALACAK",
  "range": "20 Aralık - 4 Ocak",
- "read_at": "2026-12-25T16:35:29Z",
+ "read_at": "2026-12-26T05:50:56Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 95,
@@ -3026,7 +3026,7 @@
   "notes": "Başvuru tarihleri belgede yazılı değil; müracaat süresi ilanın yayın tarihinden itibaren 15 gündür, bu yüzden başlangıç, bitiş ve saat boş bırakıldı. Ön değerlendirme, sınav ve sonuç tarihleri belgede yok. Tabloda 95 satır var ve kadro adedi her satırda 1; Profesör mü Doçent mü olduğu tablodaki sütundan alındı. Profesör satırlarının açıklamasında da doçent unvanı şartı yazdığı için bu satırlarda derece DOCENTLIK verildi. MALİ İKTİSAT satırında doçentlik şartı yazmıyor, bu yüzden alan ve derece boş. Resim (Güzel Sanatlar) satırı lisans, tezli yüksek lisans ve sanatta yeterlik/doktora istiyor; derece DOKTORA olarak alındı. Nöroloji satırındaki 'Klinik nörofizyoloji uzmanı' ifadesi alan olarak ayrıca alınmadı. Belgede ALES, yabancı dil puanı ve yaş sınırı yazmıyor.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-19T22:34:13Z",
+  "read_at": "2026-12-26T05:50:56Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -3548,6 +3548,23 @@
         ],
         "ek": "DOCENTLIK"
        }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Oral Diagnoz ve Radyoloji",
+         "Oral Diagnoz ve Radyoloji Anabilim Dalı",
+         "Oral Diagnoz ve Radyoloji Anabilim Dalı/Oral Diagnoz ve Radyoloji Ana Bilim Dalı/Oral Diagnoz ve Radyoloji Bilim Dalı/Oral Diagnoz ve Radyoloji ABD/Oral Diagnoz ve Radyoloji Bölümü/Oral Diagnoz ve Radyoloji Lisans/Oral Diagnoz ve Radyoloji Yüksek Lisans/Oral Diagnoz ve Radyoloji Doktora"
+        ],
+        "ek": "DOCENTLIK"
+       }
       ]
      ]
     },
@@ -3572,6 +3589,23 @@
         "alan": "akademik_alan",
         "degerler": [
          "Pedodonti"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çocuk Diş Hekimliği",
+         "Çocuk Diş Hekimliği Anabilim Dalı",
+         "Çocuk Diş Hekimliği Anabilim Dalı/Çocuk Diş Hekimliği Ana Bilim Dalı/Çocuk Diş Hekimliği Bilim Dalı/Çocuk Diş Hekimliği ABD/Çocuk Diş Hekimliği Bölümü/Çocuk Diş Hekimliği Lisans/Çocuk Diş Hekimliği Yüksek Lisans/Çocuk Diş Hekimliği Doktora"
         ],
         "ek": "DOCENTLIK"
        }
@@ -3684,7 +3718,7 @@
        {
         "alan": "akademik_alan",
         "degerler": [
-         "Temel Eğitim (Fen Bilgisi Eğitimi)"
+         "Temel Eğitim Fen Bilgisi Eğitimi"
         ],
         "ek": "DOCENTLIK"
        }
@@ -5015,6 +5049,23 @@
         ],
         "ek": "DOCENTLIK"
        }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Pediatri",
+         "Pediatri Anabilim Dalı",
+         "Pediatri Anabilim Dalı/Pediatri Ana Bilim Dalı/Pediatri Bilim Dalı/Pediatri ABD/Pediatri Bölümü/Pediatri Lisans/Pediatri Yüksek Lisans/Pediatri Doktora"
+        ],
+        "ek": "DOCENTLIK"
+       }
       ]
      ]
     },
@@ -5197,6 +5248,41 @@
         "alan": "akademik_alan",
         "degerler": [
          "Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çocuk ve Ergen Psikiyatrisi",
+         "Çocuk ve Ergen Psikiyatrisi Anabilim Dalı",
+         "Çocuk ve Ergen Psikiyatrisi Anabilim Dalı/Çocuk ve Ergen Psikiyatrisi Ana Bilim Dalı/Çocuk ve Ergen Psikiyatrisi Bilim Dalı/Çocuk ve Ergen Psikiyatrisi ABD",
+         "Çocuk ve Ergen Psikiyatrisi Bölümü/Çocuk ve Ergen Psikiyatrisi Lisans/Çocuk ve Ergen Psikiyatrisi Yüksek Lisans/Çocuk ve Ergen Psikiyatrisi Doktora"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çocuk Psikiyatrisi",
+         "Çocuk Psikiyatrisi Anabilim Dalı",
+         "Çocuk Psikiyatrisi Anabilim Dalı/Çocuk Psikiyatrisi Ana Bilim Dalı/Çocuk Psikiyatrisi Bilim Dalı/Çocuk Psikiyatrisi ABD/Çocuk Psikiyatrisi Bölümü/Çocuk Psikiyatrisi Lisans/Çocuk Psikiyatrisi Yüksek Lisans/Çocuk Psikiyatrisi Doktora"
         ],
         "ek": "DOCENTLIK"
        }

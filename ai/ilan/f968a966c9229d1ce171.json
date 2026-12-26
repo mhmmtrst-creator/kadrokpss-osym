@@ -4,7 +4,7 @@
  "institution": "IĞDIR ÜNİVERSİTESİ",
  "title": "39 ÖĞRETİM ÜYESİ ALACAK",
  "range": "24 Aralık - 8 Ocak",
- "read_at": "2026-12-25T16:35:29Z",
+ "read_at": "2026-12-26T05:50:56Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 39,
@@ -1389,7 +1389,7 @@
   "notes": "Tabloda 'Der.' sütunu kadro derecesidir, kadro adedi sütunu yoktur; her satır tek kadro sayıldı (38 öğretim üyesi + 1 öğretim görevlisi = 39). Öğretim görevlisi satırının sıra numarası belgede '1' olarak yazılmış, öğretim üyesi tablosundaki 1 numarayla aynıdır. Başvuru bitiş saati yazılmamış, yalnızca posta başvurularında 'mesai bitimi' denmiştir. Ön değerlendirme, sınav ve sonuç tarihleri sınav takvimindedir ve öğretim görevlisi kadrosu içindir. Öğretim görevlisi için yabancı dil puanı istenen asgari değer belirtilmemiştir (yalnızca dil belgesi isteniyor). ALES türü belirtilmemiştir. Satır 14'te bölüm/ana bilim dalı hücreleri taranmış sayfada karışık yazılmıştır (İnşaat Mühendisliği Bölümü, Mekanik Anabilim Dalı olarak okundu). Satır 17'deki 'Tarmsal Biyoteknoloji' yazımı belgedeki gibi bırakıldı. Satır 19'da 'Fizik bilim alanında yapmış olmak' ifadesi belgede böyledir.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-23T21:02:33Z",
+  "read_at": "2026-12-26T05:50:56Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -1930,6 +1930,23 @@
         ],
         "ek": "DOKTORA"
        }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Oral Diagnoz ve Radyoloji",
+         "Oral Diagnoz ve Radyoloji Anabilim Dalı",
+         "Oral Diagnoz ve Radyoloji Anabilim Dalı/Oral Diagnoz ve Radyoloji Ana Bilim Dalı/Oral Diagnoz ve Radyoloji Bilim Dalı/Oral Diagnoz ve Radyoloji ABD/Oral Diagnoz ve Radyoloji Bölümü/Oral Diagnoz ve Radyoloji Lisans/Oral Diagnoz ve Radyoloji Yüksek Lisans/Oral Diagnoz ve Radyoloji Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
       ]
      ]
     },
@@ -1955,6 +1972,24 @@
         "alan": "akademik_alan",
         "degerler": [
          "Pedodonti"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çocuk Diş Hekimliği",
+         "Çocuk Diş Hekimliği Anabilim Dalı",
+         "Çocuk Diş Hekimliği Anabilim Dalı/Çocuk Diş Hekimliği Ana Bilim Dalı/Çocuk Diş Hekimliği Bilim Dalı/Çocuk Diş Hekimliği ABD/Çocuk Diş Hekimliği Bölümü/Çocuk Diş Hekimliği Lisans/Çocuk Diş Hekimliği Yüksek Lisans/Çocuk Diş Hekimliği Doktora"
         ],
         "ek": "DOKTORA"
        }
