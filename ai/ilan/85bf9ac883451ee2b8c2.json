@@ -4,7 +4,7 @@
  "institution": "KADIKÖY (İSTANBUL) BELEDİYE BAŞKANLIĞI",
  "title": "31 ZABITA MEMURU ALACAK",
  "range": "15 Mart - 19 Mart",
- "read_at": "2026-12-25T16:00:12Z",
+ "read_at": "2026-12-26T05:49:11Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 31,
@@ -128,6 +128,20 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
     ]
    },
    {
@@ -244,6 +258,20 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10,
+     11,
+     12,
+     13
     ]
    },
    {
@@ -281,6 +309,20 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     14,
+     15,
+     16
     ]
    },
    {
@@ -318,6 +360,20 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     12,
+     13,
+     15,
+     16
     ]
    },
    {
@@ -356,7 +412,21 @@
      "En az (B) sınıfı sürücü belgesine sahip olmak.",
      "Erkeklerde en az 1.67 metre boyunda olmak; boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak (tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla)."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     17,
+     18
+    ]
    },
    {
     "code": "6",
@@ -394,7 +464,21 @@
      "En az (B) sınıfı sürücü belgesine sahip olmak.",
      "Kadınlarda en az 1.60 metre boyunda olmak; boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak (tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla)."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     12,
+     13,
+     17,
+     18
+    ]
    }
   ],
   "general_conditions": [
@@ -410,7 +494,295 @@
    "Yalnızca şartlarını sağladığı bir kadroya başvuru yapabilmek.",
    "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
   ],
-  "notes": "Düzeltme: 1 ve 2 numaralı kadrolarda 'mesleki ve teknik anadolu liseleri ya da teknik ve endüstri meslek liselerinin herhangi bir alanından mezun olmak' ifadesi belirli bir bölüm adı değil, herhangi bir alan kabulüdür; bu nedenle bölüm listesi boşaltılıp any_department true yapıldı, okul türü şartı other_conditions içinde yazıldı. Diğer alanlar ilanla uyumludur. Başvuru 15/03/2027-19/03/2027 tarihleri arasında mesai günlerinde 08.30-16.00 saatleri arasında şahsen yapılır. Yaş sınırı 'sınavın yapıldığı tarihte' aranır; sınav 05-08/04/2027 tarihlerinde birkaç güne yayıldığından tek bir gün belirlenemediği için age_ref_date boş bırakıldı. Kadro adetleri toplamı 9+2+8+2+8+2=31'dir."
+  "notes": "Düzeltme: 1 ve 2 numaralı kadrolarda 'mesleki ve teknik anadolu liseleri ya da teknik ve endüstri meslek liselerinin herhangi bir alanından mezun olmak' ifadesi belirli bir bölüm adı değil, herhangi bir alan kabulüdür; bu nedenle bölüm listesi boşaltılıp any_department true yapıldı, okul türü şartı other_conditions içinde yazıldı. Diğer alanlar ilanla uyumludur. Başvuru 15/03/2027-19/03/2027 tarihleri arasında mesai günlerinde 08.30-16.00 saatleri arasında şahsen yapılır. Yaş sınırı 'sınavın yapıldığı tarihte' aranır; sınav 05-08/04/2027 tarihlerinde birkaç güne yayıldığından tek bir gün belirlenemediği için age_ref_date boş bırakıldı. Kadro adetleri toplamı 9+2+8+2+8+2=31'dir.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak ve kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk Ceza Kanununun 53'üncü maddesindeki süreler geçmiş olsa bile; kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış, affa uğramış olsa bile devletin güvenliğine ve anayasal düzene karşı suçlar ile zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş, askerliğini yapmış, ertelenmiş (tecilli) veya yedek sınıfa geçirilmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "yas",
+     "metin": "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak (sözlü sınav 5–6 Nisan 2027, uygulamalı sınav 7–8 Nisan 2027).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 29,
+        "gun": "2027-04-05"
+       },
+       {
+        "alan": "yas",
+        "en_cok": 29,
+        "gun": "2027-04-08",
+        "ek": "sinir"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Boyun 1 metreden fazla olan kısmı (cm) ile kilo arasında artı veya eksi 10 kilogramdan fazla fark olmamak (aç karnına, soyunuk ve çıplak ayakla ölçülür).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kilo_farki",
+        "en_az": -10,
+        "en_cok": 10
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Şartları sağlanan yalnızca bir kadroya başvurulabilir; başvuru şahsen yapılır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ehliyet",
+     "metin": "En az B sınıfı sürücü belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "B"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Erkek olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "En az 1,67 metre boyunda olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "boy",
+        "en_az": 167
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS P94 puan türünden en az 65 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 65,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Mesleki ve teknik anadolu lisesinin ya da teknik ve endüstri meslek lisesinin herhangi bir alanından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "her": true,
+        "lise": "MESLEK",
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Kadın olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "En az 1,60 metre boyunda olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "boy",
+        "en_az": 160
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ehliyet",
+     "metin": "En az A2 sınıfı sürücü belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "A2"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS P93 puan türünden en az 65 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 65,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Herhangi bir önlisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "her": true,
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS P3 puan türünden en az 65 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 65,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "İktisat, işletme, maliye, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, kamu yönetimi, yerel yönetimler, siyaset bilimi ve kamu yönetimi veya siyaset bilimi ve uluslararası ilişkiler lisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İktisat",
+         "İşletme",
+         "Maliye",
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Uluslararası İlişkiler",
+         "Kamu Yönetimi",
+         "Yerel Yönetimler",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Siyaset Bilimi ve Uluslararası İlişkiler"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Ekonomi",
+         "Çalışma Ekonomisi",
+         "İş İdaresi",
+         "Küresel ve Uluslararası İlişkiler / Küresel Siyaset ve Uluslararası İlişkiler",
+         "Uluslararası İlişkiler ve Avrupa Birliği",
+         "Uluslararası İlişkiler ve Avrupa Çalışmaları",
+         "Uluslararası İlişkiler ve Deniz Güvenliği"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İktisat İşletme Çalışma Ekonomisi ve Endüstri İlişkileri Uluslararası İlişkiler Siyaset Bilimi ve Uluslararası İlişkiler Ekonomi Çalışma Ekonomisi İş İdaresi Küresel ve Uluslararası İlişkiler Küresel Siyaset ve Uluslararası İlişkiler Uluslararası İlişkiler ve Avrupa Birliği Uluslararası İlişkiler ve Avrupa Çalışmaları Uluslararası İlişkiler ve Deniz Güvenliği"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
  "denetlendi": true,

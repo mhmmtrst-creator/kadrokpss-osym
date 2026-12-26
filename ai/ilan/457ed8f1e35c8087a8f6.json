@@ -4,7 +4,7 @@
  "institution": "EMNİYET GENEL MÜDÜRLÜĞÜ",
  "title": "75 KOMİSER YARDIMCISI ALACAK",
  "range": "23 Aralık - 28 Aralık",
- "read_at": "2026-12-21T20:45:10Z",
+ "read_at": "2026-12-26T05:49:10Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 75,
@@ -54,7 +54,25 @@
        ]
       }
      ]
-    }
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
    },
    {
     "code": null,
@@ -83,7 +101,25 @@
      "2025 veya 2026 yılı içinde yapılan KPSS P3 puan türünden en az 65,00 puan almış olmak",
      "Şahsen müracaata çağrılacak aday sayısı 120"
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     16,
+     17
+    ]
    },
    {
     "code": null,
@@ -113,7 +149,25 @@
      "2025 veya 2026 yılı içinde yapılan KPSS P3 puan türünden en az 65,00 puan almış olmak",
      "Şahsen müracaata çağrılacak aday sayısı 120"
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     18,
+     19
+    ]
    },
    {
     "code": null,
@@ -140,7 +194,25 @@
      "2025 veya 2026 yılı içinde yapılan KPSS P3 puan türünden en az 65,00 puan almış olmak",
      "Şahsen müracaata çağrılacak aday sayısı 240"
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     20,
+     21
+    ]
    }
   ],
   "general_conditions": [
@@ -161,7 +233,251 @@
    "Başvuru tarihinde herhangi bir siyasi partiye veya siyasi partilerin yan kuruluşlarına üye olmamak",
    "Güvenlik soruşturması ve arşiv araştırması ilgili mevzuat hükümlerine göre olumlu olmak"
   ],
-  "notes": "Başvuru tarihleri ilanda yok. Toplam 75 kontenjan: 67 erkek, 8 kadın; kontenjanlar cinsiyete göre kadro bazında ayrılmamış. KPSS yılı 2025 veya 2026 olarak iki yıl verilmiş, kpss_year tek değer olmadığından null bırakıldı. Yaş sınırı sınavın yapıldığı yılın 1 Ocak'ı itibarıyla sayılır, sınav tarihi ilanda olmadığından tarih yazılmadı. Tablodaki fakülte adlarının altındaki bölümler ilanda tek tek sayılmamış, Genel Müdürlükçe belirlenmiş olup ilanda tam liste yok."
+  "notes": "Başvuru tarihleri ilanda yok. Toplam 75 kontenjan: 67 erkek, 8 kadın; kontenjanlar cinsiyete göre kadro bazında ayrılmamış. KPSS yılı 2025 veya 2026 olarak iki yıl verilmiş, kpss_year tek değer olmadığından null bırakıldı. Yaş sınırı sınavın yapıldığı yılın 1 Ocak'ı itibarıyla sayılır, sınav tarihi ilanda olmadığından tarih yazılmadı. Tablodaki fakülte adlarının altındaki bölümler ilanda tek tek sayılmamış, Genel Müdürlükçe belirlenmiş olup ilanda tam liste yok.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2025 veya 2026 yılı içinde yapılan KPSS P3 puan türünden en az 65 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 65,
+        "ek": "2025,2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "1 Ocak 1999 ve sonrasında doğmuş olmak (sınavın yapıldığı yılın 1 Ocak günü yirmi sekiz yaşından gün almamış olmak); 18 yaşından sonra yapılan yaş düzeltmelerinde önceki yaş esas alınır.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1999-01-01"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Silah taşımaya veya silahlı görev yapmaya hukuki bir engeli bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Emniyet Teşkilatı Sağlık Şartları Yönetmeliğinde belirtilen şartları taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Genel ahlaka karşı suçlar ile kumar, uyuşturucu veya uyarıcı madde nedeniyle hakkında soruşturma ya da kovuşturma sürmüyor olmak, idari yaptırım uygulanmamış ve hüküm giymemiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk Ceza Kanununun 53'üncü maddesindeki süreler geçmiş ve hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa bile, kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Affa uğramış veya hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa bile; Devletin güvenliğine, anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama, kaçakçılık veya cinsel dokunulmazlığa karşı suçlardan mahkûm olmamak; bu suçlardan süren bir soruşturma veya kovuşturması bulunmamak, kovuşturması uzlaşma ile sonuçlanmamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Alkol, uyuşturucu veya uyarıcı madde kullanımı nedeniyle tedavi görmüş veya görüyor olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu haklarını kullanmaktan yoksun bırakılmış olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Sağlık şartları dışında herhangi bir nedenle polis eğitim kurumlarından çıkarılmış olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Terör örgütleriyle ve bunların eylem, toplantı ve yürüyüşleriyle ilişkisi olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuru tarihinde herhangi bir siyasi partiye veya siyasi partilerin yan kuruluşlarına üye olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Güvenlik soruşturması ve arşiv araştırması olumlu olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Üniversitenin örgün eğitim vermesi gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıl süreli Hukuk Fakültesinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Hukuk"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Üniversitenin örgün eğitim vermesi, bölümün Genel Müdürlükçe belirlenen bölümlerden olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıl süreli Mühendislik Fakültesinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Mühendislik Fakültesi",
+         "Biyoloji Bilimleri ve Biyomühendislik",
+         "Biyomühendislik",
+         "Biyomühendislik ve Genetik",
+         "Elektrik Güç Mühendisliği ve Donanımı",
+         "Endüstri Mühendisliği Programları",
+         "Endüstri Yönetimi ve Mühendislik",
+         "Genetik ve Biyomühendislik",
+         "Haberleşme Mühendisliği ve Teknolojisi",
+         "Jeoloji Mühendisliği - Maden",
+         "Kimya Mühendisliği ve Uygulamalı Kimya",
+         "Makine Yapımı Mühendisliği ve Teknolojisi",
+         "Malzeme Bilimi ve Nano Mühendislik",
+         "Moleküler Biyoloji, Genetik ve Biyomühendislik",
+         "Mühendislik Bilimleri",
+         "Mühendislik Programları",
+         "Mühendislik ve Doğa Bilimleri Programları",
+         "Otomobil Mühendisliği ve Teknolojileri",
+         "Yer Bilimleri Mühendisliği Programları",
+         "Ziraat Mühendisliği Programları",
+         "Üretim Sistemleri Mühendisliği Programları",
+         "Şehir Mühendisliği, Şehir Geliştirme ve Yönetimi"
+        ],
+        "haric": [
+         "Ziraat Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Endüstri Mühendisliği",
+         "Malzeme Bilimi ve Nanoteknoloji Mühendisliği / Malzeme Bilimi ve Nano Mühendisliği",
+         "Üretim Sistemleri Mühendisliği",
+         "Kimya Mühendisliği",
+         "Kimya ve Süreç Mühendisliği",
+         "Kimya ve Proses Mühendisliği"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Endüstri Mühendisliği Malzeme Bilimi ve Nano Mühendislik Üretim Sistemleri Mühendisliği Kimya Mühendisliği ve Uygulamalı Kimya Malzeme Bilimi ve Nanoteknoloji Mühendisliği Malzeme Bilimi ve Nano Mühendisliği Kimya Mühendisliği Kimya ve Süreç Mühendisliği Kimya ve Proses Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Üniversitenin örgün eğitim vermesi, bölümün Genel Müdürlükçe belirlenen bölümlerden olması gerekir; ilanda bölümlerin tek tek listesi yok.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıl süreli Siyasal Bilgiler ya da İktisadi ve İdari Bilimler Fakültesinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Siyasal Bilgiler Fakültesi",
+         "İktisadi ve İdari Bilimler Fakültesi"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Tabloda Hukuk, Mühendislik ve Siyasal Bilgiler/İktisadi ve İdari Bilimler fakültelerinin kendi satırları var; diplomasında bu fakültelerden biri yazan aday o satırdan başvurur. Üniversitenin örgün eğitim vermesi, bölümün Genel Müdürlükçe belirlenen bölümlerden olması da gerekir; ilanda bölümlerin tek tek listesi yok.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Hukuk, Mühendislik, Siyasal Bilgiler ile İktisadi ve İdari Bilimler dışındaki fakültelerin en az dört yıllık bölümlerinden mezun olmak (tablodaki adı: Diğer Fakülteler/Bölümler).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Hukuk"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
  "okuyucu_read_at": "2026-12-20T05:47:15Z",

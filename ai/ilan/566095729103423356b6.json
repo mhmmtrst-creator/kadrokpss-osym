@@ -4,7 +4,7 @@
  "institution": "ANKARA KALKINMA AJANSI",
  "title": "2 SüREKLİ İŞÇİ ALACAK",
  "range": "25 Aralık - 11 Ocak",
- "read_at": "2026-12-25T16:05:23Z",
+ "read_at": "2026-12-26T05:49:10Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -110,19 +110,6 @@
     "other_conditions": [
      "KPSS puanı son başvuru tarihi itibarıyla geçerli olmalıdır."
     ],
-    "kural": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     8,
-     11,
-     13,
-     14
-    ],
     "departments_ilan": [
      "Görsel İletişim Tasarımı",
      "Görsel Sanatlar",
@@ -151,7 +138,20 @@
       "Grafik Tasarım",
       "İletişim ve Tasarım"
      ]
-    }
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     11,
+     13,
+     14
+    ]
    }
   ],
   "general_conditions": [
@@ -216,7 +216,8 @@
         "degerler": [
          "P3"
         ],
-        "en_az": 80
+        "en_az": 80,
+        "ek": "2025,2026"
        }
       ]
      ]
@@ -279,6 +280,27 @@
          "Sosyoloji"
         ]
        }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Çalışma Ekonomisi",
+         "İş İdaresi"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İşletme Çalışma Ekonomisi ve Endüstri İlişkileri Çalışma Ekonomisi İş İdaresi"
+        ]
+       }
       ]
      ]
     },
@@ -293,7 +315,8 @@
         "degerler": [
          "P3"
         ],
-        "en_az": 70
+        "en_az": 70,
+        "ek": "2025,2026"
        }
       ]
      ]
@@ -333,6 +356,32 @@
          "Fotoğraf ve Video",
          "Grafik Tasarım",
          "İletişim ve Tasarım"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Görsel Sanatlar ve Görsel İletişim Tasarımı",
+         "Görsel Sanatlar ve Medya",
+         "Radyo, Tv ve Sinema",
+         "Radyo-tv-sinema",
+         "Sinema-tv",
+         "Grafik Sanatlar / Grafik Sanatları",
+         "Grafik Sanatlar ve Grafik Tasarım"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Görsel Sanatlar ve İletişim Tasarımı Radyo Televizyon ve Sinema Medya ve Görsel Sanatlar Sinema ve Televizyon Grafik Grafik Tasarımı Grafik Tasarım Görsel Sanatlar ve Görsel İletişim Tasarımı Görsel Sanatlar ve Medya Radyo tv sinema Sinema tv Grafik Sanatlar Grafik Sanatları Grafik Sanatlar ve Grafik Tasarım"
         ]
        }
       ]

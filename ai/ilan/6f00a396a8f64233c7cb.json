@@ -4,7 +4,7 @@
  "institution": "KAFKAS ÜNİVERSİTESİ",
  "title": "KAFKAS ÜNİVERSİTESİ DÜZELTME İLANI",
  "range": "22 Aralık - 28 Aralık",
- "read_at": "2026-12-25T16:35:09Z",
+ "read_at": "2026-12-26T05:49:11Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -264,7 +264,7 @@
   "notes": "Bu bir düzeltme ilanıdır; yalnızca 10, 12 ve 17 numaralı satırlar yeniden yayımlanmıştır. Başvuru tarihleri, yöntem ve genel şartlar bu metinde yoktur. İlk ilan 14.12.2026 tarihli ve 33460 sayılı Resmî Gazete'dedir. Yabancı dil puanı sütununda tireli (belirtilmemiş) değer vardır. 12 numaralı satırda 'Biyoloji Anabilim Dalı' yüksek lisans alanı olarak alınmıştır.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-22T07:17:48Z",
+  "read_at": "2026-12-26T05:49:11Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -320,7 +320,10 @@
         ],
         "en_az": 360,
         "isler": [
-         "saglik"
+         "saglik",
+         "uretim",
+         "egitim",
+         "diger"
         ]
        }
       ]
@@ -401,6 +404,9 @@
         "en_az": 1800,
         "isler": [
          "saglik",
+         "uretim",
+         "egitim",
+         "bahce",
          "diger"
         ]
        }
@@ -450,12 +456,27 @@
          "guvenlik"
         ]
        }
+      ],
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Risk yönetimi ve güvenlik sistemleri"
+        ],
+        "en_az": 1440,
+        "isler": [
+         "bilisim",
+         "elektrik",
+         "buro",
+         "muhasebe"
+        ]
+       }
       ]
      ]
     },
     {
      "baslik": "deneyim",
-     "metin": "4 yıllık mesleki tecrübe lisans mezuniyetinden sonra kazanılmış olmalı ve güvenlik hizmetleri, risk yönetimi ve güvenlik sistemleri alanlarının hepsini kapsamalıdır.",
+     "metin": "Bu tecrübenin lisans mezuniyetinden sonra kazanılmış olması gerekir.",
      "sinif": "kontrol"
     },
     {

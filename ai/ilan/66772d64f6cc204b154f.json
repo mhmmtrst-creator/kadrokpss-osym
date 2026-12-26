@@ -4,7 +4,7 @@
  "institution": "TEKİRDAĞ NAMIK KEMAL ÜNİVERSİTESİ",
  "title": "28 ÖĞRETİM ÜYESİ ALACAK",
  "range": "25 Aralık - 8 Ocak",
- "read_at": "2026-12-25T16:35:09Z",
+ "read_at": "2026-12-26T05:49:11Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 28,
@@ -921,7 +921,7 @@
   "notes": "İlanda başvuru tarihleri, ön değerlendirme, sınav ve sonuç tarihleri yazılı değil; bu alanlar boş bırakıldı. Tablodaki satırlarda numara yok. Sayfa 2-4'te 'Kadro Der.' ve 'Adet' sütunları '11' olarak okundu (derece 1, adet 1); Kardiyoloji satırında derece 3, adet 1. Toplam 28 satır sayıldı ve başlıktaki 28 ile uyuşuyor. Kadın Hastalıkları ve Doğum ile ilk Tıbbi Patoloji satırlarındaki '*' işareti sayfa 4'teki dipnota gönderiyor: Tıp ve Diş Hekimliği Fakültelerinde yönergedeki puan ve diğer şartları sağlamayan adaylar da başvurabilir, şartları sağlayan aday bulunmazsa bunların başvurusu değerlendirilir. Yıldız işareti division alanından çıkarıldı. Tablodaki yazım hataları (almışolmak, veMühendisliği, tairihi) conditions alanında olduğu gibi bırakıldı. Mikrobiyoloji satırında 'Tibbi' ve 'Tıbbi' yazımları farklı; fields alanında 'Tıbbi Mikrobiyoloji' kullanıldı. Yabancı dil ve ALES asgari puanı ilanda belirtilmediği için 0 bırakıldı. Tablo sütunu 'Kadro Unvanı' Doçent satırlarında Doçent olarak okundu; Doçent ve Profesör satırlarında doçentlik şartı genel kısımdaki Doçentlik Başarı Belgesi isteğine dayanıyor.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-24T21:03:13Z",
+  "read_at": "2026-12-26T05:49:11Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [
    "24. satır bir önceki satırla birebir aynı"
@@ -1263,6 +1263,24 @@
         ],
         "ek": "DOCENTLIK"
        }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Dahiliye",
+         "Dahiliye Anabilim Dalı",
+         "Dahiliye Anabilim Dalı/Dahiliye Ana Bilim Dalı/Dahiliye Bilim Dalı/Dahiliye ABD/Dahiliye Bölümü/Dahiliye Lisans/Dahiliye Yüksek Lisans/Dahiliye Doktora"
+        ],
+        "ek": "DOCENTLIK"
+       }
       ]
      ]
     },
@@ -1482,6 +1500,23 @@
         ],
         "ek": "DOKTORA"
        }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kadın Doğum",
+         "Kadın Doğum Anabilim Dalı",
+         "Kadın Doğum Anabilim Dalı/Kadın Doğum Ana Bilim Dalı/Kadın Doğum Bilim Dalı/Kadın Doğum ABD/Kadın Doğum Bölümü/Kadın Doğum Lisans/Kadın Doğum Yüksek Lisans/Kadın Doğum Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
       ]
      ]
     },
@@ -1506,6 +1541,40 @@
         "alan": "akademik_alan",
         "degerler": [
          "Beyin ve Sinir Cerrahisi"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Nöroşirürji",
+         "Nöroşirürji Anabilim Dalı",
+         "Nöroşirürji Anabilim Dalı/Nöroşirürji Ana Bilim Dalı/Nöroşirürji Bilim Dalı/Nöroşirürji ABD/Nöroşirürji Bölümü/Nöroşirürji Lisans/Nöroşirürji Yüksek Lisans/Nöroşirürji Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Nöroşirurji",
+         "Nöroşirurji Anabilim Dalı",
+         "Nöroşirurji Anabilim Dalı/Nöroşirurji Ana Bilim Dalı/Nöroşirurji Bilim Dalı/Nöroşirurji ABD/Nöroşirurji Bölümü/Nöroşirurji Lisans/Nöroşirurji Yüksek Lisans/Nöroşirurji Doktora"
         ],
         "ek": "DOKTORA"
        }

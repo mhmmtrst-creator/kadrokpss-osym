@@ -4,7 +4,7 @@
  "institution": "DEVLET ARŞİVLERİ BAŞKANLIĞI",
  "title": "30 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "21 Aralık - 31 Aralık",
- "read_at": "2026-12-25T16:00:12Z",
+ "read_at": "2026-12-26T05:49:10Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 30,
@@ -71,7 +71,21 @@
     "other_conditions": [
      "En az dört yıllık eğitim veren İktisat, Siyasal Bilgiler, İşletme, İşletme ve Yönetim Bilimleri, İktisadi ve İdari Bilimler fakültelerinin lisans programlarından mezun olmak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
    },
    {
     "code": null,
@@ -495,7 +509,242 @@
    "Atamaya hak kazananlar hakkında 7315 sayılı Kanun uyarınca güvenlik soruşturması ve arşiv araştırması yapılacaktır.",
    "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
   ],
-  "notes": "Tüm pozisyonlarda KPSS asgari puanı 60 (Arşiv Uzmanı ve Büro Personeli için 70). Yaş sınırı belirtilmemiştir. Cinsiyet sütununda KADIN/ERKEK yazan pozisyonlar her iki cinsiyete açıktır."
+  "notes": "Tüm pozisyonlarda KPSS asgari puanı 60 (Arşiv Uzmanı ve Büro Personeli için 70). Yaş sınırı belirtilmemiştir. Cinsiyet sütununda KADIN/ERKEK yazan pozisyonlar her iki cinsiyete açıktır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "Türk vatandaşı olmak ve kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türk Ceza Kanununun 53'üncü maddesindeki süreler geçmiş olsa bile; kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış, affa uğramış olsa bile devletin güvenliğine ve anayasal düzene karşı suçlar ile zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş, askerliğini yapmış, ertelenmiş (tecilli) veya yedek sınıfa geçirilmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS P3 puan türünden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Herhangi bir kamu kurum ve kuruluşunda 4/B sözleşmeli personel olarak çalışmıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kamu_gorevlisi_degil",
+        "degerler": [
+         "SOZLESMELI"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "4/B sözleşmesi kurumunca feshedilen, sözleşmesini tek taraflı fesheden ya da yenilemeyen adayın, fesih veya bitim tarihinden itibaren bir yıl beklemiş olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kanun hükmünde kararname (KHK) ile kamu görevinden çıkarılmamış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "emekli_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Yalnızca bir pozisyon ve bir il için başvurulabilir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Güvenlik soruşturması ve arşiv araştırması yapılır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık eğitim veren İktisat, Siyasal Bilgiler, İşletme, İşletme ve Yönetim Bilimleri ile İktisadi ve İdari Bilimler fakültelerinin lisans programlarından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İktisat",
+         "İşletme",
+         "Kamu Yönetimi",
+         "Maliye",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Ekonomi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve İşletmecilik",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "Uluslararası İşletmecilik",
+         "Bankacılık ve Finans",
+         "Finans ve Bankacılık",
+         "Ekonomi ve Finans",
+         "Uluslararası Finans",
+         "İslam İktisadı ve Finans",
+         "Yönetim Bilişim Sistemleri",
+         "Bankacılık Finans"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İktisat Fakültesi",
+         "Siyasal Bilgiler Fakültesi",
+         "İşletme Fakültesi",
+         "İşletme ve Yönetim Bilimleri Fakültesi",
+         "İktisadi ve İdari Bilimler Fakültesi"
+        ],
+        "haric": [
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Beslenme ve Diyetetik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Hukuk",
+         "İlahiyat",
+         "İslami İlimler",
+         "Mimarlık",
+         "İç Mimarlık",
+         "Peyzaj Mimarlığı",
+         "Şehir ve Bölge Planlama",
+         "Fizik",
+         "Kimya",
+         "Biyoloji",
+         "Moleküler Biyoloji ve Genetik",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Makine Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Harita Mühendisliği",
+         "Geomatik Mühendisliği",
+         "Çevre Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Fizik Mühendisliği",
+         "Tekstil Mühendisliği",
+         "Uçak Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Orman Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Özel Eğitim Öğretmenliği",
+         "İç Mimari"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Uluslararası İşletmecilik ve Ticaret",
+         "Uluslararası İşletme",
+         "Çalışma Ekonomisi",
+         "İş İdaresi",
+         "Yönetim Bilimi ve Bilişim Sistemleri",
+         "İşletme Bilgi Yönetimi",
+         "İşletme Enformatiği",
+         "Bankacılık",
+         "Uluslararası Ticaret ve Finans",
+         "Küresel ve Uluslararası İlişkiler / Küresel Siyaset ve Uluslararası İlişkiler",
+         "Uluslararası İlişkiler ve Avrupa Birliği",
+         "Uluslararası İlişkiler ve Avrupa Çalışmaları",
+         "Uluslararası İlişkiler ve Deniz Güvenliği"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İşletme Uluslararası Ticaret ve İşletmecilik Bankacılık Finans Uluslararası İşletmecilik Çalışma Ekonomisi ve Endüstri İlişkileri Yönetim Bilişim Sistemleri Finans ve Bankacılık Uluslararası Ticaret ve Finansman Uluslararası İlişkiler Siyaset Bilimi ve Uluslararası İlişkiler Uluslararası İşletmecilik ve Ticaret Uluslararası İşletme Çalışma Ekonomisi İş İdaresi Yönetim Bilimi ve Bilişim Sistemleri İşletme Bilgi Yönetimi İşletme Enformatiği Bankacılık Uluslararası Ticaret ve Finans Küresel ve Uluslararası İlişkiler Küresel Siyaset ve Uluslararası İlişkiler Uluslararası İlişkiler ve Avrupa Birliği Uluslararası İlişkiler ve Avrupa Çalışmaları Uluslararası İlişkiler ve Deniz Güvenliği"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
  "okuyucu_read_at": "2026-12-20T21:02:40Z",

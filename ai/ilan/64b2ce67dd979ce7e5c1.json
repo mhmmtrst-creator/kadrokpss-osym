@@ -4,7 +4,7 @@
  "institution": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
  "title": "ÖĞRETİM ÜYESİ ALIMI İLANI",
  "range": "23 Aralık - 6 Ocak",
- "read_at": "2026-12-25T16:35:09Z",
+ "read_at": "2026-12-26T05:49:10Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -3746,7 +3746,7 @@
   "notes": "İlanda toplam kadro sayısı yazmıyor (declared_total 0); tabloda 113 satır var ve her satırın ADET değeri 1'dir (DRC sütunu kadro derecesi olarak alındı). Başvuru süresi için tarih yazılmamış, yalnızca 'Resmî Gazete'de yayım tarihinden itibaren 15 gün' deniyor; bu yüzden başvuru başlangıç/bitiş tarihleri, bitiş saati, ön değerlendirme, sınav ve sonuç tarihleri boş bırakıldı. ALES, yabancı dil puanı ve yaş sınırı belirtilmemiştir. Satır 2 Meslek Yüksekokulu olduğu için vocational true. Doçent kadrolarında doçentlik alanı, uzman/yan dal uzmanlığı ve doktora alanları fields içine yazıldı; 'konusunda çalışması olmak' ifadeleri yalnızca conditions içinde bırakıldı.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-23T06:48:25Z",
+  "read_at": "2026-12-26T05:49:10Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -4075,6 +4075,23 @@
         ],
         "ek": "DOCENTLIK"
        }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Psikiyatri",
+         "Psikiyatri Anabilim Dalı",
+         "Psikiyatri Anabilim Dalı/Psikiyatri Ana Bilim Dalı/Psikiyatri Bilim Dalı/Psikiyatri ABD/Psikiyatri Bölümü/Psikiyatri Lisans/Psikiyatri Yüksek Lisans/Psikiyatri Doktora"
+        ],
+        "ek": "DOCENTLIK"
+       }
       ]
      ]
     },
@@ -4225,6 +4242,23 @@
         ],
         "ek": "DOCENTLIK"
        }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Oftalmoloji",
+         "Oftalmoloji Anabilim Dalı",
+         "Oftalmoloji Anabilim Dalı/Oftalmoloji Ana Bilim Dalı/Oftalmoloji Bilim Dalı/Oftalmoloji ABD/Oftalmoloji Bölümü/Oftalmoloji Lisans/Oftalmoloji Yüksek Lisans/Oftalmoloji Doktora"
+        ],
+        "ek": "DOCENTLIK"
+       }
       ]
      ]
     },
@@ -4249,6 +4283,23 @@
         "alan": "akademik_alan",
         "degerler": [
          "İç Hastalıkları"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Dahiliye",
+         "Dahiliye Anabilim Dalı",
+         "Dahiliye Anabilim Dalı/Dahiliye Ana Bilim Dalı/Dahiliye Bilim Dalı/Dahiliye ABD/Dahiliye Bölümü/Dahiliye Lisans/Dahiliye Yüksek Lisans/Dahiliye Doktora"
         ],
         "ek": "DOCENTLIK"
        }
@@ -4281,6 +4332,23 @@
         "alan": "akademik_alan",
         "degerler": [
          "Kadın Hastalıkları ve Doğum"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kadın Doğum",
+         "Kadın Doğum Anabilim Dalı",
+         "Kadın Doğum Anabilim Dalı/Kadın Doğum Ana Bilim Dalı/Kadın Doğum Bilim Dalı/Kadın Doğum ABD/Kadın Doğum Bölümü/Kadın Doğum Lisans/Kadın Doğum Yüksek Lisans/Kadın Doğum Doktora"
         ],
         "ek": "DOCENTLIK"
        }
@@ -4394,6 +4462,23 @@
         "alan": "akademik_alan",
         "degerler": [
          "Çocuk Cerrahisi"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Pediatrik Cerrahi",
+         "Pediatrik Cerrahi Anabilim Dalı",
+         "Pediatrik Cerrahi Anabilim Dalı/Pediatrik Cerrahi Ana Bilim Dalı/Pediatrik Cerrahi Bilim Dalı/Pediatrik Cerrahi ABD/Pediatrik Cerrahi Bölümü/Pediatrik Cerrahi Lisans/Pediatrik Cerrahi Yüksek Lisans/Pediatrik Cerrahi Doktora"
         ],
         "ek": "DOCENTLIK"
        }
@@ -4513,6 +4598,23 @@
         ],
         "ek": "DOCENTLIK"
        }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Pediatri",
+         "Pediatri Anabilim Dalı",
+         "Pediatri Anabilim Dalı/Pediatri Ana Bilim Dalı/Pediatri Bilim Dalı/Pediatri ABD/Pediatri Bölümü/Pediatri Lisans/Pediatri Yüksek Lisans/Pediatri Doktora"
+        ],
+        "ek": "DOCENTLIK"
+       }
       ]
      ]
     },
@@ -4544,6 +4646,33 @@
          "Fiziksel Tıp ve Rehabilitasyon"
         ],
         "ek": "DOCENTLIK"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Fizik Tedavi ve Rehabilitasyon",
+         "Fizik Tedavi ve Rehabilitasyon Anabilim Dalı",
+         "Fizik Tedavi ve Rehabilitasyon Anabilim Dalı/Fizik Tedavi ve Rehabilitasyon Ana Bilim Dalı/Fizik Tedavi ve Rehabilitasyon Bilim Dalı/Fizik Tedavi ve Rehabilitasyon ABD",
+         "Fizik Tedavi ve Rehabilitasyon Bölümü/Fizik Tedavi ve Rehabilitasyon Lisans/Fizik Tedavi ve Rehabilitasyon Yüksek Lisans/Fizik Tedavi ve Rehabilitasyon Doktora"
+        ],
+        "ek": "DOCENTLIK"
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Tıp",
+         "Tıp Doktorluğu",
+         "Tıp Anabilim Dalı/Tıp Ana Bilim Dalı/Tıp Bilim Dalı/Tıp ABD/Tıp Bölümü/Tıp Lisans/Tıp Yüksek Lisans/Tıp Doktora",
+         "Tıp Doktorluğu Anabilim Dalı/Tıp Doktorluğu Ana Bilim Dalı/Tıp Doktorluğu Bilim Dalı/Tıp Doktorluğu ABD/Tıp Doktorluğu Bölümü/Tıp Doktorluğu Lisans/Tıp Doktorluğu Yüksek Lisans/Tıp Doktorluğu Doktora"
+        ]
        }
       ]
      ]
@@ -4619,6 +4748,40 @@
         ],
         "ek": "DOCENTLIK"
        }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Nöroşirürji",
+         "Nöroşirürji Anabilim Dalı",
+         "Nöroşirürji Anabilim Dalı/Nöroşirürji Ana Bilim Dalı/Nöroşirürji Bilim Dalı/Nöroşirürji ABD/Nöroşirürji Bölümü/Nöroşirürji Lisans/Nöroşirürji Yüksek Lisans/Nöroşirürji Doktora"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Nöroşirurji",
+         "Nöroşirurji Anabilim Dalı",
+         "Nöroşirurji Anabilim Dalı/Nöroşirurji Ana Bilim Dalı/Nöroşirurji Bilim Dalı/Nöroşirurji ABD/Nöroşirurji Bölümü/Nöroşirurji Lisans/Nöroşirurji Yüksek Lisans/Nöroşirurji Doktora"
+        ],
+        "ek": "DOCENTLIK"
+       }
       ]
      ]
     },
@@ -4690,6 +4853,23 @@
         "alan": "akademik_alan",
         "degerler": [
          "İç Hastalıkları"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Dahiliye",
+         "Dahiliye Anabilim Dalı",
+         "Dahiliye Anabilim Dalı/Dahiliye Ana Bilim Dalı/Dahiliye Bilim Dalı/Dahiliye ABD/Dahiliye Bölümü/Dahiliye Lisans/Dahiliye Yüksek Lisans/Dahiliye Doktora"
         ],
         "ek": "DOKTORA"
        }
@@ -4951,6 +5131,40 @@
         ],
         "ek": "DOCENTLIK"
        }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kulak Burun Boğaz",
+         "Kulak Burun Boğaz Anabilim Dalı",
+         "Kulak Burun Boğaz Anabilim Dalı/Kulak Burun Boğaz Ana Bilim Dalı/Kulak Burun Boğaz Bilim Dalı/Kulak Burun Boğaz ABD/Kulak Burun Boğaz Bölümü/Kulak Burun Boğaz Lisans/Kulak Burun Boğaz Yüksek Lisans/Kulak Burun Boğaz Doktora"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "KBB",
+         "KBB Anabilim Dalı",
+         "KBB Anabilim Dalı/KBB Ana Bilim Dalı/KBB Bilim Dalı/KBB ABD/KBB Bölümü/KBB Lisans/KBB Yüksek Lisans/KBB Doktora"
+        ],
+        "ek": "DOCENTLIK"
+       }
       ]
      ]
     },
@@ -5033,7 +5247,7 @@
        {
         "alan": "akademik_alan",
         "degerler": [
-         "İç Hastalıkları (Hematoloji)"
+         "İç Hastalıkları Hematoloji"
         ],
         "ek": "DOCENTLIK"
        }
@@ -5178,6 +5392,23 @@
         "alan": "akademik_alan",
         "degerler": [
          "Radyoloji"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Radyodiagnostik",
+         "Radyodiagnostik Anabilim Dalı",
+         "Radyodiagnostik Anabilim Dalı/Radyodiagnostik Ana Bilim Dalı/Radyodiagnostik Bilim Dalı/Radyodiagnostik ABD/Radyodiagnostik Bölümü/Radyodiagnostik Lisans/Radyodiagnostik Yüksek Lisans/Radyodiagnostik Doktora"
         ],
         "ek": "DOCENTLIK"
        }
@@ -5788,6 +6019,23 @@
         ],
         "ek": "DOKTORA"
        }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Oftalmoloji",
+         "Oftalmoloji Anabilim Dalı",
+         "Oftalmoloji Anabilim Dalı/Oftalmoloji Ana Bilim Dalı/Oftalmoloji Bilim Dalı/Oftalmoloji ABD/Oftalmoloji Bölümü/Oftalmoloji Lisans/Oftalmoloji Yüksek Lisans/Oftalmoloji Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
       ]
      ]
     },
@@ -5879,6 +6127,40 @@
         "alan": "akademik_alan",
         "degerler": [
          "Kulak Burun Boğaz Hastalıkları"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kulak Burun Boğaz",
+         "Kulak Burun Boğaz Anabilim Dalı",
+         "Kulak Burun Boğaz Anabilim Dalı/Kulak Burun Boğaz Ana Bilim Dalı/Kulak Burun Boğaz Bilim Dalı/Kulak Burun Boğaz ABD/Kulak Burun Boğaz Bölümü/Kulak Burun Boğaz Lisans/Kulak Burun Boğaz Yüksek Lisans/Kulak Burun Boğaz Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "KBB",
+         "KBB Anabilim Dalı",
+         "KBB Anabilim Dalı/KBB Ana Bilim Dalı/KBB Bilim Dalı/KBB ABD/KBB Bölümü/KBB Lisans/KBB Yüksek Lisans/KBB Doktora"
         ],
         "ek": "DOKTORA"
        }
