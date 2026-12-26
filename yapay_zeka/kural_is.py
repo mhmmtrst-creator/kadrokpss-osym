@@ -16,6 +16,7 @@ import json
 import time
 
 import duzeltme
+import ikiz
 import kural
 import okuyucu
 import sinama
@@ -65,8 +66,9 @@ def posts(rec: dict) -> list:
 
 
 def stripped(rec: dict) -> dict:
-    """Okumanın kuralsız, düzeltmesiz hali (kopya)."""
+    """Okumanın kuralsız, düzeltmesiz, bölünmemiş hali (kopya)."""
     rec = json.loads(json.dumps(rec))
+    ikiz.undone(rec)        # satırlar yerine dönsün ki düzeltmenin satır sıraları tutsun
     duzeltme.undone(rec)
     for box in (rec["result"], rec.get("akademik") or {}):
         box.pop("kurallar", None)
@@ -90,7 +92,7 @@ def why_not(rec: dict | None, lid: str, s: dict) -> str:
         return "başvurusu bitmiş"
     if any(lid in p["ids"] for p in s["pending"]):
         return "sırada"
-    print_ = kural.fingerprint(rec)
+    print_ = kural.fingerprint(stripped(rec))      # ikizinden ayrılan okuma eksik satırlarıyla yeniden (paralı) okutulmasın
     a = answer(lid)
     if a and a.get("imza") == print_:
         return "kuralları var"
@@ -111,7 +113,7 @@ def submit(client, listings: list, metas: dict, s: dict, dry: bool = False) -> l
     o.open(okuyucu.BASE, timeout=60).read()  # oturum çerezi
     requests, prints = [], {}
     for l in todo[:PER_RUN]:
-        rec = okuyucu.stored(l["id"])
+        rec = stripped(okuyucu.stored(l["id"]))
         time.sleep(PAUSE)
         try:
             content = kural.documents(o, l, metas.get(l["id"]) or {})
@@ -167,13 +169,16 @@ def collect(client, s: dict) -> int:
     return got
 
 
-def bound(rec: dict, a: dict | None, d=None, table: dict = None, fixes: list = ()) -> tuple:
+def bound(rec: dict, a: dict | None, d=None, table: dict = None, fixes: list = (), twin: tuple = None) -> tuple:
     """(okumanın olması gereken hali, uyarılar). Yanıt yoksa ya da başka bir kadro listesi içinse kuralsız hali.
     fixes: ilanın düzeltmeleri, [(kimlik, kuralsız okuma, yanıt, satırlar)] (duzeltme.pairs).
+    twin: aynı belgeyle açılmış ikizi varsa (ikizleri, kendi satırları) (ikiz.pairs).
     Elle yazılmış okuma ("korunsun") yalnız elle yazılmış yanıtla ("elle") kural alır."""
     bare = stripped(rec)
-    if not kural.KURAL or not a or rec.get("korunsun") and not a.get("elle") or a.get("imza") != kural.fingerprint(bare):
+    if not kural.KURAL:
         return bare, []
+    if not a or rec.get("korunsun") and not a.get("elle") or a.get("imza") != kural.fingerprint(bare):
+        return (ikiz.split(bare, None, *twin)[0] if twin else bare), []
     said, apart = a["yanit"], []
     for lid, fix, b, hit in fixes:
         if b and b.get("imza") == kural.fingerprint(fix):
@@ -181,6 +186,8 @@ def bound(rec: dict, a: dict | None, d=None, table: dict = None, fixes: list = (
                 bare, said = duzeltme.merged(bare, said, lid, fix, b["yanit"], hit)
             except (ValueError, KeyError, TypeError, IndexError) as e:      # düzeltme bağlanamasa da ilan kendi kurallarını alır
                 apart.append(f"düzeltme ilanı {lid[:8]} bağlanmadı: {e}"[:200])
+    if twin:
+        bare, said = ikiz.split(bare, said, *twin)
     clean, w1 = kural.check(said, len(posts(bare)))
     new, w2 = kural.compiled(bare, clean, d, table)
     new = kural.typed_names(new)
@@ -205,9 +212,13 @@ def bind(d=None, table: dict = None, dry: bool = False, tested: dict = None, unt
         fixes = duzeltme.pairs(bare)
     except Exception as e:  # noqa: BLE001 - düzeltmeler bağlanamasa da ilanlar kendi kurallarını alır
         fixes, told["duzeltme"] = {}, [f"{type(e).__name__}: {e}"[:200]]
+    try:
+        twins = ikiz.pairs(bare)
+    except Exception as e:  # noqa: BLE001 - ikizler ayrılamasa da ilanlar kendi kurallarını alır
+        twins, told["ikiz"] = {}, [f"{type(e).__name__}: {e}"[:200]]
     for f, (rec, _) in recs.items():
         try:
-            new, warn = bound(rec, answer(f.stem), d, table, [(lid, bare[lid], answer(lid), hit) for lid, hit in fixes.get(f.stem, [])])
+            new, warn = bound(rec, answer(f.stem), d, table, [(lid, bare[lid], answer(lid), hit) for lid, hit in fixes.get(f.stem, [])], twins.get(f.stem))
             # Kurallarla birlikte tanık da geldi ya da gitti: cümle çevirisi (kalip.py 11-13) aynı yazımda yenilenir, telefon okumayı bir kez indirir.
             new = d and sozluk.translate(new, d) or new
             if tested is not None and rec.get("id") == f.stem:

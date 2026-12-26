@@ -7,6 +7,7 @@ from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import fakulte  # noqa: E402
 import kural  # noqa: E402
 import sozluk  # noqa: E402
 
@@ -430,6 +431,12 @@ class Guard(unittest.TestCase):
     """İki okuma ayrılıyorsa ya da ikincisi bir şartı atladıysa kadro kuralsız kalır ve ayrılık yazılır."""
     LISE = s(1, [m("ogrenim", "LISANS")], baslik="ogrenim")
 
+    def setUp(self):
+        # Öğretim üyesi kadrosunun son adımı Faculty sınıfında denenir; buradaki akademik testler ondan önceki adımlara bakar.
+        before = mock.patch.object(kural.Compiler, "faculty", staticmethod(lambda rules, post: rules))
+        before.start()
+        self.addCleanup(before.stop)
+
     def apart(self, *sartlar, **k):
         rec = {"result": {"positions": [post(**k)]}}
         clean, _ = kural.check(raw(self.LISE, *sartlar), 1)
@@ -737,7 +744,7 @@ class Guard(unittest.TestCase):
         """Hacettepe, TÜBİTAK, Orman bilişim kadroları, 2026-12-25: belge 20, iş alanı 10 düşüyor; beceriler 5 daha düşerse 65 "Az Uygun" olur."""
         skill = [s(1, sinif="kontrol", baslik="ozel", metin="Linux bilmek."), s(2, sinif="kontrol", baslik="belge", metin="İki dil bildiğini belgelemek.")]
         years = s(3, [m("deneyim", "Yazılım geliştirme", en_az=1080, isler=["bilisim"])], baslik="deneyim", metin="Üç yıl yazılım.")
-        paper = s(4, [m("belge", "CCNA sertifikası")], baslik="belge", metin="CCNA.")
+        paper = s(4, [m("belge", "Proje Yönetimi sertifikası")], baslik="belge", metin="Proje yönetimi.")
         rules, _ = out(years, paper, *skill)
         self.assertEqual(["karsilastir"] * 4, [r["sinif"] for r in rules])
         self.assertEqual([["deneyim"]] * 2, [[k["alan"] for w in r["yollar"] for k in w] for r in rules[2:]])
@@ -839,6 +846,177 @@ class Guard(unittest.TestCase):
         turned = {"result": {"positions": rec["result"]["positions"][::-1]}}
         self.assertEqual(kural.fingerprint(rec), kural.fingerprint(json.loads(json.dumps(rec))))
         self.assertNotEqual(kural.fingerprint(rec), kural.fingerprint(turned))
+
+
+class Faculty(unittest.TestCase):
+    """Öğretim üyesi kadrosunun derecesi ve alanı (Compiler.faculty), 2026-12-26: Konya Teknik a155121d ve Hacı Bayram 5b55f376."""
+    DOKTOR = {"alan": "egitim", "degerler": ["DOKTORA"], "her": True}
+    HELD = [[DOKTOR, {"alan": "akademik_derece", "degerler": ["LISANS", "TEZSIZ_YUKSEK_LISANS"]}]]
+
+    def rules(self, rank, *sartlar, **row):
+        rec = {"institution": "KONYA TEKNİK ÜNİVERSİTESİ", "result": {"positions": []}, "akademik": {"rows": [{"rank": rank, "fields": ["Fizik"], **row}]}}
+        done, _ = kural.compiled(rec, kural.check(raw(*sartlar), 1)[0], D, TABLE)
+        ak = done["akademik"]
+        return [ak["kurallar"]["sartlar"][i] for i in ak["rows"][0]["kural"]]
+
+    @staticmethod
+    def field(degree, *names, metin="Fizik alanında doktora yapmış olmak."):
+        return s(1, [m("akademik_derece", degree), m("akademik_alan", *(names or ("Fizik",)), ek="DOKTORA")], baslik="akademik", metin=metin)
+
+    def test_the_field_the_reading_names_is_left_to_the_phone(self):
+        """Lisansı Fizik, doktorası Elektronik olan aday "Fizik alanında doktora" isteyen kadroda "Tam Uygun" çıkıyordu: telefon kuraldaki alanı
+        lisans bölümüyle birlikte arar, kendi alan satırında ise yalnız akademik alanlara bakar."""
+        for rank, degree in (("DR_OGR_UYESI", "DOKTORA"), ("DOCENT", "DOCENTLIK"), ("PROFESOR", "DOCENTLIK")):
+            got = self.rules(rank, self.field(degree))
+            self.assertEqual({"baslik": "akademik", "metin": "Fizik alanında doktora yapmış olmak.", "sinif": "kontrol"}, got[0])
+            self.assertEqual([{"baslik": "akademik", "metin": kural.KANUN_DERECE[rank], "sinif": "karsilastir", "yollar": self.HELD}], got[1:])
+
+    def test_a_field_the_phone_cannot_find_itself_stays_in_the_rule(self):
+        """Adı başka yazılmış alan, birden çok alan sorusu ve lisans bölümü de isteyen satır: telefonun kendi satırı onlara yetmez."""
+        named = lambda got: [x["degerler"] for r in got for w in r.get("yollar") or [] for x in w if x["alan"] == "akademik_alan"]
+        self.assertTrue(named(self.rules("DOCENT", self.field("DOCENTLIK", "Katıhal Fiziği"))))
+        self.assertTrue(named(self.rules("DOCENT", self.field("DOCENTLIK"), fields=["Fizik", "Kimya"])))
+        self.assertTrue(named(self.rules("DOCENT", self.field("DOCENTLIK"), fields=[])))
+        self.assertTrue(named(self.rules("DOCENT", self.field("DOCENTLIK"), s(2, [m("bolum", "Fizik")], baslik="ogrenim"))))
+        two = s(2, [m("akademik_derece", "DOKTORA"), m("akademik_alan", "Kimya", ek="DOKTORA")], baslik="akademik")
+        self.assertTrue(named(self.rules("DOCENT", self.field("DOCENTLIK"), two)))
+
+    def test_the_degree_of_the_law_is_not_asked_twice(self):
+        """Akademik derecesini yazmamış, genel profilinde "Doktora" yazan aday profesör ve doçent kadrosunda "Uygun Değil", yüksek lisans
+        mezunu ise "Kısmen" görüyordu. Kanunun derecesini telefon kendi satırında sorar; kural yalnız doktoranın altını eler."""
+        got = self.rules("DOCENT", self.field("DOCENTLIK", "Katıhal Fiziği"))
+        self.assertEqual([["akademik_alan", "egitim"]], [[x["alan"] for x in w] for w in got[0]["yollar"]])
+        self.assertEqual(self.DOKTOR, got[0]["yollar"][0][1])
+        self.assertEqual(1, len(got))       # doktorayı zaten soran kuralın yanına bir daha yazılmaz
+        only = self.rules("PROFESOR", s(1, [m("akademik_derece", "DOCENTLIK")], baslik="akademik", metin="Doçent unvanı almış olmak."))
+        self.assertEqual([("akademik", self.HELD)], [(r["baslik"], r["yollar"]) for r in only])
+        # Kanunun istemediği unvan (doktor öğretim üyesi kadrosunda doçentlik) ilanın kendi şartıdır, kuralda kalır.
+        extra = self.rules("DR_OGR_UYESI", s(1, [m("akademik_derece", "DOCENTLIK")], baslik="akademik"))
+        self.assertEqual(["DOCENTLIK"], extra[0]["yollar"][0][0]["degerler"])
+        self.assertEqual(self.HELD, extra[1]["yollar"])
+
+    def test_at_least_a_graduate_is_no_question_for_a_doctor(self):
+        """a155121d: ilanda olmayan "En az lisans mezunu olmak, bölüm sınırı yok" telefonda "Alan: Uygun" görünüyordu."""
+        school = s(2, [m("ogrenim", "LISANS")], baslik="ogrenim", metin="En az lisans mezunu olmak.")
+        self.assertEqual("bilgi", next(r for r in self.rules("DOCENT", self.field("DOCENTLIK"), school) if r["metin"] == school["metin"])["sinif"])
+        asked = s(2, [m("ogrenim", "LISANS"), m("bolum", "Kimya")], baslik="ogrenim", metin="Kimya lisans mezunu olmak.")
+        self.assertEqual("karsilastir", next(r for r in self.rules("DOCENT", self.field("DOCENTLIK"), asked) if r["metin"] == asked["metin"])["sinif"])
+
+    def test_a_specialist_who_wrote_a_masters_is_asked_not_refused(self):
+        """Tıpta uzmanlık doktora yerine geçer ve genel profilde seçeneği yoktur: uzman hekim "Yüksek lisans" yazmış olabilir. Lise ve ön lisans
+        mezunu yine elenir (ikinci göz, 2026-12-26)."""
+        degree = {"alan": "akademik_derece", "degerler": ["DOKTORA"]}
+        soft = [[{"alan": "egitim", "degerler": ["LISANS"], "her": True}, degree]]
+        for row in ({"faculty": "Tıp Fakültesi"}, {"faculty": "Ankara Şehir SUAM"}, {"faculty": "DİŞ HEKİMLİĞİ FAKÜLTESİ"}, {"department": "Kalp ve Damar Cerrahisi"}, {"faculty": "Devlet Konservatuvarı"}):
+            self.assertEqual(soft, self.rules("DOCENT", self.field("DOCENTLIK"), **row)[1]["yollar"], row)
+        for metin in ("Fizik alanında tıpta uzmanlık yapmış olmak.", "Fizik uzmanı olmak.", "Fizik alanında sanatta yeterlik yapmış olmak."):
+            self.assertEqual(soft, self.rules("DR_OGR_UYESI", self.field("DOKTORA", metin=metin))[1]["yollar"], metin)
+        got = self.rules("DOCENT", self.field("DOCENTLIK", "Katıhal Fiziği"), faculty="Tıp Fakültesi")
+        self.assertEqual(degree, got[0]["yollar"][0][1])
+        self.assertEqual(soft, got[1]["yollar"])
+        for row in ({"faculty": "Mühendislik Fakültesi"}, {"faculty": "Fen Fakültesi", "department": "Fizik"}, {}):
+            self.assertEqual(self.HELD, self.rules("DOCENT", self.field("DOCENTLIK", metin="Uzmanlık alanı Fizik olmak."), **row)[1]["yollar"], row)
+        # Kanunun her kadroya yazılan sözü ve başka bir belge o kadroyu uzman kadrosu yapmaz (5b55f376 iktisat satırları, 90dd5562).
+        for metin in ("Doktora veya sanatta yeterlik derecesine sahip olmak.", "Doktora, tıpta uzmanlık ya da sanatta yeterlik derecesine sahip olmak gerekir."):
+            got = self.rules("DR_OGR_UYESI", self.field("DOKTORA"), s(2, [m("akademik_derece", "DOKTORA", "TIPTA_UZMANLIK", "SANATTA_YETERLIK")], baslik="akademik", metin=metin))
+            self.assertEqual([self.HELD], [r["yollar"] for r in got if r["metin"] == metin])
+        got = self.rules("DR_OGR_UYESI", self.field("DOKTORA"), s(2, sinif="kontrol", baslik="belge", metin="En az (C) sınıfı İş Güvenliği Uzmanlığı Belgesine sahip olmak."))
+        self.assertIn(self.HELD, [r.get("yollar") for r in got])
+
+    def test_the_number_of_the_post_in_the_announcement(self):
+        """Telefon satırın sırasını "Kod: 1" diye gösteriyor; Konya'nın aynı kadrosu ilanda 2026-23 numaralı."""
+        head = "Resmî ilandaki kadro numarası: "
+        said = lambda no, **k: [r["metin"] for r in self.rules("DOCENT", self.field("DOCENTLIK"), no=no, **k) if r["metin"].startswith(head)]
+        self.assertEqual([head + "2026-23"], said(" 2026-23 "))
+        self.assertTrue(self.rules("DOCENT", self.field("DOCENTLIK"), no="16")[0]["metin"].startswith(head))        # ilk satır
+        for no in ("1", "", None):
+            self.assertEqual([], said(no))
+
+    def test_other_staff_keeps_its_rules(self):
+        """Öğretim ve araştırma görevlisi: dereceyi ilan kendisi koyar, hiçbir şart değişmez."""
+        for rank in ("OGRETIM_GOREVLISI", "ARASTIRMA_GOREVLISI"):
+            got = self.rules(rank, s(1, [m("akademik_derece", "TEZLI_YUKSEK_LISANS"), m("akademik_alan", "Fizik", ek="YUKSEK_LISANS")], baslik="akademik"))
+            self.assertEqual([["akademik_derece", "akademik_alan"]], [[x["alan"] for x in w] for r in got for w in r["yollar"]])
+
+    def test_the_five_years_written_as_experience(self):
+        """5b55f376 ve aa83f59a: "alanında en az beş yıl çalışmış olmak" kanunun şartıdır, telefon her profesör kadrosunda kendisi sorar. İki kez
+        sorulunca her şartı sağlayan aday %75'te kalıyordu."""
+        def years(rank, metin, sinif="karsilastir"):
+            ways = [[m("deneyim", "Çalışma", en_az=1800, isler=["egitim"])]] if sinif == "karsilastir" else []
+            return next(r["sinif"] for r in self.rules(rank, self.field("DOCENTLIK"), s(2, *ways, sinif=sinif, baslik="deneyim", metin=metin)) if r["metin"] == metin)
+        for metin in ("Alanında en az beş yıl çalışmış olmak.", "Başvurulan kadroyla ilgili bilim alanında en az 5 yıl çalışmış olmak."):
+            self.assertEqual("bilgi", years("PROFESOR", metin))
+            self.assertEqual("karsilastir", years("DOCENT", metin))
+        self.assertEqual("bilgi", years("PROFESOR", "Beş yıllık çalışmanın doçent ünvanı alındıktan sonra ve doçentlik alanında geçmiş olması gerekir.", "kontrol"))
+        for metin in ("Alanında en az 5 yıl ders verme tecrübesi olmak.", "Alanında en az beş yıl ders vermiş ve çalışmış olmak.", "Yurt dışında en az 2 yıl çalışmış olmak."):
+            self.assertEqual("karsilastir", years("PROFESOR", metin))
+
+
+class FourFaculties(unittest.TestCase):
+    """"Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler fakültelerinden mezun olmak" (Hazine, İçişleri, Vakıflar …), 2026-12-26."""
+    FOUR = ["Siyasal Bilgiler Fakültesi", "İktisat Fakültesi", "İşletme Fakültesi", "İktisadî ve İdarî Bilimler Fakültesi"]
+
+    def ways(self, *names, **k):
+        return one([m("ogrenim", "LISANS"), m("bolum", *names, **k)], baslik="ogrenim")["yollar"]
+
+    def test_the_programs_of_these_faculties_are_named(self):
+        """Telefon yerini bilmediği bölümü reddetmez: Piyano mezunu da "Kısmen Uygun" görüyordu."""
+        first, second, third = self.ways("Hukuk", *self.FOUR)
+        self.assertEqual(["Hukuk", *self.FOUR], first[0]["bolum"])
+        self.assertEqual(["Hukuk", *fakulte.KESIN], first[1]["bolum"])
+        self.assertEqual([fakulte.AYRI], [x["bolum"] for x in second])
+        self.assertEqual([fakulte.DEGISEN, ["İşletme Fakültesi"]], [x["bolum"] for x in third])
+        self.assertEqual({("LISANS",)}, {tuple(x["degerler"]) for w in (first, second, third) for x in w})
+        self.assertEqual(3, len(self.ways("Siyasal Bilgiler Fakültesi", "İktisadi ve İdari Bilimler Fakültesi")))
+
+    def test_any_other_faculty_leaves_the_condition_as_it_is(self):
+        for names in ([*self.FOUR, "Sosyal ve Beşerî Bilimler Fakültesi"], ["İktisat Fakültesi", "İşletme Fakültesi"], ["İktisadi ve İdari Bilimler Fakültesi"], ["İktisat", "İşletme"],
+                      [*self.FOUR, "Bankacılık Yüksekokulu"]):
+            self.assertEqual(names, self.ways(*names)[0][0]["bolum"], names)
+            self.assertEqual(1, len(self.ways(*names)[0]), names)
+
+    def test_the_lists(self):
+        """Adlar telefonun bölüm listesindeki yazımla; hiçbiri iki listede değil."""
+        known = json.loads((Path(kural.__file__).parent / "sozluk" / "telefon-sozlugu.json").read_text(encoding="utf-8"))["bolumler"]["LISANS"]
+        every = fakulte.KESIN + fakulte.AYRI + fakulte.DEGISEN
+        self.assertEqual(len(every), len(set(every)))
+        self.assertEqual([], [n for n in every if n not in known])
+
+
+class ExtraDocuments(unittest.TestCase):
+    """Uygulama güncellenmeden eklenen belgeler (sozluk-ek.json)."""
+    LIST = [{"id": "klinik_psikolog", "ad": "Klinik Psikolog Tescil Belgesi", "anahtar": ["klinik psikolog olarak tescil"]}, {"id": "cisco", "ad": "Cisco Ağ Sertifikası (CCNA / CCNP)", "anahtar": ["CCNA", "CCNP"]},
+            {"id": "enerji_yoneticisi", "ad": "Enerji Yöneticisi Sertifikası", "anahtar": ["enerji yöneticisi"]}]
+
+    def test_a_document_of_the_extra_list_is_compared(self):
+        """0f14ecee: "Klinik Psikolog tescil belgesi" profilde seçilebiliyordu, ama kural onu tanımadığı için belgesi olan da "Kısmen" görüyordu."""
+        ids = lambda *names: [kural.extra_ids(n, list(names), self.LIST) for n in names]
+        self.assertEqual([["klinik_psikolog"]], ids("Sağlık Bakanlığı Klinik Psikolog tescil belgesi"))
+        self.assertEqual([["klinik_psikolog"]], ids("Klinik Psikolog olarak tescil edildiğini gösteren belge"))
+        self.assertEqual([["enerji_yoneticisi"], []], ids("Enerji yöneticisi eğitimi belgesi", "Proje yönetimi eğitimi belgesi"))
+        self.assertEqual([[]], ids("Psikolog kimlik belgesi"))
+
+    def test_a_document_with_several_kinds_is_asked(self):
+        """"Cisco Ağ Sertifikası" CCNA da olabilir: CCNP isteyen kadroda kesin uygun denmez, ikisini de sayan kadroda denir."""
+        ids = lambda *names: [kural.extra_ids(n, list(names), self.LIST) for n in names]
+        self.assertEqual([["cisco?"]], ids("CCNP Security sertifikası"))
+        self.assertEqual([["cisco"], ["cisco"]], ids("CCNA sertifikası", "CCNP sertifikası"))
+
+    def test_the_short_name_finds_a_document_typed_by_hand(self):
+        """Belgesini "Klinik Psikolog Belgesi" diye elle yazan aday ilanın uzun adıyla eşleşmiyordu."""
+        short = lambda ids, names=(): kural.short_names(ids, list(names), self.LIST + [{"id": "pilot", "ad": "Pilot Lisansı (CPL / PPL)"}])
+        self.assertEqual([("Klinik Psikolog", "klinik_psikolog")], short([["klinik_psikolog"]], ["Sağlık Bakanlığı Klinik Psikolog tescil belgesi"]))
+        self.assertEqual([("Enerji Yöneticisi", "enerji_yoneticisi")], short([[], ["enerji_yoneticisi"]]))
+        self.assertEqual([], short([["pilot"], ["cisco?"], []]))
+        self.assertEqual([], short([["enerji_yoneticisi"]], ["enerji yöneticisi"]))
+
+    def test_the_list_that_is_live(self):
+        """Depodaki liste okunuyor, her belgenin adı kendisini buluyor; dosya yoksa ya da bozuksa iş durmaz."""
+        live = kural.extra_certs()
+        self.assertTrue(live)
+        for b in live:
+            self.assertIn(b["id"], [x.rstrip("?") for x in kural.extra_ids(b["ad"], [b["ad"]], live)])
+        self.assertEqual([], kural.extra_certs(Path("/yok/sozluk-ek.json")))
 
 
 class SecondReading(unittest.TestCase):

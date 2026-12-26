@@ -24,7 +24,9 @@ import functools
 import hashlib
 import json
 import re
+from pathlib import Path
 
+import fakulte
 import kalip
 import okuyucu
 
@@ -387,6 +389,42 @@ def narrower(text: str, jobs: list) -> bool:
     return bool(choices) and not any(all(any(t.startswith(w) or w.startswith(t) and len(t) >= 4 for w in words) for t in c) for c in choices)
 
 
+EK_SOZLUK = Path(__file__).resolve().parent.parent / "sozluk-ek.json"
+
+
+def extra_certs(path: Path = None) -> list:
+    """Uygulama güncellenmeden eklenen belgeler (sozluk-ek.json; telefonda ExtraVocab). Dosya yoksa boş."""
+    try:
+        found = json.loads((path or EK_SOZLUK).read_text(encoding="utf-8")).get("belgeler")
+    except (OSError, ValueError, AttributeError):
+        return []
+    return [b for b in found or [] if isinstance(b, dict) and b.get("id") and b.get("ad")]
+
+
+def extra_ids(name: str, names: list, certs: list) -> list:
+    """Belge adının ek listedeki kimlikleri: anahtar sözü geçen ya da adının her sözünü taşıyan belge. Bir ad altında birkaç tür varsa
+    ("Cisco Ağ Sertifikası (CCNA / CCNP)") ve ilan hepsini saymıyorsa belgenin türü sorulur ("cisco?"): CCNA'sı olan, CCNP isteyen
+    kadroya kesin uygun değildir. names: ölçünün saydığı bütün belgeler."""
+    low, every, out = kalip.lower(name), " ".join(map(kalip.lower, names)), []
+    for b in certs:
+        ad, _, kinds = kalip.lower(b["ad"]).partition("(")
+        words = [w for w in re.findall(r"[^\W_]+", ad) if len(w) > 2 and not re.match(r"belge|sertifika", w)]
+        if any(isinstance(k, str) and k.strip() and kalip.lower(k) in low for k in b.get("anahtar") or []) or words and all(w in low for w in words):
+            out.append(b["id"] + ("" if all(k in every for k in re.findall(r"[^\W_]+", kinds)) else "?"))
+    return out
+
+
+def short_names(kimlik: list, names: list, certs: list) -> list:
+    """Ek listedeki belgenin kısa adı ("Klinik Psikolog Tescil Belgesi" → "Klinik Psikolog"): belgesini profiline adıyla elle yazan aday
+    ("Klinik Psikolog Belgesi") ilanın uzun adıyla eşleşmiyordu. Tek sözlük ad ("Pilot") başka sözün içinde de geçer, yazılmaz."""
+    ids, out = {i for e in kimlik for i in e}, []
+    for b in certs:
+        ad = re.sub(r"\s*\(.*?\)|(?:\s+(?:Tescil|Eğitimi))?\s+(?:Belgesi|Sertifikası|Lisansı)\b", "", b["ad"]).strip()
+        if b["id"] in ids and " " in ad and not any(kalip.lower(ad) == kalip.lower(n) for n in names):
+            out.append((ad, b["id"]))
+    return out
+
+
 def standing(m: dict) -> int:
     """Her şartı sağlayan adaydan bile bu ölçüde düşen puan: telefon süreyi sayar ama işin o iş olduğunu bilmez, puanın dilini ya da
     adı listesinde olmayan belgeyi bilmez. 0: telefon "tamam" diyebilir (MacRules.experience, language, document)."""
@@ -453,7 +491,8 @@ def branches(texts: list, fields: list) -> list:
     return list(dict.fromkeys(minor or major))
 
 
-AFTER_DOCENT = re.compile(r"^(?!.*\bders\b).*doçentlik\s+unvanını\s+aldıktan\s+sonra.*(?:\b5\b|\bbeş\b)|^(?!.*\bders\b).*(?:\b5\b|\bbeş\b).*yıl.*doçentlik\s+unvanını\s+aldıktan\s+sonra")
+DOCENT_OLUNCA = r"doçent(?:lik)?\s+[uü]nvanı(?:nı)?\s+al(?:dık|ındık)tan\s+sonra"
+AFTER_DOCENT = re.compile(rf"^(?!.*\bders\b).*(?:{DOCENT_OLUNCA}.*(?:\b5\b|\bbeş\b)|(?:\b5\b|\bbeş\b).*yıl.*{DOCENT_OLUNCA})")
 DEGREE_DONE = re.compile(r"(?:yüksek\s+lisans|doktora).*(?:yapmış\s+olmak|almış\s+olmak|yapılmış\s+ol|alınmış\s+ol|olması\s+gerekir|olmalıdır)")
 WORKS = re.compile(r"çalışma|çalışmış|yayın|makale|bildiri|uzman|başvuramaz|\bales\b|bu\s+ünvan\s+için|\btezini\b|\bkonusu\b")
 FOREIGN_MIN = 85      # AcademicAnalyzer.LANGUAGE_MIN_FOREIGN
@@ -587,6 +626,19 @@ OFFICE = re.compile(r"\b(?:başkanlığı|a\.\s?b\.\s?d\b\.?|abd\b|a\.\s?d\b\.?)
 BRANCH_UNIT = re.compile(r"\b(?:ana\s*bilim|bilim|ana\s*sanat|sanat)\s+dalı\b|\babd\b|\ba\.\s?(?:b\.\s?)?d\b")
 DEGREE_IN = re.compile(r"\b(?:uzmanlı|uzmanı|doktora)\w*[^.]*\b(?:alan|dal|yap|al[ıi]n|ol)")
 FACULTY = {"PROFESOR", "DOCENT", "DR_OGR_UYESI", "OGRETIM_UYESI"}      # AcademicRank.faculty
+# Öğretim üyesi kadrosunun kanundaki derecesi, telefonun kendi satırındaki sözüyle (AcademicAnalyzer.degree): iki satır bir olunca söz yinelenmez.
+KANUN_DERECE = {"PROFESOR": "Doçentlik unvanı ve sonrasında en az 5 yıl", "DOCENT": "Doçentlik unvanı",
+                "DR_OGR_UYESI": "Doktora, sanatta yeterlik veya uzmanlık", "OGRETIM_UYESI": "Doktora, sanatta yeterlik veya uzmanlık"}
+DOKTORALAR = {"DOKTORA", "SANATTA_YETERLIK", "TIPTA_UZMANLIK", "DIS_HEKIMLIGINDE_UZMANLIK"}
+DOCENTLER = {"DOCENTLIK", "PROFESORLUK"}
+# Doktoranın yerini uzmanlığın ya da sanatta yeterliğin tuttuğu birimler: uzman hekim genel profilinde "Yüksek lisans" yazmış olabilir.
+UZMAN_BIRIM = re.compile(r"\btıp\b|\btıbb|diş\s+hek|veteriner|eczacılık|hastane|\bsuam\b|sağlık\s+uygulama|cerrahi|hastalıkları|konservatuvar|\bsanat|müzi[kğ]|musiki|\bsahne\b")
+UZMAN_SOZU = re.compile(r"(?<!güvenliği )\buzmanlı[kğ]\w*\s+(?:belge|eğitim|unvan|almış|yapmış|yapan|yapmak|derece)|\buzmanı\s+ol|tıpta\s+uzman|sanatta\s+yeterli")
+IIBF = "iktisadi ve idari bilimler fakültesi"
+DORT_FAKULTE = {IIBF, "siyasal bilgiler fakültesi", "iktisat fakültesi", "işletme fakültesi"}
+BASKA_FAKULTE = re.compile(r"fakülte|yüksekokul")
+# "İlgili bilim alanında en az 5 yıl çalışmış olmak": profesörlüğün kanundaki şartı (2547 md. 26). Ders verme süresi başka bir şarttır.
+KANUN_5_YIL = re.compile(r"^(?!.*\bders\b)(?=.*\balan)(?=.*\ben\s+az\s+(?:5|beş)\b).*\byıl\w*\s+çalışmış\s+ol")
 # Tek ad sorulunca telefon "öğretim" ve "programları" sözünü unvan ya da birim sanıp adı kendisiyle bile aynı saymaz
 # ("Eğitim Programları ve Öğretim": −40). Aynı ad iki yazımlı bir listede bire bir aranır.
 OWN_WORDS = re.compile(r"\böğretim\b|\bprogramlar|\bsayısal\b|\bsözel\b|\baraştırma\b|\bders\b")
@@ -772,6 +824,7 @@ class Compiler:
                 raise ValueError(why)
         self.d, self.table = d, sozluk.twins() if table is None else table
         self.certs = d.vocab.certs
+        self.extra = extra_certs()
         self.clean = {s["id"]: s for s in clean["sartlar"]}
         self.rules, self.index, self.warn = [], {}, []
         self.shut = False   # derlenen kadro üst öğrenim mezununa kapalı mı (closed)
@@ -965,7 +1018,10 @@ class Compiler:
                 out["isler"] = [x for x in out["isler"] if x != "bakim"] or ["diger"]
         elif a == "belge":
             import kod
-            out["kimlik"] = [self.documents([i for i in kod.certificate_ids(name, self.certs) if i not in DRIVING], name) for name in m["degerler"]]
+            out["kimlik"] = [self.documents([i for i in kod.certificate_ids(name, self.certs) if i not in DRIVING], name) or extra_ids(name, m["degerler"], self.extra)
+                             for name in m["degerler"]]
+            for ad, i in short_names(out["kimlik"], m["degerler"], self.extra):
+                out["degerler"], out["kimlik"] = out["degerler"] + [ad], out["kimlik"] + [[i]]
         elif a == "dil" and not m.get("kodlar") and re.search(r"YÖKDİL[^,;.]{0,20}(hariç|dışında|kabul edilme)", m.get("ek") or ""):
             out["kodlar"] = ["yokdil_haric"]
         elif a == "kamu_gorevlisi_degil" and not m.get("degerler"):
@@ -1225,6 +1281,15 @@ class Compiler:
         return r
 
     @staticmethod
+    def law_years(rules: list, post: dict) -> list:
+        """Profesörlüğün "ilgili bilim alanında en az 5 yıl çalışmış olmak" şartı deneyim olarak yazılmışsa (5b55f376, aa83f59a): kanunun
+        şartıdır, telefon onu her profesör kadrosunda kendisi sorar. İki kez sorulunca her şartı sağlayan aday %75'te kalıyordu."""
+        def law(r):
+            return post.get("unvan") == "PROFESOR" and r["baslik"] in ("deneyim", "akademik") and r["sinif"] in ("karsilastir", "kontrol") and \
+                KANUN_5_YIL.search(kalip.lower(r["metin"])) and all(m["alan"] == "deneyim" for w in r.get("yollar") or [] for m in w)
+        return [{"baslik": r["baslik"], "metin": r["metin"], "sinif": "bilgi"} if law(r) else r for r in rules]
+
+    @staticmethod
     def with_equivalents(s: dict) -> dict:
         """Denk fakülteleri de alan şartın bölüm ölçüleri "denk" sözüyle (equivalents); başka şart olduğu gibi."""
         denk = equivalents(s) if s["sinif"] == "karsilastir" else ""
@@ -1281,6 +1346,82 @@ class Compiler:
             k = next((k for k, r in enumerate(rules) if asks(r, "akademik_derece")), None)
             return rules if k is None else [{**r, "yollar": r["yollar"] + [r["yollar"][0] + [{"alan": "akademik_ogrenci", "degerler": ["DOKTORA"]}]]} if n == k else r for n, r in enumerate(rules)]
         return rules
+
+    @staticmethod
+    def faculty(rules: list, post: dict) -> list:
+        """Öğretim üyesi kadrosunun derecesi ve alanı (2026-12-26, bugünün ilanı a155121d ve 5b55f376).
+
+        Derece: kanunun derecesini telefon her öğretim üyesi kadrosunda kendi satırında sorar, doçent olmayanı orada eler. Kural da
+        sorunca akademik derecesini yazmamış, genel profilinde "Doktora" yazan aday profesör ve doçent kadrosunda "Uygun Değil"
+        görüyordu, yüksek lisans mezunu ise "Kısmen". Kural yalnız düzeyi karşılaştırır: doktoranın altındaki öğrenim elenir, boş
+        derece "ekleyin" diye sorulur.
+
+        Alan: telefon kuraldaki alanı genel profilin lisans bölümüyle birlikte arar; lisansı Fizik, doktorası Elektronik olan aday
+        "Fizik alanında doktora" isteyen kadroda "Tam Uygun" çıkıyordu. Satırın tek sorduğu alan, ilk okumanın da aynı adla yazdığı
+        alansa karşılaştırma telefonun kendi alan satırınındır: orada yalnız akademik profildeki alanlar sayılır. İlanın cümlesi
+        "İlandaki Açıklama ve Ek Koşullar"da durur. Lisans bölümü de isteyen satır ve adı başka yazılmış alan kuralda kalır."""
+        rank = post.get("unvan")
+        if rank not in FACULTY:
+            return rules
+        degrees = DOKTORALAR | (DOCENTLER if rank in ("PROFESOR", "DOCENT") else set())
+        def of(r, what):
+            return [m for w in r.get("yollar") or [] for m in w if m["alan"] == what] if r["sinif"] == "karsilastir" else []
+        def law(m):
+            return m["alan"] == "akademik_derece" and set(m["degerler"]) <= DOKTORALAR | DOCENTLER and bool(set(m["degerler"]) & degrees)
+        doctor = {"alan": "egitim", "degerler": ["DOKTORA"], "her": True}
+        # Derecesi hiç bilinmeyene "akademik derecenizi ekleyin" der, doktoranın altındakini "doctor" eler. Tek başına "doctor", telefonda alan şartı görünürdü.
+        held = [doctor, {"alan": "akademik_derece", "degerler": ["LISANS", "TEZSIZ_YUKSEK_LISANS"]}]
+        words = kalip.lower(" ".join([str(post.get("fakulte") or ""), str(post.get("birim") or "")]))
+        def own(r):     # "Doktora, tıpta uzmanlık ya da sanatta yeterlik" kanunun her kadroya yazılan sözüdür; doktorayı saymayan ya da alanı da yazan cümle o kadronundur
+            t = kalip.lower(r["metin"])
+            wrote = UZMAN_SOZU.search(t) or any(set(m["degerler"]) & {"SANATTA_YETERLIK", *UZMANLIK} for m in of(r, "akademik_derece"))
+            return wrote and ("doktora" not in t or of(r, "akademik_alan"))
+        expert = UZMAN_BIRIM.search(words) or any(map(own, rules))
+        if expert:      # genel profilinde "Yüksek lisans" yazan elenmez, derecesi sorulur
+            doctor = {"alan": "akademik_derece", "degerler": ["DOKTORA"]}
+            held = [{"alan": "egitim", "degerler": ["LISANS"], "her": True}, doctor]
+        asking = [r for r in rules if of(r, "akademik_alan")]
+        names = [n for r in asking for m in of(r, "akademik_alan") for n in m["degerler"]]
+        # Telefonun kendi satırına bırakılabilir mi: adların hepsi ilk okumanınkiler, başka alan ya da lisans bölümü sorulmuyor.
+        plain = bool(names) and not any("/" in n for n in names) and {phone_name(n) for n in names} == {phone_name(f) for f in post["alanlar"]} and \
+            not any(m.get("bolum") for r in rules for m in of(r, "egitim")) and \
+            all(m["alan"] == "akademik_alan" or law(m) for r in asking for w in r["yollar"] for m in w) and \
+            len({frozenset(phone_name(n) for m in of(r, "akademik_alan") for n in m["degerler"]) for r in asking}) == 1
+        out, sure = [], False
+        for r in rules:
+            ms = {m["alan"] for w in r.get("yollar") or [] for m in w} if r["sinif"] == "karsilastir" else set()
+            if plain and "akademik_alan" in ms:
+                out.append({"baslik": "akademik", "metin": r["metin"], "sinif": "kontrol"})
+            elif ms and ms <= {"akademik_derece", "akademik_alan"} and any(law(m) for w in r["yollar"] for m in w):
+                ways = [[m for m in w if not law(m)] + ([doctor] if len(w) > 1 else held) if any(map(law, w)) else w for w in r["yollar"]]
+                ways = [w for k, w in enumerate(ways) if w not in ways[:k]]
+                out.append({**r, "yollar": ways, **({"baslik": "akademik"} if ms == {"akademik_derece"} else {})})
+                sure = sure or all(w == held or doctor in w and not expert for w in ways)
+            else:
+                out.append(r)
+        if not sure:
+            out.append({"baslik": "akademik", "metin": KANUN_DERECE[rank], "sinif": "karsilastir", "yollar": [held]})
+        # "En az lisans mezunu olmak; bölüm sınırı yok": doktora isteyen kadroda kimseyi ayırmaz, ama telefonda "Alan: Uygun" görünür ve ilanı
+        # her doktora "alanınız" diye gösterir.
+        def below(r):
+            return r["sinif"] == "karsilastir" and r["yollar"] and all(len(w) == 1 and w[0]["alan"] == "egitim" and not w[0].get("bolum") and not w[0].get("haric") and
+                                                                         "DOKTORA" not in w[0]["degerler"] for w in r["yollar"])
+        return [{"baslik": r["baslik"], "metin": r["metin"], "sinif": "bilgi"} if below(r) else r for r in out]
+
+    @staticmethod
+    def four_faculties(r: dict) -> dict:
+        """"Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler fakültelerinden mezun olmak" (yanında Hukuk olabilir): bu
+        fakültelerde okunmayan bölüm elenir, üniversitesine göre değişen bölümün mezunu diplomasındaki fakülteye baksın diye uyarılır
+        (fakulte.py). Son yolun ikinci ölçüsü yalnız o cümleyi yazdırır. Başka fakülte de sayan ilan olduğu gibi kalır."""
+        m = r["yollar"][0][0] if r["sinif"] == "karsilastir" and [len(w) for w in r["yollar"]] == [1] else {}
+        names = m.get("bolum") or []
+        four = {kalip.lower(n).replace("î", "i").strip(): n for n in names if kalip.lower(n).replace("î", "i").strip() in DORT_FAKULTE}
+        rest = [n for n in names if n not in four.values()]
+        if m.get("alan") != "egitim" or m.get("haric") or m.get("ek") or len(four) < 2 or IIBF not in four or any(BASKA_FAKULTE.search(kalip.lower(n)) for n in rest):
+            return r
+        def of(bolum):
+            return {"alan": "egitim", "degerler": m["degerler"], "bolum": bolum}
+        return {**r, "yollar": [[m, of(rest + fakulte.KESIN)], [of(fakulte.AYRI)], [of(fakulte.DEGISEN), of(["İşletme Fakültesi"])]]}
 
     @staticmethod
     def usual_service(s: dict) -> dict:
@@ -1402,7 +1543,9 @@ class Compiler:
                 out.append({"baslik": "ogrenim", "metin": one["metin"], "sinif": "karsilastir", "yollar": ways})
             except ValueError as e:
                 out.append(self.check(one, str(e)))
-        return sorted({self.add(r) for r in self.one_question(self.own_law(self.unit_field(out, post), post) if academic else out, academic)})
+        if not academic:
+            return sorted({self.add(self.four_faculties(r)) for r in self.one_question(out, academic)})
+        return sorted({self.add(r) for r in self.faculty(self.one_question(self.own_law(self.unit_field(self.law_years(out, post), post), post), academic), post)})
 
 
 def last_day(rec: dict):
@@ -1512,6 +1655,10 @@ def compiled(rec: dict, clean: dict, d=None, table: dict = None) -> tuple:
                                  "meslek": p.get("vocational"), "derece": p.get("degree"), "unvan": p.get("rank"),
                                  "birim": p.get("division") or p.get("department"), "fakulte": p.get("faculty"),
                                  "yabanci": bool(p.get("foreign_language_post")) and not own, "kendi_yonetmeligi": own} if ak else p)
+        # Telefon akademik kadronun numarası diye satırın sırasını gösterir ("Kod: 1"); ilanın kendi numarası başkaysa (2026-23) ayrıca yazılır.
+        no = str(p.get("no") or "").strip() if ak else ""
+        if no and no != str(i + 1):
+            p["kural"] = [c.add({"baslik": "akademik", "metin": f"Resmî ilandaki kadro numarası: {no}", "sinif": "kontrol"}), *p["kural"]]
         if not ak and any(s["baslik"] == "ogrenim" and s["sinif"] == "karsilastir" and NO_SCHOOL.search(kalip.lower(s["metin"])) for s in (c.clean[k] for k in ids)):
             p["okul"] = "YOK"
         if free and not any(s["baslik"] == "kpss" for s in (c.clean[k] for k in ids)):
