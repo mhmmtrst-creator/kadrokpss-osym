@@ -4,7 +4,7 @@
  "institution": "GAZİANTEP ÜNİVERSİTESİ",
  "title": "40 ÖĞRETİM ÜYESİ ALACAK",
  "range": "18 Aralık - 4 Ocak",
- "read_at": "2026-12-25T16:35:09Z",
+ "read_at": "2026-12-26T05:48:18Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 40,
@@ -1360,7 +1360,7 @@
   "notes": "Metinde başvurunun Resmî Gazete'de yayım tarihinden itibaren 15 gün içinde alınacağı yazıyor; ancak tabloda başvuru tarihleri 18.12.2026 - 04.01.2027 olarak verilmiş, tablodaki tarihler esas alındı. Bitiş saati, ön değerlendirme, giriş sınavı ve sonuç tarihleri belirtilmemiştir. Tüm satırlarda adet 1 ve kadro derecesi belirtilmemiştir. Dr. Öğretim Üyesi satırlarında derece, kadronun gereği olarak DOKTORA yazıldı; Profesör ve Doçent satırlarında DOCENTLIK. 37 numaralı satırın açıklaması yalnızca '(*) Madde 18' şeklindedir. Fakülte, bölüm ve anabilim dalı adları belgedeki gibi büyük harfle yazılmıştır.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-19T22:34:13Z",
+  "read_at": "2026-12-26T05:48:18Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -1940,10 +1940,26 @@
        {
         "alan": "akademik_alan",
         "degerler": [
-         "Temel İslam Bilimleri (Hadis)",
+         "Temel İslam Bilimleri Hadis",
          "Hadis",
-         "Temel İslam Bilimleri Anabilim Dalı/Temel İslam Bilimleri Ana Bilim Dalı/Temel İslam Bilimleri Bilim Dalı/Temel İslam Bilimleri ABD/Temel İslam Bilimleri Bölümü/Temel İslam Bilimleri Lisans/Temel İslam Bilimleri Yüksek Lisans/Temel İslam Bilimleri Doktora",
+         "Temel İslam Bilimleri Hadis Anabilim Dalı/Temel İslam Bilimleri Hadis Ana Bilim Dalı/Temel İslam Bilimleri Hadis Bilim Dalı/Temel İslam Bilimleri Hadis ABD",
+         "Temel İslam Bilimleri Hadis Bölümü/Temel İslam Bilimleri Hadis Lisans/Temel İslam Bilimleri Hadis Yüksek Lisans/Temel İslam Bilimleri Hadis Doktora",
          "Hadis Anabilim Dalı/Hadis Ana Bilim Dalı/Hadis Bilim Dalı/Hadis ABD/Hadis Bölümü/Hadis Lisans/Hadis Yüksek Lisans/Hadis Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Temel İslam Bilimleri Hadis"
         ],
         "ek": "DOKTORA"
        }
@@ -1989,10 +2005,26 @@
        {
         "alan": "akademik_alan",
         "degerler": [
-         "İslam Tarihi ve Sanatları (Türk Din Musikisi)",
+         "İslam Tarihi ve Sanatları Türk Din Musikisi",
          "Türk Din Musikisi",
-         "İslam Tarihi ve Sanatları Anabilim Dalı/İslam Tarihi ve Sanatları Ana Bilim Dalı/İslam Tarihi ve Sanatları Bilim Dalı/İslam Tarihi ve Sanatları ABD/İslam Tarihi ve Sanatları Bölümü/İslam Tarihi ve Sanatları Lisans/İslam Tarihi ve Sanatları Yüksek Lisans/İslam Tarihi ve Sanatları Doktora",
+         "İslam Tarihi ve Sanatları Türk Din Musikisi Anabilim Dalı/İslam Tarihi ve Sanatları Türk Din Musikisi Ana Bilim Dalı/İslam Tarihi ve Sanatları Türk Din Musikisi Bilim Dalı/İslam Tarihi ve Sanatları Türk Din Musikisi ABD",
+         "İslam Tarihi ve Sanatları Türk Din Musikisi Bölümü/İslam Tarihi ve Sanatları Türk Din Musikisi Lisans/İslam Tarihi ve Sanatları Türk Din Musikisi Yüksek Lisans/İslam Tarihi ve Sanatları Türk Din Musikisi Doktora",
          "Türk Din Musikisi Anabilim Dalı/Türk Din Musikisi Ana Bilim Dalı/Türk Din Musikisi Bilim Dalı/Türk Din Musikisi ABD/Türk Din Musikisi Bölümü/Türk Din Musikisi Lisans/Türk Din Musikisi Yüksek Lisans/Türk Din Musikisi Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İslam Tarihi ve Sanatları Türk Din Musikisi"
         ],
         "ek": "DOKTORA"
        }
@@ -2913,6 +2945,58 @@
         "alan": "akademik_alan",
         "degerler": [
          "Kulak Burun, Boğaz Hastalıkları"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kulak Burun Boğaz Hastalıkları",
+         "Kulak Burun Boğaz Hastalıkları Anabilim Dalı",
+         "Kulak Burun Boğaz Hastalıkları Anabilim Dalı/Kulak Burun Boğaz Hastalıkları Ana Bilim Dalı/Kulak Burun Boğaz Hastalıkları Bilim Dalı/Kulak Burun Boğaz Hastalıkları ABD",
+         "Kulak Burun Boğaz Hastalıkları Bölümü/Kulak Burun Boğaz Hastalıkları Lisans/Kulak Burun Boğaz Hastalıkları Yüksek Lisans/Kulak Burun Boğaz Hastalıkları Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kulak Burun Boğaz",
+         "Kulak Burun Boğaz Anabilim Dalı",
+         "Kulak Burun Boğaz Anabilim Dalı/Kulak Burun Boğaz Ana Bilim Dalı/Kulak Burun Boğaz Bilim Dalı/Kulak Burun Boğaz ABD/Kulak Burun Boğaz Bölümü/Kulak Burun Boğaz Lisans/Kulak Burun Boğaz Yüksek Lisans/Kulak Burun Boğaz Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "KBB",
+         "KBB Anabilim Dalı",
+         "KBB Anabilim Dalı/KBB Ana Bilim Dalı/KBB Bilim Dalı/KBB ABD/KBB Bölümü/KBB Lisans/KBB Yüksek Lisans/KBB Doktora"
         ],
         "ek": "DOKTORA"
        }

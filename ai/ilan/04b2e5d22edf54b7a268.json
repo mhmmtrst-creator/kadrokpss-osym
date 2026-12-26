@@ -4,7 +4,7 @@
  "institution": "SARAYKENT BELEDİYE BAŞKANLIĞI",
  "title": "5 İTFAİYE ERİ ALACAK",
  "range": "1 Şubat - 3 Şubat",
- "read_at": "2026-12-25T16:03:41Z",
+ "read_at": "2026-12-26T05:48:18Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -97,6 +97,15 @@
      "Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla itfaiye teşkilatının çalışma şartlarına uygun olmak."
     ],
     "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      1,
      2,
@@ -114,15 +123,6 @@
      14,
      16,
      17
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    }
   ],
@@ -294,6 +294,27 @@
          "Çalışma Ekonomisi ve Endüstri İlişkileri"
         ]
        }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Kamu Yönetimi",
+         "Kamu Yönetimi Programı"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Siyaset Bilimi ve Kamu Yönetimi Kamu Yönetimi"
+        ]
+       }
       ]
      ]
     },
@@ -329,6 +350,32 @@
          "Harita ve Kadastro",
          "Adalet",
          "Sivil Savunma ve İtfaiyecilik"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "İtfaiyecilik ve Sivil Savunma",
+         "Adalet Meslek Yüksekokulu",
+         "Harita",
+         "Harita Teknikerliği",
+         "İtfaiyecilik ve Yangın Güvenliği"
+        ],
+        "ek": "ust_olmaz"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Harita ve Kadastro Sivil Savunma ve İtfaiyecilik Adalet İtfaiyecilik ve Sivil Savunma Adalet Meslek Harita Harita Teknikerliği İtfaiyecilik ve Yangın Güvenliği"
         ],
         "ek": "ust_olmaz"
        }

@@ -4,7 +4,7 @@
  "institution": "NÜKLEER DÜZENLEME KURUMU",
  "title": "7 VERİ HAZIRLAMA VE KONTROL İŞLETMENİ ALACAK",
  "range": "21 Aralık - 31 Aralık",
- "read_at": "2026-12-25T16:03:41Z",
+ "read_at": "2026-12-26T05:48:19Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 7,
@@ -47,13 +47,6 @@
     "other_conditions": [
      "En az dört yıllık eğitim veren sayılan fakültelerden veya bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim kurumlarından mezun olmak."
     ],
-    "kural": [
-     0,
-     1,
-     2,
-     3,
-     4
-    ],
     "sozluk": {
      "yapilamadi": "kapali",
      "olu": [
@@ -64,7 +57,14 @@
       "Sosyal ve Beşerî Bilimler Fakültesi",
       "Yönetim Bilimleri Fakülteleri"
      ]
-    }
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
    }
   ],
   "general_conditions": [
@@ -128,6 +128,38 @@
          "LISANS"
         ],
         "bolum": [
+         "İktisat",
+         "İşletme",
+         "Kamu Yönetimi",
+         "Maliye",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Ekonomi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve İşletmecilik",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "Uluslararası İşletmecilik",
+         "Bankacılık ve Finans",
+         "Finans ve Bankacılık",
+         "Ekonomi ve Finans",
+         "Uluslararası Finans",
+         "İslam İktisadı ve Finans",
+         "Yönetim Bilişim Sistemleri",
+         "Bankacılık Finans"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
          "İktisadi ve İdari Bilimler Fakültesi",
          "İktisadi, İdari ve Sosyal Bilimler Fakültesi",
          "İktisat Fakültesi",
@@ -138,6 +170,98 @@
          "Siyasal Bilgiler Fakültesi",
          "Sosyal ve Beşerî Bilimler Fakültesi",
          "Yönetim Bilimleri Fakülteleri"
+        ],
+        "haric": [
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Beslenme ve Diyetetik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Hukuk",
+         "İlahiyat",
+         "İslami İlimler",
+         "Mimarlık",
+         "İç Mimarlık",
+         "Peyzaj Mimarlığı",
+         "Şehir ve Bölge Planlama",
+         "Fizik",
+         "Kimya",
+         "Biyoloji",
+         "Moleküler Biyoloji ve Genetik",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Makine Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Harita Mühendisliği",
+         "Geomatik Mühendisliği",
+         "Çevre Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Fizik Mühendisliği",
+         "Tekstil Mühendisliği",
+         "Uçak Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Orman Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Özel Eğitim Öğretmenliği",
+         "İç Mimari"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Uluslararası İşletmecilik ve Ticaret",
+         "Uluslararası İşletme",
+         "Çalışma Ekonomisi",
+         "İş İdaresi",
+         "Yönetim Bilimi ve Bilişim Sistemleri",
+         "İşletme Bilgi Yönetimi",
+         "İşletme Enformatiği",
+         "Bankacılık",
+         "Uluslararası Ticaret ve Finans",
+         "Küresel ve Uluslararası İlişkiler / Küresel Siyaset ve Uluslararası İlişkiler",
+         "Uluslararası İlişkiler ve Avrupa Birliği",
+         "Uluslararası İlişkiler ve Avrupa Çalışmaları",
+         "Uluslararası İlişkiler ve Deniz Güvenliği"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İşletme Uluslararası Ticaret ve İşletmecilik Bankacılık Finans Uluslararası İşletmecilik Çalışma Ekonomisi ve Endüstri İlişkileri Yönetim Bilişim Sistemleri Finans ve Bankacılık Uluslararası Ticaret ve Finansman Uluslararası İlişkiler Siyaset Bilimi ve Uluslararası İlişkiler Uluslararası İşletmecilik ve Ticaret Uluslararası İşletme Çalışma Ekonomisi İş İdaresi Yönetim Bilimi ve Bilişim Sistemleri İşletme Bilgi Yönetimi İşletme Enformatiği Bankacılık Uluslararası Ticaret ve Finans Küresel ve Uluslararası İlişkiler Küresel Siyaset ve Uluslararası İlişkiler Uluslararası İlişkiler ve Avrupa Birliği Uluslararası İlişkiler ve Avrupa Çalışmaları Uluslararası İlişkiler ve Deniz Güvenliği"
         ]
        }
       ]

@@ -4,7 +4,7 @@
  "institution": "KAPADOKYA ALAN BAŞKANLIĞI",
  "title": "15 SÜREKLİ İŞÇİ ALACAK",
  "range": "28 Aralık - 11 Ocak",
- "read_at": "2026-12-25T16:05:23Z",
+ "read_at": "2026-12-26T05:48:20Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 15,
@@ -386,18 +386,6 @@
      "cutoff": null,
      "instead": null
     },
-    "kural": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     6,
-     8,
-     18,
-     19,
-     20
-    ],
     "departments_ilan": [
      "Hukuk Fakültesi"
     ],
@@ -410,7 +398,19 @@
        ]
       }
      ]
-    }
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     18,
+     19,
+     20
+    ]
    },
    {
     "code": "G",
@@ -438,15 +438,6 @@
      "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak."
     ],
     "experience": null,
-    "kural": [
-     0,
-     1,
-     2,
-     3,
-     8,
-     21,
-     22
-    ],
     "kodlu": [
      "ust_ogrenim_yok"
     ],
@@ -455,6 +446,15 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     8,
+     21,
+     22
     ]
    },
    {
@@ -485,6 +485,15 @@
      "Vardiyalı çalışma sisteminde görev yapmasına engel durumu bulunmamak."
     ],
     "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -494,15 +503,6 @@
      24,
      25,
      26
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -555,6 +555,15 @@
      "cutoff": null,
      "instead": null
     },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -566,15 +575,6 @@
      28,
      29,
      30
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -627,6 +627,15 @@
      "cutoff": null,
      "instead": null
     },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -637,15 +646,6 @@
      30,
      31,
      32
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -699,6 +699,15 @@
      "cutoff": null,
      "instead": null
     },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -716,15 +725,6 @@
      39,
      40,
      41
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -778,6 +778,15 @@
      "cutoff": null,
      "instead": null
     },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -795,15 +804,6 @@
      41,
      42,
      43
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    }
   ],
@@ -1092,6 +1092,28 @@
          "Makine Mühendisliği"
         ]
        }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Makine ve İmalat Mühendisliği",
+         "Makine ve Üretim Mühendisliği",
+         "Makine ve Malzeme Mühendisliği"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Makine Mühendisliği Makine ve İmalat Mühendisliği Makine ve Üretim Mühendisliği Makine ve Malzeme Mühendisliği"
+        ]
+       }
       ]
      ]
     },
@@ -1185,6 +1207,32 @@
         ],
         "bolum": [
          "Büro Yönetimi ve Yönetici Asistanlığı"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Büro Yönetimi ve Sekreterlik",
+         "Büro Yönetimi",
+         "Sekreterlik",
+         "Büro Hizmetleri ve Yönetici Asistanlığı",
+         "Ofis Teknolojileri ve Yönetimi"
+        ],
+        "ek": "ust_olmaz"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Büro Yönetimi ve Yönetici Asistanlığı Büro Yönetimi ve Sekreterlik Büro Yönetimi Sekreterlik Büro Hizmetleri ve Yönetici Asistanlığı Ofis Teknolojileri ve Yönetimi"
         ],
         "ek": "ust_olmaz"
        }
@@ -1523,6 +1571,29 @@
         ],
         "bolum": [
          "Özel Güvenlik ve Koruma"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Güvenlik ve Koruma",
+         "Güvenlik ve Koruma Programı"
+        ],
+        "ek": "ust_olmaz"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Özel Güvenlik ve Koruma Güvenlik ve Koruma"
         ],
         "ek": "ust_olmaz"
        }

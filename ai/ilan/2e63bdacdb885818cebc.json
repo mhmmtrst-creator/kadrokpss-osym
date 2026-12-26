@@ -4,7 +4,7 @@
  "institution": "KONYA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
  "title": "100 İTFAİYE ERİ ALACAK",
  "range": "25 Ocak - 29 Ocak",
- "read_at": "2026-12-25T16:05:23Z",
+ "read_at": "2026-12-26T05:48:20Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 100,
@@ -47,6 +47,15 @@
      "Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla itfaiye teşkilatının çalışma şartlarına uygun olmak."
     ],
     "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -66,15 +75,6 @@
      15,
      16,
      17
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -113,6 +113,15 @@
      "Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla itfaiye teşkilatının çalışma şartlarına uygun olmak."
     ],
     "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -132,15 +141,6 @@
      16,
      18,
      19
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -177,6 +177,15 @@
      "Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla itfaiye teşkilatının çalışma şartlarına uygun olmak."
     ],
     "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -196,15 +205,6 @@
      16,
      18,
      20
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    }
   ],
@@ -445,6 +445,29 @@
          "Elektronik Haberleşme",
          "Haberleşme",
          "Haberleşme Teknolojisi"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Telekomünikasyon",
+         "Telekomünikasyon Programı"
+        ],
+        "ek": "ust_olmaz"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Elektronik Haberleşme Teknolojisi Elektronik Haberleşme Haberleşme Haberleşme Teknolojisi Telekomünikasyon"
         ],
         "ek": "ust_olmaz"
        }

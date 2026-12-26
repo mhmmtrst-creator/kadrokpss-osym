@@ -4,7 +4,7 @@
  "institution": "GİRESUN ÜNİVERSİTESİ",
  "title": "16 ÖĞRETİM ÜYESİ ALACAK",
  "range": "15 Aralık - 29 Aralık",
- "read_at": "2026-12-25T16:35:09Z",
+ "read_at": "2026-12-26T05:48:19Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 16,
@@ -571,7 +571,7 @@
   "notes": "Tabloda 'DER.' sütunu kadro derecesi, 'AD.' sütunu kadro adedidir; her satırda adet 1, toplam 16. Başvuru bitiş saati, ön değerlendirme, sınav ve sonuç tarihleri ilanda yazmıyor. Metindeki 'Ġ' harfleri taramadan kaynaklanıyor, 'İ' olarak düzeltildi. 2. satırda (Profesör) ilan şartı yalnızca uzmanlık veya doktora diyor; genel kısımda doçentlik belgesi istendiği için derece DOCENTLIK yazıldı. 11. satırdaki Arap Dili ve Belagatı alanı yabancı dil alanı sayılarak foreign_language_post true işaretlendi, bu konuda tereddüt var. Hiçbir satırda ALES, yabancı dil puanı veya yaş sınırı yazılmamıştır.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-19T22:34:13Z",
+  "read_at": "2026-12-26T05:48:19Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -819,6 +819,41 @@
         ],
         "ek": "DOCENTLIK"
        }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çocuk ve Ergen Psikiyatrisi",
+         "Çocuk ve Ergen Psikiyatrisi Anabilim Dalı",
+         "Çocuk ve Ergen Psikiyatrisi Anabilim Dalı/Çocuk ve Ergen Psikiyatrisi Ana Bilim Dalı/Çocuk ve Ergen Psikiyatrisi Bilim Dalı/Çocuk ve Ergen Psikiyatrisi ABD",
+         "Çocuk ve Ergen Psikiyatrisi Bölümü/Çocuk ve Ergen Psikiyatrisi Lisans/Çocuk ve Ergen Psikiyatrisi Yüksek Lisans/Çocuk ve Ergen Psikiyatrisi Doktora"
+        ],
+        "ek": "DOCENTLIK"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çocuk Psikiyatrisi",
+         "Çocuk Psikiyatrisi Anabilim Dalı",
+         "Çocuk Psikiyatrisi Anabilim Dalı/Çocuk Psikiyatrisi Ana Bilim Dalı/Çocuk Psikiyatrisi Bilim Dalı/Çocuk Psikiyatrisi ABD/Çocuk Psikiyatrisi Bölümü/Çocuk Psikiyatrisi Lisans/Çocuk Psikiyatrisi Yüksek Lisans/Çocuk Psikiyatrisi Doktora"
+        ],
+        "ek": "DOCENTLIK"
+       }
       ]
      ]
     },
@@ -973,11 +1008,26 @@
        {
         "alan": "akademik_alan",
         "degerler": [
-         "Temel İslam Bilimleri (Hadis)",
+         "Temel İslam Bilimleri Hadis",
          "Hadis",
-         "Temel İslam Bilimleri Bölümü (Hadis)",
-         "Temel İslam Bilimleri Anabilim Dalı/Temel İslam Bilimleri Ana Bilim Dalı/Temel İslam Bilimleri Bilim Dalı/Temel İslam Bilimleri ABD/Temel İslam Bilimleri Bölümü/Temel İslam Bilimleri Lisans/Temel İslam Bilimleri Yüksek Lisans/Temel İslam Bilimleri Doktora",
+         "Temel İslam Bilimleri Hadis Anabilim Dalı/Temel İslam Bilimleri Hadis Ana Bilim Dalı/Temel İslam Bilimleri Hadis Bilim Dalı/Temel İslam Bilimleri Hadis ABD",
+         "Temel İslam Bilimleri Hadis Bölümü/Temel İslam Bilimleri Hadis Lisans/Temel İslam Bilimleri Hadis Yüksek Lisans/Temel İslam Bilimleri Hadis Doktora",
          "Hadis Anabilim Dalı/Hadis Ana Bilim Dalı/Hadis Bilim Dalı/Hadis ABD/Hadis Bölümü/Hadis Lisans/Hadis Yüksek Lisans/Hadis Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Temel İslam Bilimleri Hadis"
         ],
         "ek": "DOKTORA"
        }
@@ -1004,11 +1054,28 @@
        {
         "alan": "akademik_alan",
         "degerler": [
-         "Temel İslam Bilimleri (Arap Dili ve Belâgatı)",
+         "Temel İslam Bilimleri Arap Dili ve Belâgatı",
+         "Arap Dili ve Belâgatı",
          "Arap Dili ve Belagatı",
-         "Temel İslam Bilimleri Bölümü (Arap Dili ve Belâgatı)",
-         "Temel İslam Bilimleri Anabilim Dalı/Temel İslam Bilimleri Ana Bilim Dalı/Temel İslam Bilimleri Bilim Dalı/Temel İslam Bilimleri ABD/Temel İslam Bilimleri Bölümü/Temel İslam Bilimleri Lisans/Temel İslam Bilimleri Yüksek Lisans/Temel İslam Bilimleri Doktora",
+         "Temel İslam Bilimleri Arap Dili ve Belâgatı Anabilim Dalı/Temel İslam Bilimleri Arap Dili ve Belâgatı Ana Bilim Dalı/Temel İslam Bilimleri Arap Dili ve Belâgatı Bilim Dalı/Temel İslam Bilimleri Arap Dili ve Belâgatı ABD",
+         "Temel İslam Bilimleri Arap Dili ve Belâgatı Bölümü/Temel İslam Bilimleri Arap Dili ve Belâgatı Lisans/Temel İslam Bilimleri Arap Dili ve Belâgatı Yüksek Lisans/Temel İslam Bilimleri Arap Dili ve Belâgatı Doktora",
+         "Arap Dili ve Belâgatı Anabilim Dalı/Arap Dili ve Belâgatı Ana Bilim Dalı/Arap Dili ve Belâgatı Bilim Dalı/Arap Dili ve Belâgatı ABD/Arap Dili ve Belâgatı Bölümü/Arap Dili ve Belâgatı Lisans/Arap Dili ve Belâgatı Yüksek Lisans/Arap Dili ve Belâgatı Doktora",
          "Arap Dili ve Belagatı Anabilim Dalı/Arap Dili ve Belagatı Ana Bilim Dalı/Arap Dili ve Belagatı Bilim Dalı/Arap Dili ve Belagatı ABD/Arap Dili ve Belagatı Bölümü/Arap Dili ve Belagatı Lisans/Arap Dili ve Belagatı Yüksek Lisans/Arap Dili ve Belagatı Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Temel İslam Bilimleri Arap Dili ve Belâgatı"
         ],
         "ek": "DOKTORA"
        }
@@ -1035,11 +1102,26 @@
        {
         "alan": "akademik_alan",
         "degerler": [
-         "Temel İslam Bilimleri (Tefsir)",
+         "Temel İslam Bilimleri Tefsir",
          "Tefsir",
-         "Temel İslam Bilimleri Bölümü (Tefsir)",
-         "Temel İslam Bilimleri Anabilim Dalı/Temel İslam Bilimleri Ana Bilim Dalı/Temel İslam Bilimleri Bilim Dalı/Temel İslam Bilimleri ABD/Temel İslam Bilimleri Bölümü/Temel İslam Bilimleri Lisans/Temel İslam Bilimleri Yüksek Lisans/Temel İslam Bilimleri Doktora",
+         "Temel İslam Bilimleri Tefsir Anabilim Dalı/Temel İslam Bilimleri Tefsir Ana Bilim Dalı/Temel İslam Bilimleri Tefsir Bilim Dalı/Temel İslam Bilimleri Tefsir ABD",
+         "Temel İslam Bilimleri Tefsir Bölümü/Temel İslam Bilimleri Tefsir Lisans/Temel İslam Bilimleri Tefsir Yüksek Lisans/Temel İslam Bilimleri Tefsir Doktora",
          "Tefsir Anabilim Dalı/Tefsir Ana Bilim Dalı/Tefsir Bilim Dalı/Tefsir ABD/Tefsir Bölümü/Tefsir Lisans/Tefsir Yüksek Lisans/Tefsir Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Temel İslam Bilimleri Tefsir"
         ],
         "ek": "DOKTORA"
        }
@@ -1197,6 +1279,23 @@
         "alan": "akademik_alan",
         "degerler": [
          "Pedodonti"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çocuk Diş Hekimliği",
+         "Çocuk Diş Hekimliği Anabilim Dalı",
+         "Çocuk Diş Hekimliği Anabilim Dalı/Çocuk Diş Hekimliği Ana Bilim Dalı/Çocuk Diş Hekimliği Bilim Dalı/Çocuk Diş Hekimliği ABD/Çocuk Diş Hekimliği Bölümü/Çocuk Diş Hekimliği Lisans/Çocuk Diş Hekimliği Yüksek Lisans/Çocuk Diş Hekimliği Doktora"
         ],
         "ek": "DOKTORA"
        }
