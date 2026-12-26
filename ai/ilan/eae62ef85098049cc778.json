@@ -4,7 +4,7 @@
  "institution": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ",
  "title": "7 ÖĞRETİM ELEMANI ALACAK",
  "range": "14 Aralık - 28 Aralık",
- "read_at": "2026-12-26T08:17:59Z",
+ "read_at": "2026-12-26T09:52:50Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 7,
@@ -341,7 +341,7 @@
   "notes": "Başlıkta 7 kadro, tabloda 7 satır var. 4447 numaralı ilanda birim hücresi birleşik olup Rektörlük/Ulusal ve Uluslararası Proje Koordinatörlüğü olarak alındı. 4445 ve 4446 için Tıp Fakültesi mezunu olma şartı *** ile aranmaz. 4446'da # işareti vardiyalı çalışma şartını gösterir. Belirtilmeyen yaş sınırı eklenmedi.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T08:17:59Z",
+  "read_at": "2026-12-26T09:52:50Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -526,13 +526,6 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Geleneksel Türk Sanatları"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -935,13 +928,6 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Mimarlık"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -957,13 +943,6 @@
         "degerler": [
          "DOKTORA"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Mimarlık"
-        ],
-        "ek": "DOKTORA"
        }
       ]
      ]
@@ -1011,7 +990,7 @@
      "sinif": "kontrol"
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Mimarlık bölümü lisans mezunu olmak.",
      "sinif": "karsilastir",
      "yollar": [
@@ -1021,8 +1000,134 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Mimarlık"
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Mimarlık lisans diploması"
+        ],
+        "kimlik": [
+         []
         ]
        }
       ]
@@ -1076,13 +1181,6 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Uluslararası Ticaret ve Lojistik"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ],
       [
@@ -1091,19 +1189,12 @@
         "degerler": [
          "DOKTORA"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Uluslararası Ticaret ve Lojistik"
-        ],
-        "ek": "DOKTORA"
        }
       ]
      ]
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Uluslararası Ticaret ve Lojistik Bölümü lisans mezunu olmak.",
      "sinif": "karsilastir",
      "yollar": [
@@ -1113,8 +1204,117 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Uluslararası Ticaret ve Lojistik"
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Uluslararası Ticaret ve Lojistik lisans diploması"
+        ],
+        "kimlik": [
+         []
         ]
        }
       ]

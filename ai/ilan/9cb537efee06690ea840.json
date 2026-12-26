@@ -4,7 +4,7 @@
  "institution": "KAFKAS ÜNİVERSİTESİ",
  "title": "KAFKAS ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
  "range": "14 Aralık - 28 Aralık",
- "read_at": "2026-12-26T05:50:14Z",
+ "read_at": "2026-12-26T09:52:48Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 24,
@@ -483,9 +483,7 @@
     "grade": "2",
     "conditions": "Veterinerlik veya Biyoloji bölümü lisans mezunu olup Biyoloji Anabilim Dalında tezli yüksek lisans yapmış olmak. Moleküler Biyoloji ve Biyokimya alanında SCI indekslerinde in vivo esaslı çalışmaları olmak. Belgelendirmek koşulu ile alanında en az 5 yıl iş deneyime sahip olmak.",
     "fields": [
-     "Veterinerlik",
-     "Biyoloji",
-     "Biyoloji Anabilim Dalı"
+     "Biyoloji"
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
     "study": [],
@@ -511,6 +509,11 @@
      35,
      36,
      37
+    ],
+    "fields_ilan": [
+     "Veterinerlik",
+     "Biyoloji",
+     "Biyoloji Anabilim Dalı"
     ]
    },
    {
@@ -524,8 +527,7 @@
     "grade": "4",
     "conditions": "Bilgisayar veya Mekatronik Mühendisliği lisans ve tezli yüksek lisans mezunu olup belgelendirmek koşulu ile kendi alanında ya da bilgisayar programlama alanında en az 1 yıl mesleki tecrübeye sahip olmak. FREERTOS sistemleri üzerine çalışması olmak.",
     "fields": [
-     "Bilgisayar Mühendisliği",
-     "Mekatronik Mühendisliği"
+     "Bilgisayar Mühendisliği / Bilgisayar Müh. / Mekatronik Mühendisliği / Mekatronik Müh."
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
     "study": [],
@@ -550,6 +552,10 @@
      39,
      40,
      41
+    ],
+    "fields_ilan": [
+     "Bilgisayar Mühendisliği",
+     "Mekatronik Mühendisliği"
     ]
    },
    {
@@ -563,8 +569,7 @@
     "grade": "4",
     "conditions": "Elektrik – Elektronik veya Mekatronik Mühendisliği lisans ve tezli yüksek lisans mezunu olup belgelendirmek koşulu ile kendi alanında ya da bilgisayar programlama alanında en az 2 yıl mesleki tecrübeye sahip olmak. Drone teknolojisi ve IOT sistemleri üzerine çalışması olmak.",
     "fields": [
-     "Elektrik – Elektronik Mühendisliği",
-     "Mekatronik Mühendisliği"
+     "Elektrik-Elektronik Mühendisliği / Elektrik ve Elektronik Mühendisliği / Elektrik-Elektronik Müh. / Mekatronik Mühendisliği / Mekatronik Müh."
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
     "study": [],
@@ -589,6 +594,10 @@
      43,
      44,
      45
+    ],
+    "fields_ilan": [
+     "Elektrik – Elektronik Mühendisliği",
+     "Mekatronik Mühendisliği"
     ]
    },
    {
@@ -725,8 +734,7 @@
     "grade": "7",
     "conditions": "Havacılık Yönetimi veya İşletme alanında lisans ve bu alanlardan birinde tezli yüksek lisans yapmış olup lisans mezuniyetinden sonra belgelendirmek koşulu ile sivil havacılıkta 5 yıl iş deneyimine sahip olmak. Kabin hizmetleri konusunda akademik çalışmalar yapmış olmak. Yükseköğretim kurumlarında en az 1 yıl ders verme deneyimine sahip olmak.",
     "fields": [
-     "Havacılık Yönetimi",
-     "İşletme"
+     "Havacılık Yönetimi / İşletme"
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
     "study": [],
@@ -754,6 +762,10 @@
      61,
      62,
      63
+    ],
+    "fields_ilan": [
+     "Havacılık Yönetimi",
+     "İşletme"
     ]
    },
    {
@@ -999,7 +1011,7 @@
   "notes": "Son başvuru saati belgede yazmıyor, bu yüzden boş bırakıldı. Başlıktaki 24 kadro ile tablodaki 24 satır (her biri 1 adet) uyuşuyor. 6-9. satırlar (Diş Hekimliği Fakültesi uygulamalı birim öğretim görevlisi) için satırda yalnızca fakülte mezunu olmak yazıyor; derece, genel şart 4'e göre (öğretim görevlisi için en az tezli yüksek lisans) TEZLI_YUKSEK_LISANS alındı, bu konuda tereddüt var. 10. satır için derece, meslek yüksekokulu istisnasına (lisans ve 1 yıl iş deneyimi) göre LISANS alındı. İlanın başında yazan 15 günlük başvuru süresi ile Son Başvuru Tarihi (28.12.2026) birbiriyle uyumlu.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T05:50:14Z",
+  "read_at": "2026-12-26T09:52:48Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -1037,7 +1049,7 @@
     },
     {
      "baslik": "akademik",
-     "metin": "ALES sayısal puan türünden en az 70 almış olmak gerekir; doktora, tıpta veya diş hekimliğinde uzmanlık ya da sanatta yeterliği tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışanlarda ALES aranmaz.",
+     "metin": "ALES sayısal puan türünden en az 70 almış olmak gerekir; doktora; tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık ya da sanatta yeterliği tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışanlarda ALES aranmaz.",
      "sinif": "karsilastir",
      "yollar": [
       [
@@ -1078,13 +1090,6 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Hemşirelik"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -1095,7 +1100,7 @@
      "sinif": "kontrol"
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Hemşirelik lisans mezunu olmak gerekir.",
      "sinif": "karsilastir",
      "yollar": [
@@ -1105,8 +1110,133 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Hemşirelik"
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Hemşirelik lisans diploması"
+        ],
+        "kimlik": [
+         []
         ]
        }
       ]
@@ -1123,13 +1253,6 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Fizyoterapi ve Rehabilitasyon"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -1160,7 +1283,7 @@
      "sinif": "kontrol"
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Fizyoterapi ve Rehabilitasyon lisans mezunu olmak gerekir.",
      "sinif": "karsilastir",
      "yollar": [
@@ -1170,8 +1293,134 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Fizyoterapi ve Rehabilitasyon"
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Fizyoterapi ve Rehabilitasyon lisans diploması"
+        ],
+        "kimlik": [
+         []
         ]
        }
       ]
@@ -1179,7 +1428,7 @@
     },
     {
      "baslik": "akademik",
-     "metin": "ALES sözel puan türünden en az 70 almış olmak gerekir; doktora, tıpta veya diş hekimliğinde uzmanlık ya da sanatta yeterliği tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışanlarda ALES aranmaz.",
+     "metin": "ALES sözel puan türünden en az 70 almış olmak gerekir; doktora; tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık ya da sanatta yeterliği tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışanlarda ALES aranmaz.",
      "sinif": "karsilastir",
      "yollar": [
       [
@@ -1561,13 +1810,6 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Biyoloji"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -1601,7 +1843,7 @@
      ]
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Veterinerlik veya Biyoloji bölümü lisans mezunu olmak.",
      "sinif": "karsilastir",
      "yollar": [
@@ -1611,17 +1853,135 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Veterinerlik",
-         "Biyoloji",
-         "Biyoloji Anabilim Dalı",
-         "Veteriner",
-         "Veteriner Fakültesi",
-         "Veteriner Hekimliği",
-         "Veterinerlik Anabilim Dalı/Veterinerlik Ana Bilim Dalı/Veterinerlik Bilim Dalı/Veterinerlik ABD/Veterinerlik Bölümü/Veterinerlik Lisans/Veterinerlik Yüksek Lisans/Veterinerlik Doktora",
-         "Biyoloji Anabilim Dalı/Biyoloji Ana Bilim Dalı/Biyoloji Bilim Dalı/Biyoloji ABD/Biyoloji Bölümü/Biyoloji Lisans/Biyoloji Yüksek Lisans/Biyoloji Doktora",
-         "Veteriner Anabilim Dalı/Veteriner Ana Bilim Dalı/Veteriner Bilim Dalı/Veteriner ABD/Veteriner Bölümü/Veteriner Lisans/Veteriner Yüksek Lisans/Veteriner Doktora",
-         "Veteriner Hekimliği Anabilim Dalı/Veteriner Hekimliği Ana Bilim Dalı/Veteriner Hekimliği Bilim Dalı/Veteriner Hekimliği ABD/Veteriner Hekimliği Bölümü/Veteriner Hekimliği Lisans/Veteriner Hekimliği Yüksek Lisans/Veteriner Hekimliği Doktora"
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Veterinerlik lisans diploması",
+         "Biyoloji lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         []
         ]
        }
       ]
@@ -1638,16 +1998,6 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Bilgisayar Mühendisliği",
-         "Mekatronik Mühendisliği",
-         "Bilgisayar Mühendisliği Anabilim Dalı/Bilgisayar Mühendisliği Ana Bilim Dalı/Bilgisayar Mühendisliği Bilim Dalı/Bilgisayar Mühendisliği ABD/Bilgisayar Mühendisliği Bölümü/Bilgisayar Mühendisliği Lisans/Bilgisayar Mühendisliği Yüksek Lisans/Bilgisayar Mühendisliği Doktora",
-         "Mekatronik Mühendisliği Anabilim Dalı/Mekatronik Mühendisliği Ana Bilim Dalı/Mekatronik Mühendisliği Bilim Dalı/Mekatronik Mühendisliği ABD/Mekatronik Mühendisliği Bölümü/Mekatronik Mühendisliği Lisans/Mekatronik Mühendisliği Yüksek Lisans/Mekatronik Mühendisliği Doktora"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -1682,7 +2032,7 @@
      "sinif": "kontrol"
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Bilgisayar Mühendisliği veya Mekatronik Mühendisliği lisans mezunu olmak gerekir.",
      "sinif": "karsilastir",
      "yollar": [
@@ -1692,11 +2042,135 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Bilgisayar Mühendisliği",
-         "Mekatronik Mühendisliği",
-         "Bilgisayar Mühendisliği Anabilim Dalı/Bilgisayar Mühendisliği Ana Bilim Dalı/Bilgisayar Mühendisliği Bilim Dalı/Bilgisayar Mühendisliği ABD/Bilgisayar Mühendisliği Bölümü/Bilgisayar Mühendisliği Lisans/Bilgisayar Mühendisliği Yüksek Lisans/Bilgisayar Mühendisliği Doktora",
-         "Mekatronik Mühendisliği Anabilim Dalı/Mekatronik Mühendisliği Ana Bilim Dalı/Mekatronik Mühendisliği Bilim Dalı/Mekatronik Mühendisliği ABD/Mekatronik Mühendisliği Bölümü/Mekatronik Mühendisliği Lisans/Mekatronik Mühendisliği Yüksek Lisans/Mekatronik Mühendisliği Doktora"
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Bilgisayar Mühendisliği lisans diploması",
+         "Mekatronik Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         []
         ]
        }
       ]
@@ -1713,17 +2187,6 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Elektrik-Elektronik Mühendisliği",
-         "Mekatronik Mühendisliği",
-         "Elektrik-Elektronik Mühendisliği Anabilim Dalı/Elektrik-Elektronik Mühendisliği Ana Bilim Dalı/Elektrik-Elektronik Mühendisliği Bilim Dalı/Elektrik-Elektronik Mühendisliği ABD",
-         "Elektrik-Elektronik Mühendisliği Bölümü/Elektrik-Elektronik Mühendisliği Lisans/Elektrik-Elektronik Mühendisliği Yüksek Lisans/Elektrik-Elektronik Mühendisliği Doktora",
-         "Mekatronik Mühendisliği Anabilim Dalı/Mekatronik Mühendisliği Ana Bilim Dalı/Mekatronik Mühendisliği Bilim Dalı/Mekatronik Mühendisliği ABD/Mekatronik Mühendisliği Bölümü/Mekatronik Mühendisliği Lisans/Mekatronik Mühendisliği Yüksek Lisans/Mekatronik Mühendisliği Doktora"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -1758,7 +2221,7 @@
      "sinif": "kontrol"
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Elektrik-Elektronik Mühendisliği veya Mekatronik Mühendisliği lisans mezunu olmak gerekir.",
      "sinif": "karsilastir",
      "yollar": [
@@ -1768,12 +2231,133 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Elektrik-Elektronik Mühendisliği",
-         "Mekatronik Mühendisliği",
-         "Elektrik-Elektronik Mühendisliği Anabilim Dalı/Elektrik-Elektronik Mühendisliği Ana Bilim Dalı/Elektrik-Elektronik Mühendisliği Bilim Dalı/Elektrik-Elektronik Mühendisliği ABD",
-         "Elektrik-Elektronik Mühendisliği Bölümü/Elektrik-Elektronik Mühendisliği Lisans/Elektrik-Elektronik Mühendisliği Yüksek Lisans/Elektrik-Elektronik Mühendisliği Doktora",
-         "Mekatronik Mühendisliği Anabilim Dalı/Mekatronik Mühendisliği Ana Bilim Dalı/Mekatronik Mühendisliği Bilim Dalı/Mekatronik Mühendisliği ABD/Mekatronik Mühendisliği Bölümü/Mekatronik Mühendisliği Lisans/Mekatronik Mühendisliği Yüksek Lisans/Mekatronik Mühendisliği Doktora"
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Elektrik-Elektronik Mühendisliği lisans diploması",
+         "Mekatronik Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         []
         ]
        }
       ]
@@ -1781,7 +2365,7 @@
     },
     {
      "baslik": "akademik",
-     "metin": "ALES sayısal, sözel veya eşit ağırlık puan türlerinin birinden en az 70 almış olmak gerekir; doktora, tıpta veya diş hekimliğinde uzmanlık ya da sanatta yeterliği tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışanlarda ALES aranmaz.",
+     "metin": "ALES sayısal, sözel veya eşit ağırlık puan türlerinin birinden en az 70 almış olmak gerekir; doktora; tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık ya da sanatta yeterliği tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışanlarda ALES aranmaz.",
      "sinif": "karsilastir",
      "yollar": [
       [
@@ -1929,6 +2513,126 @@
         "bolum": [
          "Siyaset Bilimi ve Kamu Yönetimi"
         ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Siyaset Bilimi ve Kamu Yönetimi"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Siyaset Bilimi ve Kamu Yönetimi lisans diploması"
+        ],
+        "kimlik": [
+         []
+        ]
        }
       ]
      ]
@@ -1997,13 +2701,141 @@
          "Kamu Yönetimi Anabilim Dalı/Kamu Yönetimi Ana Bilim Dalı/Kamu Yönetimi Bilim Dalı/Kamu Yönetimi ABD/Kamu Yönetimi Bölümü/Kamu Yönetimi Lisans/Kamu Yönetimi Yüksek Lisans/Kamu Yönetimi Doktora",
          "Yönetim Bilişim Sistemleri Anabilim Dalı/Yönetim Bilişim Sistemleri Ana Bilim Dalı/Yönetim Bilişim Sistemleri Bilim Dalı/Yönetim Bilişim Sistemleri ABD/Yönetim Bilişim Sistemleri Bölümü/Yönetim Bilişim Sistemleri Lisans/Yönetim Bilişim Sistemleri Yüksek Lisans/Yönetim Bilişim Sistemleri Doktora"
         ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Acil Yardım ve Afet Yönetimi",
+         "Kamu Yönetimi",
+         "Yönetim Bilişim Sistemleri",
+         "Acil Yardım ve Afet Yönetimi Anabilim Dalı/Acil Yardım ve Afet Yönetimi Ana Bilim Dalı/Acil Yardım ve Afet Yönetimi Bilim Dalı/Acil Yardım ve Afet Yönetimi ABD",
+         "Acil Yardım ve Afet Yönetimi Bölümü/Acil Yardım ve Afet Yönetimi Lisans/Acil Yardım ve Afet Yönetimi Yüksek Lisans/Acil Yardım ve Afet Yönetimi Doktora",
+         "Kamu Yönetimi Anabilim Dalı/Kamu Yönetimi Ana Bilim Dalı/Kamu Yönetimi Bilim Dalı/Kamu Yönetimi ABD/Kamu Yönetimi Bölümü/Kamu Yönetimi Lisans/Kamu Yönetimi Yüksek Lisans/Kamu Yönetimi Doktora",
+         "Yönetim Bilişim Sistemleri Anabilim Dalı/Yönetim Bilişim Sistemleri Ana Bilim Dalı/Yönetim Bilişim Sistemleri Bilim Dalı/Yönetim Bilişim Sistemleri ABD/Yönetim Bilişim Sistemleri Bölümü/Yönetim Bilişim Sistemleri Lisans/Yönetim Bilişim Sistemleri Yüksek Lisans/Yönetim Bilişim Sistemleri Doktora"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Acil Yardım ve Afet Yönetimi lisans diploması",
+         "Kamu Yönetimi lisans diploması",
+         "Yönetim Bilişim Sistemleri lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         [],
+         []
+        ]
        }
       ]
      ]
     },
     {
      "baslik": "akademik",
-     "metin": "ALES sayısal veya eşit ağırlık puan türünden en az 70 almış olmak gerekir; doktora, tıpta veya diş hekimliğinde uzmanlık ya da sanatta yeterliği tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışanlarda ALES aranmaz.",
+     "metin": "ALES sayısal veya eşit ağırlık puan türünden en az 70 almış olmak gerekir; doktora; tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık ya da sanatta yeterliği tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışanlarda ALES aranmaz.",
      "sinif": "karsilastir",
      "yollar": [
       [
@@ -2045,16 +2877,6 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Havacılık Yönetimi",
-         "İşletme",
-         "Havacılık Yönetimi Anabilim Dalı/Havacılık Yönetimi Ana Bilim Dalı/Havacılık Yönetimi Bilim Dalı/Havacılık Yönetimi ABD/Havacılık Yönetimi Bölümü/Havacılık Yönetimi Lisans/Havacılık Yönetimi Yüksek Lisans/Havacılık Yönetimi Doktora",
-         "İşletme Anabilim Dalı/İşletme Ana Bilim Dalı/İşletme Bilim Dalı/İşletme ABD/İşletme Bölümü/İşletme Lisans/İşletme Yüksek Lisans/İşletme Doktora"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -2089,7 +2911,7 @@
      "sinif": "kontrol"
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Havacılık Yönetimi veya İşletme alanında lisans mezunu olmak gerekir.",
      "sinif": "karsilastir",
      "yollar": [
@@ -2099,11 +2921,119 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Havacılık Yönetimi",
-         "İşletme",
-         "Havacılık Yönetimi Anabilim Dalı/Havacılık Yönetimi Ana Bilim Dalı/Havacılık Yönetimi Bilim Dalı/Havacılık Yönetimi ABD/Havacılık Yönetimi Bölümü/Havacılık Yönetimi Lisans/Havacılık Yönetimi Yüksek Lisans/Havacılık Yönetimi Doktora",
-         "İşletme Anabilim Dalı/İşletme Ana Bilim Dalı/İşletme Bilim Dalı/İşletme ABD/İşletme Bölümü/İşletme Lisans/İşletme Yüksek Lisans/İşletme Doktora"
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Havacılık Yönetimi lisans diploması",
+         "İşletme lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         []
         ]
        }
       ]
@@ -2125,6 +3055,24 @@
         "alan": "akademik_alan",
         "degerler": [
          "Veterinerlik Gıda Hijyeni ve Üretimi"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Veteriner Gıda Hijyeni ve Üretimi",
+         "Veteriner Gıda Hijyeni ve Üretimi Anabilim Dalı",
+         "Veteriner Gıda Hijyeni ve Üretimi Anabilim Dalı/Veteriner Gıda Hijyeni ve Üretimi Ana Bilim Dalı/Veteriner Gıda Hijyeni ve Üretimi Bilim Dalı/Veteriner Gıda Hijyeni ve Üretimi ABD",
+         "Veteriner Gıda Hijyeni ve Üretimi Bölümü/Veteriner Gıda Hijyeni ve Üretimi Lisans/Veteriner Gıda Hijyeni ve Üretimi Yüksek Lisans/Veteriner Gıda Hijyeni ve Üretimi Doktora"
         ],
         "ek": "DOKTORA"
        }
@@ -2185,6 +3133,57 @@
         ],
         "ek": "DOKTORA"
        }
+      ],
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Veteriner Cerrahisi",
+         "Veteriner Cerrahisi Anabilim Dalı",
+         "Veteriner Cerrahisi Anabilim Dalı/Veteriner Cerrahisi Ana Bilim Dalı/Veteriner Cerrahisi Bilim Dalı/Veteriner Cerrahisi ABD/Veteriner Cerrahisi Bölümü/Veteriner Cerrahisi Lisans/Veteriner Cerrahisi Yüksek Lisans/Veteriner Cerrahisi Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Veteriner Cerrahi",
+         "Veteriner Cerrahi Anabilim Dalı",
+         "Veteriner Cerrahi Anabilim Dalı/Veteriner Cerrahi Ana Bilim Dalı/Veteriner Cerrahi Bilim Dalı/Veteriner Cerrahi ABD/Veteriner Cerrahi Bölümü/Veteriner Cerrahi Lisans/Veteriner Cerrahi Yüksek Lisans/Veteriner Cerrahi Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Veterinerlik Cerrahi",
+         "Veterinerlik Cerrahi Anabilim Dalı",
+         "Veterinerlik Cerrahi Anabilim Dalı/Veterinerlik Cerrahi Ana Bilim Dalı/Veterinerlik Cerrahi Bilim Dalı/Veterinerlik Cerrahi ABD/Veterinerlik Cerrahi Bölümü/Veterinerlik Cerrahi Lisans/Veterinerlik Cerrahi Yüksek Lisans/Veterinerlik Cerrahi Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
       ]
      ]
     },
@@ -2204,6 +3203,60 @@
         "alan": "akademik_alan",
         "degerler": [
          "Veterinerlik Doğum ve Jinekolojisi"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Veteriner Doğum ve Jinekolojisi",
+         "Veteriner Doğum ve Jinekolojisi Anabilim Dalı",
+         "Veteriner Doğum ve Jinekolojisi Anabilim Dalı/Veteriner Doğum ve Jinekolojisi Ana Bilim Dalı/Veteriner Doğum ve Jinekolojisi Bilim Dalı/Veteriner Doğum ve Jinekolojisi ABD",
+         "Veteriner Doğum ve Jinekolojisi Bölümü/Veteriner Doğum ve Jinekolojisi Lisans/Veteriner Doğum ve Jinekolojisi Yüksek Lisans/Veteriner Doğum ve Jinekolojisi Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Veteriner Doğum ve Jinekoloji",
+         "Veteriner Doğum ve Jinekoloji Anabilim Dalı",
+         "Veteriner Doğum ve Jinekoloji Anabilim Dalı/Veteriner Doğum ve Jinekoloji Ana Bilim Dalı/Veteriner Doğum ve Jinekoloji Bilim Dalı/Veteriner Doğum ve Jinekoloji ABD",
+         "Veteriner Doğum ve Jinekoloji Bölümü/Veteriner Doğum ve Jinekoloji Lisans/Veteriner Doğum ve Jinekoloji Yüksek Lisans/Veteriner Doğum ve Jinekoloji Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Veterinerlik Doğum ve Jinekoloji",
+         "Veterinerlik Doğum ve Jinekoloji Anabilim Dalı",
+         "Veterinerlik Doğum ve Jinekoloji Anabilim Dalı/Veterinerlik Doğum ve Jinekoloji Ana Bilim Dalı/Veterinerlik Doğum ve Jinekoloji Bilim Dalı/Veterinerlik Doğum ve Jinekoloji ABD",
+         "Veterinerlik Doğum ve Jinekoloji Bölümü/Veterinerlik Doğum ve Jinekoloji Lisans/Veterinerlik Doğum ve Jinekoloji Yüksek Lisans/Veterinerlik Doğum ve Jinekoloji Doktora"
         ],
         "ek": "DOKTORA"
        }
@@ -2251,6 +3304,60 @@
         ],
         "ek": "DOKTORA"
        }
+      ],
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Veteriner Farmakoloji ve Toksikolojisi",
+         "Veteriner Farmakoloji ve Toksikolojisi Anabilim Dalı",
+         "Veteriner Farmakoloji ve Toksikolojisi Anabilim Dalı/Veteriner Farmakoloji ve Toksikolojisi Ana Bilim Dalı/Veteriner Farmakoloji ve Toksikolojisi Bilim Dalı/Veteriner Farmakoloji ve Toksikolojisi ABD",
+         "Veteriner Farmakoloji ve Toksikolojisi Bölümü/Veteriner Farmakoloji ve Toksikolojisi Lisans/Veteriner Farmakoloji ve Toksikolojisi Yüksek Lisans/Veteriner Farmakoloji ve Toksikolojisi Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Veteriner Farmakoloji ve Toksikoloji",
+         "Veteriner Farmakoloji ve Toksikoloji Anabilim Dalı",
+         "Veteriner Farmakoloji ve Toksikoloji Anabilim Dalı/Veteriner Farmakoloji ve Toksikoloji Ana Bilim Dalı/Veteriner Farmakoloji ve Toksikoloji Bilim Dalı/Veteriner Farmakoloji ve Toksikoloji ABD",
+         "Veteriner Farmakoloji ve Toksikoloji Bölümü/Veteriner Farmakoloji ve Toksikoloji Lisans/Veteriner Farmakoloji ve Toksikoloji Yüksek Lisans/Veteriner Farmakoloji ve Toksikoloji Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Veterinerlik Farmakoloji ve Toksikoloji",
+         "Veterinerlik Farmakoloji ve Toksikoloji Anabilim Dalı",
+         "Veterinerlik Farmakoloji ve Toksikoloji Anabilim Dalı/Veterinerlik Farmakoloji ve Toksikoloji Ana Bilim Dalı/Veterinerlik Farmakoloji ve Toksikoloji Bilim Dalı/Veterinerlik Farmakoloji ve Toksikoloji ABD",
+         "Veterinerlik Farmakoloji ve Toksikoloji Bölümü/Veterinerlik Farmakoloji ve Toksikoloji Lisans/Veterinerlik Farmakoloji ve Toksikoloji Yüksek Lisans/Veterinerlik Farmakoloji ve Toksikoloji Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
       ]
      ]
     },
@@ -2282,13 +3389,6 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "İngiliz Dili ve Edebiyatı"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -2314,7 +3414,7 @@
      ]
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "İngiliz Dili ve Edebiyatı lisans mezunu olmak gerekir.",
      "sinif": "karsilastir",
      "yollar": [
@@ -2324,8 +3424,118 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "İngiliz Dili ve Edebiyatı"
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "İngiliz Dili ve Edebiyatı lisans diploması"
+        ],
+        "kimlik": [
+         []
         ]
        }
       ]

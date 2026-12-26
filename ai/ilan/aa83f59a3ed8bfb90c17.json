@@ -4,7 +4,7 @@
  "institution": "GİRESUN ÜNİVERSİTESİ",
  "title": "23 ÖĞRETİM ÜYESİ ALACAK",
  "range": "24 Aralık - 8 Ocak",
- "read_at": "2026-12-26T08:17:14Z",
+ "read_at": "2026-12-26T09:52:49Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 23,
@@ -187,7 +187,7 @@
     "grade": "1",
     "conditions": "Makro iktisat alanında doçent unvanı almış olmak, Ekonomik güven endeksi, bulanık model ve yapay sinir ağları modeli ile ilgili çalışmaları olmak.",
     "fields": [
-     "Makro İktisat"
+     "Makro İktisat / Makroiktisat"
     ],
     "degree": "DOCENTLIK",
     "study": [],
@@ -204,8 +204,12 @@
      2,
      3,
      5,
+     7,
      18,
      19
+    ],
+    "fields_ilan": [
+     "Makro İktisat"
     ]
    },
    {
@@ -415,7 +419,7 @@
     "grade": "1",
     "conditions": "Lisans, tezli yüksek lisans ve doktorasını Tekstil Mühendisliği alanında yapmış olup, ilgili alanda bilimsel çalışmalar yapmış olmak. Yükseköğretim kurumlarında ders verme deneyimine sahip olmak.",
     "fields": [
-     "Tekstil Mühendisliği"
+     "Tekstil Mühendisliği / Tekstil Müh."
     ],
     "degree": "DOKTORA",
     "study": [],
@@ -436,7 +440,11 @@
      35,
      36,
      37,
-     38
+     38,
+     39
+    ],
+    "fields_ilan": [
+     "Tekstil Mühendisliği"
     ]
    },
    {
@@ -468,10 +476,10 @@
      2,
      3,
      33,
-     39,
      40,
      41,
-     42
+     42,
+     43
     ]
    },
    {
@@ -503,10 +511,10 @@
      2,
      3,
      33,
-     39,
-     41,
+     40,
      42,
-     43
+     43,
+     44
     ]
    },
    {
@@ -537,7 +545,7 @@
      2,
      3,
      33,
-     44,
+     39,
      45,
      46
     ]
@@ -570,7 +578,7 @@
      2,
      3,
      33,
-     46,
+     39,
      47,
      48
     ]
@@ -639,7 +647,7 @@
      3,
      33,
      34,
-     42,
+     43,
      53,
      54,
      55,
@@ -674,7 +682,7 @@
      2,
      3,
      33,
-     46,
+     39,
      57,
      58,
      59,
@@ -692,7 +700,7 @@
     "grade": "1",
     "conditions": "Lisans, tezli yüksek lisans ve doktorasını Makine Mühendisliği alanında yapmış olup; ısı değiştiricileri, ısıtma sistemlerinin ekonomik ve çevresel etkileri üzerine çalışmaları olmak. Yükseköğretim kurumlarında ders verme deneyimine sahip olmak.",
     "fields": [
-     "Makine Mühendisliği"
+     "Makine Mühendisliği / Makina Mühendisliği / Makine Müh."
     ],
     "degree": "DOKTORA",
     "study": [],
@@ -710,10 +718,14 @@
      3,
      33,
      34,
+     39,
      61,
      62,
      63,
      64
+    ],
+    "fields_ilan": [
+     "Makine Mühendisliği"
     ]
    },
    {
@@ -745,6 +757,7 @@
      3,
      33,
      34,
+     39,
      65,
      66,
      67
@@ -779,6 +792,7 @@
      3,
      33,
      34,
+     39,
      68,
      69,
      70
@@ -795,7 +809,7 @@
     "grade": "1",
     "conditions": "Tıp İç Hastalıkları uzmanı olup; İnflamatuar barsak hastalığında JAK inhibitörü tedavisi hakkında çalışması olmak.",
     "fields": [
-     "İç Hastalıkları"
+     "İç Hastalıkları / Dahiliye"
     ],
     "degree": "DOKTORA",
     "study": [],
@@ -812,17 +826,20 @@
      2,
      3,
      33,
-     42,
+     43,
      71,
      72,
      73
+    ],
+    "fields_ilan": [
+     "İç Hastalıkları"
     ]
    }
   ],
   "notes": "Tabloda 'DER.' sütunu kadro derecesi, 'AD.' sütunu kadro adedi olarak okundu; tüm satırlarda adet 1. Başvuru bitiş saati, ön değerlendirme, sınav ve sonuç tarihleri ilanda yazılı değil. Profesör satırlarında doçentlik gerektiği için derece DOCENTLIK yazıldı (2. satırda yalnızca uzmanlık/doktora geçse de). Yabancı dil sınav belgesi Doktor Öğretim Üyesi için istenmiş ancak asgari puan yazılı değil. ALES ve yaş sınırı belirtilmemiş. Metindeki bozuk karakterler (Ģ, Ġ vb.) Türkçe karşılıklarıyla düzeltilerek yazıldı.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T08:17:14Z",
+  "read_at": "2026-12-26T09:52:49Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -973,41 +990,7 @@
     {
      "baslik": "akademik",
      "metin": "Makro iktisat alanında doçent unvanı almış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Makro İktisat"
-        ],
-        "ek": "DOCENTLIK"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ],
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Makroiktisat"
-        ],
-        "ek": "DOCENTLIK"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -1118,13 +1101,6 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Tekstil Mühendisliği"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -1132,25 +1108,7 @@
     {
      "baslik": "akademik",
      "metin": "Doktorasını Tekstil Mühendisliği alanında yapmış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Tekstil Mühendisliği"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -1158,7 +1116,7 @@
      "sinif": "kontrol"
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Lisansını Tekstil Mühendisliği alanında yapmış olmak.",
      "sinif": "karsilastir",
      "yollar": [
@@ -1168,8 +1126,157 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Tekstil Mühendisliği"
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Tekstil Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora, sanatta yeterlik veya uzmanlık",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
         ]
        }
       ]
@@ -1256,29 +1363,6 @@
      "baslik": "akademik",
      "metin": "Kur'an kıraatleri, kıraat ilminin temel meseleleri ve Kur'an-tefsir araştırmaları alanlarında akademik çalışmalar yapmış olmak.",
      "sinif": "kontrol"
-    },
-    {
-     "baslik": "akademik",
-     "metin": "Doktora, sanatta yeterlik veya uzmanlık",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       },
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "LISANS",
-         "TEZSIZ_YUKSEK_LISANS"
-        ]
-       }
-      ]
-     ]
     },
     {
      "baslik": "akademik",
@@ -1371,6 +1455,143 @@
         "bolum": [
          "İnşaat Mühendisliği"
         ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İnşaat Mühendisliği"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "İnşaat Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         []
+        ]
        }
       ]
      ]
@@ -1387,13 +1608,6 @@
          "TEZLI_YUKSEK_LISANS",
          "TEZSIZ_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Sağlık Yönetimi"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -1401,24 +1615,7 @@
     {
      "baslik": "akademik",
      "metin": "Doktorasını sağlık yönetimi alanında yapmış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Sağlık Yönetimi"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -1426,7 +1623,7 @@
      "sinif": "kontrol"
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Lisansını sağlık yönetimi alanında yapmış olmak.",
      "sinif": "karsilastir",
      "yollar": [
@@ -1436,8 +1633,118 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Sağlık Yönetimi"
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Sağlık Yönetimi lisans diploması"
+        ],
+        "kimlik": [
+         []
         ]
        }
       ]
@@ -1493,28 +1800,6 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Makine Mühendisliği"
-        ],
-        "ek": "YUKSEK_LISANS"
-       }
-      ],
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "TEZLI_YUKSEK_LISANS"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Makina Mühendisliği"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -1522,41 +1807,7 @@
     {
      "baslik": "akademik",
      "metin": "Doktorasını Makine Mühendisliği alanında yapmış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Makine Mühendisliği"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ],
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Makina Mühendisliği"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -1564,7 +1815,7 @@
      "sinif": "kontrol"
     },
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "Lisansını Makine Mühendisliği alanında yapmış olmak.",
      "sinif": "karsilastir",
      "yollar": [
@@ -1574,8 +1825,116 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Makine Mühendisliği"
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
         ]
        }
       ],
@@ -1585,8 +1944,15 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Makina Mühendisliği"
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Makine Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         []
         ]
        }
       ]
@@ -1604,13 +1970,6 @@
          "TEZLI_YUKSEK_LISANS",
          "TEZSIZ_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Sinema"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -1618,25 +1977,7 @@
     {
      "baslik": "akademik",
      "metin": "Doktorasını Sinema alanında yapmış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Sinema"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -1655,13 +1996,6 @@
          "TEZLI_YUKSEK_LISANS",
          "TEZSIZ_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Gazetecilik"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ]
      ]
@@ -1669,25 +2003,7 @@
     {
      "baslik": "akademik",
      "metin": "Gazetecilik alanında doktora yapmış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Gazetecilik"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "egitim",
-        "degerler": [
-         "DOKTORA"
-        ],
-        "her": true
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -1697,41 +2013,7 @@
     {
      "baslik": "akademik",
      "metin": "Tıpta uzmanlık eğitimini tamamlamış uzman hekim olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "İç Hastalıkları"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       }
-      ],
-      [
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Dahiliye",
-         "Dahiliye Anabilim Dalı",
-         "Dahiliye Anabilim Dalı/Dahiliye Ana Bilim Dalı/Dahiliye Bilim Dalı/Dahiliye ABD/Dahiliye Bölümü/Dahiliye Lisans/Dahiliye Yüksek Lisans/Dahiliye Doktora"
-        ],
-        "ek": "DOKTORA"
-       },
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
