@@ -4,7 +4,7 @@
  "institution": "BALIKESİR ÜNİVERSİTESİ",
  "title": "5 ÖĞRETİM ÜYESİ ALACAK",
  "range": "14 Aralık - 28 Aralık",
- "read_at": "2026-12-26T05:48:19Z",
+ "read_at": "2026-12-26T08:16:31Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -190,7 +190,8 @@
      17,
      18,
      19,
-     20
+     20,
+     21
     ]
    },
    {
@@ -223,6 +224,7 @@
      4,
      8,
      9,
+     17,
      20,
      21,
      22,
@@ -233,7 +235,7 @@
   "notes": "Başvuru son tarihi ilanın Resmi Gazete'de yayımlandığı tarihten itibaren 15 gün olarak yazılmış; Resmi Gazete tarihi belgede olmadığından başlangıç ve bitiş tarihleri boş bırakıldı. Satırlarda numara yok. Tıp Fakültesi'nin son satırında bölüm hücresinde 'Tıp Fakültesi' yazıyor, fakülte olarak birleşik hücreden alındı. Doçent satırı için 55 puan dil şartı yalnızca Doktor Öğretim Üyesi başvurusu için yazıldığından language_min 0 bırakıldı. Dr. Öğr. Üyesi satırlarında derece açıkça yazılmamış olanlar için uzmanlık/doktora şartından DOKTORA çıkarıldı. Fields için 'Tıp Fakültesi' ile 'Tıbbi Onkoloji' yan dal ayrıca belirtildi. Bunlardan Tıp Fakültesi satırlarındaki Hukuk/Tıp mezuniyeti şartı yalnızca Hukuk satırlarında açık yazılmıştır.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T05:48:19Z",
+  "read_at": "2026-12-26T08:16:31Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -293,17 +295,18 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Kamu Hukuku"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
@@ -357,17 +360,18 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Özel Hukuk"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
@@ -384,17 +388,17 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "TIPTA_UZMANLIK"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Tıbbi Onkoloji"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
        }
       ]
      ]
@@ -406,9 +410,16 @@
      "yollar": [
       [
        {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
         "alan": "akademik_derece",
         "degerler": [
-         "DOCENTLIK"
+         "DOKTORA"
         ]
        }
       ]
@@ -427,24 +438,7 @@
     {
      "baslik": "akademik",
      "metin": "Tıpta uzmanlık derecesine sahip olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "TIPTA_UZMANLIK"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Endokrinoloji ve Metabolizma"
-        ],
-        "ek": "DOKTORA"
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -463,22 +457,22 @@
     },
     {
      "baslik": "akademik",
-     "metin": "Tıpta uzmanlık derecesine sahip olmak.",
+     "metin": "Doktora, sanatta yeterlik veya uzmanlık",
      "sinif": "karsilastir",
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
+        "alan": "egitim",
         "degerler": [
-         "TIPTA_UZMANLIK"
-        ]
+         "LISANS"
+        ],
+        "her": true
        },
        {
-        "alan": "akademik_alan",
+        "alan": "akademik_derece",
         "degerler": [
-         "Göğüs Cerrahisi"
-        ],
-        "ek": "DOKTORA"
+         "DOKTORA"
+        ]
        }
       ]
      ]

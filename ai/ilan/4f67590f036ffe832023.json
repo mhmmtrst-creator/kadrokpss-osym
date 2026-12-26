@@ -4,7 +4,7 @@
  "institution": "ŞIRNAK ÜNİVERSİTESİ",
  "title": "6 ÖĞRETİM ÜYESİ ALACAK",
  "range": "14 Aralık - 28 Aralık",
- "read_at": "2026-12-26T05:49:10Z",
+ "read_at": "2026-12-26T08:16:31Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 6,
@@ -68,6 +68,7 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     11,
      0,
      1,
      2,
@@ -77,7 +78,8 @@
      6,
      7,
      8,
-     9
+     9,
+     10
     ]
    },
    {
@@ -103,14 +105,16 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     15,
      0,
      1,
      2,
      3,
      4,
      5,
-     10,
-     11
+     12,
+     13,
+     14
     ]
    },
    {
@@ -136,15 +140,16 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     20,
      0,
      1,
      2,
      3,
      4,
-     12,
-     13,
-     14,
-     15
+     16,
+     17,
+     18,
+     19
     ]
    },
    {
@@ -170,16 +175,17 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     25,
      0,
      1,
      2,
      3,
      4,
-     12,
      16,
-     17,
-     18,
-     19
+     21,
+     22,
+     23,
+     24
     ]
    },
    {
@@ -206,16 +212,17 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     29,
      0,
      1,
      2,
      3,
      4,
-     12,
-     13,
-     20,
-     21,
-     22
+     16,
+     17,
+     26,
+     27,
+     28
     ]
    },
    {
@@ -241,21 +248,22 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     32,
      0,
      1,
      2,
      3,
      4,
-     12,
-     23,
-     24
+     16,
+     30,
+     31
     ]
    }
   ],
   "notes": "Başvuru bitiş saati 'mesai bitimi' olarak yazılmış, belirli bir saat verilmemiştir; bu nedenle apply_end_hour boş bırakıldı. Ön değerlendirme, sınav ve sonuç tarihleri belgede yazılı değil. Duyurular üniversitenin web sayfasından (www.sirnak.edu.tr) yapılacak olup ayrıca yazılı tebligat yapılmayacaktır. İlan metninde geçen 'ilan metninin sonunda belirtilen' başvuru yeri satırı, Doçent kadroları için Personel Daire Başkanlığı, Dr. Öğr. Üyesi kadroları için ilgili birimdir. Başlıkta 6 öğretim üyesi yazılıdır ve tabloda 6 kadro vardır. Doçent kadrolarında doçentlik unvanı istendiği için degree DOCENTLIK olarak girildi. Dr. Öğr. Üyesi satırlarında doktora istendiği için degree DOKTORA olarak girildi.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T05:49:10Z",
+  "read_at": "2026-12-26T08:16:31Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -321,17 +329,17 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Gastronomi ve Mutfak Sanatları"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
        }
       ]
      ]
@@ -343,17 +351,17 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOCENTLIK"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Turizm"
         ],
         "ek": "DOCENTLIK"
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
        }
       ]
      ]
@@ -378,29 +386,67 @@
     },
     {
      "baslik": "akademik",
-     "metin": "Fizik alanında doçentlik unvanını almış olmak.",
+     "metin": "Doçentlik unvanı",
      "sinif": "karsilastir",
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
+        "alan": "egitim",
         "degerler": [
-         "DOCENTLIK"
-        ]
+         "LISANS"
+        ],
+        "her": true
        },
        {
-        "alan": "akademik_alan",
+        "alan": "akademik_derece",
         "degerler": [
-         "Fizik"
-        ],
-        "ek": "DOCENTLIK"
+         "DOKTORA"
+        ]
        }
       ]
      ]
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: ÖÜ2026/36",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Fizik alanında doçentlik unvanını almış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Hidrojen enerjisi konusunda bilimsel çalışmalar yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçentlik unvanı",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: ÖÜ2026/37",
      "sinif": "kontrol"
     },
     {
@@ -454,32 +500,34 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Petrol ve Doğal Gaz Mühendisliği"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ],
       [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
        {
         "alan": "akademik_alan",
         "degerler": [
          "Petrol ve Doğalgaz Mühendisliği"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
@@ -487,6 +535,11 @@
     {
      "baslik": "akademik",
      "metin": "Çatlaklı rezervuarlar, rezervuar simülasyonu ve termal yöntemler ile ağır petrol üretimi konularında bilimsel araştırma yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: ÖÜ2026/38",
      "sinif": "kontrol"
     },
     {
@@ -519,17 +572,18 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Bilgisayar Mühendisliği"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
@@ -559,16 +613,15 @@
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: ÖÜ2026/39",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Petrol ve Doğal Gaz Mühendisliği veya Makine Mühendisliği alanında doktora yapmış olmak.",
      "sinif": "karsilastir",
      "yollar": [
       [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
        {
         "alan": "akademik_alan",
         "degerler": [
@@ -579,15 +632,16 @@
          "Makine Mühendisliği Anabilim Dalı/Makine Mühendisliği Ana Bilim Dalı/Makine Mühendisliği Bilim Dalı/Makine Mühendisliği ABD/Makine Mühendisliği Bölümü/Makine Mühendisliği Lisans/Makine Mühendisliği Yüksek Lisans/Makine Mühendisliği Doktora"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ],
       [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
        {
         "alan": "akademik_alan",
         "degerler": [
@@ -603,6 +657,13 @@
          "Makina Mühendisliği Anabilim Dalı/Makina Mühendisliği Ana Bilim Dalı/Makina Mühendisliği Bilim Dalı/Makina Mühendisliği ABD/Makina Mühendisliği Bölümü/Makina Mühendisliği Lisans/Makina Mühendisliği Yüksek Lisans/Makina Mühendisliği Doktora"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
@@ -648,37 +709,44 @@
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: ÖÜ2026/40",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Makine Mühendisliği alanında doktora yapmış olmak.",
      "sinif": "karsilastir",
      "yollar": [
       [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
        {
         "alan": "akademik_alan",
         "degerler": [
          "Makine Mühendisliği"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ],
       [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
        {
         "alan": "akademik_alan",
         "degerler": [
          "Makina Mühendisliği"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
@@ -686,6 +754,11 @@
     {
      "baslik": "akademik",
      "metin": "Alternatif yakıt teknolojileri ve batarya termal yönetimi konularında bilimsel çalışmalar yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: ÖÜ2026/41",
      "sinif": "kontrol"
     }
    ]

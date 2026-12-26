@@ -4,7 +4,7 @@
  "institution": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ",
  "title": "2 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "11 Aralık - 25 Aralık",
- "read_at": "2026-12-25T16:03:41Z",
+ "read_at": "2026-12-26T08:16:31Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -40,6 +40,19 @@
      "Görevini devamlı yapmasına engel olabilecek sağlık sorunu ve benzeri engeli bulunmamak.",
      "Belge: İlanın istediği belge (adı uygulamanın listesinde yok), resmî ilandan kontrol edin"
     ],
+    "other_conditions_ilan": [
+     "Belge: Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescilli olduğunu gösteren belge",
+     "Görevini devamlı yapmasına engel olabilecek sağlık sorunu ve benzeri engeli bulunmamak.",
+     "Erkek adaylar için askerlikle ilişiği bulunmamak (yapmış olmak, tecilli olmak veya muaf olmak)."
+    ],
+    "sozluk": {
+     "belge": [
+      "Belge: Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescilli olduğunu gösteren belge"
+     ],
+     "kalip": [
+      "askerlik"
+     ]
+    },
     "kural": [
      0,
      1,
@@ -53,20 +66,7 @@
      9,
      10,
      11
-    ],
-    "other_conditions_ilan": [
-     "Belge: Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescilli olduğunu gösteren belge",
-     "Görevini devamlı yapmasına engel olabilecek sağlık sorunu ve benzeri engeli bulunmamak.",
-     "Erkek adaylar için askerlikle ilişiği bulunmamak (yapmış olmak, tecilli olmak veya muaf olmak)."
-    ],
-    "sozluk": {
-     "belge": [
-      "Belge: Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescilli olduğunu gösteren belge"
-     ],
-     "kalip": [
-      "askerlik"
-     ]
-    }
+    ]
    }
   ],
   "general_conditions": [
@@ -112,10 +112,16 @@
        {
         "alan": "belge",
         "degerler": [
-         "Sağlık Bakanlığı Klinik Psikolog tescil belgesi"
+         "Sağlık Bakanlığı Klinik Psikolog tescil belgesi",
+         "Klinik Psikolog"
         ],
         "kimlik": [
-         []
+         [
+          "klinik_psikolog"
+         ],
+         [
+          "klinik_psikolog"
+         ]
         ]
        }
       ]

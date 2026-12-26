@@ -4,7 +4,7 @@
  "institution": "MİLLİ SAVUNMA BAKANLIĞI",
  "title": "HAVA KUVVETLERİ KOMUTANLIĞINA EN AZ DÖRT YIL SÜRELİ FAKÜLTE VEYA YÜKSEKOKUL MEZUNLARINDAN 2026 YILI PİLOT SINIFI MUVAZZAF SUBAY ADAYI TEMİNİ",
  "range": "14 Aralık - 28 Aralık",
- "read_at": "2026-12-26T05:48:20Z",
+ "read_at": "2026-12-26T08:16:31Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 120,
@@ -164,12 +164,12 @@
    "surum": 1,
    "sartlar": [
     {
-     "baslik": "belge",
+     "baslik": "ogrenim",
      "metin": "Mezun olunan bölüme girişte kullanılan LYS MF4 veya YKS sayısal puanıyla, üniversiteye girilen yılda ilk 100.000 içinde yer almış olmak ve bunu gösteren belgeyi başvuruda sisteme yüklemek gerekir.",
      "sinif": "kontrol"
     },
     {
-     "baslik": "belge",
+     "baslik": "ogrenim",
      "metin": "Lisans mezuniyet notunun 4 üzerinden en az 2,5 olması gerekir.",
      "sinif": "kontrol"
     },
@@ -195,7 +195,7 @@
      ]
     },
     {
-     "baslik": "belge",
+     "baslik": "ogrenim",
      "metin": "Yaş hesabında düzeltilmemiş nüfus kaydı esas alınır; doğum tarihi sonradan düzeltilmişse düzeltmeden önceki tarih geçerlidir.",
      "sinif": "kontrol",
      "yollar": [
@@ -224,7 +224,7 @@
      ]
     },
     {
-     "baslik": "belge",
+     "baslik": "ogrenim",
      "metin": "YDS/e-YDS puanının 2024, 2025 veya 2026 yılında yapılan sınavdan alınmış olması gerekir; 2023 ve öncesinin puanları kabul edilmez.",
      "sinif": "kontrol"
     },
@@ -242,9 +242,15 @@
          "Havayolu Nakliye Pilotu Lisansı (ATPL)"
         ],
         "kimlik": [
-         [],
-         [],
-         []
+         [
+          "pilot_lisansi"
+         ],
+         [
+          "pilot_lisansi"
+         ],
+         [
+          "pilot_lisansi"
+         ]
         ]
        }
       ]
@@ -269,32 +275,32 @@
      ]
     },
     {
-     "baslik": "belge",
+     "baslik": "ogrenim",
      "metin": "Askerliğini henüz yapmamış erkek adaylarda bunun öğrenim veya tecil gibi kanuni bir sebebe dayanması gerekir.",
      "sinif": "kontrol"
     },
     {
-     "baslik": "belge",
+     "baslik": "ogrenim",
      "metin": "Hakkında \"yedek subay olamaz\" veya \"yedek astsubay olamaz\" kararı bulunanlar başvuramaz.",
      "sinif": "kontrol"
     },
     {
-     "baslik": "belge",
+     "baslik": "ogrenim",
      "metin": "Askerliğini halen yedek subay, yedek astsubay, erbaş veya er olarak yapanların, birliğindeki üç sicil amirinden \"Muvazzaf Subay Olur\" nitelik belgesi almış olması gerekir.",
      "sinif": "kontrol"
     },
     {
-     "baslik": "belge",
+     "baslik": "ogrenim",
      "metin": "Türk Silahlı Kuvvetlerinde istihdam edilenler ile askerliğini yedek subay veya yedek astsubay olarak yapanların sicil ortalamasının, sicil tam notunun en az %90'ı olması gerekir.",
      "sinif": "kontrol"
     },
     {
-     "baslik": "belge",
+     "baslik": "ogrenim",
      "metin": "Silahlı Kuvvetlerde devlet memuru veya işçi olarak çalışırken başvuranların, üç disiplin amirinden \"Muvazzaf Subaylığa Layıktır\" kararlı nitelik belgesi alması gerekir.",
      "sinif": "kontrol"
     },
     {
-     "baslik": "belge",
+     "baslik": "ogrenim",
      "metin": "Herhangi bir kurum veya kuruluşa karşı mecburi hizmet yükümlülüğü bulunmamak gerekir.",
      "sinif": "kontrol"
     },

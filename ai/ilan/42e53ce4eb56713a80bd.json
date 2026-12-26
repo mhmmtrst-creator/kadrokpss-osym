@@ -4,7 +4,7 @@
  "institution": "KIRKLARELİ ÜNİVERSİTESİ",
  "title": "17 ÖĞRETİM ÜYESİ ALACAK",
  "range": "25 Aralık - 8 Ocak",
- "read_at": "2026-12-26T05:49:10Z",
+ "read_at": "2026-12-26T08:16:31Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 17,
@@ -103,7 +103,8 @@
      3,
      5,
      7,
-     8
+     8,
+     9
     ]
    },
    {
@@ -135,7 +136,8 @@
      3,
      5,
      9,
-     10
+     10,
+     11
     ]
    },
    {
@@ -165,8 +167,9 @@
      1,
      2,
      3,
-     11,
-     12
+     12,
+     13,
+     14
     ]
    },
    {
@@ -196,8 +199,9 @@
      1,
      2,
      3,
-     13,
-     14
+     15,
+     16,
+     17
     ]
    },
    {
@@ -227,10 +231,11 @@
      1,
      2,
      3,
-     15,
-     16,
-     17,
-     18
+     18,
+     19,
+     20,
+     21,
+     22
     ]
    },
    {
@@ -260,11 +265,12 @@
      1,
      2,
      3,
-     16,
      19,
-     20,
-     21,
-     22
+     22,
+     23,
+     24,
+     25,
+     26
     ]
    },
    {
@@ -294,10 +300,11 @@
      1,
      2,
      3,
-     16,
-     23,
-     24,
-     25
+     18,
+     19,
+     22,
+     27,
+     28
     ]
    },
    {
@@ -327,11 +334,12 @@
      1,
      2,
      3,
-     16,
-     26,
-     27,
-     28,
-     29
+     18,
+     19,
+     22,
+     29,
+     30,
+     31
     ]
    },
    {
@@ -361,10 +369,11 @@
      1,
      2,
      3,
-     16,
-     30,
-     31,
-     32
+     19,
+     22,
+     32,
+     33,
+     34
     ]
    },
    {
@@ -395,12 +404,13 @@
      1,
      2,
      3,
-     16,
-     31,
+     19,
+     22,
      33,
-     34,
      35,
-     36
+     36,
+     37,
+     38
     ]
    },
    {
@@ -430,11 +440,12 @@
      1,
      2,
      3,
-     16,
-     37,
-     38,
+     18,
+     19,
+     22,
      39,
-     40
+     40,
+     41
     ]
    },
    {
@@ -464,10 +475,11 @@
      1,
      2,
      3,
-     16,
-     37,
-     38,
-     41
+     18,
+     19,
+     22,
+     39,
+     42
     ]
    },
    {
@@ -497,10 +509,11 @@
      1,
      2,
      3,
-     16,
-     37,
-     38,
-     42
+     18,
+     19,
+     22,
+     39,
+     43
     ]
    },
    {
@@ -530,10 +543,11 @@
      1,
      2,
      3,
-     16,
-     43,
+     19,
+     22,
      44,
-     45
+     45,
+     46
     ]
    },
    {
@@ -564,11 +578,12 @@
      1,
      2,
      3,
-     16,
-     44,
-     46,
+     19,
+     22,
+     45,
      47,
-     48
+     48,
+     49
     ]
    },
    {
@@ -598,8 +613,9 @@
      1,
      2,
      3,
-     16,
-     49,
+     18,
+     19,
+     22,
      50,
      51,
      52,
@@ -610,7 +626,7 @@
   "notes": "Başvuru tarihleri yazılı değil: süre ilanın Resmi Gazete'de yayımlandığı tarihten itibaren 15 gündür, Resmi Gazete tarihi belgede yok; bu yüzden başlangıç, bitiş ve saat boş bırakıldı. Ön değerlendirme, sınav ve sonuç tarihi belirtilmemiş. Tabloda kadro derecesi yok. Doktor öğretim üyesi için yabancı dil belgesi isteniyor ama asgari puan yazılı değil. Profesör ve doçent satırları için doçentlik, doktor öğretim üyesi satırları için tıpta uzmanlık nedeniyle derece buna göre işaretlendi.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T05:49:10Z",
+  "read_at": "2026-12-26T08:16:31Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -643,10 +659,17 @@
      "yollar": [
       [
        {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
+       },
+       {
         "alan": "akademik_derece",
         "degerler": [
-         "DOCENTLIK",
-         "PROFESORLUK"
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
         ]
        }
       ]
@@ -665,25 +688,7 @@
     {
      "baslik": "akademik",
      "metin": "Doçent unvanını Gıda Hijyeni ve Teknolojisi bilim alanında almış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOCENTLIK",
-         "PROFESORLUK"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Gıda Hijyeni ve Teknolojisi"
-        ],
-        "ek": "DOCENTLIK"
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -692,26 +697,31 @@
     },
     {
      "baslik": "akademik",
-     "metin": "Doçent unvanını Fizik bilim alanında almış olmak.",
+     "metin": "Doçentlik unvanı ve sonrasında en az 5 yıl",
      "sinif": "karsilastir",
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
+        "alan": "egitim",
         "degerler": [
-         "DOCENTLIK",
-         "PROFESORLUK"
-        ]
+         "DOKTORA"
+        ],
+        "her": true
        },
        {
-        "alan": "akademik_alan",
+        "alan": "akademik_derece",
         "degerler": [
-         "Fizik"
-        ],
-        "ek": "DOCENTLIK"
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
        }
       ]
      ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçent unvanını Fizik bilim alanında almış olmak.",
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -721,25 +731,7 @@
     {
      "baslik": "akademik",
      "metin": "Doçent unvanını Elektrik-Elektronik ve Haberleşme Mühendisliği bilim alanında almış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOCENTLIK",
-         "PROFESORLUK"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Elektrik-Elektronik ve Haberleşme Mühendisliği"
-        ],
-        "ek": "DOCENTLIK"
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -748,26 +740,31 @@
     },
     {
      "baslik": "akademik",
-     "metin": "Doçent unvanını Tıbbi Farmakoloji bilim alanında almış olmak.",
+     "metin": "Doçentlik unvanı",
      "sinif": "karsilastir",
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
+        "alan": "egitim",
         "degerler": [
-         "DOCENTLIK",
-         "PROFESORLUK"
-        ]
+         "DOKTORA"
+        ],
+        "her": true
        },
        {
-        "alan": "akademik_alan",
+        "alan": "akademik_derece",
         "degerler": [
-         "Tıbbi Farmakoloji"
-        ],
-        "ek": "DOCENTLIK"
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
        }
       ]
      ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçent unvanını Tıbbi Farmakoloji bilim alanında almış olmak.",
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -776,25 +773,30 @@
     },
     {
      "baslik": "akademik",
-     "metin": "Tıpta uzmanlık unvanına sahip olmak.",
+     "metin": "Doçentlik unvanı",
      "sinif": "karsilastir",
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
+        "alan": "egitim",
         "degerler": [
-         "TIPTA_UZMANLIK"
-        ]
+         "LISANS"
+        ],
+        "her": true
        },
        {
-        "alan": "akademik_alan",
+        "alan": "akademik_derece",
         "degerler": [
-         "Genel Cerrahi"
-        ],
-        "ek": "DOKTORA"
+         "DOKTORA"
+        ]
        }
       ]
      ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tıpta uzmanlık unvanına sahip olmak.",
+     "sinif": "kontrol"
     },
     {
      "baslik": "dil",
@@ -813,31 +815,47 @@
     },
     {
      "baslik": "akademik",
-     "metin": "Tıpta uzmanlık unvanına sahip olmak.",
+     "metin": "Doktora, sanatta yeterlik veya uzmanlık",
      "sinif": "karsilastir",
      "yollar": [
       [
        {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
         "alan": "akademik_derece",
         "degerler": [
-         "TIPTA_UZMANLIK"
+         "DOKTORA"
         ]
-       },
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tıpta uzmanlık unvanına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
        {
         "alan": "akademik_alan",
         "degerler": [
          "Kadın Hastalıkları ve Doğum"
         ],
         "ek": "DOKTORA"
-       }
-      ],
-      [
+       },
        {
         "alan": "akademik_derece",
         "degerler": [
-         "TIPTA_UZMANLIK"
+         "DOKTORA"
         ]
-       },
+       }
+      ],
+      [
        {
         "alan": "akademik_alan",
         "degerler": [
@@ -846,6 +864,12 @@
          "Kadın Doğum Anabilim Dalı/Kadın Doğum Ana Bilim Dalı/Kadın Doğum Bilim Dalı/Kadın Doğum ABD/Kadın Doğum Bölümü/Kadın Doğum Lisans/Kadın Doğum Yüksek Lisans/Kadın Doğum Doktora"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
        }
       ]
      ]
@@ -880,28 +904,6 @@
     },
     {
      "baslik": "akademik",
-     "metin": "Tıpta uzmanlık unvanına sahip olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "TIPTA_UZMANLIK"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Kalp ve Damar Cerrahisi"
-        ],
-        "ek": "DOKTORA"
-       }
-      ]
-     ]
-    },
-    {
-     "baslik": "akademik",
      "metin": "Tıpta uzmanlık unvanını Kalp ve Damar Cerrahisi alanında almış olmak.",
      "sinif": "kontrol"
     },
@@ -909,28 +911,6 @@
      "baslik": "akademik",
      "metin": "Kalp cerrahisi sonrası mekanik dolaşım desteği ve postoperatif komplikasyonlar konusunda bilimsel çalışmalar yapmış olmak.",
      "sinif": "kontrol"
-    },
-    {
-     "baslik": "akademik",
-     "metin": "Tıpta uzmanlık unvanına sahip olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "TIPTA_UZMANLIK"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Üroloji"
-        ],
-        "ek": "DOKTORA"
-       }
-      ]
-     ]
     },
     {
      "baslik": "akademik",
@@ -954,26 +934,20 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "TIPTA_UZMANLIK"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Çocuk Sağlığı ve Hastalıkları"
         ],
         "ek": "DOKTORA"
-       }
-      ],
-      [
+       },
        {
         "alan": "akademik_derece",
         "degerler": [
-         "TIPTA_UZMANLIK"
+         "DOKTORA"
         ]
-       },
+       }
+      ],
+      [
        {
         "alan": "akademik_alan",
         "degerler": [
@@ -982,6 +956,12 @@
          "Pediatri Anabilim Dalı/Pediatri Ana Bilim Dalı/Pediatri Bilim Dalı/Pediatri ABD/Pediatri Bölümü/Pediatri Lisans/Pediatri Yüksek Lisans/Pediatri Doktora"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
        }
       ]
      ]
@@ -1003,32 +983,32 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "TIPTA_UZMANLIK"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Çocuk Endokrinolojisi"
         ],
         "ek": "DOKTORA"
-       }
-      ],
-      [
+       },
        {
         "alan": "akademik_derece",
         "degerler": [
-         "TIPTA_UZMANLIK"
+         "DOKTORA"
         ]
-       },
+       }
+      ],
+      [
        {
         "alan": "akademik_alan",
         "degerler": [
          "Pediatrik Endokrinoloji"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
        }
       ]
      ]
@@ -1047,28 +1027,6 @@
      "baslik": "akademik",
      "metin": "Çocukluk çağı tiroid hastalıklarının tedavisi ve tedavi sonuçları konusunda bilimsel çalışmalar yapmış olmak.",
      "sinif": "kontrol"
-    },
-    {
-     "baslik": "akademik",
-     "metin": "Tıpta uzmanlık unvanına sahip olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "TIPTA_UZMANLIK"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Göğüs Hastalıkları"
-        ],
-        "ek": "DOKTORA"
-       }
-      ]
-     ]
     },
     {
      "baslik": "akademik",
@@ -1115,26 +1073,20 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "TIPTA_UZMANLIK"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "İç Hastalıkları"
         ],
         "ek": "DOKTORA"
-       }
-      ],
-      [
+       },
        {
         "alan": "akademik_derece",
         "degerler": [
-         "TIPTA_UZMANLIK"
+         "DOKTORA"
         ]
-       },
+       }
+      ],
+      [
        {
         "alan": "akademik_alan",
         "degerler": [
@@ -1143,6 +1095,12 @@
          "Dahiliye Anabilim Dalı/Dahiliye Ana Bilim Dalı/Dahiliye Bilim Dalı/Dahiliye ABD/Dahiliye Bölümü/Dahiliye Lisans/Dahiliye Yüksek Lisans/Dahiliye Doktora"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
        }
       ]
      ]
@@ -1164,17 +1122,17 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "TIPTA_UZMANLIK"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Geriatri"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
        }
       ]
      ]
@@ -1188,28 +1146,6 @@
      "baslik": "akademik",
      "metin": "Yaşlılarda malnütrisyon ve sarkopeni konularında bilimsel çalışmalar yapmış olmak.",
      "sinif": "kontrol"
-    },
-    {
-     "baslik": "akademik",
-     "metin": "Tıpta uzmanlık unvanına sahip olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "TIPTA_UZMANLIK"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Nöroloji"
-        ],
-        "ek": "DOKTORA"
-       }
-      ]
-     ]
     },
     {
      "baslik": "akademik",

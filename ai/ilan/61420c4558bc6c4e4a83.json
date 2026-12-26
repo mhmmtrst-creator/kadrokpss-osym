@@ -4,7 +4,7 @@
  "institution": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ",
  "title": "4 ÖĞRETİM ÜYESİ ALACAK",
  "range": "15 Aralık - 29 Aralık",
- "read_at": "2026-12-26T05:49:10Z",
+ "read_at": "2026-12-26T08:16:31Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 4,
@@ -142,7 +142,8 @@
      4,
      5,
      6,
-     10
+     10,
+     11
     ]
    },
    {
@@ -177,14 +178,15 @@
      4,
      5,
      6,
-     11
+     11,
+     12
     ]
    }
   ],
   "notes": "Başvuru başlangıç tarihi yazılmamış; süre Resmi Gazete yayın tarihinden itibaren 15 gün olup son gün 29.12.2026 olarak belirtilmiş. Ön değerlendirme, sınav ve sonuç tarihleri yazılmamış. Tabloda sıra numarası ve kadro derecesi yok. Alan sütunundaki ifadeler fields içine alındı. İngilizce eğitim yapıldığı belirtildiği için foreign_language_post yalnızca alanı yabancı dil olan satırda true işaretlendi. Doçentlik şartı belgede açıkça yazılmadığından degree boş bırakıldı.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T05:49:10Z",
+  "read_at": "2026-12-26T08:16:31Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -255,13 +257,6 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOCENTLIK",
-         "PROFESORLUK"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "İngiliz Dili Eğitimi",
@@ -270,16 +265,16 @@
          "Uygulamalı Dil Bilimi Anabilim Dalı/Uygulamalı Dil Bilimi Ana Bilim Dalı/Uygulamalı Dil Bilimi Bilim Dalı/Uygulamalı Dil Bilimi ABD/Uygulamalı Dil Bilimi Bölümü/Uygulamalı Dil Bilimi Lisans/Uygulamalı Dil Bilimi Yüksek Lisans/Uygulamalı Dil Bilimi Doktora"
         ],
         "ek": "DOCENTLIK"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ],
       [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOCENTLIK",
-         "PROFESORLUK"
-        ]
-       },
        {
         "alan": "akademik_alan",
         "degerler": [
@@ -293,6 +288,13 @@
          "Uygulamalı Dilbilim Anabilim Dalı/Uygulamalı Dilbilim Ana Bilim Dalı/Uygulamalı Dilbilim Bilim Dalı/Uygulamalı Dilbilim ABD/Uygulamalı Dilbilim Bölümü/Uygulamalı Dilbilim Lisans/Uygulamalı Dilbilim Yüksek Lisans/Uygulamalı Dilbilim Doktora"
         ],
         "ek": "DOCENTLIK"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
@@ -309,28 +311,21 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOCENTLIK",
-         "PROFESORLUK"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Eğitim Programları ve Öğretim"
         ],
         "ek": "DOCENTLIK"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ],
       [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOCENTLIK",
-         "PROFESORLUK"
-        ]
-       },
        {
         "alan": "akademik_alan",
         "degerler": [
@@ -338,6 +333,13 @@
          "Eğitim Programları ve Öğretim Anabilim Dalı"
         ],
         "ek": "DOCENTLIK"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
@@ -345,22 +347,27 @@
     {
      "baslik": "akademik",
      "metin": "Fizik Eğitimi alanında doçent unvanına sahip olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçentlik unvanı",
      "sinif": "karsilastir",
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
+        "alan": "egitim",
         "degerler": [
-         "DOCENTLIK",
-         "PROFESORLUK"
-        ]
+         "DOKTORA"
+        ],
+        "her": true
        },
        {
-        "alan": "akademik_alan",
+        "alan": "akademik_derece",
         "degerler": [
-         "Fizik Eğitimi"
-        ],
-        "ek": "DOCENTLIK"
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
        }
       ]
      ]
@@ -368,31 +375,7 @@
     {
      "baslik": "akademik",
      "metin": "Şehir Planlama, Kentsel Tasarım veya Şehir ve Bölge Planlama Eğitimi alanında doçent unvanına sahip olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOCENTLIK",
-         "PROFESORLUK"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Şehir Planlama",
-         "Kentsel Tasarım",
-         "Şehir ve Bölge Planlama Eğitimi",
-         "Şehir Planlama Anabilim Dalı/Şehir Planlama Ana Bilim Dalı/Şehir Planlama Bilim Dalı/Şehir Planlama ABD/Şehir Planlama Bölümü/Şehir Planlama Lisans/Şehir Planlama Yüksek Lisans/Şehir Planlama Doktora",
-         "Kentsel Tasarım Anabilim Dalı/Kentsel Tasarım Ana Bilim Dalı/Kentsel Tasarım Bilim Dalı/Kentsel Tasarım ABD/Kentsel Tasarım Bölümü/Kentsel Tasarım Lisans/Kentsel Tasarım Yüksek Lisans/Kentsel Tasarım Doktora",
-         "Şehir ve Bölge Planlama Eğitimi Anabilim Dalı/Şehir ve Bölge Planlama Eğitimi Ana Bilim Dalı/Şehir ve Bölge Planlama Eğitimi Bilim Dalı/Şehir ve Bölge Planlama Eğitimi ABD",
-         "Şehir ve Bölge Planlama Eğitimi Bölümü/Şehir ve Bölge Planlama Eğitimi Lisans/Şehir ve Bölge Planlama Eğitimi Yüksek Lisans/Şehir ve Bölge Planlama Eğitimi Doktora"
-        ],
-        "ek": "DOCENTLIK"
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     }
    ]
   }
