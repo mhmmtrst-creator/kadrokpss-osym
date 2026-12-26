@@ -4,7 +4,7 @@
  "institution": "İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ",
  "title": "6 ÖĞRETİM ÜYESİ ALACAK",
  "range": "18 Aralık - 1 Ocak",
- "read_at": "2026-12-26T05:50:55Z",
+ "read_at": "2026-12-26T08:17:59Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 6,
@@ -66,13 +66,15 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     8,
      0,
      1,
      2,
      3,
      4,
      5,
-     6
+     6,
+     7
     ]
    },
    {
@@ -102,13 +104,15 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     11,
      2,
      3,
      4,
      5,
      6,
      7,
-     8
+     9,
+     10
     ]
    },
    {
@@ -138,13 +142,15 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     13,
      2,
      3,
      4,
      5,
      6,
      7,
-     9
+     9,
+     12
     ]
    },
    {
@@ -170,13 +176,14 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     16,
      2,
      3,
      4,
      5,
      6,
-     10,
-     11
+     14,
+     15
     ]
    },
    {
@@ -202,14 +209,16 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     21,
      2,
      3,
      4,
      5,
      6,
-     12,
-     13,
-     14
+     17,
+     18,
+     19,
+     20
     ]
    },
    {
@@ -235,46 +244,31 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     24,
      2,
      3,
      4,
      5,
      6,
-     15,
-     16
+     7,
+     22,
+     23
     ]
    }
   ],
   "notes": "Başvuru tarihleri yazılmamıştır; ilan yalnızca 'yayın tarihinden itibaren 15 (onbeş) gün' demektedir, bu yüzden başlangıç ve bitiş tarihi ile saat boş bırakıldı. Ön değerlendirme, sınav ve sonuç tarihleri belirtilmemiştir. Yabancı dil puanı için Enstitü Senatosu kararına atıf vardır, sayısal bir asgari puan yazmaz. Mühendislik fakültesi adı birleştirilmiş hücreden alınmıştır. Belge metni bozuk okunduğundan satırlar tablo görüntüsünden çıkarılmıştır. 2026-28 ve 2026-29 satırlarındaki alan listesi açıklamada yazıldığı gibi alınmıştır.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T05:50:55Z",
+  "read_at": "2026-12-26T08:17:59Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
    "surum": 1,
    "sartlar": [
     {
-     "baslik": "ogrenim",
+     "baslik": "akademik",
      "metin": "İmmünoloji alanında doktora öğrenimi görmüş olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "İmmünoloji"
-        ],
-        "ek": "DOKTORA"
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -307,36 +301,37 @@
      "sinif": "bilgi"
     },
     {
-     "baslik": "ogrenim",
-     "metin": "Bilişim alanlarından birinde (Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Elektrik Mühendisliği ve Bilgisayar Bilimleri, Bilişim Sistemleri) doktora öğrenimi görmüş olmak.",
+     "baslik": "akademik",
+     "metin": "Doktora, sanatta yeterlik veya uzmanlık",
      "sinif": "karsilastir",
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
+        "alan": "egitim",
         "degerler": [
          "DOKTORA"
-        ]
+        ],
+        "her": true
        },
        {
-        "alan": "akademik_alan",
+        "alan": "akademik_derece",
         "degerler": [
-         "Bilgisayar Mühendisliği",
-         "Bilgisayar Bilimleri",
-         "Yazılım Mühendisliği",
-         "Elektrik Mühendisliği ve Bilgisayar Bilimleri",
-         "Bilişim Sistemleri",
-         "Bilgisayar Mühendisliği Anabilim Dalı/Bilgisayar Mühendisliği Ana Bilim Dalı/Bilgisayar Mühendisliği Bilim Dalı/Bilgisayar Mühendisliği ABD/Bilgisayar Mühendisliği Bölümü/Bilgisayar Mühendisliği Lisans/Bilgisayar Mühendisliği Yüksek Lisans/Bilgisayar Mühendisliği Doktora",
-         "Bilgisayar Bilimleri Anabilim Dalı/Bilgisayar Bilimleri Ana Bilim Dalı/Bilgisayar Bilimleri Bilim Dalı/Bilgisayar Bilimleri ABD/Bilgisayar Bilimleri Bölümü/Bilgisayar Bilimleri Lisans/Bilgisayar Bilimleri Yüksek Lisans/Bilgisayar Bilimleri Doktora",
-         "Yazılım Mühendisliği Anabilim Dalı/Yazılım Mühendisliği Ana Bilim Dalı/Yazılım Mühendisliği Bilim Dalı/Yazılım Mühendisliği ABD/Yazılım Mühendisliği Bölümü/Yazılım Mühendisliği Lisans/Yazılım Mühendisliği Yüksek Lisans/Yazılım Mühendisliği Doktora",
-         "Elektrik Mühendisliği ve Bilgisayar Bilimleri Anabilim Dalı/Elektrik Mühendisliği ve Bilgisayar Bilimleri Ana Bilim Dalı/Elektrik Mühendisliği ve Bilgisayar Bilimleri Bilim Dalı/Elektrik Mühendisliği ve Bilgisayar Bilimleri ABD",
-         "Elektrik Mühendisliği ve Bilgisayar Bilimleri Bölümü/Elektrik Mühendisliği ve Bilgisayar Bilimleri Lisans/Elektrik Mühendisliği ve Bilgisayar Bilimleri Yüksek Lisans/Elektrik Mühendisliği ve Bilgisayar Bilimleri Doktora",
-         "Bilişim Sistemleri Anabilim Dalı/Bilişim Sistemleri Ana Bilim Dalı/Bilişim Sistemleri Bilim Dalı/Bilişim Sistemleri ABD/Bilişim Sistemleri Bölümü/Bilişim Sistemleri Lisans/Bilişim Sistemleri Yüksek Lisans/Bilişim Sistemleri Doktora"
-        ],
-        "ek": "DOKTORA"
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
        }
       ]
      ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026-27",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Bilişim alanlarından birinde (Bilgisayar Mühendisliği, Bilgisayar Bilimleri, Yazılım Mühendisliği, Elektrik Mühendisliği ve Bilgisayar Bilimleri, Bilişim Sistemleri) doktora öğrenimi görmüş olmak.",
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -345,7 +340,17 @@
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026-28",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Yazılım mühendisliği ve kuantum bilişim konularında bilimsel çalışmalar yürütmüş ve uluslararası dergilerde bilimsel yayınlar yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026-29",
      "sinif": "kontrol"
     },
     {
@@ -355,12 +360,6 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Çevre Teknolojisi",
@@ -369,21 +368,29 @@
          "Çevre Teknolojileri Anabilim Dalı/Çevre Teknolojileri Ana Bilim Dalı/Çevre Teknolojileri Bilim Dalı/Çevre Teknolojileri ABD/Çevre Teknolojileri Bölümü/Çevre Teknolojileri Lisans/Çevre Teknolojileri Yüksek Lisans/Çevre Teknolojileri Doktora"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ],
       [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
        {
         "alan": "akademik_alan",
         "degerler": [
          "Çevre Teknolojisi"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
@@ -395,25 +402,13 @@
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026-30",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Gıda Bilimleri ve Mühendisliği bilim alanında doçent unvanına sahip olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOCENTLIK"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Gıda Bilimleri ve Mühendisliği"
-        ],
-        "ek": "DOCENTLIK"
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "akademik",
@@ -426,30 +421,46 @@
      "sinif": "bilgi"
     },
     {
-     "baslik": "ogrenim",
-     "metin": "İnşaat Mühendisliği alanında doktora öğrenimi görmüş olmak.",
+     "baslik": "akademik",
+     "metin": "Doçentlik unvanı ve sonrasında en az 5 yıl",
      "sinif": "karsilastir",
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
+        "alan": "egitim",
         "degerler": [
          "DOKTORA"
-        ]
+        ],
+        "her": true
        },
        {
-        "alan": "akademik_alan",
+        "alan": "akademik_derece",
         "degerler": [
-         "İnşaat Mühendisliği"
-        ],
-        "ek": "DOKTORA"
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
        }
       ]
      ]
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026-31",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "İnşaat Mühendisliği alanında doktora öğrenimi görmüş olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Alkali ile aktive edilmiş bağlayıcılar, geopolimerler, lif takviyeli kompozitler ve sürdürülebilir yapı malzemeleri ile bu malzemelerin deneysel karakterizasyonu konularında bilimsel çalışmalar yürütmüş ve uluslararası dergilerde bilimsel yayınlar yapmış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026-32",
      "sinif": "kontrol"
     }
    ]

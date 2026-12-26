@@ -4,7 +4,7 @@
  "institution": "BOĞAZİÇİ ÜNİVERSİTESİ",
  "title": "5 ÖĞRETİM ÜYESİ ALACAK",
  "range": "11 Aralık - 25 Aralık",
- "read_at": "2026-12-26T05:50:56Z",
+ "read_at": "2026-12-26T08:18:00Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -64,6 +64,7 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     9,
      0,
      1,
      2,
@@ -98,13 +99,15 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     14,
      0,
      1,
      2,
      3,
-     9,
      10,
-     11
+     11,
+     12,
+     13
     ]
    },
    {
@@ -130,13 +133,15 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     18,
      0,
      1,
      2,
      3,
-     12,
      13,
-     14
+     15,
+     16,
+     17
     ]
    },
    {
@@ -163,15 +168,16 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     22,
      0,
      1,
      2,
      3,
      4,
-     12,
-     13,
-     15,
-     16
+     16,
+     19,
+     20,
+     21
     ]
    },
    {
@@ -197,20 +203,22 @@
     "age_limit": 0,
     "age_rule": "",
     "kural": [
+     26,
      0,
      1,
      2,
      3,
-     17,
-     18,
-     19
+     13,
+     23,
+     24,
+     25
     ]
    }
   ],
   "notes": "Başvuru süresi tarih yazılmadan 'ilanın yayım tarihinden itibaren 15 gün içinde' olarak belirtilmiş; bu yüzden başvuru başlangıç ve bitiş tarihleri ile saati boş bırakıldı. Ön değerlendirme, sınav ve sonuç tarihleri belirtilmemiş. Tabloda satır numarası yok; no alanına nitelik harfi (a-e) yazıldı. Kadro derecesi belirtilmemiş.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-26T05:50:56Z",
+  "read_at": "2026-12-26T08:18:00Z",
   "model": "claude-sonnet-5-5",
   "uyarilar": [],
   "kurallar": {
@@ -248,17 +256,18 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Hukuk"
         ],
         "ek": "DOKTORA"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
@@ -275,17 +284,18 @@
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOCENTLIK"
-        ]
-       },
-       {
         "alan": "akademik_alan",
         "degerler": [
          "Medeni Usul ve İcra İflas Hukuku"
         ],
         "ek": "DOCENTLIK"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
@@ -297,25 +307,13 @@
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: a",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Doktora derecesini Moleküler Biyoloji alanında almış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Moleküler Biyoloji"
-        ],
-        "ek": "DOKTORA"
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "ozel",
@@ -329,25 +327,36 @@
     },
     {
      "baslik": "akademik",
-     "metin": "Doktora derecesini İktisat alanında almış olmak.",
+     "metin": "Doktora, sanatta yeterlik veya uzmanlık",
      "sinif": "karsilastir",
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
+        "alan": "egitim",
         "degerler": [
          "DOKTORA"
-        ]
+        ],
+        "her": true
        },
        {
-        "alan": "akademik_alan",
+        "alan": "akademik_derece",
         "degerler": [
-         "İktisat"
-        ],
-        "ek": "DOKTORA"
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
        }
       ]
      ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: b",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora derecesini İktisat alanında almış olmak.",
+     "sinif": "kontrol"
     },
     {
      "baslik": "ozel",
@@ -361,37 +370,67 @@
     },
     {
      "baslik": "akademik",
-     "metin": "Doçentlik unvanını Makro İktisat alanında almış olmak.",
+     "metin": "Resmî ilandaki kadro numarası: c",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora derecesini İktisat alanında almış olmak.",
      "sinif": "karsilastir",
      "yollar": [
       [
        {
-        "alan": "akademik_derece",
+        "alan": "akademik_alan",
         "degerler": [
-         "DOCENTLIK"
-        ]
+         "İktisat"
+        ],
+        "ek": "DOKTORA"
        },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doçentlik unvanını Makro İktisat alanında almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
        {
         "alan": "akademik_alan",
         "degerler": [
          "Makro İktisat"
         ],
         "ek": "DOCENTLIK"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ],
       [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOCENTLIK"
-        ]
-       },
        {
         "alan": "akademik_alan",
         "degerler": [
          "Makroiktisat"
         ],
         "ek": "DOCENTLIK"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
        }
       ]
      ]
@@ -403,25 +442,13 @@
     },
     {
      "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: d",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
      "metin": "Doktora derecesini Siyaset Bilimi alanında almış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "DOKTORA"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Siyaset Bilimi"
-        ],
-        "ek": "DOKTORA"
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "ozel",
@@ -431,6 +458,11 @@
     {
      "baslik": "akademik",
      "metin": "SSCI tarafından taranan Q1 kategorisindeki dergilerde batılı ülkelerde göç siyaseti ve demokratikleşme alanında yayını olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: e",
      "sinif": "kontrol"
     }
    ]

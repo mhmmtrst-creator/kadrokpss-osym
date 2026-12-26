@@ -4,7 +4,7 @@
  "institution": "ADALET BAKANLIĞI",
  "title": "22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALINACAKTIR.",
  "range": "15 Aralık - 29 Aralık",
- "read_at": "2026-12-26T05:50:56Z",
+ "read_at": "2026-12-26T08:18:00Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 22,
@@ -465,6 +465,8 @@
      1,
      2,
      3,
+     4,
+     5,
      6,
      14,
      15,
@@ -472,9 +474,7 @@
      36,
      37,
      38,
-     39,
-     40,
-     41
+     39
     ]
    },
    {
@@ -863,12 +863,12 @@
      6,
      7,
      15,
+     40,
+     41,
      42,
      43,
      44,
-     45,
-     46,
-     47
+     45
     ]
    },
    {
@@ -1256,12 +1256,12 @@
      6,
      7,
      15,
-     42,
-     43,
+     40,
+     41,
+     45,
+     46,
      47,
-     48,
-     49,
-     50
+     48
     ]
    },
    {
@@ -1653,12 +1653,12 @@
      5,
      6,
      15,
-     42,
-     47,
+     40,
+     45,
+     49,
+     50,
      51,
-     52,
-     53,
-     54
+     52
     ]
    },
    {
@@ -1722,10 +1722,10 @@
      6,
      14,
      15,
+     53,
+     54,
      55,
-     56,
-     57,
-     58
+     56
     ]
    },
    {
@@ -1796,14 +1796,14 @@
      6,
      14,
      15,
-     55,
+     53,
+     57,
+     58,
      59,
      60,
      61,
      62,
-     63,
-     64,
-     65
+     63
     ]
    },
    {
@@ -1864,12 +1864,12 @@
      6,
      14,
      15,
-     55,
+     53,
+     64,
+     65,
      66,
      67,
-     68,
-     69,
-     70
+     68
     ]
    },
    {
@@ -1930,14 +1930,14 @@
      6,
      14,
      15,
-     37,
+     35,
+     69,
+     70,
      71,
      72,
      73,
      74,
-     75,
-     76,
-     77
+     75
     ]
    },
    {
@@ -2004,7 +2004,9 @@
      2,
      6,
      15,
-     37,
+     35,
+     76,
+     77,
      78,
      79,
      80,
@@ -2019,9 +2021,7 @@
      89,
      90,
      91,
-     92,
-     93,
-     94
+     92
     ]
    },
    {
@@ -2087,9 +2087,11 @@
      2,
      6,
      15,
-     37,
-     78,
+     35,
+     76,
+     89,
      91,
+     92,
      93,
      94,
      95,
@@ -2101,9 +2103,7 @@
      101,
      102,
      103,
-     104,
-     105,
-     106
+     104
     ]
    },
    {
@@ -2166,14 +2166,14 @@
      6,
      14,
      15,
+     69,
+     70,
+     71,
+     105,
+     106,
      107,
      108,
-     109,
-     110,
-     111,
-     112,
-     113,
-     114
+     109
     ]
    },
    {
@@ -2236,16 +2236,16 @@
      6,
      14,
      15,
-     37,
-     107,
-     108,
-     109,
+     35,
+     69,
+     70,
+     71,
+     105,
      110,
-     115,
-     116,
-     117,
-     118,
-     119
+     111,
+     112,
+     113,
+     114
     ]
    },
    {
@@ -2633,12 +2633,12 @@
      5,
      6,
      15,
-     42,
-     47,
-     55,
-     120,
-     121,
-     122
+     40,
+     45,
+     53,
+     115,
+     116,
+     117
     ]
    },
    {
@@ -2698,20 +2698,20 @@
      2,
      6,
      15,
-     93,
-     94,
-     104,
-     105,
+     91,
+     92,
+     102,
+     103,
+     118,
+     119,
+     120,
+     121,
+     122,
      123,
      124,
      125,
      126,
-     127,
-     128,
-     129,
-     130,
-     131,
-     132
+     127
     ]
    },
    {
@@ -2767,17 +2767,17 @@
      2,
      6,
      15,
-     93,
+     91,
+     128,
+     129,
+     130,
+     131,
+     132,
      133,
      134,
      135,
      136,
-     137,
-     138,
-     139,
-     140,
-     141,
-     142
+     137
     ]
    },
    {
@@ -3169,17 +3169,17 @@
      2,
      6,
      15,
-     42,
-     47,
-     107,
-     108,
-     109,
-     143,
-     144,
-     145,
-     146,
-     147,
-     148
+     40,
+     45,
+     69,
+     70,
+     71,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
     ]
    }
   ],
@@ -3599,44 +3599,6 @@
      "sinif": "kontrol"
     },
     {
-     "baslik": "deneyim",
-     "metin": "Tecrübe olarak yalnızca kamuda kadrolu veya sözleşmeli bilişim personeli olarak ya da özel sektörde SGK primi ödenerek işçi statüsünde bilişim personeli olarak geçen süreler sayılır; kendi adına çalışılan (4/b, Bağ-Kur) süreler sayılmaz.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "deneyim",
-        "degerler": [
-         "Yazılım test uzmanı"
-        ],
-        "en_az": 1080,
-        "isler": [
-         "bilisim"
-        ]
-       }
-      ]
-     ]
-    },
-    {
-     "baslik": "belge",
-     "metin": "Güncel programlama dillerinden en az ikisini bildiğini transkript, bölüm veya işyeri yazısı, sertifika ya da katılım belgesiyle belgelemek; bilgisayar çevre birimlerinin donanımı ve ağ yönetimi güvenliği hakkında bilgi sahibi olmak gerekir.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "deneyim",
-        "degerler": [
-         "Yazılım test uzmanı"
-        ],
-        "en_az": 1080,
-        "isler": [
-         "bilisim"
-        ]
-       }
-      ]
-     ]
-    },
-    {
      "baslik": "belge",
      "metin": "İstenen sertifika, düzenleyen kuruluşun sınavında başarılı olunarak alınmış olmalıdır; yalnızca katılım belgesi yeterli değildir.",
      "sinif": "bilgi"
@@ -3672,13 +3634,21 @@
          "ISTQB Certified Tester Foundation Level (CTFL) sertifikası",
          "ISTQB Advanced Level sertifikası",
          "A4Q Selenium Foundation sertifikası",
-         "Eşdeğerliği Sınav Komisyonunca kabul edilen yazılım test sertifikası"
+         "Eşdeğerliği Sınav Komisyonunca kabul edilen yazılım test sertifikası",
+         "ISTQB Yazılım Test"
         ],
         "kimlik": [
+         [
+          "istqb"
+         ],
+         [
+          "istqb"
+         ],
          [],
          [],
-         [],
-         []
+         [
+          "istqb"
+         ]
         ]
        }
       ]
@@ -3687,40 +3657,12 @@
     {
      "baslik": "deneyim",
      "metin": "Fonksiyonel, entegrasyon, regresyon, sistem, kullanıcı kabul, arayüz, performans ve yük testleri ile test senaryosu, planı ve dokümanı hazırlamada bilgi ve tecrübe, Git'te tecrübe, test süreçlerinin planlanması ve ekiplerin yönlendirilmesinde bilgi; Selenium, Playwright, UiPath veya benzeri bir aracı kullanmış olmak gerekir.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "deneyim",
-        "degerler": [
-         "Yazılım test uzmanı"
-        ],
-        "en_az": 1080,
-        "isler": [
-         "bilisim"
-        ]
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "deneyim",
      "metin": "Veri tabanı ve programlamada bilgi ve tecrübe sahibi olmak, SQL ile veri doğrulama yapmış ve Postman, Swagger gibi API test araçlarını kullanmış olmak; web servisi testleri, yazılım geliştirme yaşam döngüsü, DevOps, CI/CD ve çevik süreçler hakkında bilgi sahibi olmak gerekir.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "deneyim",
-        "degerler": [
-         "Yazılım test uzmanı"
-        ],
-        "en_az": 1080,
-        "isler": [
-         "bilisim"
-        ]
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "deneyim",
@@ -4247,61 +4189,19 @@
      "sinif": "kontrol"
     },
     {
-     "baslik": "deneyim",
+     "baslik": "belge",
      "metin": "Tecrübe olarak yalnızca kamuda kadrolu veya sözleşmeli bilişim personeli olarak ya da özel sektörde SGK primi ödenerek işçi statüsünde bilişim personeli olarak geçen süreler sayılır; kendi adına çalışılan (4/b, Bağ-Kur) süreler sayılmaz.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "deneyim",
-        "degerler": [
-         "Kurumsal seviyedeki omurga yönlendiricilerin yönetiminden sorumlu bilişim ağları yöneticisi (network admin)"
-        ],
-        "en_az": 1800,
-        "isler": [
-         "bilisim"
-        ]
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "belge",
      "metin": "Güncel programlama dillerinden en az ikisini bildiğini transkript, bölüm veya işyeri yazısı, sertifika ya da katılım belgesiyle belgelemek; bilgisayar çevre birimlerinin donanımı ve ağ yönetimi güvenliği hakkında bilgi sahibi olmak gerekir.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "deneyim",
-        "degerler": [
-         "Kurumsal seviyedeki omurga yönlendiricilerin yönetiminden sorumlu bilişim ağları yöneticisi (network admin)"
-        ],
-        "en_az": 1800,
-        "isler": [
-         "bilisim"
-        ]
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
-     "baslik": "deneyim",
+     "baslik": "belge",
      "metin": "Pozisyon için aranan tecrübe; büyük ölçekli bilgi işlem birimlerinde, kritik verilerin bulunduğu kamu kurumlarında veya en az 1.000 iç ya da 10.000 dış kullanıcısı olan özel sektör veri merkezlerinde geçmiş olmalıdır.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "deneyim",
-        "degerler": [
-         "Kurumsal seviyedeki omurga yönlendiricilerin yönetiminden sorumlu bilişim ağları yöneticisi (network admin)"
-        ],
-        "en_az": 1800,
-        "isler": [
-         "bilisim"
-        ]
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "deneyim",
@@ -4342,57 +4242,45 @@
          "Önceki dönem Cisco profesyonel seviye sertifikası"
         ],
         "kimlik": [
+         [
+          "cisco?"
+         ],
+         [
+          "cisco?"
+         ],
+         [
+          "cisco?"
+         ],
+         [
+          "cisco?"
+         ],
+         [
+          "cisco?"
+         ],
+         [
+          "cisco?"
+         ],
+         [
+          "cisco?"
+         ],
          [],
-         [],
-         [],
-         [],
-         [],
-         [],
-         [],
-         [],
-         []
+         [
+          "cisco?"
+         ]
         ]
        }
       ]
      ]
     },
     {
-     "baslik": "deneyim",
+     "baslik": "belge",
      "metin": "LAN, WAN, WLAN, VPN, dinamik yönlendirme protokolleri, SSL, TLS, DHCP, DNS, proxy, bant genişliği yönetimi ve IEEE 802.1X; MPLS, BGP, L2VPN, L3VPN ve noktadan noktaya WAN teknolojileri ile IPsec ve SSL VPN çözümlerinde tasarım, iş sürekliliği ve sorun giderme konularında tecrübe sahibi olmak gerekir.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "deneyim",
-        "degerler": [
-         "Kurumsal seviyedeki omurga yönlendiricilerin yönetiminden sorumlu bilişim ağları yöneticisi (network admin)"
-        ],
-        "en_az": 1800,
-        "isler": [
-         "bilisim"
-        ]
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
-     "baslik": "deneyim",
+     "baslik": "belge",
      "metin": "IP santral, IP telefon, VoIP ve video konferansta tecrübe; ağ izleme ve yönetim sistemlerinin (Zabbix, Cacti, Grafana, MRTG vb.) kurulum ve yönetimi ile ağ sorunlarının giderilmesinde bilgi ve tecrübe; NAC, trafik ve protokol analizi yazılımları ile LAN/WAN kablolaması hakkında bilgi sahibi olmak gerekir.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "deneyim",
-        "degerler": [
-         "Kurumsal seviyedeki omurga yönlendiricilerin yönetiminden sorumlu bilişim ağları yöneticisi (network admin)"
-        ],
-        "en_az": 1800,
-        "isler": [
-         "bilisim"
-        ]
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "deneyim",
@@ -4664,10 +4552,16 @@
        {
         "alan": "belge",
         "degerler": [
-         "Enerji yöneticisi sertifikası"
+         "Enerji yöneticisi sertifikası",
+         "Enerji Yöneticisi"
         ],
         "kimlik": [
-         []
+         [
+          "enerji_yoneticisi"
+         ],
+         [
+          "enerji_yoneticisi"
+         ]
         ]
        }
       ]
@@ -4963,21 +4857,6 @@
        }
       ]
      ]
-    },
-    {
-     "baslik": "belge",
-     "metin": "Tecrübe olarak yalnızca kamuda kadrolu veya sözleşmeli bilişim personeli olarak ya da özel sektörde SGK primi ödenerek işçi statüsünde bilişim personeli olarak geçen süreler sayılır; kendi adına çalışılan (4/b, Bağ-Kur) süreler sayılmaz.",
-     "sinif": "kontrol"
-    },
-    {
-     "baslik": "belge",
-     "metin": "Güncel programlama dillerinden en az ikisini bildiğini transkript, bölüm veya işyeri yazısı, sertifika ya da katılım belgesiyle belgelemek; bilgisayar çevre birimlerinin donanımı ve ağ yönetimi güvenliği hakkında bilgi sahibi olmak gerekir.",
-     "sinif": "kontrol"
-    },
-    {
-     "baslik": "belge",
-     "metin": "Pozisyon için aranan tecrübe; büyük ölçekli bilgi işlem birimlerinde, kritik verilerin bulunduğu kamu kurumlarında veya en az 1.000 iç ya da 10.000 dış kullanıcısı olan özel sektör veri merkezlerinde geçmiş olmalıdır.",
-     "sinif": "kontrol"
     },
     {
      "baslik": "deneyim",
@@ -5332,11 +5211,19 @@
         "alan": "belge",
         "degerler": [
          "Enerji yöneticisi eğitimi belgesi",
-         "Enerji yöneticisi sertifikası"
+         "Enerji yöneticisi sertifikası",
+         "Enerji Yöneticisi"
         ],
         "kimlik": [
-         [],
-         []
+         [
+          "enerji_yoneticisi"
+         ],
+         [
+          "enerji_yoneticisi"
+         ],
+         [
+          "enerji_yoneticisi"
+         ]
         ]
        }
       ]
