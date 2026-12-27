@@ -4,7 +4,7 @@
  "institution": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
  "title": "2 SüREKLİ İŞÇİ ALACAK",
  "range": "21 Aralık - 25 Aralık",
- "read_at": "2026-12-26T05:48:18Z",
+ "read_at": "2026-12-27T22:00:14Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -268,7 +268,7 @@
      ]
     },
     {
-     "baslik": "deneyim",
+     "baslik": "belge",
      "metin": "Lisans mezuniyeti, denizcilik alanında lisans düzeyinde eğitim veren bir yükseköğretim kurumundan olmalıdır; ilanda bölüm adı sayılmamıştır.",
      "sinif": "kontrol"
     },
@@ -288,13 +288,21 @@
      "sinif": "bilgi"
     },
     {
-     "baslik": "deneyim",
+     "baslik": "belge",
      "metin": "Uzakyol Kaptanı yeterlilik belgesine sahip olmak.",
-     "sinif": "kontrol",
+     "sinif": "karsilastir",
      "yollar": [
       [
        {
-        "alan": "belge"
+        "alan": "belge",
+        "degerler": [
+         "Uzakyol Kaptanı yeterlilik belgesi"
+        ],
+        "kimlik": [
+         [
+          "gemiadami?"
+         ]
+        ]
        }
       ]
      ]
@@ -351,7 +359,9 @@
          "Kılavuz kaptan yeterlilik belgesi"
         ],
         "kimlik": [
-         []
+         [
+          "gemiadami?"
+         ]
         ]
        },
        {
@@ -367,7 +377,7 @@
      ]
     },
     {
-     "baslik": "deneyim",
+     "baslik": "belge",
      "metin": "İngilizce şartını sınav puanı yerine kılavuz kaptan yeterliliğiyle karşılayanlar, hâlen bir kılavuzluk teşkilatında fiilen kılavuz kaptan olarak çalışıyor olmalıdır.",
      "sinif": "kontrol"
     },

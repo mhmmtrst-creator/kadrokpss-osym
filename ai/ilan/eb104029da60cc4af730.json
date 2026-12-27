@@ -4,7 +4,7 @@
  "institution": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
  "title": "10 SüREKLİ İŞÇİ ALACAK",
  "range": "21 Aralık - 25 Aralık",
- "read_at": "2026-12-25T16:07:28Z",
+ "read_at": "2026-12-27T22:00:24Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 10,
@@ -56,17 +56,6 @@
      "cutoff": null,
      "instead": null
     },
-    "kural": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8
-    ],
     "other_conditions_ilan": [
      "Belge: Geçerliliği devam eden en az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak",
      "En az 1 yıl deniz hizmeti tecrübesine sahip olmak ve bunu belgelemek",
@@ -89,6 +78,17 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
     ]
    },
    {
@@ -123,17 +123,6 @@
      "Kuruluşun öngördüğü yerde çalışmaya muvafakat vermiş sayılır"
     ],
     "experience": null,
-    "kural": [
-     0,
-     2,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11
-    ],
     "other_conditions_ilan": [
      "Belge: Geçerliliği devam eden en az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak",
      "Belge: CE sürücü ehliyetine sahip olmak",
@@ -156,6 +145,17 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
     ]
    }
   ],
@@ -184,13 +184,25 @@
      ]
     },
     {
-     "baslik": "deneyim",
+     "baslik": "belge",
      "metin": "En az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak.",
-     "sinif": "kontrol",
+     "sinif": "karsilastir",
      "yollar": [
       [
        {
-        "alan": "belge"
+        "alan": "belge",
+        "degerler": [
+         "Gemici gemiadamı yeterlilik belgesi",
+         "Yağcı gemiadamı yeterlilik belgesi"
+        ],
+        "kimlik": [
+         [
+          "gemiadami?"
+         ],
+         [
+          "gemiadami?"
+         ]
+        ]
        }
       ]
      ]
@@ -220,16 +232,9 @@
      ]
     },
     {
-     "baslik": "deneyim",
+     "baslik": "belge",
      "metin": "Gemiadamı yeterliliğiyle ilgili güncel ve uluslararası kuralların gerektirdiği bütün sertifikalara (STCW vb.) ve belgelere sahip olmak.",
-     "sinif": "kontrol",
-     "yollar": [
-      [
-       {
-        "alan": "belge"
-       }
-      ]
-     ]
+     "sinif": "kontrol"
     },
     {
      "baslik": "yas",
@@ -281,31 +286,6 @@
        }
       ]
      ]
-    },
-    {
-     "baslik": "belge",
-     "metin": "En az Gemici veya Yağcı gemiadamı yeterlilik belgelerinden birine sahip olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "belge",
-        "degerler": [
-         "Gemici gemiadamı yeterlilik belgesi",
-         "Yağcı gemiadamı yeterlilik belgesi"
-        ],
-        "kimlik": [
-         [],
-         []
-        ]
-       }
-      ]
-     ]
-    },
-    {
-     "baslik": "belge",
-     "metin": "Gemiadamı yeterliliğiyle ilgili güncel ve uluslararası kuralların gerektirdiği bütün sertifikalara (STCW vb.) ve belgelere sahip olmak.",
-     "sinif": "kontrol"
     },
     {
      "baslik": "ehliyet",
