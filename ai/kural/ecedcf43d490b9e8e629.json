@@ -1,0 +1,190 @@
+{
+ "imza": "9c81f00a77ba6f98",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-27T21:09:06Z",
+ "maliyet": 0.0384,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "En az lise veya dengi okul mezunu olmak.",
+    "kaynak": "Lise ve dengi okul mezunu olmak; ÖĞRENİM ALT SINIR: LİSE VE DENGİ",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "yas",
+    "metin": "Yaş üst sınırı 35'tir; 35 yaşından büyük olmamak gerekir.",
+    "kaynak": "YAŞ ÜST SINIRI 35",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 35,
+        "gun": "",
+        "ek": "bitirmemis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "belge",
+    "metin": "Köprülü Vinç Operatörü MYK onaylı Mesleki Yeterlilik Belgesine sahip olmak.",
+    "kaynak": "Köprülü Vinç Operatörü MYK onaylı Mesleki Yeterlilik Belgesine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Köprülü Vinç Operatörü MYK onaylı Mesleki Yeterlilik Belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "belge",
+    "metin": "Döküm alanında MYK onaylı Mesleki Yeterlilik Belgesine sahip olmak.",
+    "kaynak": "Döküm alanında MYK onaylı Mesleki Yeterlilik Belgesine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Döküm alanında MYK onaylı Mesleki Yeterlilik Belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ikamet",
+    "metin": "Alım il genelinde yapıldığından Ankara ilinde ikamet ediyor olmak.",
+    "kaynak": "AÇIKLAMA: İL GENELİ KURA; Ankara Makina 2",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ikamet",
+        "degerler": [
+         "Ankara"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ikamet",
+    "metin": "Alım il genelinde yapıldığından, Turhal'ın bağlı olduğu Tokat ilinde ikamet ediyor olmak.",
+    "kaynak": "AÇIKLAMA: İL GENELİ KURA; Turhal Makina 7",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ikamet",
+        "degerler": [
+         "Tokat"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Kamu kurum ve kuruluşlarına işçi alımında mevzuatın aradığı genel şartları taşımak.",
+    "kaynak": "Kamu Kurum ve Kuruluşlarına İşçi Alınmasında Uygulanacak Usul ve Esaslar Hakkında Yönetmelik hükümlerine uygun olarak işlem yapılacaktır",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     7
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     4,
+     6,
+     7
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Yaş: Belgede yalnızca \"Yaş üst sınırı 35\" yazıyor; doldurmamış/gün almamış ayrımı ve yaşın hangi güne göre hesaplanacağı belirtilmemiş. 35 yaşındakiler dahil sayıldı; İŞKUR ilanından doğrulanmalı. İkamet: Belgede açık bir ikamet cümlesi yok; şart \"İl geneli kura\" açıklamasından ve işyerlerinin illerinden (Ankara, Turhal/Tokat) çıkarıldı; ikametin esas alınacağı tarih yazılmamış. Öğrenim: \"Lise ve dengi\" alt sınır olarak verilmiş, üst öğrenim mezunlarını dışlayan bir ifade yok. Başvuru tarihleri (28 Aralık - 4 Ocak) belgede yok; belge yalnızca ayrıntıların 28 Aralık 2026'dan itibaren İŞKUR sitesinde olacağını söylüyor. Ayrıntılı şartlar İŞKUR ilanında olabilir. Kadro listesi belgeyle uyumlu."
+ }
+}

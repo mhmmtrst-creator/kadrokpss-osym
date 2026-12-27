@@ -1,0 +1,1032 @@
+{
+ "imza": "eabd8b277626c096",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-27T21:09:06Z",
+ "maliyet": 0.1531,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesindeki genel memurluk şartlarını (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, mahkûm olmamak, askerlik ve sağlık yönünden engeli bulunmamak gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen şartları taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "ALES'ten en az 70 puan almış olmak. Doktora, sanatta yeterlik veya tıpta, diş hekimliğinde, eczacılıkta, veteriner hekimlikte uzmanlık eğitimini tamamlayanlar ile yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış veya çalışmakta olanlarda ALES şartı aranmaz.",
+    "kaynak": "ALES'ten en az 70 ... öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL",
+         "SOZEL",
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "dil",
+    "metin": "Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 65 puan veya eşdeğerliği kabul edilen bir sınavdan bu puana denk bir puan almış olmak.",
+    "kaynak": "DİL 65; Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından ... veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 65,
+        "en_cok": null,
+        "gun": "",
+        "ek": "Yükseköğretim Kurulunca kabul edilen merkezi yabancı dil sınavı veya eşdeğerliği kabul edilen sınav",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "yas",
+    "metin": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü (1 Ocak 2027) itibarıyla 35 yaşını doldurmamış olmak.",
+    "kaynak": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak gerekir",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 35,
+        "gun": "2027-01-01",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "akademik",
+    "metin": "Araştırma görevlisi kadrosu için tezli yüksek lisans, doktora veya sanatta yeterlik eğitimi öğrencisi olmak.",
+    "kaynak": "araştırma görevlisi kadrolarına başvurularda tezli Yüksek Lisans, Doktora veya sanatta yeterlik eğitimi öğrencisi olmak şartı aranır",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ogrenim",
+    "metin": "Çevre Mühendisliği veya Kimya Mühendisliği bölümlerinin birinden lisans mezunu olmak.",
+    "kaynak": "Çevre Mühendisliği veya Kimya Mühendisliği bölümlerinin birinden lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Çevre Mühendisliği",
+         "Kimya Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "Çevre Mühendisliği alanında tezli yüksek lisans öğrencisi olmak.",
+    "kaynak": "Çevre Mühendisliği alanında tezli yüksek lisans öğrencisi olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çevre Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "ogrenim",
+    "metin": "Kimya Mühendisliği lisans mezunu olmak.",
+    "kaynak": "Kimya Mühendisliği lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Kimya Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "Kimya Mühendisliği alanında tezli yüksek lisans öğrencisi olmak.",
+    "kaynak": "Kimya Mühendisliği alanında tezli yüksek lisans öğrencisi olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kimya Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "ogrenim",
+    "metin": "Elektrik-Elektronik Mühendisliği, Elektronik Mühendisliği veya Elektronik ve Haberleşme Mühendisliği bölümlerinin birinden lisans mezunu olmak.",
+    "kaynak": "Elektrik-Elektronik Mühendisliği, Elektronik Mühendisliği veya Elektronik ve Haberleşme Mühendisliği bölümlerinin birinden lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Elektrik-Elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "Elektrik-Elektronik Mühendisliği, Elektronik Mühendisliği veya Elektronik ve Haberleşme Mühendisliği alanlarının birinde tezli yüksek lisans öğrencisi olmak.",
+    "kaynak": "Bu alanların birinde tezli yüksek lisans öğrencisi olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Elektrik-Elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "akademik",
+    "metin": "Son başvuru tarihi olan 18 Ocak 2027 itibarıyla yüksek lisans tez konusu belirlenmemiş olmak.",
+    "kaynak": "son başvuru tarihi itibarıyla tez konusu belirlenmemiş olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar, yazılım, elektronik, endüstri, matematik, bilişim ve yapay zekâ mühendislikleri ile yönetim bilişim sistemleri, siber güvenlik, enformatik ve veri bilimi gibi sayılan 17 programdan birinden lisans mezunu olmak.",
+    "kaynak": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektronik Mühendisliği ... Veri Bilimi, Veri Bilimi ve Analitiği programlarından birinden lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği",
+         "Endüstri Mühendisliği",
+         "Matematik Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Bilgi Sistemleri Mühendisliği",
+         "Yapay Zekâ Mühendisliği",
+         "Yapay Zekâ ve Veri Mühendisliği",
+         "Yönetim Bilişim Sistemleri",
+         "Enformasyon Teknolojileri",
+         "Bilgisayar Bilimleri",
+         "Siber Güvenlik",
+         "Enformatik",
+         "Veri Bilimi",
+         "Veri Bilimi ve Analitiği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "akademik",
+    "metin": "Lisans için sayılan 17 alandan (bilgisayar, yazılım, elektronik, endüstri, matematik, bilişim ve yapay zekâ mühendislikleri, yönetim bilişim sistemleri, siber güvenlik, enformatik, veri bilimi vb.) birinde tezli yüksek lisans öğrencisi olmak.",
+    "kaynak": "Belirtilen alanlardan birinde tezli yüksek lisans öğrencisi olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği",
+         "Endüstri Mühendisliği",
+         "Matematik Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Bilgi Sistemleri Mühendisliği",
+         "Yapay Zekâ Mühendisliği",
+         "Yapay Zekâ ve Veri Mühendisliği",
+         "Yönetim Bilişim Sistemleri",
+         "Enformasyon Teknolojileri",
+         "Bilgisayar Bilimleri",
+         "Siber Güvenlik",
+         "Enformatik",
+         "Veri Bilimi",
+         "Veri Bilimi ve Analitiği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Tezli yüksek lisans eğitiminde tez aşamasına geçmemiş olmak.",
+    "kaynak": "tezli yüksek lisans öğrencisi olup tez aşamasına geçmemiş olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ogrenim",
+    "metin": "Uçak Mühendisliği, Havacılık ve Uzay Mühendisliği veya Uzay Mühendisliği alanlarının birinden lisans mezunu olmak.",
+    "kaynak": "Uçak Mühendisliği, Havacılık ve Uzay Mühendisliği, Uzay Mühendisliği alanlarının birinden lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Uçak Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Uzay Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "akademik",
+    "metin": "Tezli yüksek lisans öğrencisi olmak.",
+    "kaynak": "Herhangi bir mühendislik alanında tezli yüksek lisans öğrencisi olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "Öğrencisi olunan tezli yüksek lisans programının bir mühendislik alanında olması (herhangi bir mühendislik alanı kabul edilir).",
+    "kaynak": "Herhangi bir mühendislik alanında tezli yüksek lisans öğrencisi olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "ogrenim",
+    "metin": "Makine Mühendisliği veya İmalat Mühendisliği bölümlerinin birinden lisans mezunu olmak.",
+    "kaynak": "Makine Mühendisliği veya İmalat Mühendisliği bölümlerinin birinden lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Makine Mühendisliği",
+         "İmalat Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "akademik",
+    "metin": "Makine Mühendisliği Anabilim Dalında, Savunma Teknolojileri Anabilim Dalında veya Savunma Bilimi ve Teknolojisi programında tezli yüksek lisans öğrencisi olmak.",
+    "kaynak": "Makine Mühendisliği Anabilim Dalı veya Savunma Teknolojileri Anabilim Dalı, Savunma Bilimi ve Teknolojisi programında tezli yüksek lisans öğrencisi olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Makine Mühendisliği",
+         "Savunma Teknolojileri",
+         "Savunma Bilimi ve Teknolojisi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "ogrenim",
+    "metin": "Biyomühendislik veya Moleküler Biyoloji ve Genetik bölümlerinin birinden lisans mezunu olmak.",
+    "kaynak": "Biyomühendislik veya Moleküler Biyoloji ve Genetik bölümlerinin birinden lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Biyomühendislik",
+         "Moleküler Biyoloji ve Genetik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "akademik",
+    "metin": "Tezli yüksek lisans programında kayıtlı öğrenci olmak.",
+    "kaynak": "KBRN Savunma tezli yüksek lisans programında veya ... anabilim dallarından birinde tezli yüksek lisans öğrencisi olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "baslik": "akademik",
+    "metin": "Öğrencisi olunan tezli yüksek lisans programının KBRN Savunma programı olması veya Lisansüstü Eğitim Enstitüsü bünyesindeki anabilim dallarından birinde bulunması.",
+    "kaynak": "KBRN Savunma tezli yüksek lisans programında veya Lisansüstü Eğitim Enstitüsü bünyesindeki anabilim dallarından birinde",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 24,
+    "baslik": "ogrenim",
+    "metin": "Türk Dili ve Edebiyatı Bölümü lisans mezunu olmak.",
+    "kaynak": "Türk Dili ve Edebiyatı Bölümü lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Türk Dili ve Edebiyatı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "baslik": "akademik",
+    "metin": "Alanında (Türk Dili ve Edebiyatı) doktora mezunu olmak.",
+    "kaynak": "Alanında doktora mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Türk Dili ve Edebiyatı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında 10 yıl tecrübe sahibi olmak.",
+    "kaynak": "yükseköğretim kurumlarında 10 (on) yıl tecrübe sahibi olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında tecrübe"
+        ],
+        "en_az": 3600,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "baslik": "deneyim",
+    "metin": "10 yıllık tecrübenin tamamının lisans öğreniminden sonra ve yükseköğretim kurumlarında (üniversitelerde) kazanılmış olması.",
+    "kaynak": "Lisans öğreniminden sonra yükseköğretim kurumlarında 10 (on) yıl tecrübe sahibi olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 28,
+    "baslik": "akademik",
+    "metin": "Öğretim görevlisi kadrosu için en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak.",
+    "kaynak": "en az tezli Yüksek Lisans derecesine sahip olmak veya Lisans ve Yüksek Lisans derecesini birlikte veren programlardan mezun olmak şartı aranır",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Tıp Fakültesi",
+         "Diş Hekimliği Fakültesi",
+         "Eczacılık Fakültesi",
+         "Veteriner Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "baslik": "ozel",
+    "metin": "Üniversitenin eş zamanlı yayımladığı ilanlardan yalnızca 1 kadroya başvurmak; birden fazla kadroya başvuranların tüm başvuruları geçersiz sayılır.",
+    "kaynak": "yalnızca 1 (bir) kadroya başvuruda bulunabilirler. Birden fazla kadroya başvuruda bulunan adayların tüm başvuruları geçersiz sayılacaktır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 30,
+    "baslik": "ozel",
+    "metin": "Başvuru belgelerini eksiksiz olarak 18 Ocak 2027 mesai bitimine kadar şahsen veya posta ile ilgili birime ulaştırmak.",
+    "kaynak": "son başvuru tarihi olarak belirtilen günün mesai saati bitimine kadar, bu ilanda belirtilen başvuru adreslerine belgelerini teslim etmekle yükümlüdür",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 31,
+    "baslik": "ogrenim",
+    "metin": "Diploması yurt dışından alınmış adayların YÖK Denklik Belgesine sahip olması.",
+    "kaynak": "yurt dışından alınmış diplomalar için YÖK Denklik Belgesi",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     29,
+     30,
+     31
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     29,
+     30,
+     31
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     10,
+     11,
+     12,
+     29,
+     30,
+     31
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     13,
+     14,
+     15,
+     29,
+     30,
+     31
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     16,
+     17,
+     18,
+     29,
+     30,
+     31
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     19,
+     20,
+     29,
+     30,
+     31
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     21,
+     22,
+     23,
+     29,
+     30,
+     31
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     2,
+     3,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede başvuru bitişi 12 Ocak, belgede son başvuru tarihi 18.01.2027. Listede bölüm bilgisi verilmemiş; bölümler belgeden yazıldı. Belgede ALES puan türü belirtilmemiş, üç tür de kabul edildi. Eczacılık ve veteriner hekimlikte uzmanlık da ALES'ten muaf, ancak kuralda karşılığı yok. 20261237 için 'alanında doktora' ifadesi Türk Dili ve Edebiyatı olarak yorumlandı; belge alanı açıkça yazmıyor. 20261236'da Lisansüstü Eğitim Enstitüsünün yalnızca GTÜ'nünki mi olduğu belirsiz. Genel şartlardaki en az 50 dil puanı yerine tablodaki 65 esas alındı."
+ }
+}

@@ -1,0 +1,239 @@
+{
+ "imza": "bb9372c394901479",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-27T21:09:06Z",
+ "maliyet": 0.0459,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "akademik",
+    "metin": "Diş hekimliğinde uzmanlık eğitimini tamamlamış olmak.",
+    "kaynak": "Diş Hekimliğinde Uzmanlığını Endodonti / Protetik Diş Tedavisi / Periodontoloji alanında yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "Diş hekimliğinde uzmanlığını Endodonti alanında yapmış olmak.",
+    "kaynak": "Diş Hekimliğinde Uzmanlığını Endodonti alanında yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "akademik",
+    "metin": "Diş hekimliğinde uzmanlığını Protetik Diş Tedavisi alanında yapmış olmak.",
+    "kaynak": "Diş Hekimliğinde Uzmanlığını Protetik Diş Tedavisi alanında yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "akademik",
+    "metin": "Diş hekimliğinde uzmanlığını Periodontoloji alanında yapmış olmak.",
+    "kaynak": "Diş Hekimliğinde Uzmanlığını Periodontoloji alanında yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "akademik",
+    "metin": "ALES'ten en az 70 puan almış olmak; yönetmelik gereği doktora, tıpta veya diş hekimliğinde uzmanlık ya da sanatta yeterlik eğitimini tamamlayanlardan ve öğretim elemanı olarak çalışan veya çalışmış olanlardan ALES istenmez.",
+    "kaynak": "ALES 70",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "DOKTORA",
+         "TIPTA_UZMANLIK",
+         "SANATTA_YETERLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "dil",
+    "metin": "Yabancı dil sınavından en az 50 puan (veya eşdeğeri) almış olmak.",
+    "kaynak": "YABANCI DİL 50",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 50,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (vatandaşlık, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinde belirtilen şartları taşıyor olmak koşulu aranır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "2547 sayılı Yükseköğretim Kanunu ile öğretim üyesi dışındaki öğretim elemanı atamalarına ilişkin yönetmelikteki genel ve özel koşulları taşımak.",
+    "kaynak": "2547 sayılı Yükseköğretim Kanunu ve ... Yönetmelik\"te yer alan genel ve özel koşulları taşıyor olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Bu ilandaki kadrolardan yalnızca birine başvurmak; birden fazla kadroya başvuranların başvurusu geçersiz sayılır.",
+    "kaynak": "İlan edilen kadrolardan sadece birine müracaat edilebilir. Birden fazla kadroya başvuru yapanların başvurusu geçersiz sayılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Başvuruyu şahsen veya posta yoluyla, en geç 11.01.2027 tarihinde kurum kayıtlarına girecek şekilde yapmak; postadaki gecikmeler dikkate alınmaz.",
+    "kaynak": "Başvuru süresi içinde kurum kayıtlarına girmeyen başvurular ve postada meydana gelen gecikmeler dikkate alınmayacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Liste ile belge uyumlu: 5 kadro, fark yok. Uzmanlık alanı (Endodonti, Protetik Diş Tedavisi, Periodontoloji) için ölçü bulunmadığından alan şartı 'kontrol' yazıldı. ALES muafiyeti ilanda açıkça yazmıyor, ilanın atıf yaptığı yönetmeliğe dayanıyor; tabloda yalnızca 70 puan yazılı. ALES puan türü, yabancı dilin hangisi olduğu ve geçerli dil sınavları belirtilmemiş. Lisans bölümü ayrıca yazılmamış; öğrenim şartı diş hekimliğinde uzmanlık olarak verilmiş."
+ }
+}

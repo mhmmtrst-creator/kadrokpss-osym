@@ -1,0 +1,200 @@
+{
+ "schema": 2,
+ "id": "ecedcf43d490b9e8e629",
+ "institution": "TÜRKİYE ŞEKER FABRİKALARI A.Ş. GENEL MÜDÜRLÜĞÜ",
+ "title": "9 SüREKLİ İŞÇİ ALACAK",
+ "range": "28 Aralık - 4 Ocak",
+ "read_at": "2026-12-27T21:09:17Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": 9,
+  "academic": false,
+  "kpss_year": null,
+  "apply_start": null,
+  "apply_end": null,
+  "apply_end_hour": null,
+  "positions": [
+   {
+    "code": null,
+    "title": "MEYDAN VE SEVK İŞLERİ İŞÇİSİ",
+    "place": "Ankara Makina",
+    "count": 2,
+    "places": [],
+    "education": [
+     "ORTAOGRETIM"
+    ],
+    "kpss_types": [],
+    "department_kpss": [],
+    "min_score": null,
+    "departments": [],
+    "any_department": true,
+    "gender": null,
+    "age_years": 35,
+    "age_rule": "35 yaş üst sınırı",
+    "license_classes": [],
+    "other_conditions": [
+     "Lise ve dengi okul mezunu olmak",
+     "Belge: Köprülü Vinç Operatörü MYK onaylı Mesleki Yeterlilik Belgesi",
+     "Kısım: Meydan, Malzeme Ambarı, Atölyeler",
+     "Kura türü: İl geneli kura"
+    ],
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "code": null,
+    "title": "DÖKÜM İŞÇİSİ",
+    "place": "Turhal Makina",
+    "count": 7,
+    "places": [],
+    "education": [
+     "ORTAOGRETIM"
+    ],
+    "kpss_types": [],
+    "department_kpss": [],
+    "min_score": null,
+    "departments": [],
+    "any_department": true,
+    "gender": null,
+    "age_years": 35,
+    "age_rule": "35 yaş üst sınırı",
+    "license_classes": [],
+    "other_conditions": [
+     "Lise ve dengi okul mezunu olmak",
+     "Belge: Döküm alanında MYK onaylı Mesleki Yeterlilik Belgesi",
+     "Kısım: Döküm Atölyesi",
+     "Kura türü: İl geneli kura"
+    ],
+    "experience": null,
+    "kural": [
+     0,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "general_conditions": [],
+  "notes": "İlanda başvuru tarihleri verilmemiş; başvuru ile ilgili bilgi Türkiye İş Kurumu internet sitesinden 28 Aralık 2026 tarihinden itibaren öğrenilebilecek. Başvurular Türkiye İş Kurumu İl/Şube Müdürlüklerine yapılacak. İşçi alımı 4857 sayılı Kanuna tabi, kura ile yapılacaktır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "yas",
+     "metin": "Yaş üst sınırı 35'tir; 35 yaşından büyük olmamak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 34,
+        "ek": "sinir"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Köprülü Vinç Operatörü MYK onaylı Mesleki Yeterlilik Belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Köprülü Vinç Operatörü MYK onaylı Mesleki Yeterlilik Belgesi"
+        ],
+        "kimlik": [
+         [
+          "ismakinesi?",
+          "myk?"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ikamet",
+     "metin": "Alım il genelinde yapıldığından Ankara ilinde ikamet ediyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ikamet",
+        "degerler": [
+         "Ankara"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu kurum ve kuruluşlarına işçi alımında mevzuatın aradığı genel şartları taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az lise veya dengi okul mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "her": true
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Döküm alanında MYK onaylı Mesleki Yeterlilik Belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Döküm alanında MYK onaylı Mesleki Yeterlilik Belgesi"
+        ],
+        "kimlik": [
+         [
+          "myk?"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ikamet",
+     "metin": "Alım il genelinde yapıldığından, Turhal'ın bağlı olduğu Tokat ilinde ikamet ediyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ikamet",
+        "degerler": [
+         "Tokat"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "okuyucu_read_at": "2026-12-27T21:04:29Z"
+}

@@ -1,0 +1,527 @@
+{
+ "imza": "5297de743aa1ade9",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-27T21:09:06Z",
+ "maliyet": 0.0874,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar Mühendisliği veya Elektrik-Elektronik Mühendisliği bölümlerinin birinden lisans mezunu olmak.",
+    "kaynak": "Bilgisayar Mühendisliği veya Elektrik-Elektronik Mühendisliği bölümlerinin birinden lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "Bilgisayar Mühendisliği veya Elektrik-Elektronik Mühendisliği alanlarının birinden doktora mezunu olmak.",
+    "kaynak": "İlgili mühendislik alanlarının birinden doktora mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "akademik",
+    "metin": "Doktorasını, derecenin alındığı yılın THE World University Rankings veya QS World University Rankings genel sıralamasında ilk 100'de yer alan bir üniversiteden almış olmak ya da bu nitelikteki bir üniversitede en az 1 yıl doktora sonrası araştırmacı olarak görev yapmış olmak.",
+    "kaynak": "genel sıralamalarında ilk 100 içinde yer alan bir üniversiteden almış olmak ya da bu nitelikteki bir üniversitede en az bir (1) yıl süreyle doktora sonrası araştırmacı",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "akademik",
+    "metin": "Bilgisayar mimarisi, bilgisayar donanımı, gömülü sistemler, elektronik devre tasarımı veya nöral uyarım sistemleri konularında çalışmaları bulunmak.",
+    "kaynak": "Bilgisayar mimarisi, bilgisayar donanımı, gömülü sistemler, elektronik devre tasarımı veya nöral uyarım sistemleri konularında çalışmaları bulunmak (*)",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "dil",
+    "metin": "Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dilde Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik'in 8. maddesinin 7. fıkrası uyarınca İngilizce ders verebiliyor olmak.",
+    "kaynak": "Yönetmelik” in 8. maddesinin 7. fıkrası uyarınca İngilizce ders verebiliyor olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "ogrenim",
+    "metin": "Mimarlık alanında lisans mezunu olmak.",
+    "kaynak": "Mimarlık alanında lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Mimarlık"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "Mimarlık alanında (yapı bilgisi) yüksek lisans mezunu olmak.",
+    "kaynak": "Mimarlık alanında (yapı bilgisi) yüksek lisans ve doktora mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Mimarlık",
+         "Yapı Bilgisi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "Mimarlık alanında (yapı bilgisi) doktora mezunu olmak.",
+    "kaynak": "Mimarlık alanında (yapı bilgisi) yüksek lisans ve doktora mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Mimarlık",
+         "Yapı Bilgisi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "Mimarlık alanındaki yüksek lisans ve doktoranın yapı bilgisi konusunda yapılmış olması.",
+    "kaynak": "Mimarlık alanında (yapı bilgisi) yüksek lisans ve doktora mezunu olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "akademik",
+    "metin": "Mimarlık eğitimi ve/veya yapı bilgisi eğitimi (yapılarda bozulma, hasar ve müdahale yaklaşımları) üzerine bilimsel çalışmalar yapmış olmak.",
+    "kaynak": "Mimarlık eğitimi ve/veya yapı bilgisi eğitimi (yapılarda bozulma, hasar ve müdahale yaklaşımları) üzerine bilimsel çalışmalar yapmış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında en az 5 yıl akademik deneyime sahip olmak.",
+    "kaynak": "Yükseköğretim kurumlarında en az beş yıl akademik deneyime sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında akademik deneyim"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "ogrenim",
+    "metin": "Biyoloji alanında doktora mezunu olmak.",
+    "kaynak": "Biyoloji alanında doktora mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Biyoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "Moleküler Biyoloji ve Genetik alanında doçent unvanına sahip olmak.",
+    "kaynak": "Moleküler Biyoloji ve Genetik alanında doçent ünvanına sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Moleküler Biyoloji ve Genetik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "akademik",
+    "metin": "Rekombinant enzim üretimi ve akrilamid giderimi alanlarında araştırma yapıyor olmak.",
+    "kaynak": "Rekombinant enzim üretimi ve akrilamid giderimi alanlarında araştırma yapıyor olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Biyoloji alanında doçent unvanına sahip olmak.",
+    "kaynak": "Biyoloji alanında doçent ünvanına sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Biyoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "akademik",
+    "metin": "Bitki-bakteri etkileşimleri ve antimikrobiyal biyolojik/kimyasal ajanların etki mekanizmalarının belirlenmesi alanlarında araştırma yapıyor olmak.",
+    "kaynak": "Bitki-bakteri etkileşimleri ve antimikrobiyal biyolojik/kimyasal ajanların etki mekanizmalarının belirlenmesi alanlarında araştırma yapıyor olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "ogrenim",
+    "metin": "Kimya alanında doktora mezunu olmak.",
+    "kaynak": "Kimya alanında doktora mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kimya"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "Protein kristallografisi ve moleküler dinamik alanlarında araştırma yapıyor olmak.",
+    "kaynak": "Protein kristillografisi ve moleküler dinamik alanlarında araştırma yapıyor olmak (*)",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "akademik",
+    "metin": "2547 sayılı Kanun'un 23. ve 24. maddelerindeki şartları ve Gebze Teknik Üniversitesi Akademik Yükseltme ve Atama Koşulları Yönergesi'ndeki koşulları taşımak.",
+    "kaynak": "İlgili kanunun 23., ve 24. maddelerinde belirtilen şartlar için web sayfamızda yer alan “Gebze Teknik Üniversitesi Akademik Yükseltme ve Atama Koşulları Yönergesi”ne haiz adaylar",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "akademik",
+    "metin": "Kadronun asgari koşullarının sağlandığına dair GTÜ Akademik Yükseltme ve Değerlendirme Kurulu'nun (AYDEK) olumlu görüşünü almak; AYDEK başvurusu kadro başvurusuyla eş zamanlı olarak PAYS üzerinden yapılır.",
+    "kaynak": "adayın ilgili kadronun asgari koşullarını sağladığına dair Akademik Yükseltme ve Değerlendirme Kurulu’nun (AYDEK) olumlu görüşü gerekmektedir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 21,
+    "baslik": "ozel",
+    "metin": "Belgeleri başvuru süresi içinde (Resmî Gazete'de yayımından itibaren 15 gün, son gün 17:00'ye kadar) PAYS'a yüklemek ve ıslak imzalı başvuru dilekçesini ilgili birime ulaştırmak.",
+    "kaynak": "Adaylar son başvuru tarihi olarak belirtilen günün mesai saati bitimine kadar, PAYS’a belgelerini yüklemekle ve başvuru dilekçesini ilgili birime ulaştırmakla mükelleftir.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     12,
+     13,
+     14,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     12,
+     15,
+     16,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     17,
+     18,
+     5,
+     19,
+     20,
+     21
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listedeki 5 kadro belgeyle uyuşuyor. İngilizce ders verebilme şartı (*) yalnızca 20261225 ve 20261229 no'lu kadrolarda işaretli; belgede dil puanı yazmadığı için kontrol olarak yazıldı. 20261225'te \"ilgili mühendislik alanları\" Bilgisayar ve Elektrik-Elektronik Mühendisliği olarak okundu. 20261226'da \"Mimarlık alanında (yapı bilgisi)\" ifadesi için Mimarlık ve Yapı Bilgisi alanları kabul edildi, yapı bilgisi kısmı ayrıca kontrol olarak yazıldı. 20261227, 20261228 ve 20261229 için belgede lisans bölümü şartı yok. GTÜ Yönergesi'nin asgari koşulları belgede yer almıyor. Belgede başvuru tarihleri gün olarak yazılı değil, yalnızca yayımdan itibaren 15 gün deniyor."
+ }
+}

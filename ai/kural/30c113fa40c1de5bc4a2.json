@@ -1,0 +1,487 @@
+{
+ "imza": "e34c09fb3e220824",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-27T21:09:06Z",
+ "maliyet": 0.1172,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim (lise ve dengi) mezunu olmak; son başvuru tarihi olan 13 Ocak 2027 itibarıyla ön lisans, lisans veya lisansüstü bir programdan mezun olmamak.",
+    "kaynak": "Ortaöğretim (lise ve dengi) mezunu olmak; ilanımızın son başvuru tarihi itibarıyla yükseköğretim kurumlarının ön lisans, lisans veya lisansüstü programlarından mezun olmamak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ust_olmaz",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "ogrencilik",
+    "metin": "Son başvuru tarihi olan 13 Ocak 2027 itibarıyla herhangi bir yükseköğretim kurumunda kayıtlı öğrenci olmamak.",
+    "kaynak": "herhangi bir yükseköğretim kurumunda kayıtlı öğrenci olmamak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenci_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "Üniversitelerin siyaset bilimi, uluslararası ilişkiler, kamu yönetimi, iktisat, işletme, maliye gibi kabul edilen lisans programlarından birinden mezun olmak.",
+    "kaynak": "Maliye veya Çalışma Ekonomisi ve Endüstri İlişkileri lisans programlarından herhangi birinden mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS'den P94 puan türünde en az 60 puan almış olmak.",
+    "kaynak": "2026 yılı Kamu Personeli Seçme Sınavından (KPSS-P94) en az 60 puan almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS'den P3 puan türünde en az 70 puan almış olmak.",
+    "kaynak": "2026 yılı Kamu Personeli Seçme Sınavından (KPSS-P3) en az 70 puan almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "yas",
+    "metin": "Son başvuru tarihi itibarıyla 25 yaşını tamamlamış olmak; yani 13 Ocak 2002 veya daha önce doğmuş olmak.",
+    "kaynak": "25 yaşını tamamlamış olması gerekmektedir. Bu doğrultuda, 13 Ocak 2002 ve öncesi doğumlu adaylar başvuruda bulunabilecektir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "2002-01-13"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_once",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "yas",
+    "metin": "Son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak; yani 14 Ocak 1992 veya daha sonra doğmuş olmak.",
+    "kaynak": "35 yaşını doldurmamış olması gerekmektedir. Bu doğrultuda, 14 Ocak 1992 ve sonrası doğumlu adaylar başvuruda bulunabilecektir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-14"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "cinsiyet",
+    "metin": "Bu kadroya yalnızca kadın adaylar başvurabilir.",
+    "kaynak": "Destek Personeli (Kadın)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "cinsiyet",
+    "metin": "Bu kadroya yalnızca erkek adaylar başvurabilir.",
+    "kaynak": "Destek Personeli (Erkek)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "belge",
+    "metin": "Bina boyacılığı (boya ve badana) alanında MEB onaylı kurs bitirme belgesine (sertifika) veya aynı alanda MYK'nın yetkilendirdiği kuruluşlarca verilen mesleki yeterlilik belgesine sahip olmak.",
+    "kaynak": "Bina boyacılığı (boya ve badana) alanında Millî Eğitim Bakanlığı (MEB) onaylı kurs bitirme belgesine (sertifika) veya aynı alanda Mesleki Yeterlilik Kurumu",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Bina boyacılığı (boya ve badana) alanında MEB onaylı kurs bitirme belgesi (sertifika)",
+         "Bina boyacılığı (boya ve badana) alanında MYK mesleki yeterlilik belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "belge",
+    "metin": "Bina boyacılığı sertifikasını veya mesleki yeterlilik belgesini, ilanın Resmî Gazete'de yayımlandığı tarihten önce almış olmak.",
+    "kaynak": "Özel şartlarda belirtilen belgelere ilanın Resmî Gazete’de yayımlandığı tarihten önce sahip olunması",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "belge",
+    "metin": "Bina boyacılığı belgesinin üzerinde veriliş tarihi bulunmalı, geçerliliği doğrulanabilmeli ve belge e-Devlet'ten karekodlu olarak alınmış olmalıdır.",
+    "kaynak": "Sertifika/Mesleki Yeterlilik Belgesi, (e-Devletten alınan karekodlu belgeler kabul edilir.)",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "belge",
+    "metin": "Özel şartlarda aranan diploma ve KPSS sonucu gibi belgelere ilanın Resmî Gazete'de yayımlandığı tarihten önce sahip olmak ve bu belgelerin geçerliliğinin doğrulanabilmesi gerekir.",
+    "kaynak": "Özel şartlarda belirtilen belgelere ilanın Resmî Gazete’de yayımlandığı tarihten önce sahip olunması ve belgelerin geçerliliğinin doğrulanabilmesi gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "kaynak": "Adayların herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almamaları gerekmektedir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinde belirtilen şartları taşıyor olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "7315 sayılı Kanun uyarınca yapılacak arşiv araştırmasının sonucu olumlu olmak.",
+    "kaynak": "7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca yapılacak olan arşiv araştırması sonucu olumlu olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "ozel",
+    "metin": "Daha önce kamuda sözleşmeli çalışıp sözleşmesi kurumca feshedilen, sözleşmesini tek taraflı fesheden veya yenilemeyenlerin, mevzuattaki istisnalar dışında, bir yıllık bekleme süresini doldurmuş olması gerekir.",
+    "kaynak": "sözleşmeyi yenilememeleri hâlinde sözleşmenin bitiminden itibaren bir yıl geçmedikçe kamu kurum ve kuruluşlarının sözleşmeli personel pozisyonlarında yeniden istihdam edilemez",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "ozel",
+    "metin": "“Hizmetli” kadrosunun tüm görevlerini yapabilecek yeterlilikte olmak; açık ve kapalı alanda sürekli çalışmaya engel solunum sistemi veya cilt hastalığı, ortopedik engeli ya da başka bir sağlık sorunu bulunmamak. Atanmaya hak kazananlardan sağlık kurulu raporu istenir.",
+    "kaynak": "solunum sistemi veya cilt hastalığı, ortopedik engeli ya da başka herhangi bir sağlık sorunu bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "ozel",
+    "metin": "Görevini devamlı yapmasına engel olabilecek herhangi bir hastalığı bulunmamak. Atanmaya hak kazananlardan sağlık kurulu raporu istenir.",
+    "kaynak": "Görevini devamlı yapmasına engel olabilecek herhangi bir hastalığı bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "ozel",
+    "metin": "7/24 saat esasına göre çalışmaya engel bir durumu bulunmamak; gece mesaisi ve vardiyalı çalışma dahil, birim yönetiminin belirleyeceği çalışma saatlerini kabul etmek.",
+    "kaynak": "7/24 saat esasına göre çalışmaya engel teşkil edecek herhangi bir durumunun bulunmaması",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 21,
+    "baslik": "ozel",
+    "metin": "Hizmet binaları ve yerleşkede iç ve dış mekân temizliği, çevre ve bahçe bakımı ile temizlik makinelerinin kullanılması işlerini yürütmek.",
+    "kaynak": "temizlik ve düzenin sağlanması, iç ve dış mekânların temizliğinin yapılması, çevre ve bahçe alanlarının bakım ve düzenlenmesi",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 22,
+    "baslik": "ozel",
+    "metin": "Malzeme, eşya ve demirbaş gibi yüklerin indirilmesi, bindirilmesi, taşınması ve dağıtılması ile temizlik, bahçe bakımı ve temizlik makinelerinin kullanılması işlerini yürütmek.",
+    "kaynak": "malzeme, eşya, demirbaş ve benzeri her türlü yükün indirilmesi, bindirilmesi, taşınması, yerleştirilmesi ve dağıtılması",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 23,
+    "baslik": "ozel",
+    "metin": "İç ve dış mekânlarda boya, badana, yüzey hazırlama, macun, zımpara ve astar uygulamaları ile bakım, onarım ve diğer destek hizmetlerini yürütmek.",
+    "kaynak": "iç ve dış mekânlarda boya, badana, yüzey hazırlama, macun, zımpara ve astar uygulamaları ile bakım, onarım ve diğer destek hizmetlerini yürütmek",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 24,
+    "baslik": "ozel",
+    "metin": "Aynı ilan döneminde yalnızca bir ilan numarasına başvurmak; birden fazla ilana başvuranların tüm başvuruları iptal edilir.",
+    "kaynak": "Adaylar aynı ilan dönemi içerisinde özel şartlarını taşıdığı sadece bir ilana başvurabilecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 25,
+    "baslik": "ogrenim",
+    "metin": "Diplomasını yurt dışından alanların denkliğinin, ortaöğretim için Millî Eğitim Bakanlığınca, yükseköğretim için YÖK tarafından onaylanmış olması gerekir.",
+    "kaynak": "Yurt dışından alınmış ortaöğretim diplomalarının Millî Eğitim Bakanlığınca (MEB), yükseköğretim diplomalarının ise Yükseköğretim Kurulu Başkanlığınca (YÖK) denkliğinin onaylandığını gösterir belge",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     4,
+     6,
+     8,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     24,
+     25
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     4,
+     6,
+     9,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     22,
+     24,
+     25
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     4,
+     6,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     3,
+     5,
+     7,
+     13,
+     14,
+     15,
+     16,
+     17,
+     19,
+     24,
+     25
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro listesi ve bölüm listesi belgeyle uyumlu. Belgelerin ilanın Resmî Gazete'de yayımlandığı tarihten önce alınmış olması isteniyor, ancak bu tarih belgede yazmıyor. Destek personeli kadrolarında üst öğrenim mezunları başvuramıyor; eşitlikte üst öğrenimi bitirene öncelik veren genel hüküm bu şartı değiştirmez. Askerlik şartı ayrıca yazılmamış, yalnızca 657 m.48'e atıf ve askerlik durum belgesi var. İptal veya düzeltme duyurusu görülmedi."
+ }
+}
