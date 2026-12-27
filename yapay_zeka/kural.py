@@ -341,9 +341,8 @@ PLAIN = re.compile(r"(ustalık|kalfalık|usta|kalfa|iş|yeri|işyeri|açma|mesle
 TRADES = {"ustalik", "kalfalik", "isyeriacma", "myk"}
 TRADE = re.compile(r"makinesi|makinası|makineleri|makinaları|operatör|telsiz|programlama|kaynakçı|antrenör|gemiadamı")
 
-# Gemiadamı yeterlikleri, belgenin kendi adıyla: "Yağcı gemiadamı yeterlilik belgesi", "Uzakyol İkinci Mühendisi/Makinisti yeterlilik belgesi"
-# (Kıyı Emniyeti, 2026-12-28).
-SEAFARER = re.compile(r"gemi\s*adamı\s+yeterli|(?:gemici|yağcı|lostromo|kaptan|zabit)\w*\s+yeterli|(?:uzakyol|yakınyol|sınırlı|gemi)\b.*(?:makinist|mühendis)\w*\s+yeterli")
+# Gemiadamı yeterlikleri, belgenin kendi adıyla: "Yağcı gemiadamı yeterlilik belgesi", "Uzakyol İkinci Mühendisi" (Kıyı Emniyeti, 2026-12-28).
+SEAFARER = re.compile(r"gemi\s*adamı\s+yeterli|\b(?:gemici|yağcı|uzakyol|yakınyol)\b|\blostromo|\b(?:kaptan|zabit)\w*\s+yeterli|\b(?:sınırlı|gemi)\b.*(?:makinist|mühendis)\w*\s+yeterli")
 
 # Telefonun başlıkları (MacRules.HEADINGS, FIELD_KEYS, key): hangi "kontrol"ün başlığında karşılaştırılan şart var.
 HEADINGS = {"ogrenim": "EDUCATION", "kpss": "KPSS", "yas": "AGE", "cinsiyet": "GENDER", "askerlik": "SPECIAL", "belge": "CERTIFICATE", "ehliyet": "LICENSE",

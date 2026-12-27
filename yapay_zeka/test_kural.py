@@ -127,11 +127,12 @@ class Compile(unittest.TestCase):
         self.assertEqual(["ismakinesi", "myk?"], doc(["ismakinesi", "myk"], "İş Makinesi Operatörü MYK Mesleki Yeterlilik Belgesi"))
         self.assertEqual(["myk"], doc(["myk"], "MYK Mesleki Yeterlilik Belgesi"))
         for name in ("Yağcı gemiadamı yeterlilik belgesi", "Gemici gemiadamı yeterlilik belgesi", "Uzakyol Kaptanı yeterlilik belgesi", "Uzakyol Birinci Zabiti yeterlilik belgesi",
-                     "Uzakyol İkinci Mühendisi/Makinisti yeterlilik belgesi", "Güverte Lostromosu gemiadamı yeterlilik belgesi"):
+                     "Uzakyol İkinci Mühendisi/Makinisti yeterlilik belgesi", "Güverte Lostromosu gemiadamı yeterlilik belgesi",
+                     "Usta Gemici", "Yağcı", "Makine Lostromosu", "Uzakyol 2. Mühendis", "Uzakyol Başmakinisti"):
             self.assertEqual(["gemiadami?"], doc([], name), name)      # telefon "belgenizin alanını kontrol edin" der
         self.assertEqual(["gemiadami"], doc([], "Gemiadamı yeterlilik belgesi"))
         self.assertEqual(["myk"], doc(["myk"], "Mesleki Yeterlilik Kurumunun verdiği Mesleki Yeterlilik Belgesi"))
-        for name in ("Tren Makinisti yeterlilik belgesi", "Gemi Adamı Sağlık Raporu", "MYK Mesleki Yeterlilik Belgesi"):
+        for name in ("Tren Makinisti yeterlilik belgesi", "Gemi Adamı Sağlık Raporu", "Kaptan şoför belgesi", "Makine Yağcılığı belgesi", "MYK Mesleki Yeterlilik Belgesi"):
             self.assertEqual([], doc([], name), name)
 
     def test_programs_shut_out(self):
