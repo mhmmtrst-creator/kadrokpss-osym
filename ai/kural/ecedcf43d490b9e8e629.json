@@ -1,5 +1,5 @@
 {
- "imza": "9c81f00a77ba6f98",
+ "imza": "fd594c6149af20e3",
  "model": "claude-opus-5-6",
  "okundu": "2026-12-27T21:09:06Z",
  "maliyet": 0.0384,
@@ -17,7 +17,11 @@
        {
         "alan": "ogrenim",
         "degerler": [
-         "ORTAOGRETIM"
+         "ORTAOGRETIM",
+         "ONLISANS",
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
         ],
         "en_az": null,
         "en_cok": null,
@@ -186,5 +190,6 @@
   ],
   "eksik_kadro": [],
   "notlar": "Yaş: Belgede yalnızca \"Yaş üst sınırı 35\" yazıyor; doldurmamış/gün almamış ayrımı ve yaşın hangi güne göre hesaplanacağı belirtilmemiş. 35 yaşındakiler dahil sayıldı; İŞKUR ilanından doğrulanmalı. İkamet: Belgede açık bir ikamet cümlesi yok; şart \"İl geneli kura\" açıklamasından ve işyerlerinin illerinden (Ankara, Turhal/Tokat) çıkarıldı; ikametin esas alınacağı tarih yazılmamış. Öğrenim: \"Lise ve dengi\" alt sınır olarak verilmiş, üst öğrenim mezunlarını dışlayan bir ifade yok. Başvuru tarihleri (28 Aralık - 4 Ocak) belgede yok; belge yalnızca ayrıntıların 28 Aralık 2026'dan itibaren İŞKUR sitesinde olacağını söylüyor. Ayrıntılı şartlar İŞKUR ilanında olabilir. Kadro listesi belgeyle uyumlu."
- }
+ },
+ "duzeltildi": "Elle (2026-12-28): \"öğrenim alt sınırı lise\": üst öğrenim mezunu da başvurur."
 }

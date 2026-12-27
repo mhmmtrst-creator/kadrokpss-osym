@@ -100,6 +100,33 @@ class Compile(unittest.TestCase):
         self.assertEqual([["ORTAOGRETIM"], ["ONLISANS"], ["ONLISANS"]], [w[0]["degerler"] for w in r["yollar"]])      # sonuncusu yakın ad: Adalet Meslek Yüksekokulu
         self.assertEqual("kontrol", one([m("ogrenim", "LISANS"), m("lise_turu", "MESLEK")], baslik="ogrenim")["sinif"])
 
+    def test_a_lise_field_asked_alone_asks_everybody_for_that_lise(self):
+        """1c716a33 (2026-12-28): "en az lise" ile "EML (…) mezunu olmak" ayrı şartlar; Anadolu liseli işletme mezunu "Tam Uygun" çıkıyordu."""
+        every = ["ORTAOGRETIM", "ONLISANS", "LISANS", "YUKSEK_LISANS", "DOKTORA"]
+        least, eml = s(1, [m("ogrenim", *every)], baslik="ogrenim"), [m("lise_turu", "MESLEK"), m("lise_alani", "Elektrik-Elektronik Teknolojisi")]
+        rules, _ = out(least, s(2, eml, baslik="ogrenim"), p=post(education=["ORTAOGRETIM"], departments=[], any_department=True))
+        self.assertEqual([[{"alan": "egitim", "degerler": ["ORTAOGRETIM"], "bolum": ["Elektrik-Elektronik Teknolojisi"], "lise": "MESLEK"}]], rules[0]["yollar"])
+        # "… ya da ustalık belgesi": belge yolu üst mezuna da açık kalır.
+        rules, _ = out(least, s(2, eml, [m("belge", "Elektrik ustalık belgesi")], baslik="ogrenim"), p=post(education=["ORTAOGRETIM"], departments=[], any_department=True))
+        ways = [r for r in rules if any(x["alan"] == "belge" for w in r["yollar"] for x in w)][0]["yollar"]
+        self.assertEqual([["ORTAOGRETIM"]], [w[0]["degerler"] for w in ways if w[0]["alan"] == "egitim" and w[0].get("lise")])
+        # Düzeyi aynı yolda yazan şart olduğu gibi kalır: "lisenin X alanı ya da ön lisans".
+        r = one([m("ogrenim", "ORTAOGRETIM", "ONLISANS"), *eml], baslik="ogrenim")
+        self.assertIn({"alan": "egitim", "degerler": ["ONLISANS"], "her": True}, [w[0] for w in r["yollar"]])
+        # Üst öğrenimin bölümü ayrı cümledeyse lise alanı yalnız liselinindir.
+        rules, _ = out(s(1, [m("ogrenim", "ORTAOGRETIM", "ONLISANS")], baslik="ogrenim"), s(2, eml, [m("ogrenim", "ONLISANS"), m("bolum", "Adalet")], baslik="ogrenim"),
+                       p=post(education=["ORTAOGRETIM", "ONLISANS"], departments=["Adalet"]))
+        self.assertIn(["ONLISANS"], [w[0]["degerler"] for w in rules[0]["yollar"]])
+
+    def test_names_of_one_paper(self):
+        doc = kural.Compiler.documents
+        self.assertEqual(["dogalgaz"], doc(["kalorifer"], "Doğalgaz Yakıtlı Kalorifer Ateşçisi sertifikası"))
+        self.assertEqual(["kalorifer"], doc(["kalorifer"], "Katı, sıvı ve doğalgaz yakıtlı kalorifer ateşçisi belgesi"))
+        self.assertEqual(["ismakinesi"], doc([], "İş Makineleri Operatörlük sertifikası"))
+        self.assertEqual(["ismakinesi?"], doc(["ismakinesi"], "Kazıcı Yükleyici İş Makinesi Operatörlük Belgesi"))
+        self.assertEqual(["ismakinesi", "myk?"], doc(["ismakinesi", "myk"], "İş Makinesi Operatörü MYK Mesleki Yeterlilik Belgesi"))
+        self.assertEqual(["myk"], doc(["myk"], "MYK Mesleki Yeterlilik Belgesi"))
+
     def test_programs_shut_out(self):
         r = one([m("ogrenim", "LISANS"), m("bolum", "Hukuk", ek="haric")], baslik="ogrenim")
         self.assertEqual({"alan": "egitim", "degerler": ["LISANS"], "her": True, "haric": ["Hukuk"]}, r["yollar"][0][0])

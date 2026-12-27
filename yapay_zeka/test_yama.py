@@ -62,17 +62,24 @@ class Patch(unittest.TestCase):
         self.assertEqual(rec(), kural_is.stripped(rec()))
 
     def test_the_written_table(self):
-        """Dosyadaki her satır tanınan bir yere, geçerli bir değerle yazılmış; kural yanıtının bağlandığı kadro listesi elle değişmez."""
+        """Dosyadaki her satır tanınan bir yere, geçerli bir değerle yazılmış; kadro listesi elle değişen ilanın kural yanıtı yeni listenindir."""
+        lists = set()
         for lid, rows in json.loads(Path(yama.__file__).with_name("yama.json").read_text(encoding="utf-8")).items():
             self.assertRegex(lid, r"^[0-9a-f]{20}$")
             for p in rows:
                 self.assertRegex(p["yer"], r"^(result|akademik|(positions|rows)/[1-9]\d*)$", lid)
                 self.assertNotEqual(p["eski"], p["yeni"], lid)
                 self.assertTrue(p["ilan"], lid)
-                self.assertNotIn(p["alan"], {"title", "code", "place", "places", "count", "departments", "any_department"}, lid)
+                if p["alan"] in {"positions", "rows", "title", "code", "place", "places", "count", "departments", "any_department"}:
+                    lists.add(lid)
                 if p["alan"] == "apply_end_hour":
                     self.assertTrue(p["yeni"] is None or okuyucu.hour(p["yeni"]) == p["yeni"], lid)
                     self.assertTrue(re.fullmatch(r"\d{4}-\d{2}-\d{2}", p["gun"]), lid)
+        for lid in lists:
+            # İmza eski listenin kalırsa ilan yeniden (paralı) okutulur ve elle yazılan yanıtın üstüne yazılır.
+            r = okuyucu.stored(lid)
+            if r:
+                self.assertEqual(kural.fingerprint(kural_is.stripped(r)), (kural_is.answer(lid) or {}).get("imza"), lid)
 
 
 if __name__ == "__main__":

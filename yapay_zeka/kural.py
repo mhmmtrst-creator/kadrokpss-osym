@@ -327,6 +327,7 @@ def documents(o, l: dict, meta: dict) -> list:
 # anahtar okuma["akademik"] altındadır. Yayındaki sürümler bu anahtarları tanımaz ve okumaz.
 
 EGITIM = {"ogrenim", "bolum", "lise_turu", "lise_alani"}
+LISE = {"lise_turu", "lise_alani"}
 DRIVING = {"ehliyet", "src"}
 MAX_WAYS = 24
 LEAST = 70          # telefonda "Kısmen Uygun"un en az puanı (EligibilityAnalyzer.PARTIAL_MIN); altı "Az Uygun"
@@ -334,8 +335,11 @@ LEAST = 70          # telefonda "Kısmen Uygun"un en az puanı (EligibilityAnaly
 BRANCHED = {"ustalik", "kalfalik", "isyeriacma", "myk", "gemiadami", "ismakinesi", "telsiz", "programlama", "siber", "kaynak", "antrenor", "isg"}
 # Belgenin mesleğini söylemeyen sözcükler.
 PLAIN = re.compile(r"(ustalık|kalfalık|usta|kalfa|iş|yeri|işyeri|açma|mesleki|yeterlilik|yeterliliği|yeterlik|kurumu|myk|meb|milli|millî|eğitim|bakanlığı|belge|sertifika|sahip|olmak|veya|ya|da|ve|en|az|bir|geçerli|onaylı|"
-                   r"gemiadamı|stcw|makinesi|makinası|operatör|telsiz|programlama|dili|siber|güvenlik|güvenliği|kaynakçı|kaynakçılık|antrenör|uzman|resmi|resmî|kurum|tarafından|verilen|alınmış|ilgili|alanında|dalında)")
+                   r"gemiadamı|stcw|makinesi|makinası|makineleri|makinaları|operatör|telsiz|programlama|dili|siber|güvenlik|güvenliği|kaynakçı|kaynakçılık|antrenör|uzman|resmi|resmî|kurum|tarafından|verilen|alınmış|ilgili|alanında|dalında)")
 
+# Meslekleri ayrı belgelerde yukarıdakilerin bir kısmı mesleğin kendisidir: "İş Makinesi Operatörü MYK belgesi" her MYK belgesi değildir.
+TRADES = {"ustalik", "kalfalik", "isyeriacma", "myk"}
+TRADE = re.compile(r"makinesi|makinası|makineleri|makinaları|operatör|telsiz|programlama|kaynakçı|antrenör|gemiadamı")
 
 # Telefonun başlıkları (MacRules.HEADINGS, FIELD_KEYS, key): hangi "kontrol"ün başlığında karşılaştırılan şart var.
 HEADINGS = {"ogrenim": "EDUCATION", "kpss": "KPSS", "yas": "AGE", "cinsiyet": "GENDER", "askerlik": "SPECIAL", "belge": "CERTIFICATE", "ehliyet": "LICENSE",
@@ -933,6 +937,14 @@ class Compiler:
         parts = [self.level([m for m in rest if m["alan"] != "bolum" or not upper] + lise, ["ORTAOGRETIM"], post)] + ([self.level(rest, upper, post)] if upper else [])
         return [x for x in parts if x]
 
+    @staticmethod
+    def lise_diploma(measures: list) -> list:
+        """Lise alanını ya da türünü tek başına isteyen yol o lisenin diplomasını ister. Düzeyi başka bir cümle "en az lise" diye yazınca üst
+        öğrenimin mezunu lisesi sorulmadan "Tam Uygun" çıkıyordu ("EML (Makine Bakım Onarım) mezunu olmak", 2026-12-28, 1c716a33: Anadolu liseli
+        işletme mezunu). Telefon bu yolda üst mezunun da lisesine bakar. Düzeyi ya da bölümü aynı yolda yazan şart olduğu gibi kalır."""
+        alone = any(m["alan"] in LISE for m in measures) and not any(m["alan"] in ("ogrenim", "bolum") for m in measures)
+        return measures + [{"alan": "ogrenim", "degerler": ["ORTAOGRETIM"]}] if alone else measures
+
     def level(self, measures: list, default: list, post: dict):
         """Tek "egitim" ölçüsü; None: ölçüler birbirini tutmuyor. "yakin": adı yakın bölümler (paths), telefona gitmez."""
         levels, names, kind, ust, out_of, close = list(default), None, "", False, [], []
@@ -1118,11 +1130,18 @@ class Compiler:
         belgesi de her ustalık belgesi değildir ("ustalik?": telefon "belgenizin mesleğini kontrol edin" der)."""
         import kalip
         low = kalip.lower(name)
+        if "kalorifer" in ids and "dogalgaz" not in ids and re.search(r"doğal\s*gaz\w*\s+yakıt", low) and not re.search(r"katı|sıvı", low):
+            # MEB'in "Doğalgaz Yakıtlı Kalorifer Ateşçisi" kursu telefonun doğalgaz belgesidir; anahtar sözü araya giren "yakıtlı"yı tanımaz.
+            ids = ["dogalgaz" if i == "kalorifer" else i for i in ids]
+        if "ismakinesi" not in ids and re.search(r"\biş\s+makin[ea]leri\w*\s+(kullanma|operatör)", low):
+            ids = ids + ["ismakinesi"]      # telefonun anahtarı tekildir: "iş makinesi operatör"
         if "ogg" in ids or "ogg_silahli" in ids:
             armed = "silahlı" in low and "silahsız" not in low
             ids = [i for i in ids if i not in ("ogg", "ogg_silahli")] + ["ogg_silahli" if armed else "ogg"]
-        bare = [w for w in re.findall(r"[^\W\d_]+", low) if len(w) > 2 and not PLAIN.match(w)]
-        return [i + "?" if i in BRANCHED and bare else i for i in ids]
+        words = [w for w in re.findall(r"[^\W\d_]+", low) if len(w) > 2]
+        bare = [w for w in words if not PLAIN.match(w)]
+        trade = bare or [w for w in words if TRADE.match(w)]
+        return [i + "?" if i in BRANCHED and (trade if i in TRADES else bare) else i for i in ids]
 
     @staticmethod
     def specialist(sart: dict, post: dict) -> dict:
@@ -1735,9 +1754,11 @@ class Compiler:
             out.append({"baslik": s["baslik"], "metin": s["metin"], "sinif": "karsilastir", "yollar": self.age_first(ways)} if ways else self.check(s, "yollar birbirini tutmuyor"))
         if pure:
             # Öğrenim şartları birlikte sağlanır: yollarının çarpımı tek şart olur (düzey bir cümlede, bölüm başka cümlede yazılır).
+            # Üst öğrenimin bölümü ayrıca soruluyorsa lise şartı yalnız lisenindir ("lisenin X alanı", "ön lisansın Y bölümü" ayrı cümlelerde).
+            own = (lambda ms: ms) if post.get("bolum_soruldu") else self.lise_diploma
             combos = [([], frozenset())]
             for n, s in enumerate(pure):
-                combos = [(c + y["hepsi"], used | {(n, k)}) for c, used in combos for k, y in enumerate(s["yollar"])][:MAX_WAYS * 4 + 1]
+                combos = [(c + own(y["hepsi"]), used | {(n, k)}) for c, used in combos for k, y in enumerate(s["yollar"])][:MAX_WAYS * 4 + 1]
             one = dict(pure[0], metin=" ".join(dict.fromkeys(s["metin"].strip() for s in pure)))
             try:
                 if len(combos) > MAX_WAYS * 4:

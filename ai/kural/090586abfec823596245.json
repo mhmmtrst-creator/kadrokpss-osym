@@ -1,5 +1,5 @@
 {
- "imza": "47b838fa4e051cf9",
+ "imza": "e1d19d5f99c7c48a",
  "model": "claude-opus-5-6",
  "okundu": "2026-12-27T21:09:06Z",
  "maliyet": 0.0778,
@@ -17,7 +17,11 @@
        {
         "alan": "ogrenim",
         "degerler": [
-         "ORTAOGRETIM"
+         "ORTAOGRETIM",
+         "ONLISANS",
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
         ],
         "en_az": null,
         "en_cok": null,
@@ -240,8 +244,8 @@
    {
     "id": 10,
     "baslik": "ogrenim",
-    "metin": "Endüstri meslek lisesinin (EML) Mobilya veya İnşaat bölümünden mezun olmak.",
-    "kaynak": "EML (Mobilya) mezunu olmak ... veya 2- EML (İnşaat) mezunu olmak",
+    "metin": "Endüstri meslek lisesinin (EML) Mobilya ya da İnşaat bölümünden mezun olmak veya lise ve dengi okul mezunu olup Mobilya ya da İnşaat alanında MEB onaylı Ustalık Belgesine ya da Mesleki Yeterlilik Belgesine sahip olmak.",
+    "kaynak": "EML (Mobilya) mezunu olmak veya Lise ve Dengi okul mezunu olup Mobilya alanında MEB onaylı Ustalık Belgesine ya da Mesleki Yeterlilik Belgesine sahip olmak veya",
     "sinif": "karsilastir",
     "yollar": [
      {
@@ -261,8 +265,8 @@
        {
         "alan": "lise_alani",
         "degerler": [
-         "Mobilya",
-         "İnşaat"
+         "Mobilya ve İç Mekân Tasarımı",
+         "İnşaat Teknolojisi"
         ],
         "en_az": null,
         "en_cok": null,
@@ -272,16 +276,7 @@
         "kodlar": []
        }
       ]
-     }
-    ]
-   },
-   {
-    "id": 11,
-    "baslik": "belge",
-    "metin": "Mobilya veya İnşaat alanında MEB onaylı Ustalık Belgesine ya da Mesleki Yeterlilik Belgesine (MYK) sahip olmak.",
-    "kaynak": "Lise ve Dengi okul mezunu olup Mobilya alanında MEB onaylı Ustalık Belgesine ya da Mesleki Yeterlilik Belgesine sahip olmak",
-    "sinif": "karsilastir",
-    "yollar": [
+     },
      {
       "hepsi": [
        {
@@ -306,10 +301,25 @@
    {
     "id": 12,
     "baslik": "ikamet",
-    "metin": "Alım, fabrikanın bulunduğu il genelinden kura ile yapılır; o ilde ikamet etme şartı aranıp aranmadığını başvurmadan önce İŞKUR ilanından kontrol edin.",
+    "metin": "Alım il genelinde yapılır: başvurulan fabrikanın bulunduğu ilde ikamet etmek gerekir.",
     "kaynak": "AÇIKLAMA: İL GENELİ KURA",
-    "sinif": "kontrol",
-    "yollar": []
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ikamet",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "isyeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
    },
    {
     "id": 13,
@@ -356,20 +366,10 @@
      12,
      13
     ]
-   },
-   {
-    "no": 3,
-    "sartlar": [
-     1,
-     3,
-     4,
-     11,
-     12,
-     13
-    ]
    }
   ],
   "eksik_kadro": [],
   "notlar": "1) Yaş üst sınırı tabloda yalnızca 35 ve 45 sayısı olarak yazılı; 'doldurmamış / bitirmemiş' ifadesi ve hesap günü yok. Sınır yaşın kendisi dahil sayıldı (bitirmemis); şüphelidir. 2) 'İl geneli kura' ifadesi ikamet şartını açıkça yazmıyor; İŞKUR ilanından doğrulanmalı, bu yüzden kontrol yazıldı. 3) Listede Büro İşçisi için Kastamonu (2 kişi) eksik. 4) İnşaat Marangozu için listede yalnız Ağrı, Ankara, Burdur, Erciş var; belgede Ereğli, Eskişehir, Ilgın, Kars, Kastamonu, Malatya, Uşak ve Yozgat da var (toplam 41 kişi). 5) İnşaat Marangozu belgede tek kadrodur; liste onu EML mezunları ve belge sahipleri olarak ikiye ayırmış, şartlar buna göre bölündü. 6) Belgede 'Bilgisayarlı İşletmenliği' yazıyor; Bilgisayar İşletmenliği olarak anlaşıldı."
- }
+ },
+ "duzeltildi": "Elle (2026-12-28): marangoz tek kadro; \"en az lise\"; ikamet başvurulan fabrikanın ili."
 }
