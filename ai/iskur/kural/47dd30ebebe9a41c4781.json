@@ -1,0 +1,300 @@
+{
+ "imza": "46582fd73600230c",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-27T21:50:13Z",
+ "maliyet": 0.1161,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim (lise ve dengi) mezunu olmak.",
+    "kaynak": "Lise ve Dengi (Endüstriyel Bakım Onarım veya Bilgisayarlı Makine İmalatı) mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Lise ve dengi okulların Endüstriyel Bakım Onarım veya Bilgisayarlı Makine İmalatı bölümünden mezun olmak.",
+    "kaynak": "Lise ve Dengi (Endüstriyel Bakım Onarım veya Bilgisayarlı Makine İmalatı) mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Endüstriyel Bakım Onarım",
+         "Bilgisayarlı Makine İmalatı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "deneyim",
+    "metin": "Filtreci (şeker imalatı), şeker imal işçisi, bilgisayarlı makine imalatı teknisyeni, CNC operatörü veya frezeci meslek kodlarında SGK kaydıyla toplam en az 1 yıl çalışmış olmak.",
+    "kaynak": "kapsamında toplam en az 1 yıl çalışmış olduğunu SGK Hizmet dökümü ile belgelendirmek.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Filtreci (Şeker İmalatı)",
+         "Şeker İmal İşçisi",
+         "Bilgisayarlı Makine İmalatı Teknisyeni",
+         "Bilgisayarlı Makine (CNC Operatörü)",
+         "Frezeci (Freze Tezgah İşçisi)"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "uretim"
+        ],
+        "kodlar": [
+         "8160.39",
+         "8161.34",
+         "3115.41",
+         "8121.81",
+         "7223.97"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "yas",
+    "metin": "Başvurunun son günü itibarıyla 18 yaşını tamamlamış olmak.",
+    "kaynak": "18 yaşını tamamlamış olmak. … Başvurunun son günü itibarıyla ilanda talep edilen özel ve genel tüm şartlara haiz olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": 18,
+        "en_cok": null,
+        "gun": "son_gun",
+        "ek": "doldurmus",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "askerlik",
+    "metin": "Erkek adayların askerlikle ilişiği olmamak (askerliğini yapmış, tecilli veya muaf olmak).",
+    "kaynak": "Askerlik ile ilişiği olmamak (yapmış olmak, tecilli veya muaf olmak).",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ikamet",
+    "metin": "Başvurulan fabrikanın (işyerinin) bulunduğu ilin sınırları içinde ikamet ediyor olmak.",
+    "kaynak": "İşçi taleplerine başvuracak adaylar için il sınırları içerisinde ikamet ediyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ikamet",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "isyeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik, yaşlılık veya malullük aylığı almıyor olmak.",
+    "kaynak": "Herhangi bir sosyal güvenlik kurumundan emeklilik, yaşlılık veya malullük aylığı almıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "ogrencilik",
+    "metin": "İlanda istenen örgün öğretime (lise ve dengi) hâlen devam ediyor olmamak; devam edenler başvuramaz.",
+    "kaynak": "İlan şartlarında istenen örgün öğretime devam edenler başvuruda bulunamaz.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Türk vatandaşı olmak (2527 sayılı Kanun kapsamındaki Türk soylu yabancılara ilişkin hükümler saklıdır).",
+    "kaynak": "Kanun hükümleri saklı kalmak kaydıyla Türk vatandaşı olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Affa uğramış olsa bile devletin güvenliğine, anayasal düzene, millî savunmaya, Devlet sırlarına karşı suçlar ve casusluk, cinsel saldırı veya çocuğun cinsel istismarı suçlarından mahkûm olmamak.",
+    "kaynak": "affa uğramış olsa bile devletin güvenliğine karşı suçlar, anayasal düzene ve bu düzenin işleyişine karşı suçlar",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezası almamış olmak.",
+    "kaynak": "Kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezası almış olmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Kamusal hakları kullanmaktan yoksun bırakılmamış olmak.",
+    "kaynak": "Kamusal hakları kullanmaktan yoksun bırakılmamış olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Yapılacak arşiv araştırması olumlu sonuçlanmak.",
+    "kaynak": "Yapılacak arşiv araştırması olumlu sonuçlanmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "İşçi alımına ilişkin kanun ve diğer mevzuatta yer alan genel şartları taşımak.",
+    "kaynak": "Kanun veya diğer mevzuatında yer alan şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ozel",
+    "metin": "Tehlikeli/çok tehlikeli, yüksek yerlerde ve vardiyalı işlerde, arazi şartlarında çalışmaya ve seyahate engel hastalığı bulunmadığını tam teşekküllü sağlık kuruluşundan alınacak Sağlık Kurulu Raporu ile belgelemek; uygunluk kararını işyeri hekimi verir.",
+    "kaynak": "tehlikeli/çok tehlikeli, yüksek yerlerde ve vardiyalı işlerde çalışmasına engel olacak bir hastalığının bulunmadığına, seyahat engeli olmaksızın arazi şartlarında çalışabilir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "Mezuniyet, belge ve diğer bütün genel ve özel şartları başvurunun son günü itibarıyla taşıyor olmak.",
+    "kaynak": "Başvurunun son günü itibarıyla ilanda talep edilen özel ve genel tüm şartlara haiz olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "ozel",
+    "metin": "İŞKUR'da yayımlanan listedeki yalnızca bir işyeri ve bir meslek koluna başvurmak.",
+    "kaynak": "yayımlanan listede belirtilen bir işyeri ve bir meslek koluna başvuru yapabilecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Bölüm listesi belgeyle uyumlu. \"İlan şartlarında istenen örgün öğretime devam edenler başvuruda bulunamaz\" cümlesi belirsiz: yalnız istenen lise öğrenimine devam edenleri mi, bütün örgün öğrencileri mi (ör. üniversite) kapsadığı açık değil; bu yüzden kontrol yazıldı. İşyerinin ili, kişi sayısı ve başvuru tarihleri belgede yok; ikamet şartı işyerinin iline göre yazıldı. KPSS aranmıyor; seçim yöntemi noter kurası denmiş, metinde ayrıca sözlü ve uygulamalı sınav geçiyor. Üst öğrenim mezunlarının başvuramayacağına dair bir ifade yok."
+ }
+}

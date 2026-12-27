@@ -1,0 +1,311 @@
+{
+ "imza": "8e149a5382d1866f",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-27T21:48:06Z",
+ "maliyet": 0.1696,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "En az lise ve dengi okul (ortaöğretim) mezunu olmak; üst öğrenim için bir sınır belirtilmemiştir.",
+    "kaynak": "En az öğrenim: Ortaöğretim (Lise ve Dengi); en çok öğrenim: belirtilmemiş",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM",
+         "ONLISANS",
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Lisenin Mobilya veya İnşaat alanından mezun olmak ya da başka bir lise ve dengi okul mezunu olup Mobilya veya İnşaat alanında MEB onaylı Ustalık Belgesine ya da Mesleki Yeterlilik Belgesine (MYK) sahip olmak.",
+    "kaynak": "Lise (Mobilya) mezunu olmak veya Lise ve Dengi okul mezunu olup Mobilya alanında MEB onaylı Ustalık Belgesine ya da Mesleki Yeterlilik Belgesine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Mobilya",
+         "İnşaat"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Mobilya alanında MEB onaylı Ustalık Belgesi",
+         "Mobilya alanında Mesleki Yeterlilik Belgesi (MYK)",
+         "İnşaat alanında MEB onaylı Ustalık Belgesi",
+         "İnşaat alanında Mesleki Yeterlilik Belgesi (MYK)"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ozel",
+    "metin": "Eski hükümlü olmak ve bu durumu eski hükümlü belgesi ile belgelendirmek (cezasını tamamlamış, cezası ertelenmiş ya da koşullu salıverilmiş olmak).",
+    "kaynak": "cezasını tamamlayanlar, cezası ertelenenler ya da koşullu salıverilenlerin eski hükümlü belgesi ile durumlarını belgelendirmek",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "grup",
+        "degerler": [
+         "ESKI_HUKUMLU"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "yas",
+    "metin": "Başvurunun son günü itibarıyla 18 yaşını tamamlamış olmak.",
+    "kaynak": "18 yaşını tamamlamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": 18,
+        "en_cok": null,
+        "gun": "son_gun",
+        "ek": "doldurmus",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerlikle ilişiği olmamak (askerliğini yapmış, tecilli veya muaf olmak).",
+    "kaynak": "Askerlik ile ilişiği olmamak (yapmış olmak, tecilli veya muaf olmak).",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ikamet",
+    "metin": "Başvurulan işyerinin (fabrikanın) bulunduğu ilin sınırları içinde ikamet ediyor olmak.",
+    "kaynak": "İşçi taleplerine başvuracak adaylar için il sınırları içerisinde ikamet ediyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ikamet",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "isyeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik, yaşlılık veya malullük aylığı almıyor olmak.",
+    "kaynak": "Herhangi bir sosyal güvenlik kurumundan emeklilik, yaşlılık veya malullük aylığı almıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "ogrencilik",
+    "metin": "İlanda istenen örgün öğretime hâlen devam ediyor olmamak; örgün öğretimde kayıtlı olanlar durumlarını kuruma sormalıdır.",
+    "kaynak": "İlan şartlarında istenen örgün öğretime devam edenler başvuruda bulunamaz.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Türk vatandaşı olmak (2527 sayılı Kanun kapsamındaki Türk soylu yabancılara ilişkin hükümler saklıdır).",
+    "kaynak": "Kanun hükümleri saklı kalmak kaydıyla Türk vatandaşı olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Affa uğramış olsa bile devletin güvenliğine, anayasal düzene, millî savunmaya, Devlet sırlarına karşı suçlar ve casusluk, cinsel saldırı veya çocuğun cinsel istismarı suçlarından mahkûm olmamak.",
+    "kaynak": "affa uğramış olsa bile devletin güvenliğine karşı suçlar, anayasal düzene ve bu düzenin işleyişine karşı suçlar",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Kamusal hakları kullanmaktan yoksun bırakılmamış olmak.",
+    "kaynak": "Kamusal hakları kullanmaktan yoksun bırakılmamış olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Yapılacak arşiv araştırmasının olumlu sonuçlanması.",
+    "kaynak": "Yapılacak arşiv araştırması olumlu sonuçlanmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Kanun ve diğer mevzuatta yer alan şartları taşımak.",
+    "kaynak": "Kanun veya diğer mevzuatında yer alan şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "Tehlikeli/çok tehlikeli, yüksek yerlerde, vardiyalı işlerde ve arazi şartlarında çalışmaya engel hastalığı ve seyahat engeli bulunmadığını tam teşekküllü sağlık kuruluşundan alınacak Sağlık Kurulu Raporu ile belgelemek; işe uygunluğa son kararı işyeri hekimi verir.",
+    "kaynak": "tehlikeli/çok tehlikeli, yüksek yerlerde ve vardiyalı işlerde çalışmasına engel olacak bir hastalığının bulunmadığına, seyahat engeli olmaksızın arazi şartlarında çalışabilir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ozel",
+    "metin": "Aranan mezuniyet dahil bütün özel ve genel şartları başvurunun son günü itibarıyla taşıyor olmak.",
+    "kaynak": "Başvurunun son günü itibarıyla ilanda talep edilen özel ve genel tüm şartlara haiz olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "İŞKUR'da yayımlanan listeden yalnızca bir işyeri ve bir meslek koluna başvurmak.",
+    "kaynak": "yayımlanan listede belirtilen bir işyeri ve bir meslek koluna başvuru yapabilecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "ozel",
+    "metin": "Listeye giren adayların şartlara ilişkin belgelerini başvurdukları fabrikaya 18 Ocak 2027 – 22 Ocak 2027 tarihleri arasında ibraz etmesi.",
+    "kaynak": "iş başvurusu yapmış oldukları Fabrikalara 18 Ocak 2027 – 22 Ocak 2027 tarihleri arasında ibraz etmeleri gerekmekte",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "1) İlan başlığında eski hükümlü ibaresi yok; ancak genel şartlarda eski hükümlü belgesi istenmesi, ibraz edilecek belgelerin başında Eski Hükümlü Tescil Belgesi'nin sayılması ve eski hükümlü ilanlarına özgü sağlık raporu hükmü nedeniyle kadro eski hükümlü kadrosu olarak okundu; İŞKUR'daki ilan türünden doğrulanmalı. 2) Listedeki Mobilya ve İnşaat lise alanlarıdır ve tek yol değildir: başka lise mezunları bu alanlarda ustalık veya mesleki yeterlilik belgesiyle başvurabilir. 3) Örgün öğretim cümlesi belirsiz: yalnız istenen düzeydeki (lise) öğrencileri mi, bütün örgün öğrencileri mi kapsadığı anlaşılmıyor; bu yüzden kontrol yazıldı. 4) İşyerinin ili, kişi sayısı ve başvuru tarihleri verilen metinde yok. 5) Belge ibrazında tecrübe anılıyor, fakat bu kadro için deneyim şartı yazılmamış."
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "schema": 2,
+ "id": "1a157bca79ac79368ded",
+ "institution": "İŞKUR kamu işçi alımı",
+ "title": "Gemi Yağcısı",
+ "range": "",
+ "read_at": "2026-12-27T21:45:47Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": null,
+  "academic": false,
+  "kpss_year": null,
+  "apply_start": null,
+  "apply_end": null,
+  "apply_end_hour": null,
+  "positions": [
+   {
+    "code": null,
+    "title": "Gemi Yağcısı",
+    "place": null,
+    "count": null,
+    "places": [],
+    "education": [
+     "ORTAOGRETIM"
+    ],
+    "kpss_types": [],
+    "department_kpss": [],
+    "min_score": null,
+    "departments": [],
+    "any_department": true,
+    "gender": null,
+    "age_years": 36,
+    "age_rule": "36 yaşından gün almamış olmak",
+    "license_classes": [],
+    "other_conditions": [
+     "Belge: Geçerliliği devam eden en az Yağcı ya da üst yeterlilik belgesi",
+     "Belge: Yeterliliği ile ilgili güncel ulusal ve uluslararası kuralların gerektirdiği sertifikalar (STCW vb.) ve belgeler",
+     "En az 3 (üç) yıl deniz hizmeti tecrübesine sahip olmak ve bunu belgelemek",
+     "İŞKUR'da ilan edilen iş gücü talebinin son başvuru tarihi itibarıyla 36 yaşından gün almamış olmak",
+     "Güvenlik soruşturması ve arşiv araştırmasının olumlu gelmesi gerekir",
+     "Kuruluşun öngördüğü yerde çalışmaya muvafakat vermiş sayılır"
+    ],
+    "experience": {
+     "min_days": 1080,
+     "jobs": [
+      "diger"
+     ],
+     "job_text": "deniz hizmeti",
+     "sgk_codes": [],
+     "sector": null,
+     "proof": "deniz hizmetini belgelemek",
+     "cutoff_ref": null,
+     "cutoff": null,
+     "instead": null
+    },
+    "kodlu": [
+     "belge"
+    ],
+    "kod": [
+     {
+      "tur": "belge",
+      "kimlik": [],
+      "ad": "Geçerliliği devam eden en az Yağcı ya da üst yeterlilik belgesi",
+      "metin": "Belge: Geçerliliği devam eden en az Yağcı ya da üst yeterlilik belgesi"
+     },
+     {
+      "tur": "belge",
+      "kimlik": [
+       "gemiadami"
+      ],
+      "ad": "Gemiadamı Yeterlik ve STCW Belgeleri",
+      "metin": "Belge: Yeterliliği ile ilgili güncel ulusal ve uluslararası kuralların gerektirdiği sertifikalar (STCW vb.) ve belgeler"
+     }
+    ]
+   }
+  ],
+  "general_conditions": [
+   "En az lise ve dengi okul mezunu olmak",
+   "Güvenlik soruşturması ve arşiv araştırmasının olumlu gelmesi gerekir"
+  ],
+  "notes": "İŞKUR kamu işçi ilanı özeti; işveren, il, ilçe ve başvuru tarihleri belgede yok. Yaş sınırı son başvuru tarihi itibarıyla sayılır ama tarih belgede yazılmadığından age_ref_date boş bırakıldı. Alım noter kurası ile yapılacak (17 Nisan 2027, saat 10:00, Üsküdar/İstanbul)."
+ },
+ "reading": 3,
+ "okuyucu_read_at": "2026-12-27T21:45:47Z"
+}

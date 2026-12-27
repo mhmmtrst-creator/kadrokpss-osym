@@ -1,0 +1,79 @@
+{
+ "schema": 2,
+ "id": "9dda89cfededaa23b03f",
+ "institution": "İŞKUR kamu işçi alımı",
+ "title": "Gemici",
+ "range": "",
+ "read_at": "2026-12-27T21:45:42Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": null,
+  "academic": false,
+  "kpss_year": null,
+  "apply_start": null,
+  "apply_end": null,
+  "apply_end_hour": null,
+  "positions": [
+   {
+    "code": null,
+    "title": "Gemici",
+    "place": null,
+    "count": null,
+    "places": [],
+    "education": [
+     "ORTAOGRETIM"
+    ],
+    "kpss_types": [],
+    "department_kpss": [],
+    "min_score": null,
+    "departments": [],
+    "any_department": false,
+    "gender": null,
+    "age_years": 36,
+    "age_rule": "36 yaşından gün almamış olmak",
+    "license_classes": [],
+    "other_conditions": [
+     "En az lise ve dengi okul mezunu olmak.",
+     "Belge: Geçerliliği devam eden en az Usta Gemici ya da üst yeterliliğe ait yeterlilik belgesi",
+     "Belge: Yeterliliği ile ilgili güncel ulusal ve uluslararası kuralların gerektirdiği sertifikalar (STCW vb.) ve belgeler",
+     "En az 3 yıl deniz hizmeti tecrübesine sahip olmak ve bunu belgelemek.",
+     "İŞKUR'da ilan edilen iş gücü talebinin son başvuru tarihi itibarıyla 36 yaşından gün almamış olmak.",
+     "Meslekte en az 3 yıl deneyim sahibi olmak."
+    ],
+    "experience": {
+     "min_days": 1080,
+     "jobs": [
+      "diger"
+     ],
+     "job_text": "deniz hizmeti",
+     "sgk_codes": [],
+     "sector": null,
+     "proof": null,
+     "cutoff_ref": null,
+     "cutoff": null,
+     "instead": null
+    },
+    "kodlu": [
+     "belge"
+    ],
+    "kod": [
+     {
+      "tur": "belge",
+      "kimlik": [
+       "gemiadami"
+      ],
+      "ad": "Gemiadamı Yeterlik ve STCW Belgeleri",
+      "metin": "Belge: Geçerliliği devam eden en az Usta Gemici ya da üst yeterliliğe ait yeterlilik belgesi"
+     }
+    ]
+   }
+  ],
+  "general_conditions": [
+   "Güvenlik soruşturması ve arşiv araştırmasının olumlu gelmesi gerekir.",
+   "Kuruluşun öngördüğü yerde çalışmaya muvafakat vermiş sayılır."
+  ],
+  "notes": "İŞKUR kamu işçi ilanı; işe alım noter kurasıyla yapılacaktır (17 Nisan 2027). Başvuru tarihleri, işveren, il ve kadro sayısı belgede yoktur. Yaş sınırı için son başvuru tarihi esas alınmıştır ancak tarih belgede yazılı olmadığından age_ref_date boş bırakıldı."
+ },
+ "reading": 3,
+ "okuyucu_read_at": "2026-12-27T21:45:42Z"
+}
