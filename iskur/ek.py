@@ -34,7 +34,7 @@ def today_tr(now: dt.datetime) -> str:
 
 def load(now: dt.datetime) -> dict:
     """{"jobs": {no: ilan}, "readings": {…}}: başvurusu bugün açık olan ekler."""
-    out = {"jobs": {}, "readings": {}, "ustun": set()}
+    out = {"jobs": {}, "readings": {}, "ustun": set(), "alimlar": []}
     if not EK:
         return out
     day = today_tr(now)
@@ -44,6 +44,7 @@ def load(now: dt.datetime) -> dict:
             if d["basla"] <= day <= d["bitir"]:
                 jobs = {j["id"]: j for j in d["jobs"] if j["reading"] in d["readings"]}
                 out["jobs"].update(jobs)
+                out["alimlar"].append(set(jobs))
                 out["readings"].update(d["readings"])
                 if d.get("ustun") is True:
                     out["ustun"].update(jobs)
@@ -113,7 +114,8 @@ def without(prev: dict | None, blank, side=None) -> dict | None:
 
 def into(doc: dict, now: dt.datetime, side=None) -> dict:
     """Yayımlanacak liste: açık ekler eklenmiş. doc değişmez. e-Şube alımın en az yarısını listelerken daha önce görülmüş bir numara
-    listede yoksa (side: kept()) ilan kaldırılmıştır, eklenmez."""
+    listede yoksa (side: kept()) ilan kaldırılmıştır, eklenmez. Her alım kendi başına sayılır (2026-12-28: Türkşeker'in 78 ilanı
+    listedeyken eksik okunan 77 Sağlık Bakanlığı ilanı kaldırılmış sayıldı)."""
     ek = load(now)
     if not ek["jobs"]:
         return doc
@@ -130,7 +132,7 @@ def into(doc: dict, now: dt.datetime, side=None) -> dict:
                 j = dict(j, reading=e["reading"])
                 used.add(e["reading"])
         jobs.append(j)
-    gone = met(side) - seen if 2 * len(seen) >= len(ek["jobs"]) else set()
+    gone = set().union(*(ids & (met(side) - seen) for ids in ek["alimlar"] if 2 * len(ids & seen) >= len(ids)))
     for i, e in ek["jobs"].items():
         if i not in seen and i not in gone:
             jobs.append(dict(e))

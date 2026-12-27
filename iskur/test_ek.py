@@ -196,6 +196,18 @@ class EkRun(unittest.TestCase):
         self.assertEqual(["1", "2", "3"], sorted(ids(site("1"), side)))                         # sitenin çoğu eksikse aksaklıktır
         self.assertEqual(["1", "2", "3"], sorted(ids(site(), side)))
 
+    def test_each_hiring_is_counted_on_its_own(self):
+        """2026-12-28: Türkşeker'in bütün ilanları listedeyken Sağlık Bakanlığı'nın eksik okunan ilanları kaldırılmış sayılmaz."""
+        self.put([extra(str(n)) for n in range(1, 11)], basla="2026-12-18", ustun=True)
+        (ek.KLASOR / "b.json").write_text(json.dumps({"basla": "2026-12-18", "bitir": "2026-12-28", "jobs": [extra(str(n)) for n in range(101, 121)],
+                                                      "readings": {KEY: {"id": KEY}}}), encoding="utf-8")
+        site = lambda *ids: {"jobs": [oku.new_job(id=str(i), detailKey="k") for i in ids]}
+        side = ek.kept(site(*range(1, 11), *range(101, 121)), self.now)
+        ids = lambda *listed: sorted(int(j["id"]) for j in ek.into(site(*listed), self.now, side)["jobs"])
+        self.assertEqual([*range(1, 11), *range(101, 121)], ids(1, 2, 3, *range(101, 121)))      # 10 ilanın 3'ü: aksaklık
+        self.assertEqual([*range(1, 10), *range(101, 121)], ids(*range(1, 10), *range(101, 121)))  # 10 ilanın 9'u: biri kaldırılmış
+        self.assertEqual([*range(1, 11), *range(101, 120)], ids(1, 2, *range(101, 120)))         # her alımın kendi eksiği
+
     def test_gone_after_the_last_day_and_a_broken_file_is_no_harm(self):
         self.go()
         self.now = dt.datetime(2026, 12, 28, 20, 0, tzinfo=dt.timezone.utc)

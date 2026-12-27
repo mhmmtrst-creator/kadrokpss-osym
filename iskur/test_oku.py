@@ -220,11 +220,15 @@ class World:
         self.broken_detail = False
         self.posts = self.details = 0
         self.swap = None  # (old, new): a number on page 3 replaced
+        self.slips = 0  # so many readings of the list find page 2 again on page 3, with one new number
 
     def page(self, n):
         t = {1: self.p1, 2: self.p2, 3: self.p3}[n]
         if n == 3 and self.swap:
             t = t.replace(*self.swap)
+        if n == 3 and self.slips:
+            self.slips -= 1
+            t = LAST_PAGE(self.p2.replace("00009933322", "00009999999").replace('value="2" id="ctl04_ctlDataPagerDetay_txtCurrentPage"', 'value="3" id="ctl04_ctlDataPagerDetay_txtCurrentPage"'))
         return t.replace(" / 10 ", " / 3 ").replace("Toplam Kayıt: 142", f"Toplam Kayıt: {self.total}")
 
 
@@ -288,12 +292,44 @@ class RunTest(unittest.TestCase):
         self.assertTrue(r["full"])
         self.assertEqual((3, 0), (self.w.posts, self.w.details))
 
+    def test_a_list_that_moved_while_it_was_read_is_read_again(self):
+        """2026-12-28 00:31: 78 yeni ilan girerken sayfalar kaydı, son sayfa öncekilerin çoğunu yineledi: 197 ilanın 120'si okundu."""
+        self.w.slips = 1
+        r = self.run_once()
+        self.assertTrue(r["ok"] and r["full"])
+        self.assertEqual(6, self.w.posts)                                   # iki kez üç sayfa
+        self.assertEqual((45, 45), (len(self.listing()["jobs"]), self.listing()["total"]))
+
+    def test_jobs_missing_from_a_short_list_stay_until_it_is_whole(self):
+        self.run_once()
+        before = {j["id"] for j in self.listing()["jobs"]}
+        self.w.slips, self.w.total = 99, 46
+        r = self.run_once(15)
+        self.assertTrue(r["ok"] and r["full"])
+        now_ = {j["id"] for j in self.listing()["jobs"]}
+        self.assertTrue(before <= now_, before - now_)                      # önceki listedeki açık ilan kaybolmaz
+        self.assertEqual(46, len(now_))
+        self.w.slips, self.w.total = 0, 45
+        self.assertTrue(self.run_once(15)["full"])                          # sayı değişti
+        self.assertEqual(before, {j["id"] for j in self.listing()["jobs"]})
+
+    def test_a_list_shorter_than_the_sites_count_is_read_whole_after_half_an_hour(self):
+        self.run_once()
+        d = self.listing()
+        d["jobs"] = [j for j in d["jobs"] if not j["id"].startswith("00008833")]  # 28 Aralık'taki liste: sayı tam, son sayfa eksik
+        oku.LISTE.write_text(json.dumps(d), encoding="utf-8")
+        self.assertFalse(self.run_once(15)["full"])
+        self.assertTrue(self.run_once(15)["full"])
+        self.assertEqual(45, len(self.listing()["jobs"]))
+        self.assertFalse(self.run_once(45)["full"])
+
     def test_a_change_on_page_one_or_in_the_total_reads_every_page(self):
         self.run_once()
         self.w.total = 46
         self.assertTrue(self.run_once(15)["full"])
         self.assertEqual(46, self.listing()["total"])
         # A new number on page 1.
+        self.w.total = 45
         self.w.p1 = self.w.p1.replace("00009941874", "00009941999")
         r = self.run_once(15)
         self.assertTrue(r["full"])

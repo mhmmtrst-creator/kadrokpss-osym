@@ -44,6 +44,7 @@ V = 1
 MAX_PAGES = 150         # telefonun kendi okuması 20 sayfada durur (IskurParser.MAX_PAGES); Mac toplu alımda (binlerce ilan) da okur
 PACE = 0.7              # saniye, IskurRepository PACE_MS
 FULL_READ_HOURS = 6     # bu kadar saatte bir, hafif kontrol ne derse desin, bütün liste
+RETRY_MINUTES = 30      # listedeki ilan sayısı e-Şube'nin sayısını tutmuyorsa bütün liste bu kadar dakika sonra yeniden okunur
 MAX_DETAILS = 80        # bir çalıştırmada en çok bu kadar ilan sayfası (süre biterse kalanı sonraki çalıştırmada)
 PULSE_HOURS = 2         # saglik.json en az bu kadar saatte bir yazılır (nabız)
 SAVE_EVERY = 10         # ilan sayfası okunurken liste bu kadar sayfada bir kaydedilir
@@ -335,6 +336,11 @@ def kamu_pages(first, next_page, time_left=lambda: 1e9) -> dict:
         if add(page) == 0:
             return done(False)
         read += 1
+
+
+def short(read: dict) -> bool:
+    """Okunan ilan e-Şube'nin kendi sayısından az: sayfalar okunurken liste kaymış."""
+    return read["total"] is not None and len(read["jobs"]) < read["total"]
 
 
 def method(terms: str) -> str:
@@ -681,6 +687,8 @@ def needs_full(prev: dict | None, last_full: dt.datetime | None, first: dict, no
     known = {j["id"] for j in prev["jobs"]}
     if any(j["id"] not in known for j in first["jobs"]):
         return True
+    if len(prev["jobs"]) != first["total"] and age >= RETRY_MINUTES * 60:
+        return True
     return any(not j.get("detailKey") for j in prev["jobs"])
 
 
@@ -751,7 +759,21 @@ def run(limit: float, again: bool = False, site_factory=Site, clock=now_utc, log
                 raise IOError("liste yarıda kaldı (sayfa açılmadı ya da süre doldu)" if left() > 0 else "liste okunurken süre doldu")
             if not read["jobs"]:
                 raise IOError("e-Şube'den ilan listesi okunamadı")
+            if short(read):
+                # 2026-12-28 00:31: sayfalar okunurken 78 yeni ilan girdi, 197 ilanın 120'si okundu. Bir kez daha, birleşerek; açılmazsa eski liste kalır.
+                log(f"İŞKUR: {read['total']} ilanın {len(read['jobs'])} tanesi okundu, liste bir kez daha okunuyor")
+                second = kamu_pages(site.search_kamu(), site.next_page, left)
+                if not second["complete"]:
+                    raise IOError("liste kaydı, ikinci okuma yarıda kaldı")
+                if short(second):
+                    here = {j["id"] for j in second["jobs"]}
+                    second["jobs"] += [j for j in read["jobs"] if j["id"] not in here]
+                read = second
             listed = keep_details(read["jobs"], prev["jobs"] if prev else [])
+            if short(read) and prev:
+                # Yine eksik: önceki listede olup başvurusu süren ilan kaldırılmış sayılmaz (needs_full yarım saat sonra yeniden okutur).
+                here, day = {j["id"] for j in listed}, ek.today_tr(now)
+                listed += [dict(j) for j in prev["jobs"] if j["id"] not in here and (j.get("deadline") or day) >= day]
             total = read["total"]
             last_full = now
         else:
