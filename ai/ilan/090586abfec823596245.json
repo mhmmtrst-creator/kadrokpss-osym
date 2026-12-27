@@ -4,7 +4,7 @@
  "institution": "TÜRKİYE ŞEKER FABRİKALARI A.Ş. GENEL MÜDÜRLÜĞÜ",
  "title": "50 ENGELLİ VE ESKİ HÜKÜMLÜ SÜREKLİ İŞÇİ ALACAK",
  "range": "28 Aralık - 4 Ocak",
- "read_at": "2026-12-27T21:09:07Z",
+ "read_at": "2026-12-27T21:30:15Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 50,
@@ -92,7 +92,7 @@
     "count": null,
     "places": [
      {
-      "place": "Susurluk",
+      "place": "Susurluk (Balıkesir)",
       "count": 1
      },
      {
@@ -139,12 +139,12 @@
     "kural": [
      0,
      2,
+     4,
      5,
      6,
      7,
      8,
-     9,
-     10
+     9
     ]
    },
    {
@@ -166,11 +166,11 @@
       "count": 5
      },
      {
-      "place": "Erciş",
+      "place": "Erciş (Van)",
       "count": 3
      },
      {
-      "place": "Ereğli",
+      "place": "Ereğli (Konya)",
       "count": 6
      },
      {
@@ -178,7 +178,7 @@
       "count": 2
      },
      {
-      "place": "Ilgın",
+      "place": "Ilgın (Konya)",
       "count": 6
      },
      {
@@ -208,47 +208,6 @@
     "kpss_types": [],
     "department_kpss": [],
     "min_score": null,
-    "departments": [
-     "EML (Mobilya)",
-     "EML (İnşaat)"
-    ],
-    "any_department": false,
-    "gender": null,
-    "age_years": 35,
-    "age_rule": "Yaş üst sınırı 35",
-    "license_classes": [],
-    "other_conditions": [
-     "Eski hükümlü olmak ve eski hükümlü tescil belgesine sahip olmak.",
-     "Atanacağı kısım: Mekanik Atölye (Marangozhane) İnşaat; seçim il geneli kura ile yapılır."
-    ],
-    "experience": null,
-    "sozluk": {
-     "yapilamadi": "kapali",
-     "olu": [
-      "EML (Mobilya)",
-      "EML (İnşaat)"
-     ]
-    },
-    "kural": [
-     1,
-     4,
-     5,
-     11,
-     12
-    ]
-   },
-   {
-    "code": null,
-    "title": "İNŞAAT MARANGOZU (ESKİ HÜKÜMLÜ, SERTİFİKA İLE)",
-    "place": null,
-    "count": null,
-    "places": [],
-    "education": [
-     "ORTAOGRETIM"
-    ],
-    "kpss_types": [],
-    "department_kpss": [],
-    "min_score": null,
     "departments": [],
     "any_department": true,
     "gender": null,
@@ -256,19 +215,18 @@
     "age_rule": "Yaş üst sınırı 35",
     "license_classes": [],
     "other_conditions": [
-     "Lise ve dengi okul mezunu olmak.",
-     "Belge: MEB onaylı Mobilya alanında Ustalık Belgesi veya Mesleki Yeterlilik (MYK) Belgesi",
-     "Belge: MEB onaylı İnşaat alanında Ustalık Belgesi veya Mesleki Yeterlilik (MYK) Belgesi",
-     "Eski hükümlü olmak ve eski hükümlü tescil belgesine sahip olmak."
+     "EML (Mobilya) mezunu olmak veya lise ve dengi okul mezunu olup Mobilya alanında MEB onaylı Ustalık Belgesine ya da Mesleki Yeterlilik Belgesine sahip olmak veya EML (İnşaat) mezunu olmak veya lise ve dengi okul mezunu olup İnşaat alanında MEB onaylı Ustalık Belgesine ya da Mesleki Yeterlilik Belgesine sahip olmak.",
+     "Eski hükümlü olmak ve eski hükümlü tescil belgesine sahip olmak.",
+     "Atanacağı kısım: Mekanik Atölye (Marangozhane) İnşaat; seçim il geneli kura ile yapılır."
     ],
     "experience": null,
     "kural": [
      1,
+     4,
      5,
      6,
      10,
-     11,
-     13
+     11
     ]
    }
   ],
@@ -351,9 +309,17 @@
      ]
     },
     {
-     "baslik": "ogrenim",
-     "metin": "Alım, fabrikanın bulunduğu il genelinden kura ile yapılır; o ilde ikamet etme şartı aranıp aranmadığını başvurmadan önce İŞKUR ilanından kontrol edin.",
-     "sinif": "kontrol"
+     "baslik": "ikamet",
+     "metin": "Alım il genelinde yapılır: başvurulan fabrikanın bulunduğu ilde ikamet etmek gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ikamet",
+        "ek": "isyeri"
+       }
+      ]
+     ]
     },
     {
      "baslik": "ozel",
@@ -369,7 +335,11 @@
        {
         "alan": "egitim",
         "degerler": [
-         "ORTAOGRETIM"
+         "ORTAOGRETIM",
+         "ONLISANS",
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
         ],
         "her": true
        }
@@ -433,11 +403,6 @@
      ]
     },
     {
-     "baslik": "belge",
-     "metin": "Alım, fabrikanın bulunduğu il genelinden kura ile yapılır; o ilde ikamet etme şartı aranıp aranmadığını başvurmadan önce İŞKUR ilanından kontrol edin.",
-     "sinif": "kontrol"
-    },
-    {
      "baslik": "ozel",
      "metin": "Bu kadroya yalnızca eski hükümlü adaylar başvurabilir; durum, eski hükümlü tescil belgesiyle belgelenir.",
      "sinif": "karsilastir",
@@ -454,7 +419,7 @@
     },
     {
      "baslik": "ogrenim",
-     "metin": "En az lise veya dengi okul mezunu olmak. Endüstri meslek lisesinin (EML) Mobilya veya İnşaat bölümünden mezun olmak.",
+     "metin": "Endüstri meslek lisesinin (EML) Mobilya ya da İnşaat bölümünden mezun olmak veya lise ve dengi okul mezunu olup Mobilya ya da İnşaat alanında MEB onaylı Ustalık Belgesine ya da Mesleki Yeterlilik Belgesine sahip olmak.",
      "sinif": "karsilastir",
      "yollar": [
       [
@@ -464,19 +429,12 @@
          "ORTAOGRETIM"
         ],
         "bolum": [
-         "Mobilya",
-         "İnşaat"
+         "Mobilya ve İç Mekân Tasarımı",
+         "İnşaat Teknolojisi"
         ],
         "lise": "MESLEK"
        }
-      ]
-     ]
-    },
-    {
-     "baslik": "belge",
-     "metin": "Mobilya veya İnşaat alanında MEB onaylı Ustalık Belgesine ya da Mesleki Yeterlilik Belgesine (MYK) sahip olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
+      ],
       [
        {
         "alan": "belge",
@@ -508,17 +466,5 @@
   }
  },
  "reading": 3,
- "sozluk": {
-  "tarih": "2026-12-28",
-  "cevrilen_satir": 0,
-  "geri_donulen": [],
-  "olu": [
-   "EML (Mobilya)",
-   "EML (İnşaat)"
-  ],
-  "yapilamadi": [
-   2
-  ]
- },
  "okuyucu_read_at": "2026-12-27T21:04:29Z"
 }

@@ -4,7 +4,7 @@
  "institution": "TÜRKİYE ŞEKER FABRİKALARI A.Ş. GENEL MÜDÜRLÜĞÜ",
  "title": "200 SüREKLİ İŞÇİ ALACAK",
  "range": "28 Aralık - 4 Ocak",
- "read_at": "2026-12-27T21:09:09Z",
+ "read_at": "2026-12-27T21:30:17Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 200,
@@ -33,7 +33,7 @@
       "count": 8
      },
      {
-      "place": "Ereğli",
+      "place": "Ereğli (Konya)",
       "count": 3
      },
      {
@@ -110,7 +110,7 @@
       "count": 8
      },
      {
-      "place": "Ereğli",
+      "place": "Ereğli (Konya)",
       "count": 3
      },
      {
@@ -118,7 +118,7 @@
       "count": 3
      },
      {
-      "place": "Ilgın",
+      "place": "Ilgın (Konya)",
       "count": 2
      },
      {
@@ -130,7 +130,7 @@
       "count": 3
      },
      {
-      "place": "Susurluk",
+      "place": "Susurluk (Balıkesir)",
       "count": 5
      },
      {
@@ -214,7 +214,7 @@
       "count": 4
      },
      {
-      "place": "Susurluk",
+      "place": "Susurluk (Balıkesir)",
       "count": 4
      }
     ],
@@ -290,11 +290,11 @@
       "count": 5
      },
      {
-      "place": "Erciş",
+      "place": "Erciş (Van)",
       "count": 22
      },
      {
-      "place": "Ereğli",
+      "place": "Ereğli (Konya)",
       "count": 9
      },
      {
@@ -302,7 +302,7 @@
       "count": 7
      },
      {
-      "place": "Ilgın",
+      "place": "Ilgın (Konya)",
       "count": 7
      },
      {
@@ -318,7 +318,7 @@
       "count": 8
      },
      {
-      "place": "Susurluk",
+      "place": "Susurluk (Balıkesir)",
       "count": 8
      },
      {
@@ -394,7 +394,7 @@
    {
     "code": "5",
     "title": "Buhar Kazanı Operatörü",
-    "place": "Ilgın",
+    "place": "Ilgın (Konya)",
     "count": 3,
     "places": [],
     "education": [
@@ -432,7 +432,7 @@
     "count": null,
     "places": [
      {
-      "place": "Kastamonu",
+      "place": "Kars",
       "count": 2
      },
      {
@@ -490,10 +490,10 @@
     },
     "kural": [
      0,
+     2,
      3,
      15,
-     16,
-     17
+     16
     ]
    },
    {
@@ -538,8 +538,8 @@
      0,
      2,
      3,
-     18,
-     19
+     17,
+     18
     ]
    },
    {
@@ -553,7 +553,7 @@
       "count": 2
      },
      {
-      "place": "Ereğli",
+      "place": "Ereğli (Konya)",
       "count": 2
      },
      {
@@ -561,15 +561,15 @@
       "count": 2
      },
      {
-      "place": "Ilgın",
+      "place": "Ilgın (Konya)",
       "count": 2
      },
      {
-      "place": "Kars",
+      "place": "Kastamonu",
       "count": 2
      },
      {
-      "place": "Susurluk",
+      "place": "Susurluk (Balıkesir)",
       "count": 6
      },
      {
@@ -615,9 +615,9 @@
      2,
      3,
      13,
+     18,
      19,
-     20,
-     21
+     20
     ]
    },
    {
@@ -631,7 +631,7 @@
       "count": 1
      },
      {
-      "place": "Ereğli",
+      "place": "Ereğli (Konya)",
       "count": 2
      },
      {
@@ -639,7 +639,7 @@
       "count": 1
      },
      {
-      "place": "Ilgın",
+      "place": "Ilgın (Konya)",
       "count": 2
      },
      {
@@ -689,10 +689,10 @@
      0,
      2,
      3,
-     19,
+     18,
+     21,
      22,
-     23,
-     24
+     23
     ]
    },
    {
@@ -725,9 +725,9 @@
      2,
      3,
      13,
-     19,
-     25,
-     26
+     18,
+     24,
+     25
     ]
    },
    {
@@ -764,19 +764,19 @@
      2,
      3,
      13,
-     19,
+     18,
+     26,
      27,
      28,
      29,
      30,
-     31,
-     32
+     31
     ]
    },
    {
     "code": "12",
     "title": "Tır Şoförü",
-    "place": "Ereğli",
+    "place": "Ereğli (Konya)",
     "count": 1,
     "places": [],
     "education": [
@@ -803,10 +803,10 @@
     "kural": [
      2,
      3,
-     19,
-     27,
-     33,
-     34
+     18,
+     26,
+     32,
+     33
     ]
    }
   ],
@@ -823,7 +823,8 @@
       [
        {
         "alan": "yas",
-        "en_cok": 34
+        "en_cok": 34,
+        "ek": "sinir"
        }
       ]
      ]
@@ -860,7 +861,7 @@
     },
     {
      "baslik": "ikamet",
-     "metin": "Alım il genelinde yapılır; başvurulan fabrikanın bulunduğu ilde ikamet etmek gerekir (Erciş için Van, Ereğli ve Ilgın için Konya, Susurluk için Balıkesir).",
+     "metin": "Alım il genelinde yapılır: başvurulan fabrikanın bulunduğu ilde ikamet etmek gerekir (Erciş: Van; Ereğli ve Ilgın: Konya; Susurluk: Balıkesir).",
      "sinif": "karsilastir",
      "yollar": [
       [
@@ -892,18 +893,6 @@
          "Bilgisayarlı Makine İmalatı"
         ],
         "lise": "MESLEK"
-       }
-      ],
-      [
-       {
-        "alan": "egitim",
-        "degerler": [
-         "ONLISANS",
-         "LISANS",
-         "YUKSEK_LISANS",
-         "DOKTORA"
-        ],
-        "her": true
        }
       ]
      ]
@@ -948,18 +937,6 @@
         ],
         "lise": "MESLEK"
        }
-      ],
-      [
-       {
-        "alan": "egitim",
-        "degerler": [
-         "ONLISANS",
-         "LISANS",
-         "YUKSEK_LISANS",
-         "DOKTORA"
-        ],
-        "her": true
-       }
       ]
      ]
     },
@@ -1001,18 +978,6 @@
          "Tesisat Teknolojisi ve İklimlendirme"
         ],
         "lise": "MESLEK"
-       }
-      ],
-      [
-       {
-        "alan": "egitim",
-        "degerler": [
-         "ONLISANS",
-         "LISANS",
-         "YUKSEK_LISANS",
-         "DOKTORA"
-        ],
-        "her": true
        }
       ]
      ]
@@ -1075,18 +1040,6 @@
         ],
         "lise": "MESLEK"
        }
-      ],
-      [
-       {
-        "alan": "egitim",
-        "degerler": [
-         "ONLISANS",
-         "LISANS",
-         "YUKSEK_LISANS",
-         "DOKTORA"
-        ],
-        "her": true
-       }
       ]
      ]
     },
@@ -1098,7 +1051,8 @@
       [
        {
         "alan": "yas",
-        "en_cok": 39
+        "en_cok": 39,
+        "ek": "sinir"
        }
       ]
      ]
@@ -1171,22 +1125,6 @@
      ]
     },
     {
-     "baslik": "ikamet",
-     "metin": "Alım il genelinde yapılır; başvurulan fabrikanın bulunduğu ilde, yani Kars'ta veya Malatya'da ikamet etmek gerekir.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "ikamet",
-        "degerler": [
-         "Kars",
-         "Malatya"
-        ]
-       }
-      ]
-     ]
-    },
-    {
      "baslik": "ogrenim",
      "metin": "En az lise veya dengi okul mezunu olmak. Endüstri meslek lisesinin (EML) Kaynakçılık, Elektrik Kaynağı, Metal Doğrama, Çelik Konstrüksiyon veya Metal İşleri bölümünden mezun olmak.",
      "sinif": "karsilastir",
@@ -1205,18 +1143,6 @@
          "Metal İşleri"
         ],
         "lise": "MESLEK"
-       }
-      ],
-      [
-       {
-        "alan": "egitim",
-        "degerler": [
-         "ONLISANS",
-         "LISANS",
-         "YUKSEK_LISANS",
-         "DOKTORA"
-        ],
-        "her": true
        }
       ]
      ]
@@ -1297,7 +1223,9 @@
          "İş Makineleri Operatörlük sertifikası"
         ],
         "kimlik": [
-         []
+         [
+          "ismakinesi"
+         ]
         ]
        }
       ]
@@ -1369,7 +1297,7 @@
         ],
         "kimlik": [
          [
-          "kalorifer"
+          "dogalgaz"
          ]
         ]
        }
@@ -1402,7 +1330,8 @@
       [
        {
         "alan": "yas",
-        "en_cok": 44
+        "en_cok": 44,
+        "ek": "sinir"
        }
       ]
      ]
