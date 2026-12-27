@@ -126,6 +126,13 @@ class Compile(unittest.TestCase):
         self.assertEqual(["ismakinesi?"], doc(["ismakinesi"], "Kazıcı Yükleyici İş Makinesi Operatörlük Belgesi"))
         self.assertEqual(["ismakinesi", "myk?"], doc(["ismakinesi", "myk"], "İş Makinesi Operatörü MYK Mesleki Yeterlilik Belgesi"))
         self.assertEqual(["myk"], doc(["myk"], "MYK Mesleki Yeterlilik Belgesi"))
+        for name in ("Yağcı gemiadamı yeterlilik belgesi", "Gemici gemiadamı yeterlilik belgesi", "Uzakyol Kaptanı yeterlilik belgesi", "Uzakyol Birinci Zabiti yeterlilik belgesi",
+                     "Uzakyol İkinci Mühendisi/Makinisti yeterlilik belgesi", "Güverte Lostromosu gemiadamı yeterlilik belgesi"):
+            self.assertEqual(["gemiadami?"], doc([], name), name)      # telefon "belgenizin alanını kontrol edin" der
+        self.assertEqual(["gemiadami"], doc([], "Gemiadamı yeterlilik belgesi"))
+        self.assertEqual(["myk"], doc(["myk"], "Mesleki Yeterlilik Kurumunun verdiği Mesleki Yeterlilik Belgesi"))
+        for name in ("Tren Makinisti yeterlilik belgesi", "Gemi Adamı Sağlık Raporu", "MYK Mesleki Yeterlilik Belgesi"):
+            self.assertEqual([], doc([], name), name)
 
     def test_programs_shut_out(self):
         r = one([m("ogrenim", "LISANS"), m("bolum", "Hukuk", ek="haric")], baslik="ogrenim")
@@ -798,8 +805,8 @@ class Guard(unittest.TestCase):
         self.assertEqual(["karsilastir", "karsilastir", "kontrol", "kontrol"], [r["sinif"] for r in out(plain, paper, *skill)[0]])
 
     def test_a_paper_beside_work_the_phone_does_not_know(self):
-        """Kıyı Emniyeti 09dd9cc9, 2026-12-25: Uzakyol Kaptanı belgesi (20) ve deniz hizmeti (15); kaptan bile "Az Uygun" görüyordu."""
-        paper = s(1, [m("belge", "Uzakyol Kaptanı yeterlilik belgesi")], baslik="belge", metin="Uzakyol Kaptanı belgesi.")
+        """Listede olmayan belge (20) ve başlığı "Diğer" olan iş (15): her şartı sağlayan aday bile "Az Uygun" görüyordu (2026-12-25, 09dd9cc9)."""
+        paper = s(1, [m("belge", "Proje Yönetimi sertifikası")], baslik="belge", metin="Proje Yönetimi sertifikası.")
         both = s(1, [m("belge", "Proje Yönetimi sertifikası"), m("belge", "Proje Tasarımı sertifikası")], baslik="belge", metin="İki sertifika.")
         for asked in (paper, both):
             for jobs in (["diger"], ["insaat", "diger"]):
@@ -808,6 +815,9 @@ class Guard(unittest.TestCase):
         for alone in ([paper], [paper, s(2, [m("deneyim", "Temizlik işleri", en_az=360, isler=["temizlik"])], baslik="deneyim")],
                       [s(1, [m("belge", "Özel güvenlik kimlik kartı")], baslik="belge"), s(2, [m("deneyim", "Tanker", en_az=360, isler=["diger"])], baslik="deneyim")]):
             self.assertEqual({"karsilastir"}, {r["sinif"] for r in out(*alone)[0]})
+        # Uzakyol Kaptanı belgesi (10) deniz hizmetinin (15) yanında karşılaştırılır: gemiadamı belgesi olmayan elenir, kaptan "Kısmen Uygun" görür.
+        sea = [s(1, [m("belge", "Uzakyol Kaptanı yeterlilik belgesi")], baslik="belge"), s(2, [m("deneyim", "deniz hizmeti", en_az=1080, isler=["diger"])], baslik="deneyim")]
+        self.assertEqual({"karsilastir"}, {r["sinif"] for r in out(*sea)[0]})
 
     def test_the_work_the_phone_cannot_be_sure_of(self):
         for want, text, jobs in ((True, "Yazılım geliştirme", ["bilisim"]), (False, "Bilişim", ["bilisim"]), (False, "Aşçılık işleri", ["asci"]), (True, "Kaynak veya CNC freze tezgâhı operatörü", ["uretim"]),

@@ -180,6 +180,8 @@ def _strs(v) -> list:
     return [s for s in dict.fromkeys(_str(x) for x in v or [] if isinstance(x, str)) if s] if isinstance(v, list) else []
 
 
+# Türkçe öğreten birim (Türkçe Hazırlık, TÖMER) yabancı dil kadrosu değildir: yönetmeliğin (md. 6/4) 85 puanı ona uygulanmaz (Gebze c335497d).
+TURKISH = re.compile(r"t[üÜ]rk[çÇ]e\s+(?:haz[ıI]rl[ıI]k|[öÖ][ğĞ]ret[iİ]m)|t[öÖ]mer", re.I)
 TITLE_COUNT = re.compile(r"(?<!\d)(\d{1,3})\s+(?:ADET\s+)?(?:UYGULAMALI\s+B[İI]R[İI]M\s+)?(?:ÖĞRET[İI]M|ARAŞTIRMA|AKADEM[İI]K)", re.I)
 
 
@@ -211,7 +213,7 @@ def check(result, title: str = "") -> tuple:
                 problems.append(f"{i}. satırda {k} {v} geçersiz; 0 yazıldı")
                 v = 0
             row[k] = v
-        row["foreign_language_post"] = r.get("foreign_language_post") is True
+        row["foreign_language_post"] = r.get("foreign_language_post") is True and not TURKISH.search(f"{row['faculty']} {row['department']} {row['division']}")
         row["vocational"] = r.get("vocational") is True
         age = _int(r.get("age_limit"))
         row["age_limit"] = age if 18 <= age <= 70 else 0

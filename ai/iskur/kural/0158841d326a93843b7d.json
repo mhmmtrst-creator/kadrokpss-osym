@@ -1,0 +1,374 @@
+{
+ "imza": "8d2cee69830a3593",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-27T21:45:00Z",
+ "maliyet": 0.0,
+ "duzeltildi": "Elle (2026-12-28): resmî ilan tablosu ve e-Şube metni birlikte",
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "En az lise veya dengi okul mezunu olmak.",
+    "kaynak": "ÖĞRENİM DÜZEYİ: LİSE VE DENGİ; ÖĞRENİM ALT SINIRI: LİSE VE DENGİ",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM",
+         "ONLISANS",
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "belge",
+    "metin": "Okul Servisi Araç Sürücüleri sertifikasına sahip olmak.",
+    "kaynak": "MEB onaylı Okul Servisi Araç Sürücüleri sertfikasına sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Okul Servisi Araç Sürücüleri sertifikası"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "belge",
+    "metin": "Olumlu psikoteknik raporuna sahip olmak.",
+    "kaynak": "Olumlu Psikoteknik Raporuna sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "psikoteknik",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "belge",
+    "metin": "SRC1 belgesine sahip olmak.",
+    "kaynak": "SRC 1 Belgesi sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "src",
+        "degerler": [
+         "SRC1"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "belge",
+    "metin": "İlk yardım sertifikasına sahip olmak.",
+    "kaynak": "İlkyardım Serfikasına sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "İlk yardım sertifikası"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ehliyet",
+    "metin": "D sınıfı sürücü belgesine sahip olmak.",
+    "kaynak": "D Sınıfı Sürücü Belgesi sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "D"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "yas",
+    "metin": "Yaş üst sınırı 45'tir (Türkşeker'in resmî ilan tablosundan; İŞKUR sayfasında yazmıyor).",
+    "kaynak": "YAŞ ÜST SINIRI 45",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 45,
+        "gun": "",
+        "ek": "bitirmemis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "yas",
+    "metin": "Son başvuru günü (4 Ocak 2027) itibarıyla 18 yaşını tamamlamış olmak.",
+    "kaynak": "18 yaşını tamamlamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": 18,
+        "en_cok": null,
+        "gun": "son_gun",
+        "ek": "doldurmus",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "askerlik",
+    "metin": "Askerlikle ilişiği olmamak (askerliğini yapmış, tecilli veya muaf olmak).",
+    "kaynak": "Askerlik ile ilişiği olmamak (yapmış olmak, tecilli veya muaf olmak).",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik, yaşlılık veya malullük aylığı almıyor olmak.",
+    "kaynak": "emeklilik, yaşlılık veya malullük aylığı almıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "ikamet",
+    "metin": "Başvurulan fabrikanın bulunduğu ilde ikamet ediyor olmak (alım il genelinde yapılır).",
+    "kaynak": "İşçi taleplerine başvuracak adaylar için il sınırları içerisinde ikamet ediyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ikamet",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "isyeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "belge",
+    "metin": "Bu kadro için istenen mesleki sertifikalar Millî Eğitim Bakanlığı (MEB) onaylı olmalıdır.",
+    "kaynak": "MEB Onaylı Sertifika",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Alınacak kişi \"Servis Aracı Şoförü\" olarak çalıştırılacaktır.",
+    "kaynak": "Alınacak kişi \"Servis Aracı Şoförü\" olarak çalıştırılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "Türkşeker'in bu alımında yalnızca bir işyerine ve bir mesleğe başvurulabilir.",
+    "kaynak": "yayımlanan listede belirtilen bir işyeri ve bir meslek koluna başvuru yapabilecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ogrenim",
+    "metin": "Son başvuru günü (4 Ocak 2027) itibarıyla mezun olmak ve istenen belgelere sahip olmak; istenen okula hâlen devam edenler başvuramaz.",
+    "kaynak": "İlan şartlarında istenen örgün öğretime devam edenler başvuruda bulunamaz.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "Türk vatandaşı olmak ve kamusal hakları kullanmaktan yoksun bırakılmamış olmak.",
+    "kaynak": "Türk vatandaşı olmak. … Kamusal hakları kullanmaktan yoksun bırakılmamış olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "ozel",
+    "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmak; devletin güvenliğine ve anayasal düzene karşı suçlardan ya da cinsel suçlardan mahkûm olmamak.",
+    "kaynak": "Kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezası almış olmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "ozel",
+    "metin": "Arşiv araştırması olumlu sonuçlanmak.",
+    "kaynak": "Yapılacak arşiv araştırması olumlu sonuçlanmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "ozel",
+    "metin": "Tehlikeli, yüksekte ve vardiyalı işlerde çalışmaya engel bir hastalığı bulunmadığını sağlık kurulu raporuyla göstermek.",
+    "kaynak": "tehlikeli/çok tehlikeli, yüksek yerlerde ve vardiyalı işlerde çalışmasına engel olacak bir hastalığının bulunmadığına … Sağlık Kurulu Raporu",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": ""
+ }
+}

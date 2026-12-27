@@ -97,6 +97,12 @@ class Denetim(unittest.TestCase):
         # Toplam açıklanmamışsa başlıktaki sayıyla karşılaştırılır.
         self.assertIn("başlıktaki sayı 16, satırların toplamı 2", " | ".join(akademik.check(reading(declared_total=0), "16 ÖĞRETİM ÜYESİ ALACAK")[1]))
 
+    def test_a_unit_that_teaches_turkish_is_no_foreign_language_post(self):
+        """Gebze c335497d, Türkçe Hazırlık: tablo 65 dil puanı istiyor, yabancı dil kadrosu sayılınca telefon 85 arardı."""
+        units = ["Türkçe Hazırlık", "TÜRKÇE HAZIRLIK BÖLÜMÜ", "Türkçe Öğretimi Uygulama ve Araştırma Merkezi (TÖMER)", "Yabancı Diller", "İngilizce Hazırlık"]
+        clean = akademik.check(reading([row(department=u, foreign_language_post=True) for u in units]))[0]
+        self.assertEqual([False, False, False, True, True], [r["foreign_language_post"] for r in clean["rows"]])
+
     def test_two_identical_rows_are_flagged(self):
         _, problems, _ = akademik.check(reading([row(), row()]))
         self.assertTrue(any("birebir aynı" in p for p in problems))

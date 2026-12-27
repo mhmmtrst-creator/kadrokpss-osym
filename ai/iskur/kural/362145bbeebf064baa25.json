@@ -1,0 +1,172 @@
+{
+ "imza": "993ffa91ad28498e",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-27T21:45:00Z",
+ "maliyet": 0.0,
+ "duzeltildi": "Elle (2026-12-28): resmî ilan tablosu ve e-Şube metni birlikte",
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Denizcilikle ilgili fakültelerin güverte veya deniz ulaştırma işletme mühendisliği bölümünden lisans mezunu olmak.",
+    "kaynak": "güverte, deniz ulaştırma işletme mühendisliği bölümlerinden birinden lisans düzeyinde mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Güverte",
+         "Deniz Ulaştırma İşletme Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "kpss",
+    "metin": "KPSS P3 puanı bulunmak (adaylar KPSS sırasına göre çağrılır; ilanda en düşük puan yazmıyor).",
+    "kaynak": "KPSS PUAN TÜRÜ: KPSSP3",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "belge",
+    "metin": "En az Uzakyol Birinci Zabiti yeterliliğine sahip olmak.",
+    "kaynak": "En az Uzakyol Birinci Zabiti yeterliliğine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Uzakyol Birinci Zabiti yeterlilik belgesi",
+         "Uzakyol Kaptanı yeterlilik belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "belge",
+    "metin": "Yeterliliğiyle ilgili güncel ve uluslararası kuralların gerektirdiği sertifikalara (STCW vb.) ve belgelere sahip olmak.",
+    "kaynak": "Yeterliliği ile alakalı her türlü güncel ve uluslararası kuralların gerektirdiği sertifikalara (stcw vb.) ve belgelere sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emekliye ayrılmış olmamak.",
+    "kaynak": "Herhangi bir sosyal güvenlik Kurumundan emekliye ayrılmış olmamak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "Alınacak kişi \"İkinci Kaptan\" olarak çalıştırılacaktır.",
+    "kaynak": "İkinci Kaptan 24",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmak.",
+    "kaynak": "güvenlik soruşturması ve arşiv araştırmasının olumlu gelmesi halinde işbaşı yaptırılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Kuruluşun öngördüğü yerde çalışmayı kabul etmek.",
+    "kaynak": "Kuruluşun öngördüğü yerde çalışmaya muvafakat vermiş sayılır.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": ""
+ }
+}

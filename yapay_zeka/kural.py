@@ -333,13 +333,17 @@ MAX_WAYS = 24
 LEAST = 70          # telefonda "Kısmen Uygun"un en az puanı (EligibilityAnalyzer.PARTIAL_MIN); altı "Az Uygun"
 # Telefonun tek ad altında tuttuğu, ama mesleği ya da türü ayrı belgeler.
 BRANCHED = {"ustalik", "kalfalik", "isyeriacma", "myk", "gemiadami", "ismakinesi", "telsiz", "programlama", "siber", "kaynak", "antrenor", "isg"}
-# Belgenin mesleğini söylemeyen sözcükler.
-PLAIN = re.compile(r"(ustalık|kalfalık|usta|kalfa|iş|yeri|işyeri|açma|mesleki|yeterlilik|yeterliliği|yeterlik|kurumu|myk|meb|milli|millî|eğitim|bakanlığı|belge|sertifika|sahip|olmak|veya|ya|da|ve|en|az|bir|geçerli|onaylı|"
-                   r"gemiadamı|stcw|makinesi|makinası|makineleri|makinaları|operatör|telsiz|programlama|dili|siber|güvenlik|güvenliği|kaynakçı|kaynakçılık|antrenör|uzman|resmi|resmî|kurum|tarafından|verilen|alınmış|ilgili|alanında|dalında)")
+# Belgenin mesleğini söylemeyen sözcüklerin başı (iki harfliler zaten sayılmaz: "ya" yazılınca "yağcı", "da" yazılınca "dalgıç" da sayılmıyordu).
+PLAIN = re.compile(r"(ustalık|kalfalık|usta|kalfa|iş|yeri|işyeri|açma|mesleki|yeterlilik|yeterliliği|yeterlik|kurumu|myk|meb|milli|millî|eğitim|bakanlığı|belge|sertifika|sahip|olmak|veya|bir|geçerli|onaylı|"
+                   r"gemiadamı|stcw|makinesi|makinası|makineleri|makinaları|operatör|telsiz|programlama|dili|siber|güvenlik|güvenliği|kaynakçı|kaynakçılık|antrenör|uzman|resmi|resmî|kurum|tarafından|verilen|veren|verdiği|alınmış|ilgili|alanında|dalında)")
 
 # Meslekleri ayrı belgelerde yukarıdakilerin bir kısmı mesleğin kendisidir: "İş Makinesi Operatörü MYK belgesi" her MYK belgesi değildir.
 TRADES = {"ustalik", "kalfalik", "isyeriacma", "myk"}
 TRADE = re.compile(r"makinesi|makinası|makineleri|makinaları|operatör|telsiz|programlama|kaynakçı|antrenör|gemiadamı")
+
+# Gemiadamı yeterlikleri, belgenin kendi adıyla: "Yağcı gemiadamı yeterlilik belgesi", "Uzakyol İkinci Mühendisi/Makinisti yeterlilik belgesi"
+# (Kıyı Emniyeti, 2026-12-28).
+SEAFARER = re.compile(r"gemi\s*adamı\s+yeterli|(?:gemici|yağcı|lostromo|kaptan|zabit)\w*\s+yeterli|(?:uzakyol|yakınyol|sınırlı|gemi)\b.*(?:makinist|mühendis)\w*\s+yeterli")
 
 # Telefonun başlıkları (MacRules.HEADINGS, FIELD_KEYS, key): hangi "kontrol"ün başlığında karşılaştırılan şart var.
 HEADINGS = {"ogrenim": "EDUCATION", "kpss": "KPSS", "yas": "AGE", "cinsiyet": "GENDER", "askerlik": "SPECIAL", "belge": "CERTIFICATE", "ehliyet": "LICENSE",
@@ -1135,6 +1139,8 @@ class Compiler:
             ids = ["dogalgaz" if i == "kalorifer" else i for i in ids]
         if "ismakinesi" not in ids and re.search(r"\biş\s+makin[ea]leri\w*\s+(kullanma|operatör)", low):
             ids = ids + ["ismakinesi"]      # telefonun anahtarı tekildir: "iş makinesi operatör"
+        if "gemiadami" not in ids and SEAFARER.search(low):
+            ids = ids + ["gemiadami"]       # telefonun anahtarı "yeterlik"tir, ilanlar "yeterlilik" yazar
         if "ogg" in ids or "ogg_silahli" in ids:
             armed = "silahlı" in low and "silahsız" not in low
             ids = [i for i in ids if i not in ("ogg", "ogg_silahli")] + ["ogg_silahli" if armed else "ogg"]

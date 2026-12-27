@@ -1,0 +1,165 @@
+{
+ "imza": "ff4a495fb2154565",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-27T21:45:00Z",
+ "maliyet": 0.0,
+ "duzeltildi": "Elle (2026-12-28): resmî ilan tablosu ve e-Şube metni birlikte",
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "En az lise veya dengi okul mezunu olmak.",
+    "kaynak": "En az lise ve dengi okul mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM",
+         "ONLISANS",
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "deneyim",
+    "metin": "En az 3 yıl deniz hizmeti tecrübesine sahip olmak ve bunu belgelemek.",
+    "kaynak": "En az 3 (üç) yıl deniz hizmeti tecrübesine sahip olmak ve bunu belgelemek.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "deniz hizmeti"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "belge",
+    "metin": "En az Yağcı ya da üst gemiadamı yeterliliğine sahip olmak.",
+    "kaynak": "en az Yağcı ya da üst yeterliliğe sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Yağcı gemiadamı yeterlilik belgesi",
+         "Makine Lostromosu gemiadamı yeterlilik belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "belge",
+    "metin": "Yeterliliğiyle ilgili güncel ve uluslararası kuralların gerektirdiği sertifikalara (STCW vb.) ve belgelere sahip olmak.",
+    "kaynak": "Yeterliliği ile alakalı her türlü güncel ve uluslararası kuralların gerektirdiği sertifikalara (stcw vb.) ve belgelere sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "yas",
+    "metin": "Son başvuru günü (4 Ocak 2027) itibarıyla 36 yaşından gün almamış olmak.",
+    "kaynak": "son başvuru tarihi itibariyle 36 yaşından gün almamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 36,
+        "gun": "son_gun",
+        "ek": "gun_almamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "belge",
+    "metin": "Gemiadamı yeterliliğinin geçerliliği devam ediyor olmalıdır.",
+    "kaynak": "Geçerliliği devam eden",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmak.",
+    "kaynak": "güvenlik soruşturması ve arşiv araştırmasının olumlu gelmesi halinde işbaşı yaptırılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Kuruluşun öngördüğü yerde çalışmayı kabul etmek.",
+    "kaynak": "Kuruluşun öngördüğü yerde çalışmaya muvafakat vermiş sayılır.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": ""
+ }
+}
