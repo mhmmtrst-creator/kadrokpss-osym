@@ -1,0 +1,313 @@
+{
+ "schema": 2,
+ "id": "f1643606f25a9830951e",
+ "institution": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
+ "title": "48 SüREKLİ İŞÇİ ALACAK",
+ "range": "28 Aralık - 4 Ocak",
+ "read_at": "2026-12-28T07:03:42Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": 48,
+  "academic": false,
+  "kpss_year": null,
+  "apply_start": null,
+  "apply_end": null,
+  "apply_end_hour": null,
+  "positions": [
+   {
+    "code": null,
+    "title": "İKİNCİ KAPTAN",
+    "place": null,
+    "count": 24,
+    "places": [],
+    "education": [
+     "LISANS"
+    ],
+    "kpss_types": [
+     "P3"
+    ],
+    "department_kpss": [],
+    "min_score": null,
+    "departments": [
+     "Güverte Mühendisliği",
+     "Deniz Ulaştırma İşletme Mühendisliği"
+    ],
+    "any_department": false,
+    "gender": null,
+    "age_years": null,
+    "age_rule": null,
+    "license_classes": [],
+    "other_conditions": [
+     "Belge: En az Uzakyol Birinci Zabiti yeterliliği",
+     "Belge: Yeterliliği ile alakalı her türlü güncel ve uluslararası kuralların gerektirdiği sertifikalar (STCW vb.) ve belgeler",
+     "Herhangi bir sosyal güvenlik kurumundan emekliye ayrılmış olmamak",
+     "Üniversitelerin en az lisans düzeyinde eğitim veren denizcilikle ilgili fakültelerinden mezun olmak"
+    ],
+    "experience": null,
+    "sozluk": {
+     "yapilamadi": "kapali",
+     "olu": [
+      "Güverte Mühendisliği"
+     ]
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "code": null,
+    "title": "İKİNCİ MÜHENDİS",
+    "place": null,
+    "count": 24,
+    "places": [],
+    "education": [
+     "LISANS"
+    ],
+    "kpss_types": [
+     "P3"
+    ],
+    "department_kpss": [],
+    "min_score": null,
+    "departments": [
+     "Gemi Makineleri İşletme Mühendisliği",
+     "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+     "Gemi İnşaat Mühendisliği",
+     "Makine Mühendisliği"
+    ],
+    "any_department": false,
+    "gender": null,
+    "age_years": null,
+    "age_rule": null,
+    "license_classes": [],
+    "other_conditions": [
+     "Belge: En az Uzakyol 2. Mühendis yeterliliği",
+     "Belge: Yeterliliği ile alakalı her türlü güncel ve uluslararası kuralların gerektirdiği sertifikalar (STCW vb.) ve belgeler",
+     "Herhangi bir sosyal güvenlik kurumundan emekliye ayrılmış olmamak",
+     "Üniversitelerin en az lisans düzeyinde eğitim veren denizcilikle ilgili fakültelerinden mezun olmak"
+    ],
+    "experience": null,
+    "sozluk": {
+     "yapilamadi": "kapali",
+     "olu": [
+      "Gemi İnşaat Mühendisliği"
+     ]
+    },
+    "kural": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11
+    ]
+   }
+  ],
+  "general_conditions": [
+   "Başvuru yapan ve/veya işe girmeye hak kazanan aday, işyerinde uygulanan ücret, tazminat, prim, fazla mesai, eğitim, görev yeri ve benzeri çalışma şartlarını kabul etmiş sayılır",
+   "İşe girmeye hak kazanan adaylar hakkında yapılacak güvenlik soruşturması ve arşiv araştırmasının olumlu gelmesi gerekir",
+   "İşe başlayacak aday Kuruluşun öngördüğü yerde çalışmaya muvafakat vermiş sayılır",
+   "Başvurular Türkiye İş Kurumu web sayfasından veya Türkiye İş Kurumu Hizmet Merkezlerine şahsen gidilerek yapılır"
+  ],
+  "notes": "İlanda başvuru tarihleri, KPSS yılı ve asgari KPSS puanı belirtilmemiştir. Başvurular Türkiye İş Kurumu üzerinden yapılır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ogrenim",
+     "metin": "Güverte veya deniz ulaştırma işletme mühendisliği bölümünün, en az lisans düzeyinde eğitim veren denizcilikle ilgili bir fakültede olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "KPSS P3 puanına sahip olmak (en düşük puan belirtilmemiştir).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "KPSS'den muaf öncelikli adaylarda KPSS puanı aranmaz; bu adayların başarı puanını yalnızca sözlü sınav sonucu oluşturur.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "belge",
+     "metin": "En az Uzakyol Birinci Zabiti yeterliliğine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Uzakyol Birinci Zabiti yeterlilik belgesi",
+         "Uzakyol Kaptanı yeterlilik belgesi"
+        ],
+        "kimlik": [
+         [
+          "gemiadami?"
+         ],
+         [
+          "gemiadami?"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Yeterliliği ile ilgili, güncel ve uluslararası kuralların gerektirdiği her türlü sertifikaya (STCW vb.) ve belgeye sahip olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Herhangi bir sosyal güvenlik kurumundan emekliye ayrılmış olmamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "emekli_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "İşe girmeye hak kazananların güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuran aday, işyerindeki ücret, tazminat, prim, fazla mesai, eğitim, görev yeri ve benzeri çalışma şartlarını ve Kuruluşun öngördüğü yerde çalışmayı kabul etmiş sayılır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Üniversitelerin denizcilikle ilgili fakültelerinin güverte veya deniz ulaştırma işletme mühendisliği bölümlerinden birinden lisans düzeyinde mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Güverte",
+         "Deniz Ulaştırma İşletme Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Gemi makineleri işletme mühendisliği mezunlarının bölümünün, en az lisans düzeyinde eğitim veren denizcilikle ilgili bir fakültede olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "belge",
+     "metin": "En az Uzakyol İkinci Mühendisi yeterliliğine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Uzakyol İkinci Mühendisi yeterlilik belgesi",
+         "Uzakyol Başmühendisi yeterlilik belgesi"
+        ],
+        "kimlik": [
+         [
+          "gemiadami?"
+         ],
+         [
+          "gemiadami?"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Lisans düzeyinde gemi makineleri işletme mühendisliği, gemi inşaatı ve gemi makineleri mühendisliği, gemi inşaat mühendisliği veya makine mühendisliği bölümlerinden birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Gemi Makineleri İşletme Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Gemi İnşaat Mühendisliği",
+         "Makine Mühendisliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Gemi İnşaatı Mühendisliği",
+         "Makine ve İmalat Mühendisliği",
+         "Makine ve Üretim Mühendisliği",
+         "Makine ve Malzeme Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği Makine Mühendisliği Gemi İnşaatı Mühendisliği Makine ve İmalat Mühendisliği Makine ve Üretim Mühendisliği Makine ve Malzeme Mühendisliği Gemi İnşaatı ve Gemi Makineleri"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-28",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [
+   "Güverte Mühendisliği",
+   "Gemi İnşaat Mühendisliği"
+  ],
+  "yapilamadi": [
+   0,
+   1
+  ]
+ },
+ "okuyucu_read_at": "2026-12-28T07:01:55Z"
+}
