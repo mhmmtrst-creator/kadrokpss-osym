@@ -1,0 +1,439 @@
+{
+ "imza": "b5a60d68b66bbb40",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-28T21:12:52Z",
+ "maliyet": 0.0951,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanına (doçentlik belgesine) sahip olmak gerekir.",
+    "kaynak": "Doçentlik Belgesi ve Diploma Fotokopileri; Profesör ve Doçent kadrolarına şahsen veya posta yoluyla eleman alınacaktır",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "Profesör kadrosu için, 2547 sayılı Kanun gereği doçentlik unvanını aldıktan sonra en az 5 yıl, başvurulan anabilim dalıyla ilgili bilim alanında çalışmış olmak gerekir.",
+    "kaynak": "2547 Sayılı Kanunun ilgili maddeleri ... “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin ilgili maddeleri ... uyarınca Profesör ve Doçent kadrolarına",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlık derecesine sahip olmak gerekir (çocuk kardiyolojisi yan dal uzmanlığı istenmektedir).",
+    "kaynak": "Çocuk kardiyolojisi yan dal uzmanlığını almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlığın yan dalı çocuk kardiyolojisi olmalıdır; çocuk kardiyolojisi yan dal uzmanlığını almış olmak gerekir.",
+    "kaynak": "Çocuk kardiyolojisi yan dal uzmanlığını almış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "ogrenim",
+    "metin": "Lisans eğitimini Bilgisayar Mühendisliği alanında tamamlamış olmak gerekir.",
+    "kaynak": "Bilgisayar Mühendisliği alanında Lisans ve Lisansüstü eğitimini tamamlamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Bilgisayar Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "Lisansüstü eğitimini (doktorasını) Bilgisayar Mühendisliği alanında tamamlamış olmak gerekir.",
+    "kaynak": "Bilgisayar Mühendisliği alanında Lisans ve Lisansüstü eğitimini tamamlamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "Ayrı bir yüksek lisans yapılmışsa onun da Bilgisayar Mühendisliği alanında olması gerekir; ilan lisansüstü eğitimin bu alanda tamamlanmasını istemektedir.",
+    "kaynak": "Bilgisayar Mühendisliği alanında Lisans ve Lisansüstü eğitimini tamamlamış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar, yazılım, elektrik, elektronik, endüstri, kontrol, matematik veya fizik mühendisliği ya da bilgisayar bilimleri ve bilişim sistemleri gibi ilanda sayılan 17 programdan birinin lisans mezunu olmak gerekir.",
+    "kaynak": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik Mühendisliği ... Bilişim Sistemleri ve Teknolojileri lisans mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Kontrol Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Kontrol ve Bilgisayar Mühendisliği",
+         "Matematik Mühendisliği",
+         "Fizik Mühendisliği",
+         "Bilgisayar Teknolojisi ve Bilişim Sistemleri",
+         "Matematik ve Bilgisayar Bilimleri",
+         "Bilgisayar Bilimleri",
+         "Bilişim Sistemleri ve Teknolojileri"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "Lisans için kabul edilen 17 alandan (bilgisayar, yazılım, elektrik, elektronik, endüstri, kontrol, matematik, fizik mühendisliği, bilgisayar bilimleri, bilişim sistemleri vb.) birinde doktora mezunu olmak gerekir.",
+    "kaynak": "lisans mezunu olup bu alanlardan birinde doktora mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Kontrol Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Kontrol ve Bilgisayar Mühendisliği",
+         "Matematik Mühendisliği",
+         "Fizik Mühendisliği",
+         "Bilgisayar Teknolojisi ve Bilişim Sistemleri",
+         "Matematik ve Bilgisayar Bilimleri",
+         "Bilgisayar Bilimleri",
+         "Bilişim Sistemleri ve Teknolojileri"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "akademik",
+    "metin": "Siber güvenlik alanında bilimsel çalışmalara sahip olmak gerekir.",
+    "kaynak": "Siber Güvenlik alanında bilimsel çalışmalara sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "dil",
+    "metin": "İngilizce ders verme yeterliliğine sahip olmak ve bunu, yabancı dille öğretim yönetmeliğinin 8. maddesinin 7. fıkrasındaki şartlardan en az birini sağladığını gösteren belgeyle kanıtlamak gerekir.",
+    "kaynak": "İngilizce ders verme yeterliliğine sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "askerlik",
+    "metin": "Erkek adayların askerlik yönünden mahkeme veya bakaya durumunda olmaması gerekir.",
+    "kaynak": "erkek adayların askerlik yönünden Mahkeme veya bakaya durumunda olmamaları gerekmektedir",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI",
+         "CAGI_GELMEMIS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Devlet hizmeti yükümlülüğü bulunmamak gerekir.",
+    "kaynak": "Adayların Devlet Hizmeti Yükümlülüğü bulunmaması gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ogrenim",
+    "metin": "Diplomasını yabancı ülkeden alanların diploma denkliğinin onaylanmış ve belgelendirilmiş olması gerekir.",
+    "kaynak": "Yabancı Ülkelerden alınan diplomaların denkliğinin onaylanmış olması ve belgelendirilmesi şarttır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak gibi) taşımak gerekir.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu’nun 48. maddesi",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "akademik",
+    "metin": "İstanbul Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Kriterlerindeki asgari koşulları sağlamak gerekir; sağlamayanların dosyası jüri değerlendirmesine alınmaz.",
+    "kaynak": "Öğretim Üyeliğine Yükseltilme ve Atanmada asgari kriterleri sağlamayan adayların dosyaları jüri değerlendirmesine alınmaz.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "dil",
+    "metin": "Başvuruda yabancı dil belgesi sunmak gerekir; ilanda bu belge için dil veya puan belirtilmemiştir.",
+    "kaynak": "Yabancı Dil Belgesi",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "ozel",
+    "metin": "Başvuru belgelerini 29.12.2026 - 12.01.2027 tarihleri arasında, son gün mesai bitimine kadar şahsen veya posta ile Rektörlük Personel Daire Başkanlığına eksiksiz ulaştırmak gerekir.",
+    "kaynak": "ilanda belirtilen süreler içinde yapılmayan başvurular ile eksik belgeli başvurular dikkate alınmayacak",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     5,
+     6,
+     7,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listedeki 5 kadro belgeyle aynı; ancak listede bölüm bilgisi yok, 3 ve 4 numaralı kadroların bölümleri belgeden yazıldı. Tıbbi Genetik ve İslam Tarihi kadrolarının açıklama hücresi boş; özel öğrenim şartı verilmemiş. Profesörlük için doçentlikten sonra 5 yıl çalışma şartı ilanda açıkça yazmıyor, ilanın dayandığı 2547 sayılı Kanundan geliyor; bu yüzden kontrol olarak yazıldı. Bilgisayar Mühendisliği kadrosunda 'lisansüstü' ifadesinin yüksek lisans ve doktorayı birlikte kapsayıp kapsamadığı açık değil. İngilizce ders verme yeterliliğinin ayrıntıları ilanda yazmıyor, yalnızca yönetmelik maddesine gönderme var."
+ }
+}

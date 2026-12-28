@@ -1,0 +1,815 @@
+{
+ "imza": "3dc0ca84a063c18e",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-28T21:12:52Z",
+ "maliyet": 0.1275,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel memurluk şartlarını taşımak.",
+    "kaynak": "tüm adayların 657 sayılı Devlet Memurları Kanunu'nun 48. maddesinde belirtilen şartları taşımaları gerekmektedir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ozel",
+    "metin": "İlan edilen kadrolardan yalnızca bir tanesine başvurmak.",
+    "kaynak": "Adaylar ilan edilen kadrolardan sadece bir tanesine başvuru yapabilirler.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "akademik",
+    "metin": "2547 sayılı Kanun, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ile Bilecik Şeyh Edebali Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi'ndeki şartları taşımak.",
+    "kaynak": "Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi'nde belirtilen şartları taşımayan müracaatlar ilgili komisyonlarca kabul edilmeyecektir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "ogrenim",
+    "metin": "Mezuniyet belgesi yabancı bir ülkenin kurumundan alınmışsa, Yükseköğretim Kurulu veya Üniversitelerarası Kurul tarafından verilmiş onaylı denklik belgesine sahip olmak.",
+    "kaynak": "diğer ülkelerin kurumlarından alınan mezuniyet belgelerinin Yükseköğretim Kurulu ve/veya Üniversitelerarası Kurul tarafından verilen onaylanmış denklik belgesinin olması şarttır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "akademik",
+    "metin": "Hâlen Profesör kadrosunda bulunmamak (Profesör kadrosunda olanlar Doçent kadrosuna başvuramaz).",
+    "kaynak": "Doçent kadrosuna Profesör kadrosunda olanlar ... başvuramazlar",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "Hâlen Profesör veya Doçent kadrosunda bulunmamak (bu kadrolarda olanlar Doktor Öğretim Üyesi kadrosuna başvuramaz).",
+    "kaynak": "Doktor Öğretim Üyesi kadrosuna Profesör ve Doçent kadrosunda olanlar başvuramazlar",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "Kadronun özel şartında istenen bilimsel eserlerin ilan tarihi itibarıyla yayımlanmış olması.",
+    "kaynak": "İlan Özel Şartlar kısmında adaylardan talep edilen gerekliliklere ait bilimsel eserlerin ilan tarihi itibari ile yayımlanmış olması gerekmektedir",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "Doçentliğini Biyoloji alanında almış olmak.",
+    "kaynak": "Doçentliğini Biyoloji alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Biyoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "Doçentliğini Biyomühendislik alanında almış olmak.",
+    "kaynak": "Doçentliğini Biyomühendislik alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Biyomühendislik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "akademik",
+    "metin": "Doçentliğini Matematik alanında almış olmak.",
+    "kaynak": "Doçentliğini Matematik alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Matematik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "Mikrobiyal Biyoteknoloji ve Metagenomik konularında hakemli dergilerde yayımlanmış makaleleri olmak.",
+    "kaynak": "Mikrobiyal Biyoteknoloji ve Metagenomik konularında hakemli dergilerde yayımlanmış makaleleri olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "akademik",
+    "metin": "Nanofiber Esaslı Biyomalzeme konusunda hakemli dergilerde yayımlanmış makaleleri olmak.",
+    "kaynak": "Nanofiber Esaslı Biyomalzeme konusunda hakemli dergilerde yayımlanmış makaleleri olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "Biyomedikal Tanı ve Uygulamaları konusunda hakemli dergilerde yayımlanmış makaleleri olmak.",
+    "kaynak": "Biyomedikal Tanı ve Uygulamaları konusunda hakemli dergilerde yayımlanmış makaleleri olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "akademik",
+    "metin": "Lie Gruplarında Eğri Teorisi konusunda hakemli dergilerde yayımlanmış makaleleri olmak.",
+    "kaynak": "Lie Gruplarında Eğri Teorisi konusunda hakemli dergilerde yayımlanmış makaleleri olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Diş hekimliğinde uzmanlık yapmış olmak.",
+    "kaynak": "alanında uzmanlık yapmış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "akademik",
+    "metin": "Uzmanlığını Ağız, Diş ve Çene Radyolojisi alanında yapmış olmak.",
+    "kaynak": "Ağız, Diş ve Çene Radyolojisi alanında uzmanlık yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "akademik",
+    "metin": "3D Yazıcı Teknolojisiyle Diş Replikaları üzerine çalışma yapmış olmak.",
+    "kaynak": "3D Yazıcı Teknolojisiyle Diş Replikaları üzerine çalışma yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "Uzmanlığını Çocuk Diş Hekimliği (Pedodonti) alanında yapmış olmak.",
+    "kaynak": "Çocuk Diş Hekimliği (Pedodonti) alanında uzmanlık yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "akademik",
+    "metin": "Vital Pulpa Tedavisi Materyallerinin Süt Dişi Amputasyonlarında kullanımı üzerine klinik çalışma yapmış olmak.",
+    "kaynak": "Vital Pulpa Tedavisi Materyallerinin Süt Dişi Amputasyonlarında kullanımı üzerine klinik çalışma yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "akademik",
+    "metin": "Uzmanlığını Diş Hastalıkları ve Tedavisi (Restoratif) alanında yapmış olmak.",
+    "kaynak": "Diş Hastalıkları ve Tedavisi (Restoratif) alanında uzmanlık yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 21,
+    "baslik": "akademik",
+    "metin": "Aşırı Madde Kaybı Olan Dişlerin Restorasyonlarında Yeni Nesil Rezin Materyallerinin Uyum ve Dayanımı konusunda çalışması bulunmak.",
+    "kaynak": "Aşırı Madde Kaybı Olan Dişlerin Restorasyonlarında Yeni Nesil Rezin Materyallerinin Uyum ve Dayanımı konusunda çalışması bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 22,
+    "baslik": "akademik",
+    "metin": "Uzmanlığını Endodonti alanında yapmış olmak.",
+    "kaynak": "Endodonti alanında uzmanlık yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 23,
+    "baslik": "akademik",
+    "metin": "Yeni Nesil Tek Eğe Sistemlerinin Diş Kanallarında Kullanımı üzerine çalışma yapmış olmak.",
+    "kaynak": "Yeni Nesil Tek Eğe Sistemlerinin Diş Kanallarında Kullanımı üzerine çalışma yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 24,
+    "baslik": "akademik",
+    "metin": "Doktorasını Dinler Tarihi alanında yapmış olmak.",
+    "kaynak": "Doktorasını Dinler Tarihi alanında yapmış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Dinler Tarihi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "baslik": "akademik",
+    "metin": "Web of Science (WoS) kapsamındaki SCIE, AHCI veya SSCI indeksli hakemli dergilerde yayımlanmış bilimsel çalışması bulunmak.",
+    "kaynak": "Web of Science (WoS) kapsamında yer alan SCIE ... veya AHCI ... veya SSCI ... indeksli hakemli dergilerde yayımlanmış bilimsel çalışması bulunmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 26,
+    "baslik": "akademik",
+    "metin": "Doktorasını Kelam alanında yapmış olmak.",
+    "kaynak": "Doktorasını Kelam alanında yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kelam"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "baslik": "akademik",
+    "metin": "İslam Bilim İlişkisi ve Mücerret Akıl konularında hakemli dergilerde yayımlanmış makaleleri olmak.",
+    "kaynak": "İslam Bilim İlişkisi ve Mücerret Akıl konularında hakemli dergilerde yayımlanmış makaleleri olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 28,
+    "baslik": "akademik",
+    "metin": "Doktorasını Türk Dili alanında yapmış olmak.",
+    "kaynak": "Doktorasını Türk Dili alanında yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Türk Dili"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "baslik": "akademik",
+    "metin": "Çuvaşça ve Türkçenin Dil Bilgisi konularında hakemli dergilerde yayımlanmış makaleleri olmak.",
+    "kaynak": "Çuvaşça ve Türkçenin Dil Bilgisi konularında hakemli dergilerde yayımlanmış makaleleri olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 30,
+    "baslik": "akademik",
+    "metin": "Doktorasını İnşaat Mühendisliği alanında yapmış olmak.",
+    "kaynak": "Doktorasını İnşaat Mühendisliği alanında yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İnşaat Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "akademik",
+    "metin": "Zemin İyileştirme ve Destek Sistemleri konularında hakemli dergilerde yayımlanmış makaleleri olmak.",
+    "kaynak": "Zemin İyileştirme ve Destek Sistemleri konularında hakemli dergilerde yayımlanmış makaleleri olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 32,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlık almış olmak.",
+    "kaynak": "Tıpta Uzmanlığını ... alanında almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlığını Kadın Hastalıkları ve Doğum alanında almış olmak.",
+    "kaynak": "Tıpta Uzmanlığını Kadın Hastalıkları ve Doğum alanında almış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 34,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlığını Kalp ve Damar Cerrahisi alanında almış olmak.",
+    "kaynak": "Tıpta Uzmanlığını Kalp ve Damar Cerrahisi alanında almış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 35,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlığını Çocuk Sağlığı ve Hastalıkları alanında almış olmak.",
+    "kaynak": "Tıpta Uzmanlığını Çocuk Sağlığı ve Hastalıkları alanında almış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 36,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlığını Deri ve Zührevi Hastalıklar alanında almış olmak.",
+    "kaynak": "Tıpta Uzmanlığını Deri ve Zührevi Hastalıklar alanında almış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 37,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlığını İç Hastalıkları alanında almış olmak.",
+    "kaynak": "Tıpta uzmanlığını İç Hastalıkları alanında almış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 38,
+    "baslik": "akademik",
+    "metin": "Geriatri alanında yan dal uzmanlığını tamamlamış olmak.",
+    "kaynak": "Geriatri alanında yan dal uzmanlığını tamamlamış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 39,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlığını Kardiyoloji alanında almış olmak.",
+    "kaynak": "Tıpta uzmanlığını Kardiyoloji alanında almış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 40,
+    "baslik": "akademik",
+    "metin": "Akut Miyokard Enfarktüsü Sonrası Sol Ventrikül Psödoanevrizması üzerine çalışma yapmış olmak.",
+    "kaynak": "Akut Miyokard Enfarktüsü Sonrası Sol Ventrikül Psödoanevrizması üzerine çalışma yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 41,
+    "baslik": "akademik",
+    "metin": "Bu kadroda Bilecik Şeyh Edebali Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi'nin 8. maddesinin 6. fıkrası hükümleri uygulanır.",
+    "kaynak": "2026/78, 79, 80, ve 81 No.lu ilanlar için ... Yönergesi'nin 8. maddesinin 6. fıkrası hükümleri uygulanacaktır",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     9,
+     12
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     13
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     10,
+     14
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     15,
+     18,
+     19
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     15,
+     20,
+     21
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     15,
+     22,
+     23
+    ]
+   },
+   {
+    "no": 8,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     24,
+     25
+    ]
+   },
+   {
+    "no": 9,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     26,
+     27
+    ]
+   },
+   {
+    "no": 10,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     28,
+     29
+    ]
+   },
+   {
+    "no": 11,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     30,
+     31
+    ]
+   },
+   {
+    "no": 12,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     32,
+     33,
+     41
+    ]
+   },
+   {
+    "no": 13,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     32,
+     34,
+     41
+    ]
+   },
+   {
+    "no": 14,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     32,
+     35,
+     41
+    ]
+   },
+   {
+    "no": 15,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     32,
+     36,
+     41
+    ]
+   },
+   {
+    "no": 16,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     32,
+     37,
+     38
+    ]
+   },
+   {
+    "no": 17,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     32,
+     39,
+     40
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Liste belgedeki 18 kadroyla aynı. Tıpta ve diş hekimliğinde uzmanlığın alanı ölçülerle ifade edilemediği için derece karşılaştırmaya, alan kontrole yazıldı. 2026/78-81 için uygulanacak Yönerge 8/6 hükmünün içeriği belgede yok; bilgi olarak yazıldı. Yabancı dil sınav sonuç belgesi isteniyor ama puan verilmemiş; dil şartı yazılmadı. Profesör kadroları için 2547 sayılı Kanun'dan doğan doçentlik sonrası süre şartı ilanda açıkça yazmıyor. Yaş, KPSS, cinsiyet ve ehliyet şartı yok; askerlik yalnızca belge olarak isteniyor."
+ }
+}
