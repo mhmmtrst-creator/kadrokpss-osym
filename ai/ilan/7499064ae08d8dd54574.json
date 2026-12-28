@@ -1,0 +1,375 @@
+{
+ "schema": 2,
+ "id": "7499064ae08d8dd54574",
+ "institution": "TÜRK-ALMAN ÜNİVERSİTESİ",
+ "title": "1 ÖĞRETİM ELEMANI ALACAK",
+ "range": "28 Aralık - 11 Ocak",
+ "read_at": "2026-12-28T05:22:20Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": 1,
+  "academic": true,
+  "kpss_year": null,
+  "apply_start": "2026-12-28",
+  "apply_end": "2027-01-11",
+  "apply_end_hour": null,
+  "positions": [],
+  "general_conditions": [],
+  "notes": "Akademik kadro ilanı: satırlar \"akademik\" alanında."
+ },
+ "reading": 3,
+ "akademik": {
+  "declared_total": 1,
+  "apply_start": "2026-12-28",
+  "apply_end": "2027-01-11",
+  "apply_end_hour": "",
+  "pre_eval_date": "2027-01-14",
+  "exam_date": "2027-01-21",
+  "result_date": "2027-01-25",
+  "apply_method": "Şahsen veya posta yoluyla",
+  "apply_where": "Kadronun ilan edildiği birim: Yabancı Diller Yüksekokulu Binası, Şahinkaya Caddesi No:104, 34820 Beykoz / İSTANBUL",
+  "general_conditions": [
+   "Adayların 657 sayılı Kanunun 48. maddesindeki şartları taşıması gerekir.",
+   "Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan alınmış olmalıdır.",
+   "ALES puanı en az 70 olmalıdır.",
+   "Yabancı ülkelerden alınmış diplomaların Üniversitelerarası Kurul tarafından onaylanmış denklik belgesi bulunmalıdır.",
+   "Meslek yüksekokullarında Yönetmeliğin 6. maddesinin 4. fıkrası kapsamındaki öğretim görevlisi kadroları dışındaki kadrolara başvurularda yabancı dil şartı aranmaz.",
+   "Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda yabancı dil (merkezi sınav) şartı aranmaz.",
+   "Yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlar ALES muafiyetinden yararlanmayı talep edebilir."
+  ],
+  "application_rules": [
+   "Başvurular şahsen veya posta yoluyla kadronun ilan edildiği birime yapılmalıdır.",
+   "Postada meydana gelebilecek gecikmeler dikkate alınmaz; başvuruların son başvuru tarihinde Üniversiteye ulaşmış olması gerekir.",
+   "Başvuru sırasında istenen belgelerin onaylı suretleri ibraz edilmelidir.",
+   "ALES muafiyetinden yararlanmak isteyenler dilekçe vermelidir."
+  ],
+  "rows": [
+   {
+    "no": "1",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "Öğretim Görevlisi (Ders Verecek)",
+    "faculty": "Yabancı Diller Yüksekokulu",
+    "department": "",
+    "division": "",
+    "count": 1,
+    "grade": "",
+    "conditions": "Almanca Öğretmenliği, Alman Dili ve Edebiyatı veya Almanca Mütercim Tercümanlık Bölümü lisans mezunu olup, herhangi bir alanda tezli yüksek lisans mezunu olmak.",
+    "fields": [
+     "Almanca Öğretmenliği",
+     "Alman Dili ve Edebiyatı",
+     "Almanca Mütercim Tercümanlık"
+    ],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
+    "ales_types": [
+     "SOZEL"
+    ],
+    "ales_min": 70,
+    "language_min": 85,
+    "foreign_language_post": true,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  ],
+  "notes": "Son başvuru günü için saat yazılmamış, yalnızca 'mesai bitimine kadar' denmiş; apply_end_hour boş bırakıldı. Başvuru başlangıcı olarak ilan tarihi (28.12.2026) alındı. Yabancı dil aranan: Almanca. İlan, ilgili şartları sağlayan ancak ALES belgesi sunmayan adaylar için ALES puanının 70 kabul edileceğini belirtiyor. Lisans bölümleri için fields alanında ilgili lisans bölümleri yazıldı; yüksek lisans alanı herhangi bir alan.",
+  "surum": 1,
+  "talimat": 2,
+  "read_at": "2026-12-28T05:22:20Z",
+  "model": "claude-sonnet-5-5",
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "akademik",
+     "metin": "Herhangi bir alanda tezli yüksek lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES sözel puan türünden en az 70 almış olmak. Doktora, tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış veya çalışmakta olanlarda (dilekçeyle talep ederlerse) ALES aranmaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SOZEL"
+        ],
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Yabancı dil öğretimi yönetmeliğinin 8. maddesinin 7. fıkrasındaki şartları sağlayan, Almancayı öğretme bilgi ve yetkinliğine sahip olduğu Senato ölçütleriyle kabul edilen adaylarda ALES aranmaz; ALES belgesi sunmayan bu adayların ALES puanı 70 sayılır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yükseköğretim Kurulunun kabul ettiği merkezi yabancı dil sınavından Almanca dilinde en az 85 puan veya eşdeğerliği kabul edilen bir sınavdan buna denk puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "Almanca"
+        ],
+        "en_az": 85,
+        "ek": "YÖK tarafından kabul edilen merkezi yabancı dil sınavı veya eşdeğeri"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar askerliğini yapmış (terhis), tecilli veya muaf olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesindeki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Diplomasını yabancı bir ülkeden almış adayların, Üniversitelerarası Kurul tarafından onaylanmış denklik belgesi bulunmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuru, belgelerin onaylı suretleriyle birlikte şahsen veya postayla yapılmalı ve en geç 11.01.2027 mesai bitimine kadar Yabancı Diller Yüksekokuluna ulaşmış olmalıdır; postadaki gecikmeler dikkate alınmaz.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Almanca Öğretmenliği, Alman Dili ve Edebiyatı veya Almanca Mütercim Tercümanlık bölümünden lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Almanca Öğretmenliği",
+         "Alman Dili ve Edebiyatı",
+         "Almanca Mütercim Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Almanca Öğretmenliği Anabilim Dalı/Almanca Öğretmenliği Ana Bilim Dalı/Almanca Öğretmenliği Bilim Dalı/Almanca Öğretmenliği ABD/Almanca Öğretmenliği Bölümü/Almanca Öğretmenliği Lisans/Almanca Öğretmenliği Yüksek Lisans/Almanca Öğretmenliği Doktora",
+         "Alman Dili ve Edebiyatı Anabilim Dalı/Alman Dili ve Edebiyatı Ana Bilim Dalı/Alman Dili ve Edebiyatı Bilim Dalı/Alman Dili ve Edebiyatı ABD/Alman Dili ve Edebiyatı Bölümü/Alman Dili ve Edebiyatı Lisans/Alman Dili ve Edebiyatı Yüksek Lisans/Alman Dili ve Edebiyatı Doktora",
+         "Almanca Mütercim Tercümanlık Anabilim Dalı/Almanca Mütercim Tercümanlık Ana Bilim Dalı/Almanca Mütercim Tercümanlık Bilim Dalı/Almanca Mütercim Tercümanlık ABD",
+         "Almanca Mütercim Tercümanlık Bölümü/Almanca Mütercim Tercümanlık Lisans/Almanca Mütercim Tercümanlık Yüksek Lisans/Almanca Mütercim Tercümanlık Doktora",
+         "Almanca Mütercim ve Tercümanlık Anabilim Dalı/Almanca Mütercim ve Tercümanlık Ana Bilim Dalı/Almanca Mütercim ve Tercümanlık Bilim Dalı/Almanca Mütercim ve Tercümanlık ABD",
+         "Almanca Mütercim ve Tercümanlık Bölümü/Almanca Mütercim ve Tercümanlık Lisans/Almanca Mütercim ve Tercümanlık Yüksek Lisans/Almanca Mütercim ve Tercümanlık Doktora"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Mütercim-tercümanlık (ingilizce)",
+         "Mütercim Tercümanlık",
+         "Çeviribilim",
+         "Çeviribilimi",
+         "Mütercim-tercümanlık Anabilim Dalı/Mütercim-tercümanlık Ana Bilim Dalı/Mütercim-tercümanlık Bilim Dalı/Mütercim-tercümanlık ABD/Mütercim-tercümanlık Bölümü/Mütercim-tercümanlık Lisans/Mütercim-tercümanlık Yüksek Lisans/Mütercim-tercümanlık Doktora",
+         "Mütercim Tercümanlık Anabilim Dalı/Mütercim Tercümanlık Ana Bilim Dalı/Mütercim Tercümanlık Bilim Dalı/Mütercim Tercümanlık ABD/Mütercim Tercümanlık Bölümü/Mütercim Tercümanlık Lisans/Mütercim Tercümanlık Yüksek Lisans/Mütercim Tercümanlık Doktora",
+         "Çeviribilim Anabilim Dalı/Çeviribilim Ana Bilim Dalı/Çeviribilim Bilim Dalı/Çeviribilim ABD/Çeviribilim Bölümü/Çeviribilim Lisans/Çeviribilim Yüksek Lisans/Çeviribilim Doktora",
+         "Çeviribilimi Anabilim Dalı/Çeviribilimi Ana Bilim Dalı/Çeviribilimi Bilim Dalı/Çeviribilimi ABD/Çeviribilimi Bölümü/Çeviribilimi Lisans/Çeviribilimi Yüksek Lisans/Çeviribilimi Doktora"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Almanca Mütercim ve Tercümanlık Mütercim Tercümanlık Çeviribilim Çeviribilimi"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Almanca Öğretmenliği",
+         "Alman Dili ve Edebiyatı",
+         "Almanca Mütercim Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Almanca Öğretmenliği Anabilim Dalı/Almanca Öğretmenliği Ana Bilim Dalı/Almanca Öğretmenliği Bilim Dalı/Almanca Öğretmenliği ABD/Almanca Öğretmenliği Bölümü/Almanca Öğretmenliği Lisans/Almanca Öğretmenliği Yüksek Lisans/Almanca Öğretmenliği Doktora",
+         "Alman Dili ve Edebiyatı Anabilim Dalı/Alman Dili ve Edebiyatı Ana Bilim Dalı/Alman Dili ve Edebiyatı Bilim Dalı/Alman Dili ve Edebiyatı ABD/Alman Dili ve Edebiyatı Bölümü/Alman Dili ve Edebiyatı Lisans/Alman Dili ve Edebiyatı Yüksek Lisans/Alman Dili ve Edebiyatı Doktora",
+         "Almanca Mütercim Tercümanlık Anabilim Dalı/Almanca Mütercim Tercümanlık Ana Bilim Dalı/Almanca Mütercim Tercümanlık Bilim Dalı/Almanca Mütercim Tercümanlık ABD",
+         "Almanca Mütercim Tercümanlık Bölümü/Almanca Mütercim Tercümanlık Lisans/Almanca Mütercim Tercümanlık Yüksek Lisans/Almanca Mütercim Tercümanlık Doktora",
+         "Almanca Mütercim ve Tercümanlık Anabilim Dalı/Almanca Mütercim ve Tercümanlık Ana Bilim Dalı/Almanca Mütercim ve Tercümanlık Bilim Dalı/Almanca Mütercim ve Tercümanlık ABD",
+         "Almanca Mütercim ve Tercümanlık Bölümü/Almanca Mütercim ve Tercümanlık Lisans/Almanca Mütercim ve Tercümanlık Yüksek Lisans/Almanca Mütercim ve Tercümanlık Doktora"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Almanca Öğretmenliği lisans diploması",
+         "Alman Dili ve Edebiyatı lisans diploması",
+         "Almanca Mütercim Tercümanlık lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-28T05:16:49Z"
+}

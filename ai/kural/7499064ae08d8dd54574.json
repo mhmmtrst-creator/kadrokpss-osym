@@ -1,0 +1,234 @@
+{
+ "imza": "bb3422009449ce18",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-28T05:22:14Z",
+ "maliyet": 0.0524,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Almanca Öğretmenliği, Alman Dili ve Edebiyatı veya Almanca Mütercim Tercümanlık bölümünden lisans mezunu olmak.",
+    "kaynak": "Almanca Öğretmenliği, Alman Dili ve Edebiyatı veya Almanca Mütercim Tercümanlık Bölümü lisans mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Almanca Öğretmenliği",
+         "Alman Dili ve Edebiyatı",
+         "Almanca Mütercim Tercümanlık"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "Herhangi bir alanda tezli yüksek lisans mezunu olmak.",
+    "kaynak": "herhangi bir alanda tezli yüksek lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "akademik",
+    "metin": "ALES sözel puan türünden en az 70 almış olmak. Doktora, tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış veya çalışmakta olanlarda (dilekçeyle talep ederlerse) ALES aranmaz.",
+    "kaynak": "SÖZ:70 … yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda … merkezi sınav şartı aranmaz.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SOZEL"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "akademik",
+    "metin": "Yabancı dil öğretimi yönetmeliğinin 8. maddesinin 7. fıkrasındaki şartları sağlayan, Almancayı öğretme bilgi ve yetkinliğine sahip olduğu Senato ölçütleriyle kabul edilen adaylarda ALES aranmaz; ALES belgesi sunmayan bu adayların ALES puanı 70 sayılır.",
+    "kaynak": "8'inci maddesinin 7'nci fıkrasındaki şartları sağlayıp … ALES belgesi olmayan ya da ALES belgesi sunmayan adayların ALES puanı 70 olarak kabul edilir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "dil",
+    "metin": "Yükseköğretim Kurulunun kabul ettiği merkezi yabancı dil sınavından Almanca dilinde en az 85 puan veya eşdeğerliği kabul edilen bir sınavdan buna denk puan almış olmak.",
+    "kaynak": "merkezi yabancı dil sınavından en az 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "Almanca"
+        ],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YÖK tarafından kabul edilen merkezi yabancı dil sınavı veya eşdeğeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar askerliğini yapmış (terhis), tecilli veya muaf olmalıdır.",
+    "kaynak": "Erkek Adayların askerlikle ilgili terhis, tecil veya muaf olduklarını gösterir belge",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesindeki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak gibi) taşımak.",
+    "kaynak": "Adayların 657 Sayılı Kanunun 48. maddesindeki şartları taşıması gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ogrenim",
+    "metin": "Diplomasını yabancı bir ülkeden almış adayların, Üniversitelerarası Kurul tarafından onaylanmış denklik belgesi bulunmalıdır.",
+    "kaynak": "Yabancı ülkelerden alınmış diplomaların Üniversitelerarası Kurul tarafından onaylanmış denklik belgeleri",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Başvuru, belgelerin onaylı suretleriyle birlikte şahsen veya postayla yapılmalı ve en geç 11.01.2027 mesai bitimine kadar Yabancı Diller Yüksekokuluna ulaşmış olmalıdır; postadaki gecikmeler dikkate alınmaz.",
+    "kaynak": "Başvuruların ilanda belirtilen son başvuru tarihinde Üniversitemize ulaşmış olması gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede kadronun bölüm bilgisi boştu; bölümler belgeden yazıldı. ALES için, Almanca öğretme yetkinliği Senato ölçütleriyle kabul edilenlere tanınan muafiyet ölçülemediğinden kurala eklenemedi, bilgi olarak yazıldı; ALES'i olmayan bu adaylar kurumdan teyit almalıdır. Eczacılıkta ve veteriner hekimlikte uzmanlık ile yönetmeliğin 7. maddesinin 4. ve 5. fıkraları kapsamındaki muafiyetler de ölçüyle karşılanamıyor. Askerlik şartı yalnızca istenen belgeler listesinden çıkarıldı. Dil sınavının adı belgede açıkça yazılmıyor."
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "schema": 2,
+ "id": "b7c5df09d1676adf3180",
+ "institution": "HAKKARİ ÜNİVERSİTESİ",
+ "title": "1 SÖZLEŞMELİ PERSONEL ALACAK",
+ "range": "28 Aralık - 11 Ocak",
+ "read_at": "2026-12-28T05:22:22Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": 1,
+  "academic": false,
+  "kpss_year": null,
+  "apply_start": "2026-12-28",
+  "apply_end": "2027-01-11",
+  "apply_end_hour": null,
+  "positions": [
+   {
+    "code": null,
+    "title": "CANLI MODEL",
+    "place": "Güzel Sanatlar Fakültesi",
+    "count": 1,
+    "places": [],
+    "education": [
+     "ORTAOGRETIM"
+    ],
+    "kpss_types": [],
+    "department_kpss": [],
+    "min_score": null,
+    "departments": [],
+    "any_department": true,
+    "gender": null,
+    "age_years": null,
+    "age_rule": null,
+    "license_classes": [],
+    "other_conditions": [
+     "Vücut bütünlüğüne sahip olmak.",
+     "Uzun ve hareketsiz duruşlar için elverişli sağlık durumuna sahip ve dayanıklı olmak.",
+     "Belge: Tam Teşekküllü Devlet Hastanelerinden alınmış sağlık raporu (çalıştırılması uygun görülen adaylardan istenecektir)."
+    ],
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "general_conditions": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinde belirtilen şartları taşımak.",
+   "En az ortaöğretim (lise ve dengi) mezunu olmak.",
+   "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+   "657 sayılı Kanun'un 53. madde hükümleri saklı kalmak kaydıyla görevini devamlı yapmasına engel olabilecek vücut ve akıl hastalığı bulunmamak.",
+   "Sözleşme yapmaya hak kazanan adaylar hakkında yapılacak arşiv araştırması sonucu olumlu olmak.",
+   "KPSS şartı aranmamaktadır.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
+  ],
+  "notes": "Başvurular Güzel Sanatlar Fakültesi Yazı İşleri Bürosuna şahsen yapılır; son gün mesai bitimine kadar. Mülakatla alım yapılır, KPSS aranmaz. Bölüm şartı yoktur, en az ortaöğretim mezunu olmak yeterlidir.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "emekli_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Kanun'un engellilerle ilgili 53. maddesi saklı kalmak üzere, görevini devamlı yapmasına engel olabilecek vücut ve akıl hastalığı bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Sözleşme yapmaya hak kazanan adaylar için yapılacak arşiv araştırmasının sonucu olumlu olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Vücut bütünlüğüne sahip olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Uzun ve hareketsiz duruşlar için elverişli sağlık durumuna sahip ve dayanıklı olmak; işe alınması uygun görülen adaylardan tam teşekküllü devlet hastanesinden sağlık raporu istenir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az ortaöğretim (lise ve dengi) mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM",
+         "ONLISANS",
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
+        ],
+        "her": true
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-28",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinde belirtilen şartları taşımak.",
+   "En az ortaöğretim (lise ve dengi) mezunu olmak.",
+   "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+   "657 sayılı Kanun'un 53. madde hükümleri saklı kalmak kaydıyla görevini devamlı yapmasına engel olabilecek vücut ve akıl hastalığı bulunmamak.",
+   "Sözleşme yapmaya hak kazanan adaylar hakkında yapılacak arşiv araştırması sonucu olumlu olmak.",
+   "KPSS şartı aranmamaktadır."
+  ],
+  "genel_iz": "2ed5e3e8fda9"
+ },
+ "okuyucu_read_at": "2026-12-28T05:16:50Z"
+}
