@@ -4,7 +4,7 @@
  "institution": "RECEP TAYYİP ERDOĞAN ÜNİVERSİTESİ",
  "title": "4 ÖĞRETİM ELEMANI ALACAK",
  "range": "29 Aralık - 12 Ocak",
- "read_at": "2026-12-28T21:05:38Z",
+ "read_at": "2026-12-28T21:18:18Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 4,
@@ -60,7 +60,17 @@
     "foreign_language_post": true,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     7,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
    },
    {
     "no": "2026/6",
@@ -81,7 +91,16 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     11,
+     0,
+     1,
+     2,
+     8,
+     9,
+     10
+    ]
    },
    {
     "no": "2026/7",
@@ -106,7 +125,17 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     15,
+     0,
+     1,
+     2,
+     8,
+     12,
+     13,
+     14
+    ]
    },
    {
     "no": "2026/8",
@@ -119,7 +148,7 @@
     "grade": "4",
     "conditions": "Bilgisayar Mühendisliği lisans mezunu olup Bilgisayar Mühendisliği Programında tezli yüksek lisans yapıyor olmak.",
     "fields": [
-     "Bilgisayar Mühendisliği"
+     "Bilgisayar Mühendisliği / Bilgisayar Müh."
     ],
     "degree": "LISANS",
     "study": [
@@ -133,15 +162,398 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     18,
+     0,
+     1,
+     2,
+     8,
+     14,
+     16,
+     17
+    ],
+    "fields_ilan": [
+     "Bilgisayar Mühendisliği"
+    ]
    }
   ],
   "notes": "Son başvuru saati belgede yazılmamıştır. Başvuru tarihleri tabloda yazılı olanlardır (ilandaki 'Resmî Gazete'den itibaren 15 gün' ifadesiyle tablo tarihleri çelişebilir). 2026/5 için ALES 'MUAF' olduğundan 0 alındı; 2026/6 de MUAF. 2026/5 satırında Türkçe Eğitimi alanı ve yabancılara Türkçe öğretimi nedeniyle yabancı dil yazılmış sayıldı (şüpheli). 2026/6 'ilgili alanda uzmanlık' doktora düzeyi olarak yorumlandı (şüpheli).",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-28T21:05:38Z",
+  "read_at": "2026-12-28T21:18:18Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirtilen suçlardan mahkûm olmamak gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel bir sağlık durumu bulunmamak; üniversite dışından başvuranlardan atanmaya hak kazananlar bunu sağlık kurulu raporuyla belgeler.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Diploması yabancı bir ülkeden alınmışsa denkliği onaylanmış olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Türkçe Eğitimi alanında doktora yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Türkçe Eğitimi"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yükseköğretimde en az 2 yıl çalışma deneyimine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretimde çalışma"
+        ],
+        "en_az": 720,
+        "isler": [
+         "egitim"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "En az 2 yıllık çalışma deneyiminin yükseköğretimde ve lisans öğreniminden sonra kazanılmış olması gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretimde çalışma"
+        ],
+        "en_az": 720,
+        "isler": [
+         "egitim"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Yabancılara Türkçe Öğretimi Sertifikasına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Yabancılara Türkçe Öğretimi Sertifikası"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026/5",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yükseköğretim Kurulunun kabul ettiği merkezi yabancı dil sınavından veya eşdeğerliği kabul edilen bir sınavdan en az 50 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 50
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tıpta uzmanlığını almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tıpta uzmanlığın kadronun ilgili alanı olan Dermatoloji (deri ve zührevi hastalıkları) dalında alınmış olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026/6",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Anatomi alanında tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Anatomi"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Anatomi yüksek lisansının tıp alanında yapılmış olması gerekir (örneğin veterinerlik anatomisi değil).",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten sayısal puan türünde en az 70 puan almış olmak veya ALES muafiyetinden yararlanabilmek (doktora, sanatta yeterlik, tıpta ya da diş hekimliğinde uzmanlık eğitimini tamamlamış olmak veya öğretim elemanı olarak çalışmış ya da çalışıyor olmak).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026/7",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Bilgisayar Mühendisliği programında tezli yüksek lisans yapıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Bilgisayar Mühendisliği lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Bilgisayar Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026/8",
+     "sinif": "kontrol"
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-28T21:05:38Z"
 }

@@ -4,7 +4,7 @@
  "institution": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
  "title": "5 ADET ÖĞRETİM ELEMANI ALACAK",
  "range": "29 Aralık - 12 Ocak",
- "read_at": "2026-12-28T21:05:38Z",
+ "read_at": "2026-12-28T21:18:25Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -56,9 +56,7 @@
     "grade": "7",
     "conditions": "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Yapay Zeka Mühendisliği lisans mezunu olup, bu alanların birinde tezli yüksek lisans yapıyor olmak.",
     "fields": [
-     "Bilgisayar Mühendisliği",
-     "Yazılım Mühendisliği",
-     "Yapay Zeka Mühendisliği"
+     "Bilgisayar Mühendisliği / Bilgisayar Müh. / Yazılım Mühendisliği / Yazılım Müh. / Yapay Zeka Mühendisliği / Yapay Zeka Müh."
     ],
     "degree": "LISANS",
     "study": [
@@ -72,7 +70,22 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 35,
-    "age_rule": "giriş sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+    "age_rule": "giriş sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak",
+    "kural": [
+     7,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "fields_ilan": [
+     "Bilgisayar Mühendisliği",
+     "Yazılım Mühendisliği",
+     "Yapay Zeka Mühendisliği"
+    ]
    },
    {
     "no": "2026/74",
@@ -101,7 +114,16 @@
     "foreign_language_post": true,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     12,
+     0,
+     1,
+     8,
+     9,
+     10,
+     11
+    ]
    },
    {
     "no": "2026/75",
@@ -114,11 +136,7 @@
     "grade": "5",
     "conditions": "İngilizce Mütercim ve Tercümanlık, İngiliz Dili ve Edebiyatı, İngiliz Dili Eğitimi, İngilizce Öğretmenliği veya İngiliz Dilbilimi bölümlerinin birinden lisans mezunu olmak ve bu alanların birinde tezli yüksek lisans yapmış olmak.",
     "fields": [
-     "İngilizce Mütercim ve Tercümanlık",
-     "İngiliz Dili ve Edebiyatı",
-     "İngiliz Dili Eğitimi",
-     "İngilizce Öğretmenliği",
-     "İngiliz Dilbilimi"
+     "İngilizce Mütercim ve Tercümanlık / İngiliz Dili ve Edebiyatı / İngiliz Dili Eğitimi / İngilizce Öğretmenliği / İngiliz Dilbilimi / İngiliz Dil Bilimi / İngiliz Dilbilim"
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
     "study": [],
@@ -130,7 +148,23 @@
     "foreign_language_post": true,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     16,
+     0,
+     1,
+     8,
+     13,
+     14,
+     15
+    ],
+    "fields_ilan": [
+     "İngilizce Mütercim ve Tercümanlık",
+     "İngiliz Dili ve Edebiyatı",
+     "İngiliz Dili Eğitimi",
+     "İngilizce Öğretmenliği",
+     "İngiliz Dilbilimi"
+    ]
    },
    {
     "no": "2026/76",
@@ -155,7 +189,19 @@
     "foreign_language_post": false,
     "vocational": true,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     23,
+     0,
+     1,
+     2,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ]
    },
    {
     "no": "2026/77",
@@ -168,8 +214,7 @@
     "grade": "5",
     "conditions": "Bilgisayar Mühendisliği veya Yazılım Mühendisliği bölümlerinin birinden lisans mezunu, bu alanlardan birinde tezli yüksek lisans yapmış olmak. Lisans mezuniyeti sonrasında belgelendirmek şartıyla en az bir yıl kurumsal yazılım geliştirme alanında deneyim sahibi olmak. (Bilgi İşlem Daire Başkanlığı’nda görevlendirilmek üzere)",
     "fields": [
-     "Bilgisayar Mühendisliği",
-     "Yazılım Mühendisliği"
+     "Bilgisayar Mühendisliği / Bilgisayar Müh. / Yazılım Mühendisliği / Yazılım Müh."
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
     "study": [],
@@ -181,15 +226,871 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     29,
+     0,
+     1,
+     2,
+     24,
+     25,
+     26,
+     27,
+     28
+    ],
+    "fields_ilan": [
+     "Bilgisayar Mühendisliği",
+     "Yazılım Mühendisliği"
+    ]
    }
   ],
   "notes": "İlan başlığı 5 adet diyor; tablodaki 5 satırın her birinin adedi 1'dir (toplam 5). 2026/76 için yabancı dil 'Muaf' yazıldığından language_min 0 alındı. Yaş sınırı yalnızca araştırma görevlisi için geçerlidir. Öğretim görevlisi satırları için genel şart: en az tezli yüksek lisans. 2026/76 ve MYO için genel şartın 6. maddesindeki tezsiz yüksek lisans istisnası da vardır.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-28T21:05:38Z",
+  "read_at": "2026-12-28T21:18:25Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesindeki genel memurluk şartlarını (vatandaşlık, kamu haklarından mahrum olmamak, mahkûmiyet, askerlik ve sağlık gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Aday, şartları uygun olan kadrolardan yalnız birine başvurabilir; birden fazlasına başvuranların bütün başvuruları geçersiz sayılır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES sayısal puan türünden en az 70 almış olmak. Merkezi sınav muafiyetini belgeleyenlerin (öğretim elemanı olarak çalışan veya çalışmış olanlar, doktora, sanatta yeterlik veya uzmanlık eğitimini tamamlayanlar) ALES puanı 70 kabul edilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yükseköğretim Kurulunun kabul ettiği merkezi yabancı dil sınavından en az 70 puan veya eşdeğer sayılan bir sınavdan bunun karşılığı puanı almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 70,
+        "ek": "YÖK tarafından kabul edilen merkezi yabancı dil sınavı veya eşdeğeri"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "Giriş sınavının yapıldığı yılın 1 Ocak günü (1 Ocak 2027) itibarıyla 35 yaşını doldurmamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 34,
+        "gun": "2027-01-01"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Yapay Zeka Mühendisliği alanlarının birinde hâlen tezli yüksek lisans öğrencisi olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Yapay Zeka Mühendisliği lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Bilgisayar Mühendisliği lisans diploması",
+         "Yazılım Mühendisliği lisans diploması",
+         "Yapay Zeka Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026/73",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES sözel puan türünden en az 70 almış olmak. Merkezi sınav muafiyetini belgeleyenlerin (öğretim elemanı olarak çalışan veya çalışmış olanlar, doktora, sanatta yeterlik veya uzmanlık eğitimini tamamlayanlar) ALES puanı 70 kabul edilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SOZEL"
+        ],
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Arapçadan, Yükseköğretim Kurulunun kabul ettiği merkezi yabancı dil sınavından en az 85 puan veya eşdeğer sayılan bir sınavdan bunun karşılığı puanı almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "Arapça"
+        ],
+        "en_az": 85,
+        "ek": "YÖK tarafından kabul edilen merkezi yabancı dil sınavı veya eşdeğeri"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Arapça Mütercim ve Tercümanlık, Arap Dili ve Edebiyatı, Arapça Öğretmenliği veya Arap Dili ve Belagatı programlarının birinde tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Arapça Mütercim ve Tercümanlık",
+         "Arap Dili ve Edebiyatı",
+         "Arapça Öğretmenliği",
+         "Arap Dili ve Belagatı",
+         "Arapça Mütercim ve Tercümanlık Anabilim Dalı/Arapça Mütercim ve Tercümanlık Ana Bilim Dalı/Arapça Mütercim ve Tercümanlık Bilim Dalı/Arapça Mütercim ve Tercümanlık ABD",
+         "Arapça Mütercim ve Tercümanlık Bölümü/Arapça Mütercim ve Tercümanlık Lisans/Arapça Mütercim ve Tercümanlık Yüksek Lisans/Arapça Mütercim ve Tercümanlık Doktora",
+         "Arap Dili ve Edebiyatı Anabilim Dalı/Arap Dili ve Edebiyatı Ana Bilim Dalı/Arap Dili ve Edebiyatı Bilim Dalı/Arap Dili ve Edebiyatı ABD/Arap Dili ve Edebiyatı Bölümü/Arap Dili ve Edebiyatı Lisans/Arap Dili ve Edebiyatı Yüksek Lisans/Arap Dili ve Edebiyatı Doktora",
+         "Arapça Öğretmenliği Anabilim Dalı/Arapça Öğretmenliği Ana Bilim Dalı/Arapça Öğretmenliği Bilim Dalı/Arapça Öğretmenliği ABD/Arapça Öğretmenliği Bölümü/Arapça Öğretmenliği Lisans/Arapça Öğretmenliği Yüksek Lisans/Arapça Öğretmenliği Doktora",
+         "Arap Dili ve Belagatı Anabilim Dalı/Arap Dili ve Belagatı Ana Bilim Dalı/Arap Dili ve Belagatı Bilim Dalı/Arap Dili ve Belagatı ABD/Arap Dili ve Belagatı Bölümü/Arap Dili ve Belagatı Lisans/Arap Dili ve Belagatı Yüksek Lisans/Arap Dili ve Belagatı Doktora"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Arapça Mütercim ve Tercümanlık, Arap Dili ve Edebiyatı veya Arapça Öğretmenliği bölümlerinin birinden ya da İlahiyat Fakültesinden lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Arapça Mütercim ve Tercümanlık",
+         "Arap Dili ve Edebiyatı",
+         "Arapça Öğretmenliği",
+         "İlahiyat Fakültesi",
+         "Arapça Mütercim ve Tercümanlık Anabilim Dalı/Arapça Mütercim ve Tercümanlık Ana Bilim Dalı/Arapça Mütercim ve Tercümanlık Bilim Dalı/Arapça Mütercim ve Tercümanlık ABD",
+         "Arapça Mütercim ve Tercümanlık Bölümü/Arapça Mütercim ve Tercümanlık Lisans/Arapça Mütercim ve Tercümanlık Yüksek Lisans/Arapça Mütercim ve Tercümanlık Doktora",
+         "Arap Dili ve Edebiyatı Anabilim Dalı/Arap Dili ve Edebiyatı Ana Bilim Dalı/Arap Dili ve Edebiyatı Bilim Dalı/Arap Dili ve Edebiyatı ABD/Arap Dili ve Edebiyatı Bölümü/Arap Dili ve Edebiyatı Lisans/Arap Dili ve Edebiyatı Yüksek Lisans/Arap Dili ve Edebiyatı Doktora",
+         "Arapça Öğretmenliği Anabilim Dalı/Arapça Öğretmenliği Ana Bilim Dalı/Arapça Öğretmenliği Bilim Dalı/Arapça Öğretmenliği ABD/Arapça Öğretmenliği Bölümü/Arapça Öğretmenliği Lisans/Arapça Öğretmenliği Yüksek Lisans/Arapça Öğretmenliği Doktora"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Mütercim-tercümanlık (ingilizce)",
+         "Mütercim Tercümanlık",
+         "Mütercim-tercümanlık Anabilim Dalı/Mütercim-tercümanlık Ana Bilim Dalı/Mütercim-tercümanlık Bilim Dalı/Mütercim-tercümanlık ABD/Mütercim-tercümanlık Bölümü/Mütercim-tercümanlık Lisans/Mütercim-tercümanlık Yüksek Lisans/Mütercim-tercümanlık Doktora",
+         "Mütercim Tercümanlık Anabilim Dalı/Mütercim Tercümanlık Ana Bilim Dalı/Mütercim Tercümanlık Bilim Dalı/Mütercim Tercümanlık ABD/Mütercim Tercümanlık Bölümü/Mütercim Tercümanlık Lisans/Mütercim Tercümanlık Yüksek Lisans/Mütercim Tercümanlık Doktora"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Arapça Mütercim ve Tercümanlık Mütercim Tercümanlık"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026/74",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "dil",
+     "metin": "İngilizceden, Yükseköğretim Kurulunun kabul ettiği merkezi yabancı dil sınavından en az 85 puan veya eşdeğer sayılan bir sınavdan bunun karşılığı puanı almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 85,
+        "ek": "YÖK tarafından kabul edilen merkezi yabancı dil sınavı veya eşdeğeri"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "İngilizce Mütercim ve Tercümanlık, İngiliz Dili ve Edebiyatı, İngiliz Dili Eğitimi, İngilizce Öğretmenliği veya İngiliz Dilbilimi alanlarının birinde tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "İngilizce Mütercim ve Tercümanlık, İngiliz Dili ve Edebiyatı, İngiliz Dili Eğitimi, İngilizce Öğretmenliği veya İngiliz Dilbilimi bölümlerinin birinden lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "İngilizce Mütercim ve Tercümanlık lisans diploması",
+         "İngiliz Dili ve Edebiyatı lisans diploması",
+         "İngiliz Dili Eğitimi lisans diploması",
+         "İngilizce Öğretmenliği lisans diploması",
+         "İngiliz Dilbilimi lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         [],
+         [],
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026/75",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Psikiyatri hemşireliği alanında tezli yüksek lisans yapmış olmak. Bu alanda tezsiz yüksek lisans, yalnız 14.03.2016'dan önce kayıt olup 09.11.2018'den önce mezun olanlar için kabul edilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Psikiyatri Hemşireliği"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Psikiyatri Hemşireliği"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Yüksek lisansı tezsiz olanların programa 14.03.2016'dan önce kayıt olmuş ve 09.11.2018'den önce mezun olmuş olması gerekir. Bu kişiler 3 yıl süreyle atanır. Tezli yüksek lisans mezunlarını ilgilendirmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yaşlılık alanında en az 4 yıl çalışma deneyimine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında yaşlılık alanında çalışma"
+        ],
+        "en_az": 1440,
+        "isler": [
+         "egitim",
+         "saglik"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yaşlılık alanındaki 4 yıllık deneyimin yükseköğretim kurumlarında (üniversite, meslek yüksekokulu gibi) geçmiş olması.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yaşlılık alanındaki 4 yıllık deneyimin lisans mezuniyetinden sonra kazanılmış olması.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Lisans mezunu olmak; lisans bölümü için bir sınırlama yazılmamıştır.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026/76",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yükseköğretim Kurulunun kabul ettiği merkezi yabancı dil sınavından en az 50 puan veya eşdeğer sayılan bir sınavdan bunun karşılığı puanı almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 50,
+        "ek": "YÖK tarafından kabul edilen merkezi yabancı dil sınavı veya eşdeğeri"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Bilgisayar Mühendisliği veya Yazılım Mühendisliği alanlarından birinde tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Kurumsal yazılım geliştirme alanında, belgelendirmek şartıyla, en az 1 yıl deneyim sahibi olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Kurumsal yazılım geliştirme"
+        ],
+        "en_az": 360,
+        "isler": [
+         "bilisim"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Kurumsal yazılım geliştirme alanındaki 1 yıllık deneyimin lisans mezuniyetinden sonra kazanılmış olması.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Bilgisayar Mühendisliği veya Yazılım Mühendisliği bölümlerinin birinden lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Bilgisayar Mühendisliği lisans diploması",
+         "Yazılım Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026/77",
+     "sinif": "kontrol"
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-28T21:05:38Z"
 }

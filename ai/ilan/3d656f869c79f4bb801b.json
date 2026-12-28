@@ -4,7 +4,7 @@
  "institution": "EGE ÜNİVERSİTESİ",
  "title": "4 ÖĞRETİM ELEMANI ALACAK",
  "range": "29 Aralık - 13 Ocak",
- "read_at": "2026-12-28T21:05:38Z",
+ "read_at": "2026-12-28T21:18:16Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 4,
@@ -67,7 +67,18 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     8,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
    },
    {
     "no": "27",
@@ -92,7 +103,18 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     12,
+     0,
+     1,
+     2,
+     3,
+     7,
+     9,
+     10,
+     11
+    ]
    },
    {
     "no": "28",
@@ -118,7 +140,19 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     16,
+     0,
+     1,
+     2,
+     3,
+     5,
+     7,
+     13,
+     14,
+     15
+    ]
    },
    {
     "no": "29",
@@ -145,15 +179,522 @@
     "foreign_language_post": false,
     "vocational": true,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     22,
+     0,
+     1,
+     2,
+     7,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
    }
   ],
   "notes": "Kapanış saati belgede yazılı değil. Rows 26-28 için ALES 'Sayısal (Muaf)' ve yabancı dil puanı 50 yazılıdır; muafiyet nedeniyle ALES 70 kabul edilir. Satır 29 için ALES 85 satırda yazılıdır; yabancı dil puanı belirtilmemiştir ve MYO kadrosunda yabancı dil şartı aranmayabilir. Satır 26-28 için uzmanlık nedeniyle doktora seviyesi çıkarıldı. Giriş sınavı saati ve yeri belirtilmemiştir. Sayfa 1'deki başvuru yeri 'kadronun bulunduğu birim' olarak yazılıdır.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-28T21:05:38Z",
+  "read_at": "2026-12-28T21:18:16Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, mahkûmiyet, askerlik ve sağlık şartları gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan (Tıp, Diş Hekimliği, Eczacılık, Veteriner gibi) mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Veterinerlik",
+         "Veteriner Fakültesi",
+         "Veteriner Hekimliği",
+         "Tıp Anabilim Dalı/Tıp Ana Bilim Dalı/Tıp Bilim Dalı/Tıp ABD/Tıp Bölümü/Tıp Lisans/Tıp Yüksek Lisans/Tıp Doktora",
+         "Diş Hekimliği Anabilim Dalı/Diş Hekimliği Ana Bilim Dalı/Diş Hekimliği Bilim Dalı/Diş Hekimliği ABD/Diş Hekimliği Bölümü/Diş Hekimliği Lisans/Diş Hekimliği Yüksek Lisans/Diş Hekimliği Doktora",
+         "Eczacılık Anabilim Dalı/Eczacılık Ana Bilim Dalı/Eczacılık Bilim Dalı/Eczacılık ABD/Eczacılık Bölümü/Eczacılık Lisans/Eczacılık Yüksek Lisans/Eczacılık Doktora",
+         "Veteriner Anabilim Dalı/Veteriner Ana Bilim Dalı/Veteriner Bilim Dalı/Veteriner ABD/Veteriner Bölümü/Veteriner Lisans/Veteriner Yüksek Lisans/Veteriner Doktora",
+         "Veterinerlik Anabilim Dalı/Veterinerlik Ana Bilim Dalı/Veterinerlik Bilim Dalı/Veterinerlik ABD/Veterinerlik Bölümü/Veterinerlik Lisans/Veterinerlik Yüksek Lisans/Veterinerlik Doktora",
+         "Veteriner Hekimliği Anabilim Dalı/Veteriner Hekimliği Ana Bilim Dalı/Veteriner Hekimliği Bilim Dalı/Veteriner Hekimliği ABD/Veteriner Hekimliği Bölümü/Veteriner Hekimliği Lisans/Veteriner Hekimliği Yüksek Lisans/Veteriner Hekimliği Doktora"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten sayısal puan türünde en az 70 almış olmak. Doktora, tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışmakta olanlarda ALES şartı aranmaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "SANATTA_YETERLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puana denk bir puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 50
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tıpta uzmanlık eğitimini tamamlayıp Çocuk Sağlığı ve Hastalıkları uzmanı olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çocuk Sağlığı ve Hastalıkları"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Pediatri",
+         "Pediatri Anabilim Dalı",
+         "Pediatri Anabilim Dalı/Pediatri Ana Bilim Dalı/Pediatri Bilim Dalı/Pediatri ABD/Pediatri Bölümü/Pediatri Lisans/Pediatri Yüksek Lisans/Pediatri Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tıpta uzmanlığın Çocuk Sağlığı ve Hastalıkları alanında yapılmış olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Bebek beslenmesi, büyüme ve gelişme ile ilgili çalışmaları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu istenen belgelerle eksiksiz olarak 29.12.2026 - 13.01.2027 tarihleri arasında kadronun bulunduğu birime şahsen veya posta ile yapmak; postadaki gecikmeler kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 26",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tıpta uzmanlık eğitimini tamamlayıp Nükleer Tıp uzmanı olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Nükleer Tıp"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tıpta uzmanlığın Nükleer Tıp alanında yapılmış olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "PET/BT ve radyonüklid tedavi uygulamaları ile ilgili çalışmaları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 27",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tıpta uzmanlık eğitimini tamamlayıp Çocuk Sağlığı ve Hastalıkları uzmanı olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çocuk Sağlığı ve Hastalıkları",
+         "Pediatrik Romatoloji",
+         "Çocuk Sağlığı ve Hastalıkları Anabilim Dalı/Çocuk Sağlığı ve Hastalıkları Ana Bilim Dalı/Çocuk Sağlığı ve Hastalıkları Bilim Dalı/Çocuk Sağlığı ve Hastalıkları ABD",
+         "Çocuk Sağlığı ve Hastalıkları Bölümü/Çocuk Sağlığı ve Hastalıkları Lisans/Çocuk Sağlığı ve Hastalıkları Yüksek Lisans/Çocuk Sağlığı ve Hastalıkları Doktora",
+         "Pediatrik Romatoloji Anabilim Dalı/Pediatrik Romatoloji Ana Bilim Dalı/Pediatrik Romatoloji Bilim Dalı/Pediatrik Romatoloji ABD/Pediatrik Romatoloji Bölümü/Pediatrik Romatoloji Lisans/Pediatrik Romatoloji Yüksek Lisans/Pediatrik Romatoloji Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çocuk Sağlığı ve Hastalıkları",
+         "Pediatrik Romatoloji",
+         "Pediatri",
+         "Çocuk Sağlığı ve Hastalıkları Anabilim Dalı/Çocuk Sağlığı ve Hastalıkları Ana Bilim Dalı/Çocuk Sağlığı ve Hastalıkları Bilim Dalı/Çocuk Sağlığı ve Hastalıkları ABD",
+         "Çocuk Sağlığı ve Hastalıkları Bölümü/Çocuk Sağlığı ve Hastalıkları Lisans/Çocuk Sağlığı ve Hastalıkları Yüksek Lisans/Çocuk Sağlığı ve Hastalıkları Doktora",
+         "Pediatrik Romatoloji Anabilim Dalı/Pediatrik Romatoloji Ana Bilim Dalı/Pediatrik Romatoloji Bilim Dalı/Pediatrik Romatoloji ABD/Pediatrik Romatoloji Bölümü/Pediatrik Romatoloji Lisans/Pediatrik Romatoloji Yüksek Lisans/Pediatrik Romatoloji Doktora",
+         "Pediatri Anabilim Dalı/Pediatri Ana Bilim Dalı/Pediatri Bilim Dalı/Pediatri ABD/Pediatri Bölümü/Pediatri Lisans/Pediatri Yüksek Lisans/Pediatri Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Pediatrik Romatoloji yandal uzmanı olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Romatolojik hastalıkların immünolojik patogenezi ile ilgili çalışmaları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 28",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puana denk bir puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 85
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Bilgisayar Mühendisliği, Yazılım Mühendisliği ya da Matematik ve Bilgisayar Bilimleri alanlarının birinde tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Matematik ve Bilgisayar Bilimleri",
+         "Bilgisayar Mühendisliği Anabilim Dalı/Bilgisayar Mühendisliği Ana Bilim Dalı/Bilgisayar Mühendisliği Bilim Dalı/Bilgisayar Mühendisliği ABD/Bilgisayar Mühendisliği Bölümü/Bilgisayar Mühendisliği Lisans/Bilgisayar Mühendisliği Yüksek Lisans/Bilgisayar Mühendisliği Doktora",
+         "Yazılım Mühendisliği Anabilim Dalı/Yazılım Mühendisliği Ana Bilim Dalı/Yazılım Mühendisliği Bilim Dalı/Yazılım Mühendisliği ABD/Yazılım Mühendisliği Bölümü/Yazılım Mühendisliği Lisans/Yazılım Mühendisliği Yüksek Lisans/Yazılım Mühendisliği Doktora",
+         "Matematik ve Bilgisayar Bilimleri Anabilim Dalı/Matematik ve Bilgisayar Bilimleri Ana Bilim Dalı/Matematik ve Bilgisayar Bilimleri Bilim Dalı/Matematik ve Bilgisayar Bilimleri ABD",
+         "Matematik ve Bilgisayar Bilimleri Bölümü/Matematik ve Bilgisayar Bilimleri Lisans/Matematik ve Bilgisayar Bilimleri Yüksek Lisans/Matematik ve Bilgisayar Bilimleri Doktora"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Siber güvenlik alanında en az 1 yıl deneyimli olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Siber Güvenlik"
+        ],
+        "en_az": 360,
+        "isler": [
+         "bilisim"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Siber güvenlik alanındaki en az 1 yıllık deneyimin lisans mezuniyetinden sonra kazanılmış olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Bilgisayar Mühendisliği, Yazılım Mühendisliği ya da Matematik ve Bilgisayar Bilimleri Bölümü lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Matematik ve Bilgisayar Bilimleri",
+         "Bilgisayar Mühendisliği Anabilim Dalı/Bilgisayar Mühendisliği Ana Bilim Dalı/Bilgisayar Mühendisliği Bilim Dalı/Bilgisayar Mühendisliği ABD/Bilgisayar Mühendisliği Bölümü/Bilgisayar Mühendisliği Lisans/Bilgisayar Mühendisliği Yüksek Lisans/Bilgisayar Mühendisliği Doktora",
+         "Yazılım Mühendisliği Anabilim Dalı/Yazılım Mühendisliği Ana Bilim Dalı/Yazılım Mühendisliği Bilim Dalı/Yazılım Mühendisliği ABD/Yazılım Mühendisliği Bölümü/Yazılım Mühendisliği Lisans/Yazılım Mühendisliği Yüksek Lisans/Yazılım Mühendisliği Doktora",
+         "Matematik ve Bilgisayar Bilimleri Anabilim Dalı/Matematik ve Bilgisayar Bilimleri Ana Bilim Dalı/Matematik ve Bilgisayar Bilimleri Bilim Dalı/Matematik ve Bilgisayar Bilimleri ABD",
+         "Matematik ve Bilgisayar Bilimleri Bölümü/Matematik ve Bilgisayar Bilimleri Lisans/Matematik ve Bilgisayar Bilimleri Yüksek Lisans/Matematik ve Bilgisayar Bilimleri Doktora"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Matematik ve Bilgisayar Bilimleri",
+         "Bilgisayar Mühendisliği Anabilim Dalı/Bilgisayar Mühendisliği Ana Bilim Dalı/Bilgisayar Mühendisliği Bilim Dalı/Bilgisayar Mühendisliği ABD/Bilgisayar Mühendisliği Bölümü/Bilgisayar Mühendisliği Lisans/Bilgisayar Mühendisliği Yüksek Lisans/Bilgisayar Mühendisliği Doktora",
+         "Yazılım Mühendisliği Anabilim Dalı/Yazılım Mühendisliği Ana Bilim Dalı/Yazılım Mühendisliği Bilim Dalı/Yazılım Mühendisliği ABD/Yazılım Mühendisliği Bölümü/Yazılım Mühendisliği Lisans/Yazılım Mühendisliği Yüksek Lisans/Yazılım Mühendisliği Doktora",
+         "Matematik ve Bilgisayar Bilimleri Anabilim Dalı/Matematik ve Bilgisayar Bilimleri Ana Bilim Dalı/Matematik ve Bilgisayar Bilimleri Bilim Dalı/Matematik ve Bilgisayar Bilimleri ABD",
+         "Matematik ve Bilgisayar Bilimleri Bölümü/Matematik ve Bilgisayar Bilimleri Lisans/Matematik ve Bilgisayar Bilimleri Yüksek Lisans/Matematik ve Bilgisayar Bilimleri Doktora"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Bilgisayar Mühendisliği lisans diploması",
+         "Yazılım Mühendisliği lisans diploması",
+         "Matematik ve Bilgisayar Bilimleri lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 29",
+     "sinif": "kontrol"
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-28T21:05:38Z"
 }

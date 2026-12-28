@@ -1,0 +1,447 @@
+{
+ "imza": "e064e7f32021e890",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-28T21:18:12Z",
+ "maliyet": 0.087,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, mahkûmiyet, askerlik ve sağlık şartları gibi) taşımak.",
+    "kaynak": "657 Sayılı Devlet Memurları Kanunun 48. maddesinde belirtilen şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "En az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan (Tıp, Diş Hekimliği, Eczacılık, Veteriner gibi) mezun olmak.",
+    "kaynak": "en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak şartı aranır.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Tıp Fakültesi",
+         "Diş Hekimliği Fakültesi",
+         "Eczacılık Fakültesi",
+         "Veteriner Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "akademik",
+    "metin": "ALES'ten sayısal puan türünde en az 70 almış olmak. Doktora, tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışmakta olanlarda ALES şartı aranmaz.",
+    "kaynak": "ALES'ten en az 70 ... öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda [...] merkezi sınav şartı aranmaz.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "SANATTA_YETERLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "dil",
+    "metin": "Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puana denk bir puan almış olmak.",
+    "kaynak": "Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 50,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "dil",
+    "metin": "Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puana denk bir puan almış olmak.",
+    "kaynak": "YABANCI DİL PUANI (en az) 85",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlık eğitimini tamamlayıp Çocuk Sağlığı ve Hastalıkları uzmanı olmak.",
+    "kaynak": "Çocuk Sağlığı ve Hastalıkları uzmanı olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlığın Çocuk Sağlığı ve Hastalıkları alanında yapılmış olması gerekir.",
+    "kaynak": "Çocuk Sağlığı ve Hastalıkları uzmanı olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "Bebek beslenmesi, büyüme ve gelişme ile ilgili çalışmaları bulunmak.",
+    "kaynak": "Bebek beslenmesi, büyüme ve gelişme ile ilgili çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlık eğitimini tamamlayıp Nükleer Tıp uzmanı olmak.",
+    "kaynak": "Nükleer Tıp uzmanı olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlığın Nükleer Tıp alanında yapılmış olması gerekir.",
+    "kaynak": "Nükleer Tıp uzmanı olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "PET/BT ve radyonüklid tedavi uygulamaları ile ilgili çalışmaları bulunmak.",
+    "kaynak": "PET/BT ve Radyonüklid tedavi uygulamaları ile ilgili çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "akademik",
+    "metin": "Pediatrik Romatoloji yandal uzmanı olmak.",
+    "kaynak": "Pediatrik Romatoloji yandal uzmanı olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "Romatolojik hastalıkların immünolojik patogenezi ile ilgili çalışmaları bulunmak.",
+    "kaynak": "Romatolojik Hastalıkların İmmünolojik Patogenezi ile ilgili çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar Mühendisliği, Yazılım Mühendisliği ya da Matematik ve Bilgisayar Bilimleri Bölümü lisans mezunu olmak.",
+    "kaynak": "Bilgisayar Mühendisliği, Yazılım Mühendisliği ya da Matematik ve Bilgisayar Bilimleri Bölümü lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Matematik ve Bilgisayar Bilimleri"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Bilgisayar Mühendisliği, Yazılım Mühendisliği ya da Matematik ve Bilgisayar Bilimleri alanlarının birinde tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Bu alanların birinde tezli yüksek lisans yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Matematik ve Bilgisayar Bilimleri"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "deneyim",
+    "metin": "Siber güvenlik alanında en az 1 yıl deneyimli olmak.",
+    "kaynak": "ilgili alanda (Siber Güvenlik) en az 1 yıl deneyimli olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Siber Güvenlik"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "bilisim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "deneyim",
+    "metin": "Siber güvenlik alanındaki en az 1 yıllık deneyimin lisans mezuniyetinden sonra kazanılmış olması gerekir.",
+    "kaynak": "Lisans sonrası olmak kaydı ile ilgili alanda (Siber Güvenlik) en az 1 yıl deneyimli olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "ozel",
+    "metin": "Başvuruyu istenen belgelerle eksiksiz olarak 29.12.2026 - 13.01.2027 tarihleri arasında kadronun bulunduğu birime şahsen veya posta ile yapmak; postadaki gecikmeler kabul edilmez.",
+    "kaynak": "İlanda belirtilen süre içinde yapılmayan başvurular ve eksik belgeli başvurular değerlendirmeye alınmayacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     18
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     9,
+     10,
+     11,
+     18
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     12,
+     13,
+     18
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede bölüm bilgisi yoktu; 29 no'lu kadronun bölümleri belgeden yazıldı. 26, 27 ve 28 no'lu kadrolarda tabloda ALES için \"Sayısal (Muaf)\" yazıyor; tıpta uzmanlar ALES'ten muaftır. 29 no'lu kadroda tablo en az 85 yabancı dil puanı istiyor; muafiyet bölümünde ise meslek yüksekokullarının bazı kadrolarında dil şartı aranmadığı yazıyor. Tablodaki 85 esas alındı, hangi dilin istendiği belirtilmemiş. ALES muafiyetindeki eczacılıkta ve veteriner hekimlikte uzmanlık ölçülerle ifade edilemediği için yalnız metinde yazıldı. Uzmanlık alanı ve yandal ölçülerle karşılaştırılamadığı için kontrol olarak yazıldı."
+ }
+}

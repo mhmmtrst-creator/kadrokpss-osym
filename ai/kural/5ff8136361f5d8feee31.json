@@ -1,0 +1,416 @@
+{
+ "imza": "e82f693f82ac0a5c",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-28T21:18:12Z",
+ "maliyet": 0.0817,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirtilen suçlardan mahkûm olmamak gibi) taşımak.",
+    "kaynak": "657 sayılı Kanunun 48’inci maddesinde belirtilen şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ozel",
+    "metin": "Görevini devamlı yapmasına engel bir sağlık durumu bulunmamak; üniversite dışından başvuranlardan atanmaya hak kazananlar bunu sağlık kurulu raporuyla belgeler.",
+    "kaynak": "görevini devamlı yapmasına engel bir durumu olmadığını bildirir Sağlık Kurulu Raporu",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "Diploması yabancı bir ülkeden alınmışsa denkliği onaylanmış olmak.",
+    "kaynak": "Yabancı ülkelerden alınan diplomaların denkliğinin onaylanmış olması gerekir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "dil",
+    "metin": "Yükseköğretim Kurulunun kabul ettiği merkezi yabancı dil sınavından veya eşdeğerliği kabul edilen bir sınavdan en az 50 puan almış olmak.",
+    "kaynak": "YABANCI DİL SINAV PUANI 50",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 50,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "akademik",
+    "metin": "Türkçe Eğitimi alanında doktora yapmış olmak.",
+    "kaynak": "Türkçe Eğitimi alanında doktora yapmış olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Türkçe Eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretimde en az 2 yıl çalışma deneyimine sahip olmak.",
+    "kaynak": "Yükseköğretimde en az 2 yıl çalışma deneyimine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretimde çalışma"
+        ],
+        "en_az": 720,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "deneyim",
+    "metin": "En az 2 yıllık çalışma deneyiminin yükseköğretimde ve lisans öğreniminden sonra kazanılmış olması gerekir.",
+    "kaynak": "lisans öğrenimi sonrası Yükseköğretimde en az 2 yıl çalışma deneyimine sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "belge",
+    "metin": "Yabancılara Türkçe Öğretimi Sertifikasına sahip olmak.",
+    "kaynak": "Yabancılara Türkçe Öğretimi Sertifikasına sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Yabancılara Türkçe Öğretimi Sertifikası"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlığını almış olmak.",
+    "kaynak": "İlgili alanda uzmanlığını almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlığın kadronun ilgili alanı olan Dermatoloji (deri ve zührevi hastalıkları) dalında alınmış olması gerekir.",
+    "kaynak": "DERMATOLOJİ ANA BİLİM DALI; İlgili alanda uzmanlığını almış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "Anatomi alanında tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Tıpta Anatomi yüksek lisansı yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Anatomi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "akademik",
+    "metin": "Anatomi yüksek lisansının tıp alanında yapılmış olması gerekir (örneğin veterinerlik anatomisi değil).",
+    "kaynak": "Tıpta Anatomi yüksek lisansı yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "ALES'ten sayısal puan türünde en az 70 puan almış olmak veya ALES muafiyetinden yararlanabilmek (doktora, sanatta yeterlik, tıpta ya da diş hekimliğinde uzmanlık eğitimini tamamlamış olmak veya öğretim elemanı olarak çalışmış ya da çalışıyor olmak).",
+    "kaynak": "SAY/70; Merkezi sınav (ALES) muafiyetinden yararlanmayı talep edenlerin ... ALES puanı 70 (yetmiş) olarak kabul edilir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar Mühendisliği lisans mezunu olmak.",
+    "kaynak": "Bilgisayar Mühendisliği lisans mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Bilgisayar Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Bilgisayar Mühendisliği programında tezli yüksek lisans yapıyor olmak.",
+    "kaynak": "Bilgisayar Mühendisliği Programında tezli yüksek lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     9,
+     10
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     13,
+     14,
+     15
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro listesi belgeyle uyumlu; listede bölüm bilgisi yoktu, 2026/8 için belgeden yazıldı. 2026/5 ve 2026/6'da ALES 'MUAF' olduğundan ALES şartı yazılmadı. ALES muafiyetinin kimleri kapsadığı ilanda açıklanmıyor; yönetmelikteki olağan muafiyet esas alındı. 2026/7'de yüksek lisansın tezli olması ilanda yazmıyor, yönetmelik gereği tezli kabul edildi. 2026/5'te 'yükseköğretimde çalışma'nın yalnız öğretim görevini mi, idari görevi de mi kapsadığı açık değil."
+ }
+}
