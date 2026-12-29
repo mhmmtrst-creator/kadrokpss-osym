@@ -1,0 +1,834 @@
+{
+ "imza": "3ee4b9210594c53a",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-29T05:54:07Z",
+ "maliyet": 0.1356,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "Devlet memurluğuna girişteki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, mahkûmiyeti bulunmamak gibi) ve Yükseköğretim Kanunu'nun öğretim üyeliği için aradığı şartları taşımak.",
+    "kaynak": "2547 sayılı Yükseköğretim Kanunu’nun ilgili maddeleri, 657 sayılı Devlet Memurları Kanunu’nun 48. maddesindeki genel şartları",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "Boğaziçi Üniversitesi'nin kendi öğretim üyeliğine atanma ve yükseltilme esaslarını karşılamak.",
+    "kaynak": "Boğaziçi Üniversitesi Öğretim Üyeliğine Atanma ve Yükseltilme Esasları uyarınca",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "dil",
+    "metin": "Boğaziçi Üniversitesi öğretim üyesi kadrolarına ilk kez başvuranlar, yabancı dilde öğretim yönetmeliğinin (8. madde, 7. fıkra) öğretim elemanlarından istediği yabancı dil şartlarından en az birini sağladığını belgelemelidir.",
+    "kaynak": "ilk başvurularda yabancı dil koşuluna ilişkin olarak ... 8. maddesinin 7. fıkrasında belirtilen şartlardan en az birinin sağlandığına dair belgenin ibraz edilmesi gerekmektedir",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "akademik",
+    "metin": "Doktora derecesini Makine Mühendisliği alanında almış olmak.",
+    "kaynak": "Doktora derecesini Makine Mühendisliği alanında",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Makine Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "akademik",
+    "metin": "Doktora derecesini Kimya Mühendisliği alanında almış olmak.",
+    "kaynak": "Doktora derecesini Kimya Mühendisliği alanında",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kimya Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "Doktora derecesini İnşaat Mühendisliği alanında almış olmak.",
+    "kaynak": "Doktora derecesini İnşaat Mühendisliği alanında",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İnşaat Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "Doktora derecesine sahip olmak.",
+    "kaynak": "Doktora derecesini ... ile ilgili bir alanda ... almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "Doktora derecesini Eğitim Bilimleri ile ilgili bir alanda almış olmak.",
+    "kaynak": "Doktora derecesini Eğitim Bilimleri ile ilgili bir alanda",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "Doktora derecesini Sosyoloji ile ilgili bir alanda almış olmak.",
+    "kaynak": "Doktora derecesini Sosyoloji ile ilgili bir alanda",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "akademik",
+    "metin": "Doktora derecesini İktisat alanında almış olmak.",
+    "kaynak": "Doktora derecesini İktisat alanında",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İktisat"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "Doktora derecesini Finans ile ilgili bir alanda almış olmak.",
+    "kaynak": "Doktora derecesini Finans ile ilgili bir alanda",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "akademik",
+    "metin": "Doktora derecesini Hukuk alanında almış olmak.",
+    "kaynak": "Doktora derecesini Hukuk alanında",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Hukuk"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "Doktora derecesini Kimya alanında almış olmak.",
+    "kaynak": "Doktora derecesini Kimya alanında",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kimya"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "akademik",
+    "metin": "Doktora derecesini Fizik, Astrofizik veya Astronomi alanlarından birinde almış olmak.",
+    "kaynak": "Doktora derecesini Fizik, Astrofizik veya Astronomi alanlarından birinde",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Fizik",
+         "Astrofizik",
+         "Astronomi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Doktorayı 2026 yılı QS, THE veya USNews dünya üniversiteleri sıralamasında Mühendislik alanında ilk 100'de yer alan bir üniversiteden almış olmak veya böyle bir üniversitede en az 3 yıl doktora sonrası araştırma yapmış olmak.",
+    "kaynak": "Mühendislik alanında ilk 100’de yer alan bir üniversiteden almış olmak veya bu nitelikteki bir üniversitede en az üç sene doktora sonrası araştırma yapmış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "akademik",
+    "metin": "Doktorayı 2026 yılı QS, THE veya USNews dünya üniversiteleri sıralamalarında eğitim alanında ilk 100'de yer alan bir üniversiteden almış olmak veya böyle bir üniversitede en az 3 yıl doktora sonrası araştırma yapmış olmak.",
+    "kaynak": "eğitim alanında ilk 100’de yer alan bir üniversiteden almış olmak veya bu nitelikteki bir üniversitede en az üç sene doktora sonrası araştırma yapmış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "akademik",
+    "metin": "Doktorayı 2026 yılı QS, THE veya USNews dünya üniversiteleri sıralamasında Sosyal Bilimler alanında ilk 100'de yer alan bir üniversiteden almış olmak veya böyle bir üniversitede en az 3 yıl doktora sonrası araştırma yapmış olmak.",
+    "kaynak": "Sosyal Bilimler alanında ilk 100’de yer alan bir üniversiteden almış olmak veya bu nitelikteki bir üniversitede en az üç sene doktora sonrası araştırma yapmış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "Doktorayı 2026 yılı QS, THE veya USNews dünya üniversiteleri sıralamasında Sosyal Bilimler alanında ilk 250'de yer alan bir üniversiteden almış olmak veya böyle bir üniversitede en az 3 yıl doktora sonrası araştırma yapmış olmak.",
+    "kaynak": "Sosyal Bilimler alanında ilk 250’de yer alan bir üniversiteden almış olmak veya bu nitelikteki bir üniversitede en az üç sene doktora sonrası araştırma yapmış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "akademik",
+    "metin": "Doktorayı 2026 yılı QS, THE veya USNews dünya üniversiteleri sıralamasında finans alanında ilk 250'de yer alan bir üniversiteden almış olmak veya böyle bir üniversitede en az 3 yıl doktora sonrası araştırma yapmış olmak.",
+    "kaynak": "finans alanında ilk 250’de yer alan bir üniversiteden almış olmak veya bu nitelikteki bir üniversitede en az üç sene doktora sonrası araştırma yapmış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "akademik",
+    "metin": "Doktorayı 2026 yılı QS, THE veya USNews dünya üniversiteleri sıralamasında Hukuk alanında ilk 100'de yer alan bir üniversiteden almış olmak veya böyle bir üniversitede en az 3 yıl doktora sonrası araştırma yapmış olmak.",
+    "kaynak": "Hukuk alanında ilk 100’de yer alan bir üniversiteden almış olmak veya bu nitelikteki bir üniversitede en az üç sene doktora sonrası araştırma yapmış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 21,
+    "baslik": "akademik",
+    "metin": "Doktorayı 2026 yılı QS, THE veya USNews dünya üniversiteleri sıralamasında Kimya alanında ilk 100'de yer alan bir üniversiteden almış olmak veya böyle bir üniversitede en az 3 yıl doktora sonrası araştırma yapmış olmak.",
+    "kaynak": "Kimya alanında ilk 100’de yer alan bir üniversiteden almış olmak veya bu nitelikteki bir üniversitede en az üç sene doktora sonrası araştırma yapmış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 22,
+    "baslik": "akademik",
+    "metin": "Doktorayı 2026 yılı QS, THE veya USNews dünya üniversiteleri sıralamasında Fizik alanında ilk 100'de yer alan bir üniversiteden almış olmak veya böyle bir üniversitede en az 3 yıl doktora sonrası araştırma yapmış olmak.",
+    "kaynak": "Fizik alanında ilk 100’de yer alan bir üniversiteden almış olmak veya bu nitelikteki bir üniversitede en az üç sene doktora sonrası araştırma yapmış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 23,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Eğitimde Ölçme ve Değerlendirme alanında almış olmak.",
+    "kaynak": "doçentlik ünvanını Eğitimde Ölçme ve Değerlendirme alanında almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Eğitimde Ölçme ve Değerlendirme"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Yabancı Dil Eğitimi (İngilizce) alanında almış olmak.",
+    "kaynak": "doçentlik ünvanını Yabancı Dil Eğitimi (İngilizce) alanında almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Yabancı Dil Eğitimi (İngilizce)"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Sosyal ve Kültürel Antropoloji alanında almış olmak.",
+    "kaynak": "doçentlik ünvanını Sosyal ve Kültürel Antropoloji alanında almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Sosyal ve Kültürel Antropoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını İktisat Tarihi alanında almış olmak.",
+    "kaynak": "doçentlik ünvanını İktisat Tarihi alanında almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İktisat Tarihi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Finans alanında almış olmak.",
+    "kaynak": "doçentlik ünvanını Finans alanında almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Finans"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "akademik",
+    "metin": "SCIE tarafından taranan Q1 kategorisindeki dergilerde ileri imalat, makine öğrenmesi, hesaplamalı mekanik alanlarında yayını olmak.",
+    "kaynak": "SCIE tarafından taranan Q1 kategorisindeki dergilerde ileri imalat, makine öğrenmesi, hesaplamalı mekanik alanlarında yayını olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 29,
+    "baslik": "akademik",
+    "metin": "SCIE tarafından taranan Q1 kategorisindeki dergilerde kimyasal reaksiyon mühendisliği alanında yayını olmak.",
+    "kaynak": "SCIE tarafından taranan Q1 kategorisindeki dergilerde kimyasal reaksiyon mühendisliği alanında yayını olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 30,
+    "baslik": "akademik",
+    "metin": "SCIE tarafından taranan Q1 kategorisindeki dergilerde geosentetikler, dayanma yapıları ve mühendislik optimizasyonu alanlarında yayını olmak.",
+    "kaynak": "SCIE tarafından taranan Q1 kategorisindeki dergilerde geosentetikler, dayanma yapıları ve mühendislik optimizasyonu alanlarında yayını olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 31,
+    "baslik": "akademik",
+    "metin": "SSCI tarafından taranan Q1 kategorisindeki dergilerde adaptasyon, ölçme değişmezliği ve geniş ölçekli uluslararası sınavlar alanlarında yayınları olmak.",
+    "kaynak": "SSCI tarafından taranan Q1 kategorisindeki dergilerde adaptasyon, ölçme değişmezliği ve geniş ölçekli uluslararası sınavlar alanlarında yayınları olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 32,
+    "baslik": "akademik",
+    "metin": "SSCI tarafından taranan Q1 kategorisindeki dergilerde ikinci dilde yazma, akademik okuryazarlık, akademik yazma ve söylem ve dil öğretmeni eğitiminde geri bildirim süreçleri konularında yayınları olmak.",
+    "kaynak": "ikinci dilde yazma, akademik okuryazarlık, akademik yazma ve söylem ve dil öğretmeni eğitiminde geri bildirim süreçleri konularında yayınları olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 33,
+    "baslik": "akademik",
+    "metin": "SSCI tarafından taranan Q1 kategorisindeki dergilerde politik ve tarihsel antropoloji alanlarında yayını olmak.",
+    "kaynak": "SSCI tarafından taranan Q1 kategorisindeki dergilerde politik ve tarihsel antropoloji alanlarında yayını olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 34,
+    "baslik": "akademik",
+    "metin": "SSCI tarafından taranan Q1 kategorisindeki dergilerde iktisat tarihi ve politik iktisat alanlarında yayını olmak.",
+    "kaynak": "SSCI tarafından taranan Q1 kategorisindeki dergilerde iktisat tarihi ve politik iktisat alanlarında yayını olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 35,
+    "baslik": "akademik",
+    "metin": "SSCI tarafından taranan Q1 kategorisindeki dergilerde sayısal finans ve makine öğrenmesi alanlarında yayını olmak.",
+    "kaynak": "SSCI tarafından taranan Q1 kategorisindeki dergilerde sayısal finans ve makine öğrenmesi alanlarında yayını olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 36,
+    "baslik": "akademik",
+    "metin": "SSCI tarafından taranan dergilerde karşılaştırmalı hukuk alanında yayını olmak.",
+    "kaynak": "SSCI tarafından taranan dergilerde karşılaştırmalı hukuk alanında yayını olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 37,
+    "baslik": "akademik",
+    "metin": "SCIE tarafından taranan Q1 kategorisindeki dergilerde polimerik nanoparçacıklar ve polimer katlanmaları alanlarında yayını olmak.",
+    "kaynak": "SCIE tarafından taranan Q1 kategorisindeki dergilerde polimerik nanoparçacıklar ve polimer katlanmaları alanlarında yayını olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 38,
+    "baslik": "akademik",
+    "metin": "SCIE tarafından taranan Q1 kategorisindeki dergilerde organik sentez ve supramoleküler kimya alanlarında yayını olmak.",
+    "kaynak": "SCIE tarafından taranan Q1 kategorisindeki dergilerde organik sentez ve supramoleküler kimya alanlarında yayını olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 39,
+    "baslik": "akademik",
+    "metin": "SCIE tarafından taranan Q1 kategorisindeki dergilerde gama ışını astrofiziği alanında yayını olmak.",
+    "kaynak": "SCIE tarafından taranan Q1 kategorisindeki dergilerde gama ışını astrofiziği alanında yayını olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     15,
+     28
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     15,
+     29
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     6,
+     15,
+     30
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     16,
+     23,
+     31
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     16,
+     24,
+     32
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     7,
+     9,
+     17,
+     25,
+     33
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     10,
+     18,
+     26,
+     34
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     2,
+     3,
+     7,
+     11,
+     19,
+     27,
+     35
+    ]
+   },
+   {
+    "no": 8,
+    "sartlar": [
+     1,
+     2,
+     3,
+     12,
+     20,
+     36
+    ]
+   },
+   {
+    "no": 9,
+    "sartlar": [
+     1,
+     2,
+     3,
+     13,
+     21,
+     37
+    ]
+   },
+   {
+    "no": 10,
+    "sartlar": [
+     1,
+     2,
+     3,
+     13,
+     21,
+     38
+    ]
+   },
+   {
+    "no": 11,
+    "sartlar": [
+     1,
+     2,
+     3,
+     14,
+     22,
+     39
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Liste belgeyle uyumlu: 12 kadro, eksik yok. Belge lisans bölümü, KPSS, ALES, yaş şartı yazmıyor. Yabancı dil şartının ayrıntısı (puan, dil) belgede yok, yalnızca yönetmeliğin 8/7 fıkrasına atıf var; bu yüzden kontrol yazıldı. 'Doktorayı ... alanında ve ilk 100/250 üniversiteden almış olmak veya ... doktora sonrası araştırma' cümlesinde doktora alanının her iki yolda da arandığı kabul edildi; ifade bu noktada tam açık değil. (d), (e), (f), (h) kadrolarında doktora alanı 'ile ilgili bir alan' diye geçtiği için alan kontrol yazıldı, yalnızca doktora derecesi karşılaştırılıyor. (ı) kadrosunda 'Hukuk alanı' Özel Hukuk, Kamu Hukuku gibi hukuk doktoralarını da kapsar görünüyor. (ı) kadrosunda yayın için Q1 şartı yok. Profesör kadroları için 2547 sayılı Kanun'daki doçentlik sonrası süre şartı belgede açıkça yazmıyor; adayın ayrıca bakması gerekir."
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "schema": 2,
+ "id": "e1fa40466fd4a7b0f4c1",
+ "institution": "GEBZE TEKNİK ÜNİVERSİTESİ",
+ "title": "(28.12.2026 TARİH VE 33474 SAYILI RESMİ GAZETEDE YAYIMLANAN İLANDA DÜZELTME İLANI",
+ "range": "29 Aralık - 20 Ocak",
+ "read_at": "2026-12-29T05:54:21Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": 1,
+  "academic": true,
+  "kpss_year": null,
+  "apply_start": null,
+  "apply_end": "2027-01-20",
+  "apply_end_hour": null,
+  "positions": [
+   {
+    "code": "20261230",
+    "title": "ARAŞTIRMA GÖREVLİSİ (ÇEVRE MÜHENDİSLİĞİ TEMEL BİLİMLERİ)",
+    "place": "Mühendislik Fakültesi - Çevre Mühendisliği",
+    "count": 1,
+    "places": [],
+    "education": [
+     "LISANS"
+    ],
+    "kpss_types": [],
+    "department_kpss": [],
+    "min_score": null,
+    "departments": [
+     "Çevre Mühendisliği"
+    ],
+    "any_department": false,
+    "gender": null,
+    "age_years": null,
+    "age_rule": null,
+    "license_classes": [],
+    "other_conditions": [
+     "Çevre Mühendisliği lisans mezunu olmak",
+     "Çevre Mühendisliği alanında lisansüstü öğrencisi olmak",
+     "ALES puanı en az 70 olmalıdır",
+     "Yabancı dil (DİL) puanı en az 65 olmalıdır",
+     "Kadro derecesi: 7"
+    ],
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "general_conditions": [],
+  "notes": "Bu bir düzeltme ilanıdır (28.12.2026 tarih ve 33474 sayılı Resmi Gazete'deki ilan için). Duyuru başlama tarihi Resmi Gazete'de yayımlandığı tarihtir, belirli bir tarih verilmemiştir. Son başvuru 20.01.2027 mesai bitimine kadar, saat belirtilmemiştir. Ön değerlendirme sonuçları 27.01.2027, giriş sınavı 03.02.2027, sonuç ilanı 10.02.2027. Başvuru şahsen veya posta ile ilgili birimlere yapılır. ALES 70 ve DİL 65 değerleri tablodan alınmıştır; sütun başlıklarına göre yorumlanmıştır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "akademik",
+     "metin": "Çevre Mühendisliği alanında lisansüstü öğrencisi (tezli yüksek lisans veya doktora) olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çevre Mühendisliği"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çevre Mühendisliği"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "en_az": 70
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yabancı dil sınavından en az 65 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 65
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Çevre Mühendisliği lisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Çevre Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "okuyucu_read_at": "2026-12-29T05:46:28Z"
+}
