@@ -6,6 +6,7 @@ const admin = require("firebase-admin");
 const osym = require("./osym");
 const ilan = require("./ilan");
 const maclist = require("./macliste");
+const ayar = require("./ayar");
 
 if (!admin.apps.length) admin.initializeApp();
 
@@ -48,7 +49,28 @@ async function send(n) {
   }
 }
 
-async function run(log = console.log) {
+/**
+ * Bir çalışma: ÖSYM duyuruları, sonra Kamu İlan. İkisi birbirinden bağımsız: ÖSYM okunamayınca ilanlara hiç bakılmıyordu
+ * (2026-12-29'a kadar); şimdi yine bakılır, hata en sonda bildirilir. Ayar dosyası (runSettings) ayrı bir iştir
+ * (osym.yml › ayar): beş buçuk dakikalık beklemesi bu haberleri geciktirmez.
+ */
+async function run(log = console.log, clock = () => new Date()) {
+  let failed = null;
+  try {
+    await runOsym(log);
+  } catch (e) {
+    failed = e;
+    log("ÖSYM okunamadı:", e.message || e);
+  }
+  try {
+    await runListings(log, clock());
+  } catch (e) {
+    log("Kamu İlan okunamadı:", e.message || e);
+  }
+  if (failed) throw failed;
+}
+
+async function runOsym(log) {
   const today = istanbulDay();
   const notices = (await read(today)).filter((n) => n.kind && n.exams.length);
   const ref = admin.firestore().doc("server/osymWatch");
@@ -69,11 +91,52 @@ async function run(log = console.log) {
   const keep = [...current, ...older.slice(-Math.max(0, 1500 - current.size))];
   await ref.set({ seen: keep, at: admin.firestore.FieldValue.serverTimestamp() });
   log(`${notices.length} ilgili duyuru okundu, ${sent} yeni bildirim.`);
-  // Kamu İlan bölümü ÖSYM'den bağımsız: biri okunamazsa öbürü yine çalışır.
+}
+
+/**
+ * Önce hatırlar ([next]), sonra "ilanlar" konusundaki telefonları uyandırır. Sıra önemli: kayıt yazılamıyorsa (Firestore
+ * kotası, 2026-11-19) kimse uyandırılmaz; tersi olsaydı her çalışma aynı şeyi yeni sanıp telefonları yeniden uyandırırdı.
+ * Haber gitmezse eski kayıt ([snap]) geri konur, sonraki çalışma yeniden dener.
+ */
+async function rememberThenWake(ref, snap, next, count, log) {
+  await ref.set({ ...next, at: admin.firestore.FieldValue.serverTimestamp() });
   try {
-    await runListings(log);
+    await admin.messaging().send(ilan.message(count));
   } catch (e) {
-    log("Kamu İlan okunamadı:", e.message || e);
+    await (snap.exists ? ref.set(snap.data()) : ref.delete()).catch((x) => log("Eski kayıt geri konamadı:", x.message || x));
+    throw e;
+  }
+}
+
+/**
+ * Ayar dosyası (app-config.json) değiştiyse "ilanlar" konusundaki telefonlara "şimdi kontrol et" der (ayar.js). Metni
+ * olmayan aynı uyandırmadır (ilan.message): telefon dosyayı kendisi okur, yeni kılavuzu kendisi bildirir. Gece (23–07)
+ * gönderilmez, sabahki ilk çalışmaya kalır. Dosyanın eski kopyası dağıtım sunucusunda beş dakika kalabildiği için o
+ * kadar beklenir, sonra saate ve kayda yeniden bakılır. Uyanınca Android 1.5.0 dosyayı ancak 3 saatten eskiyse okur,
+ * iPhone 1.1.7 hiç okumaz; sonraki sürümler her uyandırmada okur ("şimdi oku").
+ */
+async function runSettings(log = console.log, clock = () => new Date(), wait = (ms) => new Promise((r) => setTimeout(r, ms))) {
+  const key = ayar.key(__dirname);
+  const ref = admin.firestore().doc("server/ayarWatch");
+  const look = async () => {
+    const snap = await ref.get();
+    return { snap, what: ayar.plan(snap.exists ? snap.get("key") : null, key, ilan.quiet(clock())) };
+  };
+  let { snap, what } = await look();
+  if (what === "uyandir") {
+    await wait(ayar.CDN_MS);
+    ({ snap, what } = await look());
+  }
+  if (what === "yok") {
+    log("Ayar dosyası: değişiklik yok.");
+  } else if (what === "gece") {
+    log("Ayar dosyası değişti; gece, telefonlara sabah haber verilecek.");
+  } else if (what === "ilk") {
+    await ref.set({ key, at: admin.firestore.FieldValue.serverTimestamp() });
+    log("Ayar dosyası ilk kez görüldü, hatırlandı.");
+  } else {
+    await rememberThenWake(ref, snap, { key }, 1, log);
+    log("Ayar dosyası değişti, telefonlar uyandırıldı.");
   }
 }
 
@@ -101,13 +164,14 @@ async function runListings(log = console.log, now = new Date()) {
     log(`Kamu İlan (${source}): ${fresh.length} yeni ilan; gece, sabah bildirilecek.`);
     return;
   }
+  const next = { seen: ilan.remembered(rows, seen) };
   if (fresh.length) {
-    await admin.messaging().send(ilan.message(fresh.length));
+    await rememberThenWake(ref, snap, next, fresh.length, log);
     log(`Kamu İlan (${source}): ${fresh.length} yeni ilan, telefonlar uyandırıldı:`, fresh.slice(0, 3).map((r) => r.kurum).join("; "));
   } else {
+    await ref.set({ ...next, at: admin.firestore.FieldValue.serverTimestamp() });
     log(`Kamu İlan (${source}): ${rows.length} ilan, yeni yok${first ? " (ilk çalışma)" : ""}.`);
   }
-  await ref.set({ seen: ilan.remembered(rows, seen), at: admin.firestore.FieldValue.serverTimestamp() });
 }
 
-module.exports = { run, runListings };
+module.exports = { run, runListings, runSettings };

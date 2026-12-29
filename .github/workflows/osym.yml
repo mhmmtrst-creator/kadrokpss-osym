@@ -16,20 +16,23 @@ on:
       # çalışmasını beklemesin (2026-11-30: 8 ilan 07.00'den sonra hâlâ bekliyordu).
       - "ai/sabah.txt"
       - "ai/durum.json"
+      # Yeni ÖSYM kılavuzu ya da uzaktan anahtar: telefonlara birkaç dakika içinde "şimdi kontrol et" denir (ayar.js).
+      - "app-config.json"
+      - "ayar.js"
       - "watch.js"
       - "ilan.js"
       - "macliste.js"
       - ".github/workflows/osym.yml"
 
-concurrency:
-  group: osym
-  cancel-in-progress: false
-
 permissions:
   contents: write
 
+# İki iş, iki ayrı sıra: ayar dosyasının beş buçuk dakikalık beklemesi ÖSYM ve ilan haberlerini geciktirmez.
 jobs:
   watch:
+    concurrency:
+      group: osym
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 4
     steps:
@@ -55,3 +58,33 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add canli.txt
           git commit -m "Canlı tut" && git push || true
+
+  # app-config.json değiştiyse telefonlara "şimdi kontrol et" denir (ayar.js, watch.js runSettings). Her çalışmada bakılır:
+  # gece yapılan değişiklik sabahki ilk çalışmaya kalır.
+  ayar:
+    concurrency:
+      group: ayar
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    # Değişiklik varsa 5,5 dakika beklenir (ayar.js CDN_MS).
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          # Eski bir çalışma yeniden başlatılsa da dosyanın bugünkü hâline bakılır.
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --omit=dev --no-audit --no-fund
+      - name: Firebase anahtarı
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+        run: printf '%s' "$FIREBASE_SA" > "$RUNNER_TEMP/sa.json"
+      - name: Ayar dosyası değiştiyse telefonlara haber ver
+        env:
+          GOOGLE_APPLICATION_CREDENTIALS: ${{ runner.temp }}/sa.json
+        run: node -e 'require("./watch").runSettings().catch((e) => { console.error(e); process.exit(1); })'
