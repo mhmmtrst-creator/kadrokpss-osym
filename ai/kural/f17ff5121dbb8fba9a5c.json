@@ -1,0 +1,2947 @@
+{
+ "imza": "556a322ea82f097b",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-29T05:23:24Z",
+ "maliyet": 0.4181,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesindeki genel şartları (vatandaşlık, kamu haklarından mahrum olmamak, mahkûmiyet bulunmaması gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde belirtilen şartları taşımaları gerekmektedir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "Muş Alparslan Üniversitesi Öğretim Üyesi Kadrolarına Yükseltilme ve Atanma Yönergesi'ndeki kriterleri sağlamak ve yönergedeki puan tablosunu doldurup dosyaya eklemek.",
+    "kaynak": "Muş Alparslan Üniversitesi Öğretim Üyesi Kadrolarına Yükseltilme ve Atanma Yönergesinde belirtilen kriterleri sağlamış olmak koşuluyla öğretim üyesi alınacaktır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 29.12.2026 - 12.01.2027 tarihleri arasında, istenen belgelerle birlikte şahsen yapmak.",
+    "kaynak": "Süresi içinde yapılmayan başvurular dikkate alınmayacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "ozel",
+    "metin": "Yalnızca bir kadroya başvurmak; birden fazla kadroya başvuranların bütün başvuruları geçersiz sayılır.",
+    "kaynak": "Bir aday birden fazla kadroya başvuramaz; başvurması durumunda tüm başvuruları geçersiz sayılır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "ogrenim",
+    "metin": "Diplomasını yabancı ülkeden alanların, denkliğinin Üniversitelerarası Kurul tarafından onaylandığını gösteren belgeye sahip olması.",
+    "kaynak": "Yabancı ülkelerden alınan diplomaların Üniversitelerarası Kurul tarafından denkliklerinin onaylandığına dair belgelerin müracaat dosyasına eklenmesi gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "dil",
+    "metin": "Başvuru dosyasında yabancı dil belgesi sunmak; ilanda bu kadro için en az puan belirtilmemiştir.",
+    "kaynak": "Yabancı Dil Belgesi, Nüfus Cüzdanı Fotokopisi, Özgeçmiş",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "deneyim",
+    "metin": "Doçentlik unvanını aldıktan sonra en az beş yıl, başvurulan profesörlük kadrosuyla ilgili bilim alanında çalışmış olmak ve bunu belgelendirmek.",
+    "kaynak": "doçentlik unvanını aldıktan sonra en az beş yıl, açık bulunan profesörlük kadrosu ile ilgili bilim alanında çalışmış olduklarını belgelendirmeleri gerekmektedir",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "Başvurulan kadronun unvanından daha yüksek bir unvana sahip olmamak: profesörler doçent ve doktor öğretim üyesi kadrolarına, doçentler doktor öğretim üyesi kadrolarına başvuramaz.",
+    "kaynak": "Profesör ve doçent unvanına sahip öğretim üyeleri sahip olduğu unvanlardan daha alt unvanlı kadrolara başvuramazlar.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "Doktorasını Eğitim Psikolojisi alanında yapmış olmak.",
+    "kaynak": "Doktora ve doçentlik unvanını Eğitim Psikolojisi alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Eğitim Psikolojisi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Eğitim Psikolojisi alanında almış olmak.",
+    "kaynak": "Doktora ve doçentlik unvanını Eğitim Psikolojisi alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Eğitim Psikolojisi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Eğitim Yönetimi alanında almış olmak.",
+    "kaynak": "Doçentlik unvanını Eğitim Yönetimi alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Eğitim Yönetimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Sığınmacılara yönelik önyargı ve çevresel değerler konularında bilimsel çalışmaları bulunmak.",
+    "kaynak": "Sığınmacılara yönelik önyargı ve çevresel değerler konularında bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Sosyal Bilgiler Eğitimi alanında almış olmak.",
+    "kaynak": "Doçentlik unvanını Sosyal Bilgiler Eğitimi alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Sosyal Bilgiler Eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "Gagne'nin Öğretim Etkinlikleri Modeli ve P4C Modeli ile ilgili bilimsel çalışmaları bulunmak.",
+    "kaynak": "Gagne’nin Öğretim Etkinlikleri Modeli ve P4C Modeli ile ilgili bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Fiziki Coğrafya alanında doktora yapmış olmak.",
+    "kaynak": "Fiziki coğrafya alanında doktora yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Fiziki Coğrafya"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "Göl kıyı morfolojisi ve yeryüzü şekillerinin ülkeler arası ticarete etkisi konularında bilimsel çalışmaları bulunmak.",
+    "kaynak": "Göl kıyı morfolojisi ve yeryüzü şekillerinin ülkeler arası ticarete etkisi konularında bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Türkçe Eğitimi alanında almış olmak.",
+    "kaynak": "Doçentlik unvanını Türkçe Eğitimi alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Türkçe Eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "ozel",
+    "metin": "Yabancılara Türkçe öğretimi ve yurt dışında Türkçe öğretimi konularında bilimsel çalışması bulunmak.",
+    "kaynak": "Yabancılara Türkçe öğretimi ve yurt dışında Türkçe öğretimi konularında bilimsel çalışması bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "akademik",
+    "metin": "Doktor unvanını Yeniçağ Tarihi alanında almış olmak.",
+    "kaynak": "Doktor unvanını Yeniçağ Tarihi alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Yeniçağ Tarihi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "ozel",
+    "metin": "Osmanlı Döneminde Filistin ile ilgili çalışmaları bulunmak.",
+    "kaynak": "Osmanlı Döneminde Filistin ile ilgili çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 21,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını almış olmak.",
+    "kaynak": "Doçentlik ünvanını almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını kadronun alanında (Psikoloji Bölümü, Maneviyat Psikolojisi) almış olmak; ilan doçentlik alanının adını ayrıca yazmamıştır.",
+    "kaynak": "Doçentlik unvanını alanında almış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 23,
+    "baslik": "akademik",
+    "metin": "Doktora derecesine sahip olmak; ilanda bu kadro için doktora alanı belirtilmemiştir.",
+    "kaynak": "Doktor Öğretim Üyesi kadroları için başvuracak adayların, başvurmak istedikleri birim ve anabilim dalını belirten dilekçelerine; özgeçmişlerini, doktora belgesini",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "ozel",
+    "metin": "Üretim sistemlerinde dijital ve yeşil dönüşümün bütünleşik yönetimi üzerine bilimsel araştırmalar yürütmüş olmak ve model fabrikalar alanında bilimsel çalışmaları bulunmak.",
+    "kaynak": "dijital ve yeşil dönüşümün bütünleşik yönetimi üzerine bilimsel araştırmalar yürütmüş olmak. Model fabrikalar alanında bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 25,
+    "baslik": "akademik",
+    "metin": "Doktor unvanını Din Felsefesi alanında almış olmak.",
+    "kaynak": "Doktor unvanını Din felsefesi alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Din Felsefesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "ozel",
+    "metin": "İbn Rüşd'ün teistik delillere dair görüşleri ile İbn Rüşd'ün felsefe savunusu ile ilgili bilimsel çalışmaları bulunmak.",
+    "kaynak": "İbn Rüşd’ün teistik delillere dair görüşleri ile İbn Rüşd’ün felsefe savunusu ile ilgili bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 27,
+    "baslik": "akademik",
+    "metin": "Doktorasını Arap Dili ve Belâgatı Anabilim Dalında tamamlamış olmak.",
+    "kaynak": "Doktorasını Arap Dili ve Belâgatı Anabilim Dalında tamamlamış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Arap Dili ve Belâgatı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Temel İslam Bilimleri alanında almış olmak.",
+    "kaynak": "Temel İslam Bilimleri alanında doçentlik unvanını almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Temel İslam Bilimleri"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "baslik": "ozel",
+    "metin": "Kur'an'ın dil ve belâgat özellikleri ile i'râb, hitap-muhattap, anlam-bağlam ilişkileri üzerine bilimsel çalışmaları bulunmak.",
+    "kaynak": "Kur’an’ın dil ve belâgat özellikleri ile i‘râb, hitap-muhattap, anlam-bağlam ilişkileri üzerine bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 30,
+    "baslik": "ogrenim",
+    "metin": "Lisans eğitimini Rekreasyon alanında almış olmak.",
+    "kaynak": "Lisans ve Yüksek Lisans eğitimini rekreasyon alanında almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Rekreasyon"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "akademik",
+    "metin": "Yüksek lisans eğitimini Rekreasyon alanında almış olmak.",
+    "kaynak": "Lisans ve Yüksek Lisans eğitimini rekreasyon alanında almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Rekreasyon"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "baslik": "akademik",
+    "metin": "Beden Eğitimi ve Spor alanında doktora yapmış olmak.",
+    "kaynak": "Beden Eğitimi ve Spor alanında Doktora yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Beden Eğitimi ve Spor"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "baslik": "ozel",
+    "metin": "Boş zaman becerikliliği, ciddi boş zaman ve oryantiringde ruminasyon ile ilgili bilimsel çalışmaları bulunmak.",
+    "kaynak": "Boş zaman becerikliliği, ciddi boş zaman ve oryantringde ruminasyon ile ilgili bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 34,
+    "baslik": "ogrenim",
+    "metin": "Lisans eğitimini Beden Eğitimi ve Spor alanında almış olmak.",
+    "kaynak": "Lisans, Yüksek Lisans ve Doktora eğitimini Beden Eğitimi ve Spor alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Beden Eğitimi ve Spor"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 35,
+    "baslik": "akademik",
+    "metin": "Yüksek lisans eğitimini Beden Eğitimi ve Spor alanında almış olmak.",
+    "kaynak": "Lisans, Yüksek Lisans ve Doktora eğitimini Beden Eğitimi ve Spor alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Beden Eğitimi ve Spor"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "baslik": "ozel",
+    "metin": "Sporcu yaralanmalarında tedavi, ruminasyon ve balistik antrenmalar ile ilgili bilimsel çalışmaları bulunmak.",
+    "kaynak": "Sporcu yaralanmalarında tedavi, ruminasyon ve balistik antrenmalar ile ilgili bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 37,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Gıda Bilimleri ve Mühendisliği bilim alanında almış olmak.",
+    "kaynak": "Doçentlik unvanını Gıda Bilimleri ve Mühendisliği bilim alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Gıda Bilimleri ve Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 38,
+    "baslik": "ozel",
+    "metin": "Gıda güvenliği ve mikrobiyolojisi üzerine bilimsel çalışmaları bulunmak.",
+    "kaynak": "Gıda güvenliği ve mikrobiyolojisi üzerine bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 39,
+    "baslik": "akademik",
+    "metin": "Doktorasını Bilgisayar Mühendisliği alanında tamamlamış olmak.",
+    "kaynak": "Doktorasını Bilgisayar Mühendisliği alanında tamamlamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 40,
+    "baslik": "ozel",
+    "metin": "Derin sinir ağlarında aktivasyon fonksiyonları ve ağırlık başlatma yöntemleri üzerine bilimsel çalışmaları bulunmak.",
+    "kaynak": "Derin sinir ağlarında aktivasyon fonksiyonları ve ağırlık başlatma yöntemleri üzerine bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 41,
+    "baslik": "ozel",
+    "metin": "Yara iyileşmesi, ortopedide kırıklar ve titanyum implantlar üzerine bilimsel çalışmaları bulunmak.",
+    "kaynak": "Yara iyileşmesi, Ortopedide kırıklar ve titanyum implantlar üzerine bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 42,
+    "baslik": "akademik",
+    "metin": "Diş hekimliğinde uzmanlık eğitimini tamamlamış olmak.",
+    "kaynak": "alanında uzmanlık eğitimini tamamlamış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 43,
+    "baslik": "akademik",
+    "metin": "Uzmanlık eğitimini Ağız, Diş ve Çene Cerrahisi alanında tamamlamış olmak.",
+    "kaynak": "Ağız, Diş ve Çene Cerrahisi alanında uzmanlık eğitimini tamamlamış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 44,
+    "baslik": "akademik",
+    "metin": "Uzmanlık eğitimini Endodonti alanında tamamlamış olmak.",
+    "kaynak": "Endodonti alanında uzmanlık eğitimini tamamlamış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 45,
+    "baslik": "akademik",
+    "metin": "Uzmanlık eğitimini Protetik Diş Tedavisi alanında tamamlamış olmak.",
+    "kaynak": "Protetik Diş Tedavisi alanında uzmanlık eğitimini tamamlamış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 46,
+    "baslik": "akademik",
+    "metin": "Uzmanlık eğitimini Ortodonti alanında tamamlamış olmak.",
+    "kaynak": "Ortodonti alanında uzmanlık eğitimini tamamlamış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 47,
+    "baslik": "akademik",
+    "metin": "Uzmanlık eğitimini Pedodonti alanında tamamlamış olmak.",
+    "kaynak": "Pedodonti alanında uzmanlık eğitimini tamamlamış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 48,
+    "baslik": "akademik",
+    "metin": "Uzmanlık eğitimini Restoratif Diş Tedavisi alanında tamamlamış olmak.",
+    "kaynak": "Restoratif Diş Tedavisi alanında uzmanlık eğitimini tamamlamış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 49,
+    "baslik": "akademik",
+    "metin": "Uzmanlık eğitimini Periodontoloji alanında tamamlamış olmak.",
+    "kaynak": "Periodontoloji alanında uzmanlık eğitimini tamamlamış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 50,
+    "baslik": "akademik",
+    "metin": "Doktor unvanını Maliye alanında almış olmak.",
+    "kaynak": "Doktor unvanını maliye alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Maliye"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 51,
+    "baslik": "ozel",
+    "metin": "Salgın hastalıkların vergi sistemine etkisi ve yaşlı istihdamı ile ilgili bilimsel çalışmaları bulunmak.",
+    "kaynak": "Salgın hastalıkların vergi sistemine etkisi ve yaşlı istihdamı ile ilgili bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 52,
+    "baslik": "akademik",
+    "metin": "Yüksek lisansını Turizm İşletmeciliği alanında yapmış olmak.",
+    "kaynak": "Yüksek lisans ve doktorasını Turizm İşletmeciliği alanında yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Turizm İşletmeciliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 53,
+    "baslik": "akademik",
+    "metin": "Doktorasını Turizm İşletmeciliği alanında yapmış olmak.",
+    "kaynak": "Yüksek lisans ve doktorasını Turizm İşletmeciliği alanında yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Turizm İşletmeciliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 54,
+    "baslik": "ozel",
+    "metin": "Yiyecek-içecek işletmelerinde davranışsal niyet ve turizm işletmelerinde yapay zekâ araçları konularında bilimsel çalışmaları bulunmak.",
+    "kaynak": "Yiyecek-içecek işletmelerinde davranışsal niyet ve turizm işletmelerinde yapay zekâ araçları konularında bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 55,
+    "baslik": "akademik",
+    "metin": "Doktor unvanını Hemşirelik alanında almış olmak.",
+    "kaynak": "Doktora unvanını Hemşirelik Anabilim Dalında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Hemşirelik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 56,
+    "baslik": "ozel",
+    "metin": "Afet yönetimi, flor ve deneysel yara iyileşmesi alanlarında çalışmaları bulunmak.",
+    "kaynak": "Afet yönetimi, flor ve deneysel yara iyileşmesi alanlarında çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 57,
+    "baslik": "akademik",
+    "metin": "Doktora eğitimini İş Sağlığı ve Güvenliği alanında almış olmak.",
+    "kaynak": "Doktor eğitimini İş Sağlığı ve Güvenliği alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İş Sağlığı ve Güvenliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 58,
+    "baslik": "ozel",
+    "metin": "Ambulans trafik kazalarında iş sağlığı ve güvenliği ile sağlık çalışanlarının iyonlaştırıcı radyasyona maruziyeti konularında bilimsel çalışmaları bulunmak.",
+    "kaynak": "Ambulans trafik kazalarında iş sağlığı ve güvenliği ile sağlık çalışanlarının iyonlaştırıcı radyasyona maruziyeti konularında bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 59,
+    "baslik": "akademik",
+    "metin": "Doktor unvanını Fizyoterapi ve Rehabilitasyon alanında almış olmak.",
+    "kaynak": "Doktor unvanını Fizyoterapi ve Rehabilitasyon alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Fizyoterapi ve Rehabilitasyon"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 60,
+    "baslik": "ozel",
+    "metin": "Hemodiyaliz ve Miyofasiyal Ağrı Sendromu ile ilgili bilimsel çalışmaları bulunmak.",
+    "kaynak": "Hemodiyaliz ve Miyofasiyal Ağrı Sendromu ile ilgili bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 61,
+    "baslik": "akademik",
+    "metin": "Doktor unvanını Okul Öncesi Eğitimi alanında almış olmak.",
+    "kaynak": "Doktor unvanını Okul Öncesi Eğitimi alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Okul Öncesi Eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 62,
+    "baslik": "ozel",
+    "metin": "Bilişsel kopma sendromu, Anadolu pedagojisi ve pop-up kitap tasarımı konularında bilimsel çalışmaları bulunmak.",
+    "kaynak": "Bilişsel kopma sendromu, Anadolu pedagojisi ve pop-up kitap tasarımı konularında bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 63,
+    "baslik": "akademik",
+    "metin": "Doktor unvanını Çocuk Sağlığı ve Hastalıkları Hemşireliği alanında almış olmak.",
+    "kaynak": "Doktor unvanını Çocuk Sağlığı ve Hastalıkları Hemşireliği alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çocuk Sağlığı ve Hastalıkları Hemşireliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 64,
+    "baslik": "ozel",
+    "metin": "Tuvalet eğitimi, çocukların korunması ve çocuk sağlığının geliştirilmesi konularında bilimsel çalışmaları bulunmak.",
+    "kaynak": "Tuvalet eğitimi, çocukların korunması ve çocuk sağlığının geliştirilmesi konularında bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 65,
+    "baslik": "akademik",
+    "metin": "Doktor unvanını Psikiyatri Hemşireliği alanında almış olmak.",
+    "kaynak": "Doktor unvanını Psikiyatri Hemşireliği alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Psikiyatri Hemşireliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 66,
+    "baslik": "ozel",
+    "metin": "Psikiyatride iş yeri şiddeti, yaşlı istismarı ve sosyal görünüş kaygısı konularında çalışmaları bulunmak.",
+    "kaynak": "Psikiyatride iş yeri şiddeti, yaşlı istismarı ve sosyal görünüş kaygısı konularında çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 67,
+    "baslik": "akademik",
+    "metin": "Doktor unvanını İktisat alanında almış olmak.",
+    "kaynak": "Doktor unvanını iktisat alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İktisat"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 68,
+    "baslik": "ozel",
+    "metin": "Dolarizasyon ve istihdam ilişkisi, niteliksiz işgücü göçü ve ekonomik büyüme ilişkisi ile dış ticaret yönetiminde bilgi-iletişim teknolojileri alanlarında bilimsel çalışmaları bulunmak.",
+    "kaynak": "Dolarizasyon ve istihdam ilişkisi alanında; Niteliksiz işgücü göçü ve ekonomik büyüme ilişkisi alanında; dış ticaret yönetiminde bilgi-iletişim teknolojileri alanında bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 69,
+    "baslik": "akademik",
+    "metin": "Doktor unvanını İnşaat Mühendisliği alanında almış olmak.",
+    "kaynak": "Doktor unvanını İnşaat Mühendisliği alanında almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İnşaat Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 70,
+    "baslik": "ozel",
+    "metin": "Kendiliğinden yerleşen betonların düşük sıcaklık ve farklı kür koşullarındaki dayanım gelişimi üzerine bilimsel çalışmaları bulunmak.",
+    "kaynak": "kendiliğinden yerleşen betonların düşük sıcaklık ve farklı kür koşullarındaki dayanım gelişimi üzerine bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 71,
+    "baslik": "ozel",
+    "metin": "Afetlerden sonra meydana gelen bulaşıcı hastalıklar veya ebeveyn merkezli dijital detoks müdahaleleri ve kronik hastalığı olan çocukların hastalık yönetimi konularında bilimsel çalışmaları bulunmak.",
+    "kaynak": "Afetlerden Sonra Meydana Gelen Bulaşıcı Hastalıklar veya ebeveyn merkezli dijital detoks müdahaleleri ve kronik hastalığı olan çocukların hastalık yönetimi konularında bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 72,
+    "baslik": "ozel",
+    "metin": "Futbolda taktiksel beceriler ve spor ahlakı ile ilgili bilimsel çalışmaları bulunmak.",
+    "kaynak": "Futbolda taktiksel beceriler ve spor ahlakı ile ilgili bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 73,
+    "baslik": "ozel",
+    "metin": "Fiziksel engelli çocuk anneleri ve depremden etkilenen kadınlarda farkındalık temelli stres azaltma üzerine bilimsel çalışmaları bulunmak.",
+    "kaynak": "Fiziksel engelli çocuk anneleri ve depremden etkilenen kadınlarda farkındalık temelli stres azaltma üzerine bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 74,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 29.12.2026 - 12.01.2027 mesai bitimine kadar, eksiksiz belgeyle, şahsen veya posta ile yapmak; internetten başvuru kabul edilmez.",
+    "kaynak": "Adaylar son başvuru tarihi mesai saati bitimine kadar şahsen veya posta ile başvuruda bulunacaklardır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 75,
+    "baslik": "ogrenim",
+    "metin": "Diplomasını yurt dışından alanların, denkliğinin Yükseköğretim Kurulu Başkanlığınca kabul edildiğini gösteren belgeye sahip olması.",
+    "kaynak": "Yurtdışından alınmış diplomaların Yükseköğretim Kurulu Başkanlığınca denkliğinin kabul edildiğini gösterir belgenin, müracaat dosyasına eklenmesi gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 76,
+    "baslik": "akademik",
+    "metin": "ALES'ten en az 70 puan almış olmak; doktora, tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlayanlarda ve öğretim elemanı kadrosunda çalışmış veya çalışanlarda ALES aranmaz.",
+    "kaynak": "ALES’ten en az 70",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 77,
+    "baslik": "akademik",
+    "metin": "ALES puanının geçerli olması; puan, sınav sonuç tarihinden itibaren 5 yıl geçerlidir.",
+    "kaynak": "ALES puanı geçerlilik süresi sınav sonuç tarihinden itibaren 5 (beş) yıldır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 78,
+    "baslik": "dil",
+    "metin": "Yükseköğretim Kurulunca kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğer bir sınavdan bu puana denk puan almış olmak.",
+    "kaynak": "Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 50,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 79,
+    "baslik": "dil",
+    "metin": "Yabancı dille ilgili uygulamalı birimlerin öğretim görevlisi kadrolarında en az bir dilde 85 puan aranır; Türkçe ve Yabancı Dil Öğretimi Merkezindeki (TÖMER) bu kadroda 50 yerine 85 puan istenip istenmediğini üniversiteye sorun.",
+    "kaynak": "uluslararası ilişkiler ile yabancı dille ilgili uygulamalı birimlerinde istihdam edilecek öğretim görevlisi atamalarında, en az bir dilde",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 80,
+    "baslik": "akademik",
+    "metin": "En az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan (Tıp, Diş Hekimliği, Eczacılık, Veteriner) mezun olmak.",
+    "kaynak": "en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak şartı aranır",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Tıp Fakültesi",
+         "Diş Hekimliği Fakültesi",
+         "Eczacılık Fakültesi",
+         "Veteriner Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 81,
+    "baslik": "yas",
+    "metin": "Sınavın yapıldığı yılın ocak ayının birinci günü (1 Ocak 2027) itibarıyla 35 yaşını doldurmamış olmak.",
+    "kaynak": "sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak gerekir",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 35,
+        "gun": "2027-01-01",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 82,
+    "baslik": "ogrencilik",
+    "metin": "Tezli yüksek lisans, doktora veya sanatta yeterlik öğrencisi olmak.",
+    "kaynak": "Araştırma görevlisi kadrolarına başvurularda tezli yüksek lisans, doktora veya sanatta yeterlilik eğitimi öğrencisi olmak şartı aranır.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 83,
+    "baslik": "ogrenim",
+    "metin": "Türk Dili ve Edebiyatı lisans mezunu olmak.",
+    "kaynak": "Türk Dili Edebiyatı Lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Türk Dili ve Edebiyatı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 84,
+    "baslik": "akademik",
+    "metin": "Eski Türk Edebiyatı alanında yüksek lisans yapıyor olmak (araştırma görevlisi kadrosunda tezli yüksek lisans öğrenciliği aranır).",
+    "kaynak": "Eski Türk Edebiyatı alanında Yüksek Lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Eski Türk Edebiyatı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 85,
+    "baslik": "ogrenim",
+    "metin": "İlahiyat Fakültesi lisans mezunu olmak.",
+    "kaynak": "İlahiyat Fakültesi Lisans Mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "İlahiyat Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 86,
+    "baslik": "akademik",
+    "metin": "İslam Felsefesi alanında tezli yüksek lisans yapmış olmak.",
+    "kaynak": "İslam Felsefesi alanından tezli yüksek yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İslam Felsefesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 87,
+    "baslik": "belge",
+    "metin": "Hafızlık eğitimini tamamlamış olmak ve bunu belgelendirmek.",
+    "kaynak": "Belgelendirmek kaydıyla Hafızlık eğitimini tamamlamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Hafızlık belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 88,
+    "baslik": "ogrenim",
+    "metin": "Halkla İlişkiler ve Tanıtım lisans programından mezun olmak.",
+    "kaynak": "Halkla İlişkiler ve Tanıtım lisans programından mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Halkla İlişkiler ve Tanıtım"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 89,
+    "baslik": "akademik",
+    "metin": "İletişim Bilimleri alanında tezli yüksek lisans yapmış olmak.",
+    "kaynak": "İletişim Bilimleri alanında tezli yüksek lisans yapmış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İletişim Bilimleri"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 90,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında ders vermiş olmak ve bunu belgelendirmek.",
+    "kaynak": "belgelendirmek kaydıyla yükseköğretim kurumlarında ders vermiş olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 91,
+    "baslik": "akademik",
+    "metin": "Doktora yapmış olmak.",
+    "kaynak": "Ölçülemeyen diş varyasyonları üzerine doktora yapmış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 92,
+    "baslik": "akademik",
+    "metin": "Doktorasını ölçülemeyen diş varyasyonları üzerine yapmış olmak.",
+    "kaynak": "Ölçülemeyen diş varyasyonları üzerine doktora yapmış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 93,
+    "baslik": "ozel",
+    "metin": "Diş genetiği ve antropolojisi konusunda çalışmaları olmak.",
+    "kaynak": "diş genetiği ve antropolojisi konusunda çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 94,
+    "baslik": "ogrenim",
+    "metin": "Türkçe Öğretmenliği lisans mezunu olmak.",
+    "kaynak": "Türkçe Öğretmenliği Lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Türkçe Öğretmenliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 95,
+    "baslik": "akademik",
+    "metin": "Türkçe Eğitimi alanında tezli yüksek lisans yapıyor olmak.",
+    "kaynak": "Türkçe Eğitimi alanında Tezli Yüksek lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Türkçe Eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 96,
+    "baslik": "ogrenim",
+    "metin": "Tarih, Sanat Tarihi, Arkeoloji veya Antropoloji bölümlerinin birinden lisans mezunu olmak.",
+    "kaynak": "Tarih, Sanat Tarihi, Arkeoloji, Antropoloji bölümlerinin birinden lisans ve Yüksek Lisans yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Tarih",
+         "Sanat Tarihi",
+         "Arkeoloji",
+         "Antropoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 97,
+    "baslik": "akademik",
+    "metin": "Tarih, Sanat Tarihi, Arkeoloji veya Antropoloji bölümlerinin birinden yüksek lisans yapmış olmak (öğretim görevlisi kadrolarında yüksek lisansın tezli olması aranır).",
+    "kaynak": "Tarih, Sanat Tarihi, Arkeoloji, Antropoloji bölümlerinin birinden lisans ve Yüksek Lisans yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Tarih",
+         "Sanat Tarihi",
+         "Arkeoloji",
+         "Antropoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 98,
+    "baslik": "deneyim",
+    "metin": "Arkeolojik kazılarda çalışmış olmak ve bunu belgelendirmek.",
+    "kaynak": "Belgelendirmek kaydıyla arkeolojik kazılarda çalışmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 99,
+    "baslik": "ogrenim",
+    "metin": "Diş Hekimliği Fakültesi mezunu olmak.",
+    "kaynak": "Diş Hekimliği Fakültesi Mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Diş Hekimliği Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 100,
+    "baslik": "deneyim",
+    "metin": "Diş hekimliği alanında en az 1 yıllık iş deneyimine sahip olmak ve bunu belgelendirmek.",
+    "kaynak": "Diş Hekimliği alanında en az 1 yıllık iş deneyimine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Diş Hekimliği alanında iş deneyimi"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "saglik"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 101,
+    "baslik": "deneyim",
+    "metin": "En az 1 yıllık iş deneyimini Diş Hekimliği Fakültesi mezuniyetinden sonra kazanmış olmak.",
+    "kaynak": "Diş Hekimliği Fakültesi mezuniyetinden sonra Diş Hekimliği alanında en az 1 yıllık iş deneyimine sahip olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     11,
+     12
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     13,
+     14
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     15,
+     16
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     17,
+     18
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     19,
+     20
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     21,
+     22
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     23,
+     24
+    ]
+   },
+   {
+    "no": 8,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     25,
+     26
+    ]
+   },
+   {
+    "no": 9,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     27,
+     28,
+     29
+    ]
+   },
+   {
+    "no": 10,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     30,
+     31,
+     32,
+     33
+    ]
+   },
+   {
+    "no": 11,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     32,
+     34,
+     35,
+     36
+    ]
+   },
+   {
+    "no": 12,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     37,
+     38
+    ]
+   },
+   {
+    "no": 13,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     39,
+     40
+    ]
+   },
+   {
+    "no": 14,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     21,
+     41
+    ]
+   },
+   {
+    "no": 15,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     42,
+     43
+    ]
+   },
+   {
+    "no": 16,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     42,
+     44
+    ]
+   },
+   {
+    "no": 17,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     42,
+     45
+    ]
+   },
+   {
+    "no": 18,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     42,
+     46
+    ]
+   },
+   {
+    "no": 19,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     42,
+     47
+    ]
+   },
+   {
+    "no": 20,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     42,
+     48
+    ]
+   },
+   {
+    "no": 21,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     42,
+     49
+    ]
+   },
+   {
+    "no": 22,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     50,
+     51
+    ]
+   },
+   {
+    "no": 23,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     52,
+     53,
+     54
+    ]
+   },
+   {
+    "no": 24,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     55,
+     56
+    ]
+   },
+   {
+    "no": 25,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     57,
+     58
+    ]
+   },
+   {
+    "no": 26,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     59,
+     60
+    ]
+   },
+   {
+    "no": 27,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     61,
+     62
+    ]
+   },
+   {
+    "no": 28,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     63,
+     64
+    ]
+   },
+   {
+    "no": 29,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     65,
+     66
+    ]
+   },
+   {
+    "no": 30,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     67,
+     68
+    ]
+   },
+   {
+    "no": 31,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     69,
+     70
+    ]
+   },
+   {
+    "no": 32,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     63,
+     71
+    ]
+   },
+   {
+    "no": 33,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     32,
+     72
+    ]
+   },
+   {
+    "no": 34,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     55,
+     73
+    ]
+   },
+   {
+    "no": 35,
+    "sartlar": [
+     1,
+     4,
+     74,
+     75,
+     76,
+     77,
+     78,
+     81,
+     82,
+     83,
+     84
+    ]
+   },
+   {
+    "no": 36,
+    "sartlar": [
+     1,
+     4,
+     74,
+     75,
+     76,
+     77,
+     78,
+     80,
+     85,
+     86,
+     87
+    ]
+   },
+   {
+    "no": 37,
+    "sartlar": [
+     1,
+     4,
+     74,
+     75,
+     76,
+     77,
+     80,
+     88,
+     89,
+     90
+    ]
+   },
+   {
+    "no": 38,
+    "sartlar": [
+     1,
+     4,
+     74,
+     75,
+     76,
+     77,
+     80,
+     91,
+     92,
+     93
+    ]
+   },
+   {
+    "no": 39,
+    "sartlar": [
+     1,
+     4,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     94,
+     95
+    ]
+   },
+   {
+    "no": 40,
+    "sartlar": [
+     1,
+     4,
+     74,
+     75,
+     76,
+     77,
+     78,
+     80,
+     96,
+     97,
+     98
+    ]
+   },
+   {
+    "no": 41,
+    "sartlar": [
+     1,
+     4,
+     74,
+     75,
+     76,
+     77,
+     78,
+     80,
+     96,
+     97,
+     98
+    ]
+   },
+   {
+    "no": 42,
+    "sartlar": [
+     1,
+     4,
+     74,
+     75,
+     76,
+     77,
+     78,
+     80,
+     96,
+     97,
+     98
+    ]
+   },
+   {
+    "no": 43,
+    "sartlar": [
+     1,
+     4,
+     74,
+     75,
+     76,
+     77,
+     78,
+     80,
+     99
+    ]
+   },
+   {
+    "no": 44,
+    "sartlar": [
+     1,
+     4,
+     74,
+     75,
+     76,
+     77,
+     78,
+     80,
+     99,
+     100,
+     101
+    ]
+   },
+   {
+    "no": 45,
+    "sartlar": [
+     1,
+     4,
+     74,
+     75,
+     76,
+     77,
+     78,
+     80,
+     99,
+     100,
+     101
+    ]
+   },
+   {
+    "no": 46,
+    "sartlar": [
+     1,
+     4,
+     74,
+     75,
+     76,
+     77,
+     78,
+     80,
+     99
+    ]
+   },
+   {
+    "no": 47,
+    "sartlar": [
+     1,
+     4,
+     74,
+     75,
+     76,
+     77,
+     78,
+     80,
+     99
+    ]
+   },
+   {
+    "no": 48,
+    "sartlar": [
+     1,
+     4,
+     74,
+     75,
+     76,
+     77,
+     78,
+     80,
+     99
+    ]
+   },
+   {
+    "no": 49,
+    "sartlar": [
+     1,
+     4,
+     74,
+     75,
+     76,
+     77,
+     78,
+     80,
+     99,
+     100,
+     101
+    ]
+   },
+   {
+    "no": 50,
+    "sartlar": [
+     1,
+     4,
+     74,
+     75,
+     76,
+     77,
+     78,
+     80,
+     99,
+     100,
+     101
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro listesi belgeyle uyumlu (51 satır, 57 kişi); listede bölüm bilgisi verilmediği için bölümler belgeden yazıldı. Kadro 39 (TÖMER): özel şart tezli yüksek lisans 'yapıyor olmak' derken genel şart öğretim görevlisinde en az tezli yüksek lisans derecesi istiyor; ikisi çelişiyor, ikisi de yazıldı, kuruma sorulmalı. Kadro 39'da 50 yerine 85 dil puanı aranıp aranmadığı belirsiz. Kadro 6'da doçentlik alanının, kadro 7'de doktora alanının, kadro 14'te doçentlik alanının adı yazılmamış. Kadro 15-21: genel kısım doktora belgesi, özel şart uzmanlık istiyor; özel şart esas alındı. Kadro 11'de 'Beden Eğitimi ve Spor alanı' lisans programları tek tek sayılmamış. ALES puan türü belirtilmemiş. ALES muafiyetinde eczacılık ve veteriner hekimlikte uzmanlık ile yönetmeliğin 7/4 ve 7/5 fıkraları kapsamındaki kadrolar ölçüyle ifade edilemedi; hangi kadroların bu kapsamda olduğu ilanda yazmıyor. Meslek yüksekokulu kadroları 37 ve 38'de yabancı dil şartı yok. Yaş hesabında sınav tarihi 18.01.2027 olduğundan 01.01.2027 esas alındı. İptal veya düzeltme notu yok."
+ }
+}
