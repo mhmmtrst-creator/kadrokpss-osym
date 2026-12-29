@@ -4,7 +4,7 @@
  "institution": "GEBZE TEKNİK ÜNİVERSİTESİ",
  "title": "İ(28.12.2026 TARİH VE 33474 SAYILI RESMİ GAZETEDE YAYIMLANAN İLANDA DÜZELTME İLANI",
  "range": "29 Aralık - 20 Ocak",
- "read_at": "2026-12-29T06:05:09Z",
+ "read_at": "2026-12-29T06:18:21Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 1,
@@ -41,22 +41,78 @@
      "ALES puanı en az 70 olmak",
      "Yabancı dil puanı en az 65 olmak"
     ],
-    "experience": null,
+    "experience": null
+   }
+  ],
+  "general_conditions": [],
+  "notes": "Düzeltme ilanıdır; 28.12.2026 tarih ve 33474 sayılı Resmi Gazete'deki ilanın düzeltilmesidir. Duyuru başlangıcı Resmi Gazete'de yayımlandığı tarihtir. Son başvuru 20.01.2027 mesai bitimine kadar; saat belirtilmemiştir. Başvuru şahsen veya posta ile ilgili birimlere yapılır. Ön değerlendirme sonucu 27.01.2027, giriş sınavı 03.02.2027, sonuç ilanı 10.02.2027. Belgede 'ALES' ve 'DİL' sütunlarındaki 70 ve 65 değerleri asgari puan olarak yorumlanmıştır."
+ },
+ "reading": 3,
+ "okuyucu_read_at": "2026-12-29T06:02:02Z",
+ "akademik": {
+  "declared_total": 1,
+  "apply_start": "",
+  "apply_end": "2027-01-20",
+  "apply_end_hour": "",
+  "pre_eval_date": "2027-01-27",
+  "exam_date": "2027-02-03",
+  "result_date": "2027-02-10",
+  "apply_method": "Şahsen veya posta yoluyla",
+  "apply_where": "İlgili birimlere",
+  "general_conditions": [],
+  "application_rules": [
+   "Başvurular ilgili birimlere yapılacaktır.",
+   "Postadaki gecikmelerden ve eksik belgelerden Kurum sorumlu değildir."
+  ],
+  "rows": [
+   {
+    "no": "20261230",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "Araştırma Görevlisi",
+    "faculty": "Mühendislik Fakültesi",
+    "department": "Çevre Mühendisliği",
+    "division": "Çevre Mühendisliği Temel Bilimleri",
+    "count": 1,
+    "grade": "7",
+    "conditions": "-Çevre Mühendisliği lisans mezunu olmak -Çevre Mühendisliği alanında lisansüstü öğrencisi olmak",
+    "fields": [
+     "Çevre Mühendisliği / Çevre Müh."
+    ],
+    "degree": "LISANS",
+    "study": [
+     "YL",
+     "DOKTORA"
+    ],
+    "ales_types": [],
+    "ales_min": 70,
+    "language_min": 65,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": "",
     "kural": [
+     4,
      0,
      1,
      2,
      3
+    ],
+    "fields_ilan": [
+     "Çevre Mühendisliği"
     ]
    }
   ],
-  "general_conditions": [],
-  "notes": "Düzeltme ilanıdır; 28.12.2026 tarih ve 33474 sayılı Resmi Gazete'deki ilanın düzeltilmesidir. Duyuru başlangıcı Resmi Gazete'de yayımlandığı tarihtir. Son başvuru 20.01.2027 mesai bitimine kadar; saat belirtilmemiştir. Başvuru şahsen veya posta ile ilgili birimlere yapılır. Ön değerlendirme sonucu 27.01.2027, giriş sınavı 03.02.2027, sonuç ilanı 10.02.2027. Belgede 'ALES' ve 'DİL' sütunlarındaki 70 ve 65 değerleri asgari puan olarak yorumlanmıştır.",
+  "notes": "Düzeltme ilanıdır; tek satır içerir. Başvuru bitiş saati 'Mesai bitimine kadar' olarak yazılmış, saat belirtilmemiştir. Başvuru başlangıcı Resmi Gazete'de yayımlandığı tarihtir, gün olarak yazılmamıştır. ALES türü belirtilmemiştir. Genel şartlar düzeltme ilanında yer almamaktadır.",
+  "surum": 1,
+  "talimat": 2,
+  "read_at": "2026-12-29T06:18:21Z",
+  "model": "claude-sonnet-5-5",
+  "uyarilar": [],
   "kurallar": {
    "surum": 1,
    "sartlar": [
     {
-     "baslik": "ogrencilik",
+     "baslik": "akademik",
      "metin": "Çevre Mühendisliği alanında lisansüstü (tezli yüksek lisans veya doktora) öğrencisi olmak.",
      "sinif": "karsilastir",
      "yollar": [
@@ -66,13 +122,6 @@
         "degerler": [
          "TEZLI_YUKSEK_LISANS"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Çevre Mühendisliği"
-        ],
-        "ek": "YUKSEK_LISANS"
        }
       ],
       [
@@ -81,13 +130,6 @@
         "degerler": [
          "DOKTORA"
         ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Çevre Mühendisliği"
-        ],
-        "ek": "DOKTORA"
        }
       ]
      ]
@@ -119,8 +161,8 @@
      ]
     },
     {
-     "baslik": "ogrenim",
-     "metin": "Çevre Mühendisliği lisans programından mezun olmak.",
+     "baslik": "akademik",
+     "metin": "Çevre Mühendisliği lisans mezunu olmak.",
      "sinif": "karsilastir",
      "yollar": [
       [
@@ -129,16 +171,145 @@
         "degerler": [
          "LISANS"
         ],
-        "bolum": [
-         "Çevre Mühendisliği"
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Çevre Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         []
         ]
        }
       ]
      ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 20261230",
+     "sinif": "kontrol"
     }
    ]
   }
- },
- "reading": 3,
- "okuyucu_read_at": "2026-12-29T06:02:02Z"
+ }
 }
