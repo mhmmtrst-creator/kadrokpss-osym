@@ -1,0 +1,421 @@
+{
+ "imza": "4dee85bff33ad2bc",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-29T11:03:37Z",
+ "maliyet": 0.1066,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48 inci maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum bulunmamak, belirli suçlardan mahkûm olmamak gibi) son başvuru tarihi olan 22 Ocak 2027 itibarıyla taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen genel şartları taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "yas",
+    "metin": "1 Ocak 2027 itibarıyla 35 yaşını doldurmamış olmak; 01/01/1992 ve sonrasında doğanlar başvurabilir.",
+    "kaynak": "Ocak ayının birinci günü itibarıyla otuz beş (35) yaşını doldurmamış olmak (01/01/1992 tarih ve sonraki doğumlular başvurabilecektir)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıllık lisans eğitimi veren siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden birinden veya bunlara denkliği YÖK tarafından kabul edilen yurt içi ya da yurt dışı bir öğretim kurumundan mezun olmak.",
+    "kaynak": "En az dört yıllık lisans eğitimi veren siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinin birinden mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıllık lisans eğitimi veren yükseköğretim kurumlarının Hukuk bölümünden veya buna denkliği YÖK tarafından kabul edilen yurt içi ya da yurt dışı bir öğretim kurumundan mezun olmak.",
+    "kaynak": "En az dört yıllık lisans eğitimi veren yükseköğretim kurumlarının Hukuk bölümünden mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıllık lisans eğitimi veren yükseköğretim kurumlarının İktisat bölümünden veya buna denkliği YÖK tarafından kabul edilen yurt içi ya da yurt dışı bir öğretim kurumundan mezun olmak.",
+    "kaynak": "En az dört yıllık lisans eğitimi veren yükseköğretim kurumlarının İktisat bölümünden mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıllık lisans eğitimi veren yükseköğretim kurumlarının Endüstri Mühendisliği veya İstatistik bölümünden ya da bunlara denkliği YÖK tarafından kabul edilen yurt içi veya yurt dışı bir öğretim kurumundan mezun olmak.",
+    "kaynak": "En az dört yıllık lisans eğitimi veren yükseköğretim kurumlarının Endüstri Mühendisliği veya İstatistik bölümünden mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 KPSS'de P17, P18, P22, P23, P27, P28, P32, P33, P47 veya P48 puan türlerinin herhangi birinden en az 75 puan almış olmak.",
+    "kaynak": "2025 veya 2026 yıllarında yapılan Kamu Personel Seçme Sınavına (KPSS) katılmış ve … puan türlerinin herhangi birinden en az 75 (yetmiş beş) puana sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P17",
+         "P18",
+         "P22",
+         "P23",
+         "P27",
+         "P28",
+         "P32",
+         "P33",
+         "P47",
+         "P48"
+        ],
+        "en_az": 75,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 KPSS'de P4 puan türünden en az 75 puan almış olmak.",
+    "kaynak": "2025 veya 2026 yıllarında yapılan Kamu Personel Seçme Sınavına (KPSS) katılmış … en az 75 (yetmiş beş) puana sahip olmak; KPSS P4",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P4"
+        ],
+        "en_az": 75,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 KPSS'de P14 puan türünden en az 75 puan almış olmak.",
+    "kaynak": "2025 veya 2026 yıllarında yapılan Kamu Personel Seçme Sınavına (KPSS) katılmış … en az 75 (yetmiş beş) puana sahip olmak; KPSS P14",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P14"
+        ],
+        "en_az": 75,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 KPSS'de P1 veya P2 puan türünden en az 75 puan almış olmak.",
+    "kaynak": "2025 veya 2026 yıllarında yapılan Kamu Personel Seçme Sınavına (KPSS) katılmış … en az 75 (yetmiş beş) puana sahip olmak; KPSS P1, KPSS P2",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P1",
+         "P2"
+        ],
+        "en_az": 75,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "dil",
+    "metin": "YDS/e-YDS'den İngilizce dilinde en az 70 puan almış olmak veya denkliği ÖSYM tarafından kabul edilen, uluslararası geçerliliği olan başka bir sınavdan eşdeğer puan almış olmak. YÖKDİL puanı kabul edilmez.",
+    "kaynak": "(YDS/e-YDS) İngilizce dilinde en az 70 puan almış olmak veya … eşdeğer düzeyde puan aldığına yönelik geçerli bir belgeye sahip olmak (YÖKDİL puanı kabul edilmeyecektir.)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS, e-YDS veya denkliği ÖSYM tarafından kabul edilen uluslararası sınavlar",
+        "isler": [],
+        "kodlar": [
+         "yokdil_haric"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "dil",
+    "metin": "YDS/e-YDS İngilizce puanının, son başvuru tarihi olan 22 Ocak 2027'den önceki 5 yıl içinde alınmış olması; denk sınav sonucu kullanılacaksa belgenin geçerli olması.",
+    "kaynak": "Giriş sınavına son başvuru tarihinden önceki 5 (beş) yıl içerisinde, ÖSYM tarafından yapılan Yabancı Dil Bilgisi Seviye Tespit Sınavından",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Hazine ve Maliye Uzman Yardımcılığı Giriş Sınavına daha önce iki defadan fazla katılmamış olmak.",
+    "kaynak": "Hazine ve Maliye Uzman Yardımcılığı Giriş Sınavına iki defadan fazla katılmamış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 11-22 Ocak 2027 tarihleri arasında, elektronik ortamda yapmış olmak.",
+    "kaynak": "Başvuruyu süresi içerisinde yapmış olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ozel",
+    "metin": "Tek bir KPSS puan türü kullanarak yalnızca bir alan için başvurmak; birden fazla tercihte bulunanların başvuruları geçersiz sayılır.",
+    "kaynak": "ancak bir puan türünü kullanmak suretiyle … sadece bir alan için başvuruda bulunabilecektir. Birden fazla tercihte bulunan adayların başvuruları geçersiz sayılacak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "Başvuru ekranındaki “Kuruma İletilecek Açıklama” kısmına “Endüstri Mühendisliği” veya “İstatistik” sınav kitapçıklarından yalnızca birini yazmak; ikisini birden yazanların veya tercih belirtmeyenlerin başvurusu geçersiz sayılır.",
+    "kaynak": "her iki sınav kitapçığını birden yazan adaylar ile sınav kitapçığı tercihini belirtmeyen adayların başvuruları geçersiz sayılacaktır",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     7,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     4,
+     8,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     5,
+     9,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     6,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Liste ile belge uyumlu: 4 alan, toplam 74 kişi (36+16+9+13). Yaş şartında 01/01/1992 doğumlular 1 Ocak 2027'de 35 yaşını doldurmuş sayılabilir; belge bu tarihte doğanların başvurabileceğini açıkça yazdığı için doğum tarihi esas alındı. YÖK denkliği olan mezuniyetler de kabul ediliyor; hangi bölümlerin denk sayıldığı belgede yazmıyor. İki defadan fazla katılmama şartında bu sınavın sayıya dahil olup olmadığı belirtilmemiş. Belgede iptal veya düzeltme duyurusu yok."
+ }
+}
