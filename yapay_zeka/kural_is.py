@@ -17,6 +17,7 @@ import time
 
 import duzeltme
 import ikiz
+import il
 import kural
 import okuyucu
 import sinama
@@ -72,6 +73,7 @@ def stripped(rec: dict) -> dict:
     for r in (rec.get("akademik") or {}).get("rows") or []:
         if "fields_ilan" in r:
             r["fields"] = r.pop("fields_ilan")      # kural.compiled, alanı öteki yazılışlarıyla yazmış
+    il.undone(rec)
     ikiz.undone(rec)        # satırlar yerine dönsün ki düzeltmenin satır sıraları tutsun
     duzeltme.undone(rec)
     for box in (rec["result"], rec.get("akademik") or {}):
@@ -224,7 +226,7 @@ def bind(d=None, table: dict = None, dry: bool = False, tested: dict = None, unt
         try:
             new, warn = bound(rec, answer(f.stem), d, table, [(lid, bare[lid], answer(lid), hit) for lid, hit in fixes.get(f.stem, [])], twins.get(f.stem))
             # Kurallarla birlikte tanık da geldi ya da gitti: cümle çevirisi (kalip.py 11-13) aynı yazımda yenilenir, telefon okumayı bir kez indirir.
-            new = d and sozluk.translate(new, d) or new
+            new = il.placed(d and sozluk.translate(new, d) or new)      # görev yerinin yanına ili (il.py)
             if tested is not None and rec.get("id") == f.stem:
                 new = sinama.settled(new, tested, [] if untested is None else untested)
         except Exception as e:  # noqa: BLE001 - bir okumanın hatası ötekileri durdurmaz, o okuma olduğu gibi kalır
@@ -292,6 +294,10 @@ def step(client, listings: list, metas: dict) -> bool:
         if d is None:
             raise ValueError(why)
         tested, untested = sinama.load(DIR), []
+        try:
+            il.find(listings)
+        except Exception as e:  # noqa: BLE001 - ili bulunamayan okuma olduğu gibi yayımlanır
+            print(f"Görev ili kuralı çalışmadı: {type(e).__name__}: {e}"[:200])
         changed, told = bind(d, sozluk.twins(), tested=tested, untested=untested)
         if sinama.step(DIR, untested, tested, d):        # yayından önce örnek kişilerle: bulgusu olan kadro kuralsız gider
             changed += bind(d, sozluk.twins(), tested=tested)[0]

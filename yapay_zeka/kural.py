@@ -113,6 +113,7 @@ SCHEMA = _obj({"sartlar": {"type": "array", "items": SART},
 def posts_text(rec: dict) -> str:
     """Kadro listesi: sırası, kodu, unvanı, yeri ve ilk okumanın bölüm listesi (ilandaki yazımıyla). Şartları verilmez:
     ikinci okuma onları belgeden kendisi bulur."""
+    import il
     import sozluk
     out = []
     ak = (rec.get("akademik") or {}).get("rows") or []
@@ -122,7 +123,7 @@ def posts_text(rec: dict) -> str:
                        f" | no {r.get('no')} | {r.get('count')} kişi")
         return "\n".join(out)
     for i, p in enumerate(rec["result"]["positions"]):
-        q = sozluk.restore(p)
+        q = il.as_read(sozluk.restore(p))
         where = q.get("place") or ", ".join(str(x.get("place")) for x in (q.get("places") or [])[:4])
         deps = "her bölüm" if q.get("any_department") else "; ".join(q.get("departments") or []) or "(yok)"
         out.append(f"{i}. {q.get('title')} | kod {q.get('code') or '-'} | {where or '-'} | {q.get('count') or '-'} kişi | bölümler: {deps}")
