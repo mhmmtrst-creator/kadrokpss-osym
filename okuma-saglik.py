@@ -7,7 +7,7 @@ Okuyucu (yapay_zeka/okuyucu.py) durumunu ai/saglik.json'a yazar; bu betik:
   edildiğinde bir kez hata verir; sorun sürerse her sabah (06-07 UTC, Türkiye'de 09-10) bir kez daha hatırlatır.
 - push: bir ilanın okuması durduğu halde şartları kural olarak yazılamadıysa ("kural", kural_is.unruled; 2026-12-26) o ilan için bir kez
   hata verir: telefonlar onu eski yolundan değerlendirir, bakılması gerekir.
-Dosyadaki "uyarilar" (2026-12-15: asıl ilanı seçilemeyen süre uzatım ilanları), "kural", "sinama" (yayından önceki deneme yapılamıyor) ve "denetim" (denetim durdu) her çalışmada
+Dosyadaki "uyarilar" (2026-12-15: asıl ilanı seçilemeyen süre uzatım ilanları), "kural", "sinama" (yayından önceki deneme yapılamıyor), "sira" (Claude'un sırası tıkandı, sira.py) ve "denetim" (denetim durdu) her çalışmada
 uyarı olarak yazılır; e-posta göndermez, işi hata vermez.
 """
 import json
@@ -75,7 +75,7 @@ else:
                              f" ulaşamıyor olabilir. Son başarılı okuma: {cur.get('son_okuma') or '?'} UTC"))
     elif cur.get("durum") == "bozuk" and morning:
         problems.append(("Mac hâlâ ilanları okuyamıyor", error))
-for text in [*(cur.get("uyarilar") or []), *(cur[k] for k in ("kural", "sinama", "denetim") if cur.get(k))]:
+for text in [*(cur.get("uyarilar") or []), *(cur[k] for k in ("kural", "sinama", "sira", "denetim") if cur.get(k))]:
     print(f"::warning title=Mac okumasında elle bakılacak durum::{text}")
 for title, text in problems:
     print(f"::error title={title}::{text}")

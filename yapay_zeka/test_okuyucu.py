@@ -750,6 +750,9 @@ class SelfRestore(Fake):
         # Git'teki durumda zaten bekleyen toplu iş iki kez eklenmez.
         both = dict(GOOD_STATE, pending=[{"batch": LOST, "ids": LOST_IDS, "sent": "2026-12-15T10:00:00Z"}])
         self.assertEqual([], okuyucu.lost_batches(state_text(both), both))
+        moved = {"batch": LOST, "ids": LOST_IDS, "sent": "2026-12-15T10:00:00Z", "kip": "akademik", "model": "claude-sonnet-5-6", "iptal": "2026-12-15T10:10:00Z"}
+        found = okuyucu.lost_batches(state_text(dict(GOOD_STATE, pending=[moved])), GOOD_STATE)[0]
+        self.assertEqual(moved, {k: found[k] for k in moved})       # hangi sırada, hangi kiple gönderildiği de kurtarılır
 
     def test_a_kept_batch_the_api_does_not_know_is_dropped(self):
         class NotFound(Exception):

@@ -35,6 +35,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # python -I betiğin klasörünü yola eklemez (sozluk.py)
 import akademik  # noqa: E402  akademik kadro okuması (2026-12-19); akademik.AKADEMIK = False iken hiçbir şey değişmez
+import sira  # noqa: E402  tıkanan toplu iş sırası (2026-12-30); sira.ON = False iken paketler eskisi gibi beklenir
 
 try:
     from zoneinfo import ZoneInfo
@@ -49,6 +50,8 @@ RESULTS = OUT / "ilan"
 STATE = OUT / "durum.json"
 
 MODEL = "claude-sonnet-5-5"
+# Okuma sıraları (2026-12-30, sira.py): ilki tıkanınca ilanlar sıradakine gider. Üçünün de fiyatı aynıdır (2 $ / 10 $, toplu işte yarısı).
+QUEUES = (MODEL, "claude-sonnet-5-6", "claude-sonnet-5")
 # 2 (2026-11-23): a post offered in many places is written once with "places" (İçişleri 1170: one row per place
 # went past the output limit). The apps read 1 and 2.
 SCHEMA_VERSION = 2
@@ -563,6 +566,26 @@ def request_params(pdf: bytes, institution: str, title: str, extra: list = (), c
     }
 
 
+def for_queue(params: dict, model: str) -> dict:
+    """İstek, gideceği sıranın modeline göre; asıl modelin isteği hiç değişmez. Yedekte düşünme payı açıkça "high" yazılır: Sonnet 5.6'da
+    yazılmazsa "medium" olur (5.5'te "high"), orta ayarda ise Jandarma 9000'in 45 kadrosu 10'a inmişti (request_params)."""
+    if model == MODEL:
+        return params
+    return {**params, "model": model, "output_config": {"effort": "high", **params["output_config"]}}
+
+
+# Yanıt geldi ama okuma sayılmaz: reddedildi, sınırda kesildi ya da (Sonnet 5.6) şemaya uydurulamadı.
+UNUSABLE = ("refusal", "max_tokens", "schema_enforcement_failed", "model_context_window_exceeded")
+
+
+def text_of(msg) -> str:
+    """Yanıtın metni. Son metin parçası alınır: Sonnet 5.6'da önce düşünme, sonra yarım kalmış bir metin gelebilir."""
+    texts = [x.text for x in msg.content if x.type == "text"]
+    if not texts:
+        raise ValueError("yanıtta metin yok")
+    return texts[-1]
+
+
 def cost_of(usage) -> float:
     u = {"in": usage.input_tokens or 0, "out": usage.output_tokens or 0,
          "cache_read": usage.cache_read_input_tokens or 0, "cache_write": usage.cache_creation_input_tokens or 0}
@@ -600,10 +623,10 @@ def config_key() -> str:
     return hashlib.sha1(json.dumps([MODEL, SYSTEM, SCHEMA], ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()[:12]
 
 
-def canary(client, state: dict):
-    """Okuyucunun kendi modeli, talimatı ve şemasıyla küçük bir doğrudan istek (yaklaşık 0,03 $; reddedilen istek ücretsiz).
-    Okunursa None, okunamazsa nedeni."""
-    p = request_params(b"", "DENEME KURUMU", "1 TEMİZLİK PERSONELİ ALACAK")
+def canary(client, state: dict, model: str = MODEL):
+    """Okuyucunun kendi modeli (ya da yedek sıranınki), talimatı ve şemasıyla küçük bir doğrudan istek (yaklaşık 0,03 $; reddedilen
+    istek ücretsiz). Okunursa None, okunamazsa nedeni."""
+    p = for_queue(request_params(b"", "DENEME KURUMU", "1 TEMİZLİK PERSONELİ ALACAK"), model)
     p["max_tokens"] = 4000
     p["messages"] = [{"role": "user", "content": [{"type": "text", "text": CANARY_TEXT}]}]
     try:
@@ -612,8 +635,8 @@ def canary(client, state: dict):
         return clean(f"{type(e).__name__}: {e}")
     state["spent"][month()] = round(state["spent"].get(month(), 0.0) + cost_of(msg.usage) / BATCH_DISCOUNT, 4)
     try:
-        r = restore_nulls(json.loads(next(x.text for x in msg.content if x.type == "text")))
-    except (StopIteration, ValueError) as e:
+        r = restore_nulls(json.loads(text_of(msg)))
+    except ValueError as e:
         return clean(f"deneme yanıtı bozuk ({msg.stop_reason}): {e}")
     return None if isinstance(r, dict) and r.get("positions") else "deneme ilanında kadro bulunamadı"
 
@@ -840,7 +863,8 @@ def lost_batches(text: str, state: dict) -> list:
             continue
         sent = re.search(r'"sent"\s*:\s*"([0-9TZ:+\-]{10,30})"', part)
         known.add(m[1])
-        out.append({"batch": m[1], "ids": found, "sent": sent[1] if sent else now_iso(), "kurtarildi": now_iso()})
+        more = {k: v[1] for k in ("iptal", "kip", "model") if (v := re.search(rf'"{k}"\s*:\s*"([\w:.\-]{{3,40}})"', part))}  # akademik mi, hangi sırada
+        out.append({"batch": m[1], "ids": found, "sent": sent[1] if sent else now_iso(), "kurtarildi": now_iso(), **more})
     return out
 
 
@@ -1426,19 +1450,24 @@ def collect(client, state: dict, quiet: bool = False) -> None:
             got, answered, failed = (akademik.take_results if p.get("kip") == "akademik" else take_results)(client, state, p)
         finally:
             save_state(state)  # yarıda kalsa da toplananlar kayıtlı (main ayrıca kaydeder)
-        print(f"Toplu iş bitti: {got} / {len(p['ids'])} ilan okundu")
+        print(f"Toplu iş bitti: {got} / {len(p.get('birakilan') or p['ids'])} ilan okundu" + (" (sırası tıkanmıştı, iptal edildi)" if p.get("iptal") else ""))
         err = None
         if failed and not answered:
             # Hiçbir ilan okunamadı: sorun ilanlarda mı, bizde ya da API'de mi? Deneme isteği söyler.
-            err = canary(client, state)
+            model = p.get("model") or MODEL
+            err = canary(client, state, model)
             if err:
                 print(f"Deneme isteği de okunamadı; ilanların deneme hakkı yanmadı, sorun düzelince okunacaklar: {err}")
-        if not err:
-            for lid in failed:
+                if model != MODEL:
+                    sira.jammed(state, model, now_iso())  # yedek sıra isteğimizi kabul etmiyor: sonraki iş oraya gitmesin
+        for lid in failed:
+            if err:
+                sira.undo(state, p, lid)  # bağlantılı belgeleriyle yeniden gönderilebilsin
+            elif not sira.unable(state, p, lid, QUEUES):
                 state["attempts"][lid] = state["attempts"].get(lid, 0) + 1
         if answered or (failed and not err):
             health(state, True)
-        else:
+        elif err or not p.get("iptal"):  # sırası tıkandığı için iptal ettiğimiz paket başarısızlık değildir: ilanları öteki sıraya gider
             health(state, False, err or "toplu işte hiçbir ilan okunamadı (geçici API hatası, iptal ya da süre doldu)")
         state["pending"].remove(p)
         save_state(state)
@@ -1457,7 +1486,11 @@ def take_results(client, state: dict, p: dict) -> tuple:
             done.add(lid)
             p.setdefault("toplanan", []).append(lid)
             meta = state["listings"].get(lid, {})
-            ok = r.result.type == "succeeded" and r.result.message.stop_reason not in ("refusal", "max_tokens")
+            if r.result.type in sira.UNSENT:
+                sira.returned(state, p, lid, QUEUES, r.result.type)
+                print(f"Modele gitmeden döndü ({r.result.type}), yeniden gönderilecek: {meta.get('institution', lid)} - {meta.get('title', '')}")
+                continue
+            ok = r.result.type == "succeeded" and r.result.message.stop_reason not in UNUSABLE
             if r.result.type == "succeeded":
                 answered += 1
                 state["spent"][month()] = round(state["spent"].get(month(), 0.0) + cost_of(r.result.message.usage), 4)
@@ -1465,24 +1498,30 @@ def take_results(client, state: dict, p: dict) -> tuple:
                 kind, why = result_error(r)
                 if r.result.type == "succeeded":
                     # Yanıt geldi ama ilan bu haliyle okunamıyor (reddedildi ya da sınırda kesildi): ilanın kendi sorunu.
-                    state["attempts"][lid] = state["attempts"].get(lid, 0) + 1
-                    if r.result.message.stop_reason == "max_tokens":
-                        meta["kesildi"] = meta.get("kesildi", 0) + 1
+                    if not sira.unable(state, p, lid, QUEUES):
+                        state["attempts"][lid] = state["attempts"].get(lid, 0) + 1
+                        if r.result.message.stop_reason == "max_tokens":
+                            meta["kesildi"] = meta.get("kesildi", 0) + 1
                 elif r.result.type == "errored" and kind not in TRANSIENT:
                     failed.append(lid)  # hakkı aşağıda, toplu işin geri kalanına ve deneme isteğine göre yanar
+                else:
+                    sira.undo(state, p, lid)  # geçici hata: bağlantılı belgeleriyle yeniden gönderilebilsin (ekler_denendi)
                 # Kariyer Kapısı sayfasıyla okunamadıysa ertesi gün yeniden aranıp denenir (kk_due).
                 meta.pop("kk", None)
                 print(f"Okunamadı ({kind}{': ' + why if why else ''}): {meta.get('institution', lid)} - {meta.get('title', '')}")
                 continue
+            if sira.superseded(p, lid, (stored(lid) or {}).get("read_at")):
+                continue
             try:
-                text = next(x.text for x in r.result.message.content if x.type == "text")
-                result = restore_nulls(json.loads(text))
+                result = restore_nulls(json.loads(text_of(r.result.message)))
                 if not isinstance(result, dict) or not isinstance(result.get("positions"), list):
                     raise ValueError("şemaya uymayan yanıt")
-            except (StopIteration, ValueError) as e:  # bir ilanın bozuk yanıtı ötekileri durdurmaz
-                state["attempts"][lid] = state["attempts"].get(lid, 0) + 1
+            except ValueError as e:  # bir ilanın bozuk yanıtı ötekileri durdurmaz
+                if not sira.unable(state, p, lid, QUEUES):
+                    state["attempts"][lid] = state["attempts"].get(lid, 0) + 1
                 print(f"Okunamadı (yanıt bozuk: {e}): {meta.get('institution', lid)} - {meta.get('title', '')}")
                 continue
+            sira.forget(state, lid)
             if protected(lid):
                 # Gönderildikten sonra korumaya alınmış: eldeki okuma kalır.
                 print(f"Korunan okuma, üzerine yazılmadı: {meta.get('institution', lid)} - {meta.get('title', '')}")
@@ -1573,20 +1612,24 @@ def submit(client, state: dict, listings: list, dry: bool) -> None:
         print("Yeni okuma ayarı denendi: çalışıyor")
     o = opener()
     o.open(BASE, timeout=60).read()  # oturum çerezi
-    requests = []
+    requests, undo = [], {}
     for l in todo:
+        back = sira.recent(state["listings"].get(l["id"], {}))  # gönderilmişken tıkanan sıradan alındı: indirilemezse hakkı yanmaz
         try:
             pdf = o.open(BASE + l["href"], timeout=120).read()
         except Exception as e:  # bir ilanın hatası ötekileri durdurmaz
-            state["attempts"][l["id"]] = state["attempts"].get(l["id"], 0) + 1
+            if not back:
+                state["attempts"][l["id"]] = state["attempts"].get(l["id"], 0) + 1
             print(f"İndirilemedi: {l['institution']} - {e}")
             continue
         if b"%PDF" not in pdf[:1024] or len(pdf) > MAX_PDF_BYTES:
-            state["attempts"][l["id"]] = state["attempts"].get(l["id"], 0) + 1
+            if not back:
+                state["attempts"][l["id"]] = state["attempts"].get(l["id"], 0) + 1
             print(f"PDF değil ya da çok büyük: {l['institution']} - {l['title']}")
             continue
         meta = state["listings"].setdefault(l["id"], {})
         meta.update({"institution": l["institution"], "title": l["title"], "range": l["range"], "seen": today()})
+        marks = {k: meta.get(k) for k in ("ekler_denendi", "ekler", "kk", "kk_bakildi")}
         extra = []
         has_reading = (RESULTS / f"{l['id']}.json").exists()
         if has_reading and (postless(l, state) or meta.get("ekler")):
@@ -1620,16 +1663,34 @@ def submit(client, state: dict, listings: list, dry: bool) -> None:
                 meta["kk"] = guid
                 extra.append((KK_PAGE + guid, text))
                 print(f"Kariyer Kapısı'ndaki sayfasıyla okunacak: {l['institution']} - {l['title']}")
+        if any(meta.get(k) != v for k, v in marks.items()):
+            undo[l["id"]] = marks
+        if back and len(extra) < meta.get("belge", 0):
+            sira.undo(state, {"geri": undo}, l["id"])
+            print(f"Ek belgeleri şu an açılmıyor, sonraki çalıştırmada yeniden denenecek: {l['institution']} - {l['title']}")
+            continue
+        if extra:
+            meta["belge"] = len(extra)
         if has_reading and not extra and not stale(l):
+            undo.pop(l["id"], None)
             print(f"Kadro yok; bağlantılı belge ya da Kariyer Kapısı'nda eşi de yok: {l['institution']} - {l['title']}")
             continue
         requests.append({"custom_id": l["id"], "params": request_params(pdf, l["institution"], l["title"], extra, meta.get("kesildi", 0))})
         time.sleep(1.5)
     if not requests:
         return
-    b = client.messages.batches.create(requests=requests)
-    state["pending"].append({"batch": b.id, "ids": [r["custom_id"] for r in requests], "sent": now_iso()})
-    print(f"Toplu iş gönderildi: {len(requests)} ilan")
+
+    def sent(p: dict) -> None:
+        marks = {lid: undo.pop(lid) for lid in p["ids"] if lid in undo}
+        state["pending"].append({**p, **({"geri": marks} if marks else {})})
+        save_state(state)  # hemen yazılır: beklerken kapanan Mac'te aynı ilanlara yeniden para ödenmesin
+        print(f"Toplu iş gönderildi: {len(p['ids'])} ilan" + (f" (yedek sıra: {p['model']})" if p["model"] != MODEL else ""))
+
+    try:
+        sira.send(client, state, QUEUES, requests, for_queue, sent)
+    finally:
+        for lid in list(undo):  # gönderilemedi (Claude'a ulaşılamadı): işaretleri kalırsa bir daha hiç gönderilmezdi
+            sira.undo(state, {"geri": undo}, lid)
 
 
 def prune(state: dict, on_portal: set) -> None:
@@ -1641,6 +1702,8 @@ def prune(state: dict, on_portal: set) -> None:
             continue
         if meta.get("seen", today())[:10] < cutoff:
             (RESULTS / f"{lid}.json").unlink(missing_ok=True)
+            sira.forget(state, lid)
+            sira.forget(state, lid, akademik.key(lid))
             state["listings"].pop(lid, None)
             state["attempts"].pop(lid, None)
 
@@ -1803,25 +1866,45 @@ def rule_pass(client, state: dict, listings: list) -> bool:
     return changed
 
 
+def unblock(client, state: dict) -> None:
+    """Sırada takılmış paketleri iptal ettirir (sira.py); dönen ilanları submit öteki sıraya gönderir."""
+    sira.unblock(client, state, QUEUES, sira.LATE, lambda: collect(client, state, quiet=True), lambda: save_state(state))
+
+
 def run(client, state: dict, listings: list, wait_minutes: int, portal: bool = True) -> None:
     global _run_failures
     _run_failures = 0
     collect(client, state)
+    unblock(client, state)
     before = {p.get("batch") for p in state["pending"]}
     submit(client, state, listings, dry=False)
     # Yalnız bu çalıştırmada gönderilen iş beklenir, çoğu birkaç dakikada biter. Önceki çalıştırmadan kalan (Claude'da takılmış) iş
     # beklenirken her çalıştırma sonuna kadar durur, o arada açılan ilan görülmezdi (2026-12-26); o iş her çalıştırmanın başında toplanır.
-    mine = {p.get("batch") for p in state["pending"]} - before
+    mine, packets, moved = {p.get("batch") for p in state["pending"]} - before, list(state["pending"]), set()
+    for p in packets:
+        p.pop("donen", None)  # önceki çalıştırmada dönenler: yukarıdaki submit onlara baktı
     deadline = time.time() + wait_minutes * 60
     while any(p.get("batch") in mine for p in state["pending"]) and time.time() < deadline:
         time.sleep(30)
         collect(client, state, quiet=True)
+        unblock(client, state)
+        back = {lid for p in packets for lid in p.get("donen", [])} - moved
+        if back:
+            # Sıra bu çalıştırmada tıkandı (2026-12-30): ilanlar beklemeden öteki sıraya. Her ilan çalıştırmada bir kez taşınır.
+            moved |= back
+            before = {p.get("batch") for p in state["pending"]}
+            try:
+                submit(client, state, [l for l in listings if l["id"] in back], dry=False)
+            except Exception as e:  # noqa: BLE001 - portal o an kapalıysa sonraki çalıştırma gönderir; gelen okumalar bu çalıştırmada yayımlansın
+                print(f"Öteki sıraya şimdi gönderilemedi: {clean(f'{type(e).__name__}: {e}')[:160]}")
+            mine |= {p.get("batch") for p in state["pending"]} - before
+            deadline = time.time() + sira.LATE * 60
     if portal:
         try:
             round_sweep(listings)  # tur dosyası okumadan sonra gelmiş olabilir (bkz. ROUND_COPY)
         except Exception as e:  # noqa: BLE001 - kuralın hatası okumayı ve yüklemeyi durdurmaz
             print(f"ÖSYM tur kuralı çalışmadı: {clean(f'{type(e).__name__}: {e}')[:160]}")
-    if state["pending"]:
+    if any(p.get("ids") for p in state["pending"]):  # iptali sürüyor, ilanları öteki sırada olan paket beklenmez
         print("Toplu iş henüz bitmedi; sonuçlar bir sonraki çalıştırmada toplanacak")
     elif portal and listings and not _run_failures and (state.get("saglik") or {}).get("hatali"):
         # Portal açıldı, bekleyen toplu iş ve bu çalıştırmada hata yok: okuma yolu sağlam. Yeni ilan gelmese de sağlık
@@ -1832,6 +1915,7 @@ def run(client, state: dict, listings: list, wait_minutes: int, portal: bool = T
     if portal:
         write_portal(listings, state)
         write_health(state, extension_warnings(listings))
+        note_health("sira", sira.report(state, QUEUES))
     print(f"Bu ay harcanan: {state['spent'].get(month(), 0.0):.2f} $")
 
 

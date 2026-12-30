@@ -27,6 +27,8 @@ import hashlib
 import json
 import re
 
+import sira
+
 AKADEMIK = True   # 2026-12-19 22:55 açıldı (kullanıcı: "100 dolar kolay kolay bitmez"); kapatmak: False
 SURUM = 1         # "akademik" alanının biçimi; telefonlar bilmedikleri büyük sürümü kullanmaz
 # Talimat sürümü: büyüyünce akademik okumalar bir kez daha okunur (çalıştırmada en çok MAX_PER_RUN; yeni okuma gelene kadar
@@ -317,6 +319,11 @@ def due(l: dict, rec, state: dict) -> bool:
     return not any(l["id"] in p.get("ids", []) for p in state.get("pending", []) if p.get("kip") == "akademik")
 
 
+def key(lid: str) -> str:
+    """Yedek modelin okuyamadığı ilanın anahtarı (sira.unable): akademik okuma normal okumadan ayrı sayılır."""
+    return f"ak:{lid}"
+
+
 def submit(client, state: dict, listings: list, dry: bool, room: int, skip=()) -> int:
     """Akademik kiple okunacak ilanlar ayrı bir toplu işte ("kip": "akademik"). room: okuyucunun bu çalıştırmada kalan yeri.
     skip: normal okumaya giden kimlikler. Aylık sınır dolduysa bir şey gönderilmez. Gönderilen (kuru: aday) ilan sayısı."""
@@ -347,14 +354,17 @@ def submit(client, state: dict, listings: list, dry: bool, room: int, skip=()) -
     requests = []
     for l in todo:
         meta = state["listings"].setdefault(l["id"], {})
+        back = sira.recent(meta)  # gönderilmişken tıkanan sıradan alındı: indirilemezse hakkı yanmaz
         try:
             pdf = o.open(okuyucu.BASE + l["href"], timeout=120).read()
         except Exception as e:  # noqa: BLE001 - bir ilanın hatası ötekileri durdurmaz
-            meta["ak_deneme"] = meta.get("ak_deneme", 0) + 1
+            if not back:
+                meta["ak_deneme"] = meta.get("ak_deneme", 0) + 1
             print(f"İndirilemedi (akademik): {l['institution']} - {type(e).__name__}")
             continue
         if b"%PDF" not in pdf[:1024] or len(pdf) > okuyucu.MAX_PDF_BYTES:
-            meta["ak_deneme"] = meta.get("ak_deneme", 0) + 1
+            if not back:
+                meta["ak_deneme"] = meta.get("ak_deneme", 0) + 1
             print(f"PDF değil ya da çok büyük (akademik): {l['institution']} - {l['title']}")
             continue
         meta.update({"institution": l["institution"], "title": l["title"], "range": l["range"], "seen": okuyucu.today()})
@@ -362,9 +372,13 @@ def submit(client, state: dict, listings: list, dry: bool, room: int, skip=()) -
         okuyucu.time.sleep(1.5)
     if not requests:
         return 0
-    b = client.messages.batches.create(requests=requests)
-    state["pending"].append({"batch": b.id, "ids": [r["custom_id"] for r in requests], "sent": okuyucu.now_iso(), "kip": "akademik"})
-    print(f"Akademik toplu iş gönderildi: {len(requests)} ilan")
+
+    def sent(p: dict) -> None:
+        state["pending"].append({**p, "kip": "akademik"})
+        okuyucu.save_state(state)
+        print(f"Akademik toplu iş gönderildi: {len(p['ids'])} ilan" + (f" (yedek sıra: {p['model']})" if p["model"] != okuyucu.MODEL else ""))
+
+    sira.send(client, state, okuyucu.QUEUES, requests, okuyucu.for_queue, sent, key)
     return len(requests)
 
 
@@ -383,33 +397,43 @@ def take_results(client, state: dict, p: dict) -> tuple:
             done.add(lid)
             p.setdefault("toplanan", []).append(lid)
             meta = state["listings"].setdefault(lid, {})
+            spare = lambda kind="": sira.unable(state, p, lid, okuyucu.QUEUES, key(lid), kind)  # noqa: B023,E731 - yalnız bu turda çağrılır
+            if r.result.type in sira.UNSENT:
+                sira.returned(state, p, lid, okuyucu.QUEUES, r.result.type)
+                print(f"Modele gitmeden döndü ({r.result.type}), yeniden gönderilecek (akademik): {meta.get('institution', lid)} - {meta.get('title', '')}")
+                continue
             cost = 0.0
             if r.result.type == "succeeded":
                 answered += 1
                 m = okuyucu.month()
                 cost = okuyucu.cost_of(r.result.message.usage)
                 state["spent"][m] = round(state["spent"].get(m, 0.0) + cost, 4)
-            ok = r.result.type == "succeeded" and r.result.message.stop_reason not in ("refusal", "max_tokens")
+            ok = r.result.type == "succeeded" and r.result.message.stop_reason not in okuyucu.UNUSABLE
             if not ok:
                 kind, why = okuyucu.result_error(r)
-                if r.result.type == "succeeded" or kind not in okuyucu.TRANSIENT:
+                if (r.result.type == "succeeded" or kind not in okuyucu.TRANSIENT) and not spare(kind):
                     meta["ak_deneme"] = meta.get("ak_deneme", 0) + 1
-                if r.result.type == "succeeded" and r.result.message.stop_reason == "max_tokens":
-                    meta["ak_kesildi"] = meta.get("ak_kesildi", 0) + 1
+                    if r.result.type == "succeeded" and r.result.message.stop_reason == "max_tokens":
+                        meta["ak_kesildi"] = meta.get("ak_kesildi", 0) + 1
                 print(f"Akademik okunamadı ({kind}{': ' + why if why else ''}): {meta.get('institution', lid)} - {meta.get('title', '')}")
                 continue
             try:
-                raw = json.loads(next(x.text for x in r.result.message.content if x.type == "text"))
-            except (StopIteration, ValueError) as e:
-                meta["ak_deneme"] = meta.get("ak_deneme", 0) + 1
+                raw = json.loads(okuyucu.text_of(r.result.message))
+            except ValueError as e:
+                if not spare():
+                    meta["ak_deneme"] = meta.get("ak_deneme", 0) + 1
                 print(f"Akademik okunamadı (yanıt bozuk: {e}): {meta.get('institution', lid)}")
                 continue
             clean, problems, fatal = check(raw, meta.get("title", ""))
             if fatal:
-                meta["ak_deneme"] = meta.get("ak_deneme", 0) + 1
+                if not spare():
+                    meta["ak_deneme"] = meta.get("ak_deneme", 0) + 1
                 print(f"Akademik okunamadı ({fatal}): {meta.get('institution', lid)} - {meta.get('title', '')}")
                 continue
+            sira.forget(state, lid, key(lid))
             old = okuyucu.stored(lid)
+            if sira.superseded(p, lid, ((old or {}).get("akademik") or {}).get("read_at")):
+                continue
             if isinstance(old, dict) and (old.get("korunsun") or old.get("asil_ilan") or old.get("osym_round")):
                 print(f"Korunan okuma, akademik okuma eklenmedi: {meta.get('institution', lid)}")
                 continue

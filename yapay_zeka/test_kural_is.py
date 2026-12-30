@@ -104,6 +104,62 @@ class Job(unittest.TestCase):
         self.assertFalse(kural_is.step(c, self.listings, {}))
         self.assertEqual((1, again), (len(c.sent), self.file.read_bytes()))
 
+    def test_what_the_other_model_cannot_write_goes_back_to_the_first(self):
+        """Yedek modelin bitiremediği ilanın hakkı yanmaz; başka sıra kalmadığı için ilk sırada iptal edilmeden bekler."""
+        s = kural_is.load_state()
+        s["sira"] = {kural_is.QUEUES[0]: okuyucu.now_iso()}
+        kural_is.save_state(s)
+        c = Client(json.dumps(raw()), "max_tokens")
+        kural_is.step(c, self.listings, {})
+        s = kural_is.load_state()
+        self.assertEqual((["claude-opus-5-5"], {}, [["claude-opus-5-5"]]), ([r[0]["params"]["model"] for r in c.sent], s["attempts"], list(s["okuyamadi"].values())))
+        c = Client(json.dumps(raw()))
+        with mock.patch.object(kural_is, "collect", lambda *_: 0), mock.patch.object(kural_is, "WAIT", 0):
+            kural_is.step(c, self.listings, {})
+        s = kural_is.load_state()
+        self.assertEqual(("claude-opus-5-6", True), (s["pending"][0]["model"], s["pending"][0]["bekler"]))
+        s["pending"][0]["sent"] = "2026-12-20T00:00:00Z"
+        kural_is.save_state(s)
+        self.assertTrue(kural_is.step(c, self.listings, {}))
+        s = kural_is.load_state()
+        self.assertEqual((1, [], {}, {}), (len(c.sent), s["pending"], s["attempts"], s["okuyamadi"]))
+
+    def test_a_stuck_packet_moves_to_the_other_model(self):
+        """Opus'un sırası tıkanırsa (30 Aralık 2026'da Sonnet'inki tıkandı) kural paketi sonraki çalıştırmada aynı fiyattaki öteki modele geçer."""
+        class Stuck(Client):
+            def create(self, requests):
+                super().create(requests)
+                return NS(id=f"msgbatch_deneme{len(self.sent)}")
+
+            def retrieve(self, bid):
+                return NS(processing_status="ended" if bid != "msgbatch_deneme1" or self.stopped else "in_progress")
+
+            def cancel(self, bid):
+                self.stopped.append(bid)
+
+            def results(self, bid):
+                return super().results(bid) if bid != "msgbatch_deneme1" else [NS(custom_id=LID, result=NS(type="canceled"))]
+
+        c = Stuck(json.dumps(raw()))
+        c.stopped = []
+        with mock.patch.object(kural_is, "WAIT", 0):
+            kural_is.step(c, self.listings, {})
+            kural_is.step(c, self.listings, {})      # yeni gönderilmiş paket iptal edilmez
+            self.assertEqual((1, []), (len(c.sent), c.stopped))
+            s = kural_is.load_state()
+            self.assertEqual("claude-opus-5-6", s["pending"][0]["model"])
+            s["pending"][0]["sent"] = "2026-12-20T00:00:00Z"
+            kural_is.save_state(s)
+            kural_is.step(c, self.listings, {})
+        self.assertEqual(["msgbatch_deneme1"], c.stopped)
+        self.assertEqual(["claude-opus-5-6", "claude-opus-5-5"], [r[0]["params"]["model"] for r in c.sent])
+        self.assertEqual({k: v for k, v in c.sent[0][0]["params"].items() if k != "model"}, {k: v for k, v in c.sent[1][0]["params"].items() if k != "model"})
+        kural_is.step(c, self.listings, {})
+        s = kural_is.load_state()
+        self.assertEqual(({}, []), (s["attempts"], s["pending"]))
+        self.assertEqual([0, 1], sorted(self.read()["result"]["positions"][0]["kural"]))
+        self.assertAlmostEqual(0.07, s["spent"][okuyucu.month()])       # iptal edilen istek ücretsiz
+
     def test_memur_listings_go_first(self):
         """Akademik ilanların çok olduğu günde memur ilanları kural sırasında arkada kalmaz (30 Aralık 2026: 24 ilanın 18., 20. ve 23.'süydüler)."""
         ids = [c * 20 for c in "abc"]
@@ -199,6 +255,40 @@ class Job(unittest.TestCase):
         c = Client(json.dumps(raw()))
         kural_is.step(c, self.listings, {})
         self.assertEqual([], c.sent)
+
+    def test_the_end_of_the_limit_is_kept_for_civil_servant_listings(self):
+        """Yıl sonunda bir günde 78 üniversite ilanı açıldı; sınırın sonu, arkalarından gelecek memur ilanlarının."""
+        ids = [c * 20 for c in "abc"]
+        for lid, academic in zip(ids, (True, False, True)):
+            rec = reading(id=lid, okuyucu_read_at="2026-12-20T00:00:00Z")
+            rec["result"]["academic"] = academic
+            (okuyucu.RESULTS / f"{lid}.json").write_text(json.dumps(rec, ensure_ascii=False), encoding="utf-8")
+        rows, c = [dict(self.listings[0], id=i) for i in ids], Client(json.dumps(raw()))
+        s = dict(kural_is.load_state(), spent={okuyucu.month(): kural_is.MONTHLY_LIMIT_USD - 1})
+        self.assertEqual([ids[1]], kural_is.submit(c, rows, {}, s))
+        self.assertEqual([[ids[1]]], [[r["custom_id"] for r in x] for x in c.sent])
+        self.assertEqual("", kural_is.unruled([rows[0], rows[2]], s, {}, {}))       # bekleyen üniversite ilanı için e-posta gitmez
+        s["spent"] = {"2026-11": 40.0}                                              # yeni ay: hepsi gider
+        self.assertEqual({ids[0], ids[2]}, set(kural_is.submit(c, rows, {}, s)))
+        self.assertIn(ids[0][:8], kural_is.unruled([rows[0]], dict(s, pending=[]), {}, {}))
+
+    def test_the_rest_of_a_long_line_is_not_a_warning(self):
+        """Yeni ay başlayınca bekletilmiş üniversite ilanları onar onar gider: yalnızca sırasını bekleyen ilan için e-posta gitmez."""
+        rows = []
+        for i in range(kural_is.PER_RUN + 2):
+            lid = f"{i:020x}"
+            (okuyucu.RESULTS / f"{lid}.json").write_text(json.dumps(reading(id=lid, okuyucu_read_at="2026-12-20T00:00:00Z"), ensure_ascii=False), encoding="utf-8")
+            rows.append(dict(self.listings[0], id=lid))
+        note = lambda: json.loads(okuyucu.HEALTH.read_text(encoding="utf-8")).get("kural", "") if okuyucu.HEALTH.exists() else ""
+        c = Client(json.dumps(raw()))
+        with mock.patch.object(kural_is, "WAIT", 0), mock.patch.object(kural_is, "collect", lambda *_: 0):
+            kural_is.step(c, rows, {})
+            self.assertEqual((kural_is.PER_RUN, ""), (len(c.sent[0]), note()))
+            s = kural_is.load_state()
+            s["spent"][okuyucu.month()] = kural_is.MONTHLY_LIMIT_USD       # sınır dolunca kalan ikisi söylenir
+            kural_is.save_state(s)
+            kural_is.step(c, rows, {})
+        self.assertEqual((1, 2), (len(c.sent), note().count("gönderilemedi")))
 
     def test_hand_written_and_closed_listings_are_left_alone(self):
         s = kural_is.load_state()

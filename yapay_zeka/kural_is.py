@@ -21,12 +21,14 @@ import il
 import kural
 import okuyucu
 import sinama
+import sira
 import sozluk
 import yama
 
 DIR = okuyucu.OUT / "kural"
 STATE = DIR / "durum.json"
 MONTHLY_LIMIT_USD = 40.0        # bu işin kendi aylık sınırı (okuyucunun sınırı ayrıca geçerli)
+RESERVE_USD = 4.0               # sınırın son bu kadarı memur ve İŞKUR ilanlarına ayrılır, üniversite ilanlarına harcanmaz (waits)
 PER_RUN = 10                    # bir çalıştırmada en çok bu kadar ilan gönderilir
 BIND_PER_RUN = 25               # bir çalıştırmada en çok bu kadar okuma yeni read_at alır: telefonlar hepsini birden indirmesin
 ATTEMPTS = 2
@@ -34,6 +36,8 @@ DOWNLOADS = 12                  # belgesi indirilemeyen ilan bu kadar çalışt�
 PAUSE = 1.5                     # belge indirmeleri arasındaki saniye: portal arka arkaya isteklerde bağlantıyı kesiyor
 WAIT = 600                      # yeni gönderilen iş en çok bu kadar saniye beklenir: yeni ilan telefonlara kurallarıyla birlikte çıksın
 POLL = 20
+QUEUES = (kural.MODEL, "claude-opus-5-5")       # ilk sıra tıkanırsa ikincisi (sira.py); fiyatları aynı (4 $ / 20 $, toplu işte yarısı)
+LATE = 12                       # dakika: bitmeyen kural paketi sonraki çalıştırmada öteki sıraya geçer (bugüne kadar en uzunu 7,7 dakika sürdü)
 BYTES = 22_000_000              # belgelerin base64 öncesi toplamı (okuyucu.submit ile aynı)
 # $ / milyon token (girdi, çıktı, önbellek okuma, önbellek yazma); toplu işte yarısı.
 PRICES = {"claude-opus-5": (4.0, 20.0, 0.20, 5.0), "claude-sonnet-5": (2.0, 10.0, 0.10, 2.5)}
@@ -107,8 +111,17 @@ def why_not(rec: dict | None, lid: str, s: dict) -> str:
     return ""
 
 
+def waits(rec: dict, s: dict) -> bool:
+    """Ayın sınırına RESERVE_USD kala üniversite ilanları yeni ayı bekler (30 Aralık 2026: bir günde açılan 78 üniversite ilanı 16 $ tuttu,
+    arkalarından açılacak memur ilanlarına 2 $ kaldı). Telefon onları o güne kadar akademik okumalarıyla değerlendirir."""
+    return bool(rec["result"].get("academic")) and s["spent"].get(okuyucu.month(), 0.0) >= MONTHLY_LIMIT_USD - RESERVE_USD
+
+
 def submit(client, listings: list, metas: dict, s: dict, dry: bool = False) -> list:
-    todo = [l for l in listings if not why_not(okuyucu.stored(l["id"]), l["id"], s)]
+    due = [l for l in listings if not why_not(okuyucu.stored(l["id"]), l["id"], s)]
+    todo = [l for l in due if not waits(okuyucu.stored(l["id"]), s)]
+    if len(todo) < len(due):
+        print(f"Kural: ayın sınırına az kaldı, {len(due) - len(todo)} üniversite ilanı yeni ayı bekliyor")
     todo.sort(key=lambda l: bool(okuyucu.stored(l["id"])["result"].get("academic")))      # memur ilanları önce: akademik ilanların çok olduğu günde beklemesinler
     if dry or not todo:
         return [l["id"] for l in todo]
@@ -134,10 +147,12 @@ def submit(client, listings: list, metas: dict, s: dict, dry: bool = False) -> l
         requests.append({"custom_id": l["id"], "params": kural.request_params(rec, content)})
         prints[l["id"]] = kural.fingerprint(rec)
     if requests:
-        b = client.messages.batches.create(requests=requests)
-        s["pending"].append({"batch": b.id, "ids": list(prints), "imza": prints, "sent": okuyucu.now_iso()})
-        save_state(s)       # gönderilen iş hemen yazılır: kaydedilmezse sonraki çalıştırma aynı ilanlara yeniden para öder
-        print(f"Kural: {len(requests)} ilan gönderildi")
+        def sent(p: dict) -> None:
+            s["pending"].append({**p, "imza": {lid: prints[lid] for lid in p["ids"]}})
+            save_state(s)   # gönderilen iş hemen yazılır: kaydedilmezse sonraki çalıştırma aynı ilanlara yeniden para öder
+            print(f"Kural: {len(p['ids'])} ilan gönderildi" + (f" (yedek sıra: {p['model']})" if p["model"] != QUEUES[0] else ""))
+
+        sira.send(client, s, QUEUES, requests, lambda params, m: {**params, "model": m}, sent, lambda lid: f"{lid}:{prints[lid]}")
     return list(prints)
 
 
@@ -151,6 +166,11 @@ def collect(client, s: dict) -> int:
             if lid in p.setdefault("toplanan", []):
                 continue
             p["toplanan"].append(lid)
+            if r.result.type in sira.UNSENT:
+                sira.returned(s, p, lid, QUEUES, r.result.type)
+                print(f"Kural: modele gitmeden döndü ({r.result.type}), yeniden gönderilecek: {lid}")
+                save_state(s)
+                continue
             key, why, paid = f"{lid}:{p['imza'].get(lid)}", r.result.type, 0.0
             if r.result.type == "succeeded":
                 msg = r.result.message
@@ -158,18 +178,22 @@ def collect(client, s: dict) -> int:
                 s["spent"][okuyucu.month()] = round(s["spent"].get(okuyucu.month(), 0.0) + paid, 4)
                 why = "" if msg.stop_reason == "end_turn" else msg.stop_reason
                 try:
-                    raw = None if why else json.loads(next(x.text for x in msg.content if x.type == "text"))
+                    raw = None if why else json.loads(okuyucu.text_of(msg))
                     if raw is not None and not (isinstance(raw.get("sartlar"), list) and isinstance(raw.get("kadrolar"), list)):
                         raise ValueError("şemaya uymayan yanıt")
-                except (StopIteration, ValueError, AttributeError) as e:
+                except (ValueError, AttributeError) as e:
                     why = f"yanıt bozuk: {e}"
             if why:
-                s["attempts"][key] = s["attempts"].get(key, 0) + (1 if r.result.type == "succeeded" else 0)
+                kind = okuyucu.result_error(r)[0]
+                if r.result.type != "succeeded" and kind in okuyucu.TRANSIENT or not sira.unable(s, p, lid, QUEUES, key, kind):
+                    s["attempts"][key] = s["attempts"].get(key, 0) + (1 if r.result.type == "succeeded" else 0)
                 print(f"Kural: okunamadı ({why}): {lid}")
             else:
-                okuyucu.write_atomic(DIR / f"{lid}.json", json.dumps(
-                    {"imza": p["imza"].get(lid), "model": msg.model, "okundu": okuyucu.now_iso(), "maliyet": round(paid, 4), "yanit": raw}, ensure_ascii=False, indent=1))
-                got += 1
+                sira.forget(s, lid, key)
+                if not sira.superseded(p, lid, (answer(lid) or {}).get("okundu")):
+                    okuyucu.write_atomic(DIR / f"{lid}.json", json.dumps(
+                        {"imza": p["imza"].get(lid), "model": msg.model, "okundu": okuyucu.now_iso(), "maliyet": round(paid, 4), "yanit": raw}, ensure_ascii=False, indent=1))
+                    got += 1
             save_state(s)
         s["pending"].remove(p)
         save_state(s)
@@ -252,10 +276,12 @@ def bind(d=None, table: dict = None, dry: bool = False, tested: dict = None, unt
     return changed, told
 
 
-def unruled(listings: list, s: dict, tested: dict, told: dict) -> str:
+def unruled(listings: list, s: dict, tested: dict, told: dict, moving: bool = False) -> str:
     """Portaldaki açık ilanlardan okuması üç saati geçtiği halde bir kadrosu bile kuralsız duranlar, nedeniyle; yoksa boş. Telefon o kadroyu
-    eski yolundan değerlendirir: sonucu yanlış değildir ama kimsenin haberi olmadan sürmesin. Elle yazılmış okumalar sayılmaz."""
+    eski yolundan değerlendirir: sonucu yanlış değildir ama kimsenin haberi olmadan sürmesin. Elle yazılmış okumalar sayılmaz.
+    moving: bu çalıştırmada paket gönderildi; kalanlar yalnızca sırasını bekliyor (PER_RUN; ay başında, waits'ten çıkan ilanlar)."""
     out, now = [], dt.datetime.now(dt.timezone.utc)
+    sent = {lid for p in s["pending"] if sira.minutes(p.get("sent")) < 180 for lid in p["ids"]}     # kuralları yeni istendi
     for l in listings:
         rec = okuyucu.stored(l["id"])
         if not rec or not isinstance(rec.get("result"), dict) or rec.get("korunsun"):
@@ -266,7 +292,7 @@ def unruled(listings: list, s: dict, tested: dict, told: dict) -> str:
             age = (now - dt.datetime.fromisoformat((rec.get("okuyucu_read_at") or rec["read_at"]).replace("Z", "+00:00"))).total_seconds() / 3600
         except (KeyError, TypeError, ValueError):
             age = 99
-        if not left or age < 3 or why == "başvurusu bitmiş":
+        if not left or age < 3 or l["id"] in sent or why == "başvurusu bitmiş" or not why and (moving or waits(rec, s)):
             continue
         if ((tested.get("ilanlar") or {}).get(l["id"]) or {}).get("kuralsiz"):
             why = "örnek kişilerle denemede bulgu çıktı"
@@ -281,11 +307,12 @@ def step(client, listings: list, metas: dict) -> bool:
     if not kural.KURAL:
         return False
     try:
-        s = load_state()
+        s, sent = load_state(), []
         try:
             collect(client, s)
+            sira.unblock(client, s, QUEUES, LATE, lambda: collect(client, s), lambda: save_state(s))
             sent, until = submit(client, listings, metas, s), time.time() + WAIT
-            while sent and s["pending"] and time.time() < until:
+            while sent and any(p["ids"] for p in s["pending"]) and time.time() < until:
                 time.sleep(POLL)
                 collect(client, s)
         except Exception as e:  # noqa: BLE001 - Claude'a ulaşılamasa da eldeki yanıtlar bağlanır
@@ -304,7 +331,7 @@ def step(client, listings: list, metas: dict) -> bool:
             changed += bind(d, sozluk.twins(), tested=tested)[0]
         okuyucu.write_atomic(DIR / "uyarilar.json", json.dumps(told, ensure_ascii=False, indent=1, sort_keys=True))
         okuyucu.note_health("sinama", sinama.trouble(tested))
-        okuyucu.note_health("kural", unruled(listings, s, tested, told))      # GitHub yeni çıkan ilanı bir kez e-postayla bildirir (okuma-saglik.py)
+        okuyucu.note_health("kural", unruled(listings, s, tested, told, bool(sent)))      # GitHub yeni çıkan ilanı bir kez e-postayla bildirir (okuma-saglik.py)
         if changed:
             print(f"Kural: {len(changed)} okumanın kuralları yazıldı, {len(told)} okumada uyarı var")
         return bool(changed)
