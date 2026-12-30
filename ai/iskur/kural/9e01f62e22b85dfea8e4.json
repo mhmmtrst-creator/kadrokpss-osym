@@ -1,0 +1,65 @@
+{
+ "imza": "251ab1bcd5cbf3ac",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T21:37:36Z",
+ "maliyet": 0.0311,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "En az ilköğretim, en çok önlisans mezunu olmak (ilköğretim, ortaöğretim veya önlisans); lisans ve daha üst düzey mezunları başvuramaz.",
+    "kaynak": "En az öğrenim: İlköğretim; en çok öğrenim: Önlisans",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ILKOGRETIM",
+         "ORTAOGRETIM",
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ust_olmaz",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "cinsiyet",
+    "metin": "3-5 yaş arası Çocuk Gündüz Bakımevinin temizlik işlerinde çalışmak üzere kadın personel tercih edilecektir; erkek adayların başvurusunun kabul edilip edilmeyeceği belediyeye sorulmalıdır.",
+    "kaynak": "Çocuk Gündüz Bakımevinin temizlik işlerinde çalışmak üzere bayan personel tercih edilecektir.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ozel",
+    "metin": "07.01.2027 tarihinde Belediye Yazı İşleri Müdürlüğünde yapılacak evrak ve kimlik kontrolüne başvurmak; başvurmayan adaylar noter kurasına dahil edilmez.",
+    "kaynak": "07.01.2027 tarihinde Belediye Yazı İşleri Müdürlüğünce evrak ve kimlik kontrolü yapılacak olup müracaatta bulunmayan adaylar noter kurasına dahil edilmeyecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "\"Bayan personel tercih edilecektir\" ifadesi kesin şart mı yoksa tercih mi belli değil; seçim noter kurasıyla yapıldığından erkekler fiilen dışarıda kalabilir, bu yüzden kontrol olarak yazıldı. Belgede yaş, askerlik, ikamet ve genel şartlar yazılı değil; başvuru tarihleri ve kişi sayısı da boş. KPSS puanı aranmıyor."
+ }
+}

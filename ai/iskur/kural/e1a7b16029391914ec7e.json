@@ -1,0 +1,242 @@
+{
+ "imza": "01241bc1b1959384",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T21:37:26Z",
+ "maliyet": 0.0651,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim (lise ve dengi) mezunu olmak; daha üst öğrenim mezunları (önlisans, lisans vb.) başvuramaz.",
+    "kaynak": "En az öğrenim: Ortaöğretim (Lise ve Dengi); en çok öğrenim: Ortaöğretim (Lise ve Dengi)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ust_olmaz",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "yas",
+    "metin": "En az 18 yaşında olmak.",
+    "kaynak": "18 – 50 yaş aralığında",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": 18,
+        "en_cok": null,
+        "gun": "",
+        "ek": "doldurmus",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "yas",
+    "metin": "En çok 50 yaşında olmak (18-50 yaş aralığı).",
+    "kaynak": "18 – 50 yaş aralığında",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 50,
+        "gun": "",
+        "ek": "bitirmemis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ozel",
+    "metin": "Emekli olmamak.",
+    "kaynak": "18 – 50 yaş aralığında (emekli olmayan)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ikamet",
+    "metin": "Kastamonu'nun Merkez ilçesinde ikamet etmek.",
+    "kaynak": "Kastamonu/Merkez ilçesinde ikamet eden",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ikamet",
+        "degerler": [
+         "Kastamonu"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "Merkez",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ikamet",
+    "metin": "Kastamonu Merkez ilçesindeki bölge köylerini ve çevrelerini bilmek.",
+    "kaynak": "bölge köylerini ve çevrelerini bilen",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ehliyet",
+    "metin": "B sınıfı sürücü belgesine sahip olmak.",
+    "kaynak": "B sınıfı ehliyeti olan ve aktif olarak araç kullanabilen",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "B"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "ehliyet",
+    "metin": "Aktif olarak araç kullanabilmek.",
+    "kaynak": "B sınıfı ehliyeti olan ve aktif olarak araç kullanabilen",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "deneyim",
+    "metin": "Zirai Sulamacı mesleğinde en az 1 yıl çalışmış olmak ve bunu SGK dökümüyle ispat edebilmek.",
+    "kaynak": "Zirai Sulamacı mesleğinde en az 1 (bir) yıl çalışmış ve bunu SGK dökümüyle ispat edebilen",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Zirai Sulamacı"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Basınçlı borulu sulama sisteminde su kontrollerini yapabilmek.",
+    "kaynak": "Basınçlı borulu sistemde su kontrollerini yapabilecek",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Tarla işlerini bilmek ve çiftçiyle iletişimi iyi olmak.",
+    "kaynak": "Tarla işlerini bilen, çiftçiyle iletişimi iyi olan ve araç kullanabilen",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "2027 sulama sezonunda sahada, 6 ay süreli geçici işçi olarak çalışabilmek.",
+    "kaynak": "2027 sulama sezonunda sahada çalışacak ... Geçici süreli 1(bir) kişi alınacaktır. Not: Çalışma süresi 6 (altı) aydır.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Yaş şartı yalnızca \"18 – 50 yaş aralığında\" diye yazılmış; hangi güne göre hesaplanacağı ve 50 yaşındakilerin dahil olup olmadığı açık değil, 50 yaş dahil kabul edildi. Başvuru tarihleri belgede boş. Listede kişi sayısı yok, belgede 1 kişi yazıyor. Deneyim için SGK meslek kodu verilmemiş. KPSS puanı aranmıyor, seçim noter kurasıyla yapılıyor. Belgede askerlik ve genel şartlara ilişkin bir ifade yok."
+ }
+}

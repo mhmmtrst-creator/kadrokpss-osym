@@ -208,5 +208,205 @@
   ],
   "notes": "İlan toplam adet belirtmiyor; tabloda 6 kadro satırı var, her biri 1 adet. Giriş sınavı 26.01.2027 olduğundan yaş sınırı referans günü (sınav yılının 1 Ocak'ı, 2027-01-01) açıkça sayılmadığı için boş bırakıldı. Araştırma görevlisi yaş sınırı metinde 'otuz beş' olarak okundu (metin düşük çözünürlüklü). İlan tarihi 31.12.2026; son başvuru 14.01.2027 mesai bitimine kadar; ön değerlendirme 21.01.2027, giriş sınavı 26.01.2027, sonuç 29.01.2027. Sayfa 1'in metin katmanı bozuk olduğundan veriler görüntüden okunmuştur."
  },
- "reading": 3
+ "reading": 3,
+ "akademik": {
+  "declared_total": 2,
+  "apply_start": "",
+  "apply_end": "2027-01-14",
+  "apply_end_hour": "",
+  "pre_eval_date": "2027-01-21",
+  "exam_date": "2027-01-26",
+  "result_date": "2027-01-29",
+  "apply_method": "Şahsen veya posta yoluyla",
+  "apply_where": "İlgili Dekanlık/Müdürlük",
+  "general_conditions": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinde belirtilen şartları taşımak.",
+   "ALES'ten en az 70 puan almış olmak (ön değerlendirme ve nihai değerlendirmede ALES puanı 70 olarak kabul edilir).",
+   "Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan buna denk puan almış olmak.",
+   "Araştırma Görevlisi kadrosuna başvuranlar için giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak.",
+   "Araştırma Görevlisi kadrosuna başvuranlar için tezli yüksek lisans, doktora veya sanatta yeterlik eğitimi öğrencisi olmak.",
+   "Öğretim Görevlisi kadrosuna başvuranlar için en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak.",
+   "Meslek yüksekokullarında, yönetmeliğin 6. maddesinin dördüncü fıkrası kapsamındaki öğretim görevlisi kadroları dışındaki öğretim elemanı kadrolarına başvurularda yabancı dil şartı aranmaz.",
+   "Yabancı yükseköğretim kurumu diplomalarının Üniversitelerarası Kurulca denkliği olmak."
+  ],
+  "application_rules": [
+   "Başvurular ilgili Dekanlığa/Müdürlüğe şahsen veya posta yoluyla belgelerle birlikte yapılmalıdır.",
+   "Postadaki gecikmeler dikkate alınmaz.",
+   "Adaylar ilan edilen kadrolardan ancak birine başvuru yapabilir.",
+   "Aynı ilan döneminde birden fazla kadroya başvuru yapılması halinde adayın başvuruları değerlendirmeye alınmaz."
+  ],
+  "rows": [
+   {
+    "no": "1",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "ÖĞRETİM GÖREVLİSİ (DERS VERECEK)",
+    "faculty": "GÜZEL SANATLAR FAKÜLTESİ",
+    "department": "GELENEKSEL TÜRK SANATLARI",
+    "division": "MİNYATÜR",
+    "count": 1,
+    "grade": "6",
+    "conditions": "Geleneksel Türk Sanatları alanında tezli Yüksek Lisans mezunu olmak. Uluslararası şahsi sergileri ve jüri üyelikleri bulunmak. Yükseköğretim Kurumlarında alanında en az 2 yıl ders vermiş olmak.",
+    "fields": [
+     "Geleneksel Türk Sanatları"
+    ],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
+    "ales_types": [
+     "SOZEL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": ""
+   },
+   {
+    "no": "2",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "ÖĞRETİM GÖREVLİSİ (DERS VERECEK)",
+    "faculty": "GÜZEL SANATLAR FAKÜLTESİ",
+    "department": "GELENEKSEL TÜRK SANATLARI",
+    "division": "MİNYATÜR",
+    "count": 1,
+    "grade": "6",
+    "conditions": "Geleneksel Türk Sanatları alanında tezli Yüksek Lisans mezunu olmak. Minyatür alanında yayınlanmış akademik çalışması bulunmak. Uluslararası şahsi sergileri ve jüri üyeliği bulunmak.",
+    "fields": [
+     "Geleneksel Türk Sanatları"
+    ],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
+    "ales_types": [
+     "SOZEL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": ""
+   },
+   {
+    "no": "3",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "ARAŞTIRMA GÖREVLİSİ",
+    "faculty": "FEN EDEBİYAT FAKÜLTESİ",
+    "department": "TÜRK DİLİ VE EDEBİYATI",
+    "division": "TÜRK HALK EDEBİYATI",
+    "count": 1,
+    "grade": "6",
+    "conditions": "Yüksek Lisansını Türk Halk Edebiyatı alanında yapmış olmak, Türk Halk Edebiyatı alanında Doktora yapıyor olmak.",
+    "fields": [
+     "Türk Halk Edebiyatı"
+    ],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [
+     "DOKTORA"
+    ],
+    "ales_types": [
+     "SOZEL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 35,
+    "age_rule": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+   },
+   {
+    "no": "4",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "ARAŞTIRMA GÖREVLİSİ",
+    "faculty": "İLETİŞİM FAKÜLTESİ",
+    "department": "DİJİTAL OYUN TASARIMI",
+    "division": "DİJİTAL OYUN TASARIMI",
+    "count": 1,
+    "grade": "6",
+    "conditions": "Dijital Oyun Tasarımı, Görsel İletişim Tasarımı, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik-Elektronik Mühendisliği veya Bilgisayar ve Öğretim Teknolojileri Öğretmenliği bölümlerinin birinden Lisans mezunu olmak ve bu alanların birinde tezli Yüksek Lisans yapıyor olmak.",
+    "fields": [
+     "Dijital Oyun Tasarımı",
+     "Görsel İletişim Tasarımı",
+     "Bilgisayar Mühendisliği",
+     "Yazılım Mühendisliği",
+     "Elektrik-Elektronik Mühendisliği",
+     "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği"
+    ],
+    "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 35,
+    "age_rule": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+   },
+   {
+    "no": "5",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "ÖĞRETİM GÖREVLİSİ (DERS VERECEK)",
+    "faculty": "İSTANBUL DEVLET KONSERVATUVARI",
+    "department": "SAHNE SANATLARI",
+    "division": "OPERA",
+    "count": 1,
+    "grade": "6",
+    "conditions": "Müzik ya da Piyano Yüksek Lisans programından mezun olmak. En az 1 opera/şan konserinde korrepetitör olarak performans sergilemiş olmak. Opera korrepetisyonu üzerine akademik veya sanatsal deneyime sahip olmak. Konservatuvar ve dengi kurumların Opera ve benzeri programlarında en az 2 öğretim yılı boyunca korrepetisyon dersi vermiş olmak.",
+    "fields": [
+     "Müzik",
+     "Piyano"
+    ],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
+    "ales_types": [
+     "ESIT_AGIRLIK",
+     "SOZEL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": ""
+   },
+   {
+    "no": "6",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "ÖĞRETİM GÖREVLİSİ (DERS VERECEK)",
+    "faculty": "MESLEK YÜKSEKOKULU",
+    "department": "MİMARLIK VE ŞEHİR PLANLAMA",
+    "division": "MİMARİ RESTORASYON PROGRAMI",
+    "count": 1,
+    "grade": "1",
+    "conditions": "Geleneksel Türk (El) Sanatları \"Çini\" alanından Lisans mezunu olmak. Geleneksel Türk Sanatları Eski Çini Onarımı alanından tezli Yüksek Lisans mezunu olmak. Ulusal ve Uluslararası şahsi veya karma sergileri bulunmak. Ulusal ve Uluslararası jüri üyelikleri bulunmak.Yükseköğretim kurumlarında en az 5 yıl çalışmış olmak.",
+    "fields": [
+     "Geleneksel Türk (El) Sanatları Çini",
+     "Geleneksel Türk Sanatları Eski Çini Onarımı"
+    ],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
+    "ales_types": [
+     "SOZEL",
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 0,
+    "foreign_language_post": false,
+    "vocational": true,
+    "age_limit": 0,
+    "age_rule": ""
+   }
+  ],
+  "notes": "İlan başlığında '2 ALACAK' yazıyor, ancak tabloda 6 satır (her biri 1 kadro, toplam 6) var; declared_total başlığa göre 2 verildi. Başvuru başlangıç tarihi yazılı değil (ilan tarihi 31.12.2026). Son başvuru günü 14.01.2027 'mesai bitimine kadar' yazıyor, saat belirtilmemiş. Satır 6 meslek yüksekokulu öğretim görevlisi kadrosu olduğundan muafiyet maddesine göre yabancı dil şartı 0 alındı; bu muafiyetin satıra uygulanması yoruma bağlı olabilir. Doküman metni kısmen bozuk okundu, görsel sayfadan çıkarıldı. Satır 3, 5 ve 6'da yüksek lisansın tezli olduğu genel şartlardan alındı.",
+  "surum": 1,
+  "talimat": 2,
+  "read_at": "2026-12-30T21:35:17Z",
+  "model": "claude-sonnet-5-5",
+  "uyarilar": [
+   "açıklanan toplam 2, satırların toplamı 6"
+  ]
+ }
 }
