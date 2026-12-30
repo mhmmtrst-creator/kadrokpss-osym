@@ -1,0 +1,367 @@
+{
+ "imza": "59e35e3d9804a3bd",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T21:08:27Z",
+ "maliyet": 0.0767,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48 inci maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanununun 48 inci maddesinin birinci fıkrasının (A) bendinde yer alan genel şartları taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıllık lisans eğitimi veren Siyasal Bilgiler, İktisat, İşletme veya İktisadi ve İdari Bilimler Fakültelerinden ya da bunlara denkliği YÖK tarafından kabul edilen yurt içi veya yurt dışı yükseköğretim kurumlarından mezun olmak.",
+    "kaynak": "Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri mezunları",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "Mühendislik Fakültelerinin en az dört yıllık Elektrik-Elektronik Mühendisliği, Elektrik Mühendisliği veya Elektronik Mühendisliği bölümlerinden ya da bunlara denkliği YÖK tarafından kabul edilen yurt içi veya yurt dışı yükseköğretim kurumlarından mezun olmak.",
+    "kaynak": "Mühendislik Fakültelerinin Elektrik-Elektronik Mühendisliği, Elektrik Mühendisliği, Elektronik Mühendisliği bölümleri mezunları",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ogrenim",
+    "metin": "Mühendislik Fakültelerinin en az dört yıllık Makina Mühendisliği bölümünden ya da buna denkliği YÖK tarafından kabul edilen yurt içi veya yurt dışı yükseköğretim kurumlarından mezun olmak.",
+    "kaynak": "Mühendislik Fakültelerinin Makina Mühendisliği bölümü mezunları",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ogrenim",
+    "metin": "Eş değer bir bölümden veya yurt dışındaki üniversitelerin denk bölümlerinden mezun olanların eş değerlik ya da denklik belgesini başvuru sırasında sisteme yüklemesi gerekir; yüklemeyenlerin başvurusu dikkate alınmaz.",
+    "kaynak": "Eş değerlik veya denklik belgesini sisteme yüklemeyen adayların başvuruları dikkate alınmayacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "yas",
+    "metin": "1 Ocak 1992 tarihinde veya bu tarihten sonra doğmuş olmak (sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak).",
+    "kaynak": "otuz beş yaşını doldurmamış olmak (1 Ocak 1992 tarihinde ve bu tarihten sonra doğmuş olanlar)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "askerlik",
+    "metin": "Askerlik çağına gelmiş erkek adayların askerlikle ilişiği bulunmamak (askerliğini yapmış, muaf veya tecilli olmak).",
+    "kaynak": "Askerlik çağına gelmiş erkek adaylar için askerlikle ilişiği bulunmamak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI",
+         "CAGI_GELMEMIS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 yılında yapılan KPSS'de P12 ile P37 arasındaki puan türlerinin veya P39, P40, P41, P42 puan türlerinin birinden en az 75 puan almış olmak (P38 kabul edilen türler arasında değildir).",
+    "kaynak": "Birinci grupta yer alanlar için KPSS P12, P13, P14 … P37, P39, P40, P41, P42 puan türlerinden birinden en az 75 puan",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P12",
+         "P13",
+         "P14",
+         "P15",
+         "P16",
+         "P17",
+         "P18",
+         "P19",
+         "P20",
+         "P21",
+         "P22",
+         "P23",
+         "P24",
+         "P25",
+         "P26",
+         "P27",
+         "P28",
+         "P29",
+         "P30",
+         "P31",
+         "P32",
+         "P33",
+         "P34",
+         "P35",
+         "P36",
+         "P37",
+         "P39",
+         "P40",
+         "P41",
+         "P42"
+        ],
+        "en_az": 75,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 yılında yapılan KPSS'de P3 puan türünden en az 75 puan almış olmak.",
+    "kaynak": "KPSS P3 puan türünden en az 75 puan almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 75,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "kpss",
+    "metin": "KPSS puanı son başvuru tarihi olan 19 Şubat 2027 itibarıyla geçerliliğini koruyor olmalıdır.",
+    "kaynak": "son başvuru tarihi itibarıyla geçerliliğini koruyan Kamu Personel Seçme Sınavından (KPSS)",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "dil",
+    "metin": "YDS veya e-YDS'den İngilizce, Fransızca, Arapça, İspanyolca veya Rusça dillerinden birinde en az (B) düzeyinde (80) puan almış olmak ya da YÖK'ün buna denk kabul ettiği, uluslararası geçerliliği bulunan bir belgeye sahip olmak.",
+    "kaynak": "İngilizce, Fransızca, Arapça, İspanyolca veya Rusça dillerinden birinde en az (B) düzeyinde puan almış olmak veya Yükseköğretim Kurulunca buna denk kabul edilen",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce",
+         "Fransızca",
+         "Arapça",
+         "İspanyolca",
+         "Rusça"
+        ],
+        "en_az": 80,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS, e-YDS veya YÖK'ün denk kabul ettiği uluslararası geçerli belge",
+        "isler": [],
+        "kodlar": [
+         "yokdil_haric"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "dil",
+    "metin": "Yabancı dil belgesinin süresi, başvurunun son günü olan 19 Şubat 2027 itibarıyla dolmamış olmalıdır: YDS belgesi beş yıl, diğer dil belgeleri iki yıl geçerlidir.",
+    "kaynak": "YDS belgesinin geçerlik süresi beş yıl, diğer belgelerin geçerlik süresi ise iki yıldır. Bu şartları taşımayan adayların başvurusu kabul edilmeyecektir.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Görevini devamlı yapmaya engel olabilecek ruh ve beden sağlığı bakımından bir engeli bulunmamak.",
+    "kaynak": "Görevini devamlı yapmaya engel olabilecek ruh ve beden sağlığı bakımından bir engelinin bulunmadığına dair beyan",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     3,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro ve bölüm listesi belgeyle uyumlu. Dil şartında belge yalnız (B) düzeyi diyor; YDS'de B düzeyinin alt sınırı olan 80 puan yazıldı. Belge YÖKDİL'i adıyla anmıyor; yalnız YDS/e-YDS ve uluslararası geçerliliği olan denk belgeler kabul edildiği için YÖKDİL hariç tutuldu. 1. grubun KPSS türleri arasında P38 yok. Yaş şartında belgenin verdiği doğum tarihi (1 Ocak 1992 ve sonrası) esas alındı; 1 Ocak 1992 doğumlular belgeye göre başvurabilir. Denk bölüm mezunları bölüm listesinde görünmeyebilir."
+ }
+}

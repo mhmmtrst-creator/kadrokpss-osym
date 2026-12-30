@@ -1,0 +1,269 @@
+{
+ "imza": "ccdfc9a885c3f8ad",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T21:08:27Z",
+ "maliyet": 0.0703,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "İlanda sayılan makine, elektrik, elektronik, raylı sistemler, mekatronik, haberleşme, enerji ve iklimlendirme programlarından birinden önlisans mezunu olmak.",
+    "kaynak": "EĞİTİM DÜZEYİ: Önlisans; PROGRAM: Makine, Elektrik, Elektronik Teknolojisi, Raylı Sistemler Elektrik- Elektronik Teknolojisi, Raylı Sistemler Makine Teknolojisi, Mekatronik",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Son başvuru tarihi olan 04.01.2027 itibarıyla istenen programdan mezun olmuş olmak.",
+    "kaynak": "son başvuru tarihi itibarıyla adayların belirtilen okul bölümlerinden mezun olmaları gerekmektedir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "kpss",
+    "metin": "30.10.2026 tarihinde açıklanan 2026 KPSS önlisans sonucuna (P93) sahip olmak; en az puan belirtilmemiştir.",
+    "kaynak": "KPSS Sonuç Belgesi (30.10.2026 açıklama tarihli)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "yas",
+    "metin": "En az 18 yaşında olmak (18 yaşını doldurmuş olmak).",
+    "kaynak": "Sadece 18-50 yaş arası erkek adaylar başvuru yapacaktır.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": 18,
+        "en_cok": null,
+        "gun": "",
+        "ek": "doldurmus",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "yas",
+    "metin": "En çok 50 yaşında olmak (18-50 yaş arası).",
+    "kaynak": "Sadece 18-50 yaş arası erkek adaylar başvuru yapacaktır.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 50,
+        "gun": "",
+        "ek": "bitirmemis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "cinsiyet",
+    "metin": "Erkek olmak; yalnızca erkek adaylar başvurabilir.",
+    "kaynak": "Sadece 18-50 yaş arası erkek adaylar başvuru yapacaktır.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "askerlik",
+    "metin": "Askerliğini yapmış (terhis), tecilli veya askerlikten muaf olmak.",
+    "kaynak": "Askerlik durum belgesi (terhis, tecil veya muaf olduğunu belirtir)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Eski hükümlü olmak ve bunu Cumhuriyet Savcılığından alınan eski hükümlü belgesiyle gösterebilmek.",
+    "kaynak": "51 ESKİ HÜKÜMLÜ DAİMİ İŞÇİ ALINACAK; Eski Hükümlü Belgesi fotokopisi ve gerekçeli mahkeme kararı",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "grup",
+        "degerler": [
+         "ESKI_HUKUMLU"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "ikamet",
+    "metin": "Başvurular il düzeyinde kabul edildiğinden, başvurulan işyerinin bulunduğu ilde ikamet etmek.",
+    "kaynak": "İlanlarımıza il düzeyinde KPSS puanıyla başvuru kabul edilecektir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ikamet",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "isyeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "İŞKUR'da yayımlanan bu işgücü taleplerinden yalnızca birine başvurmak.",
+    "kaynak": "Adaylar, İŞKUR'da ilan edilen işgücü taleplerimizden sadece birine müracaat edebilecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Sağlık durumu ağır ve tehlikeli işlerde kol gücüyle çalışmaya elverişli olmak; sözlü sınavı kazananlardan sağlık kurulu raporu istenir.",
+    "kaynak": "İşyerimiz ağır ve tehlikeli iş kapsamındadır ve işçilerimiz kol gücüyle çalışmaktadır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Nihai listede yer alanlar için istenen belgeleri duyurulan tarihlerde eksiksiz olarak ve şahsen teslim etmek; teslim etmeyenler sözlü sınava alınmaz.",
+    "kaynak": "şahsen teslim edeceklerdir. Belgelerini teslim etmeyen adaylar sözlü sınava alınmayacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede yalnız 4 işyeri var; belgede aynı unvan ve aynı şartlarla 19 işyeri (toplam 51 kişi) bulunuyor. Listede olmayanlar: Eskişehir Hasanbey, Irmak, Kayseri, Yerköy, Zonguldak, İzmir, Balıkesir Gökköy, Sivas, Kars, Malatya, Adana, İskenderun, Gaziantep, Afyonkarahisar, Konya Kayacık. KPSS puan türü ve en az puan belgede yazmıyor; önlisans düzeyi için P93 alındı, taban puan İŞKUR ilanından kontrol edilmeli. \"18-50 yaş arası\" ifadesinde 50 yaşın dahil olup olmadığı ve yaşın hangi tarihte hesaplanacağı açık değil; 50 yaş dahil kabul edildi. \"İl düzeyinde başvuru\" ifadesi işyerinin bulunduğu ilde ikamet şartı olarak yorumlandı; belgede ikamet tarihi yok. Askerlik şartı istenen belgeler listesinden çıkarıldı."
+ }
+}

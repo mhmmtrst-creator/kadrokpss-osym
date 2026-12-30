@@ -1,0 +1,185 @@
+{
+ "imza": "7a9a77e5c023a813",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T21:08:27Z",
+ "maliyet": 0.0745,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Önlisans (meslek yüksekokulu) mezunu olmak.",
+    "kaynak": "Makinist İşçi Tren Makinisti … Eğitim: Önlisans; MESLEK YÜKSEKOKULU",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Meslek yüksekokulunun elektrik, elektronik, otomotiv, mekatronik, makine veya raylı sistemler alanındaki kabul edilen bölümlerinden birinden mezun olmak.",
+    "kaynak": "İŞ-KURCA AÇILAN KURSA BAŞVURACAK ADAYLARDA İSTENEN OKUL BÖLÜMLERİ",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "İstenen bölümden, İŞKUR ilanındaki son başvuru tarihi itibarıyla mezun olmuş olmak.",
+    "kaynak": "son başvuru tarihi itibarıyla adayların belirtilen okul bölümlerinden mezun olmaları gerekmektedir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "kpss",
+    "metin": "Sonuçları 30.10.2026 tarihinde açıklanan 2026 KPSS'ye girmiş ve sonuç belgesine sahip olmak (önlisans mezunları için P93 puanı); en az puan şartı yazılmamıştır.",
+    "kaynak": "KPSS Sonuç Belgesi (30.10.2026 açıklama tarihli)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerliğini yapmış, askerlikten muaf veya tecilli olmak.",
+    "kaynak": "1 Adet Askerlik Durum Belgesi (Terhis, Tecil veya Muaf olduğunu belirtir)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "belge",
+    "metin": "MYK 11UY0035-4 Tren Makinisti (Seviye 4) Mesleki Yeterlilik Belgesine sahip olmak.",
+    "kaynak": "MYK 11UY0035-4 Tren Makinisti (Seviye 4) Belgesi",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "MYK 11UY0035-4 Tren Makinisti (Seviye 4) Belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Tren makinisti sağlık raporu düzenlemeye yetkili bir hastaneden son 1 yıl içinde alınmış, uyuşturucu testi yapılmış ve \"Tren Makinisti olarak çalışır\" ibaresi bulunan sağlık kurulu raporu sunmak.",
+    "kaynak": "Son 1 yıl içinde … Yetkili hastanelerden alınmış Sağlık Kurul raporu … \"Tren Makinisti olarak çalışır\" ibaresi olmalı",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Kurumun İŞKUR'da yayımlanan işgücü taleplerinden yalnızca birine başvurmak.",
+    "kaynak": "Adaylar, İŞKUR'da ilan edilen işgücü taleplerimizden sadece birine müracaat edebilecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Nihai listeye giren adayların istenen belgeleri kurumun internet sitesinde duyurulacak tarihte Genel Müdürlüğe şahsen teslim etmesi gerekir; postayla teslim kabul edilmez.",
+    "kaynak": "adresinde ilan edilecek tarihte şahsen teslim edecek … Postayla yapılan teslimler kabul edilmeyecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede tek kadro ve yalnızca 4 işyeri (Edirne, İstanbul, Çankırı, Kırıkkale) var; belgede aynı unvan ve aynı şartlarla 25 işyeri, toplam 171 kişi yer alıyor (ayrıca Kayseri, Yozgat, İzmir, Denizli, Manisa, Uşak, Aydın, Sivas, Erzurum, Kars, Tokat, Diyarbakır, Malatya, Bitlis, Van, Mersin, Niğde). Bölüm listesi belgeyle aynı. Belge KPSS puan türünü ve en az puanı yazmıyor; P93, önlisans düzeyinden ve 30.10.2026 açıklama tarihinden çıkarıldı. Bölüm tablosunun başlığı \"İŞ-KURCA açılan kursa başvuracak adaylar\" diyor; işe alım için de geçerli sayıldı. MYK belgesi, KPSS, askerlik ve sağlık raporu yalnızca istenen belgeler bölümünde geçiyor. Yaş, cinsiyet, ikamet ve deneyim şartı belgede yok; İŞKUR ilanında ek şart olabilir."
+ }
+}
