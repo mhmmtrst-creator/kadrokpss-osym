@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-30T10:10:10Z",
+ "checked_at": "2026-12-30T17:50:39Z",
  "schema": 1,
  "unresolved": [
   {
@@ -127,6 +127,36 @@
    "institution": "TİCARET BAKANLIĞI",
    "title": "245 PERSONEL ALACAK",
    "why": "kapı: ilanda duran bir şartı telefon görmüyor (şartı taşımayan aday olduğundan iyi çıkıyor); yapay_zeka/kalip.py'ye kural ya da sözlüğe girdi ekleyin, sonra `python yapay_zeka/kapi.py` ile yeniden bakın"
+  },
+  {
+   "first_seen": "2026-12-30T17:50:39Z",
+   "flags": [
+    "\"ELEKTRONİK HABERLEŞME TEKNİKERİ\" kadrosunda ilandaki 1 ad telefonun sözlüğünde yok (Mevzuatta denk sayılan ön lisans programları): güvenli geri dönüş yok (geri dönüş kapalı (sozluk.GERI_DONUS)), okuma olduğu gibi bırakıldı: adı listede tutmayan bölümün mezunu \"Uygun Değil\" görebilir. Elle düzeltin ya da yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin."
+   ],
+   "id": "335e193f64771c2b2c28",
+   "institution": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+   "title": "1 MEMUR ALACAK",
+   "why": "sözlük: ilandaki bölüm ya da alan adı telefonun sözlüğünde yok, satır \"Kısmen – kontrol edin\" biçiminde yayımlandı; yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin (karşılık, olduğu gibi ya da belirsiz)"
+  },
+  {
+   "first_seen": "2026-12-30T17:50:39Z",
+   "flags": [
+    "\"ELEKTRONİK HABERLEŞME TEKNİSYENİ\" kadrosunda ilandaki 1 ad telefonun sözlüğünde yok (Meslek liselerinin Elektrik-Elektronik Teknolojisi alanı): güvenli geri dönüş yok (geri dönüş kapalı (sozluk.GERI_DONUS)), okuma olduğu gibi bırakıldı: adı listede tutmayan bölümün mezunu \"Uygun Değil\" görebilir. Elle düzeltin ya da yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin."
+   ],
+   "id": "7e14248f35b44c61b0b2",
+   "institution": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+   "title": "2 ELEKTRONİK HABERLEŞME TEKNİSYENİ ALACAK",
+   "why": "sözlük: ilandaki bölüm ya da alan adı telefonun sözlüğünde yok, satır \"Kısmen – kontrol edin\" biçiminde yayımlandı; yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin (karşılık, olduğu gibi ya da belirsiz)"
+  },
+  {
+   "first_seen": "2026-12-30T17:50:39Z",
+   "flags": [
+    "\"ELEKTRİK TEKNİSYENİ\" kadrosunda ilandaki 1 ad telefonun sözlüğünde yok (Meslek Liselerinin Elektrik-Elektronik Teknolojisi alanı Elektrik Tesisatları ve): güvenli geri dönüş yok (geri dönüş kapalı (sozluk.GERI_DONUS)), okuma olduğu gibi bırakıldı: adı listede tutmayan bölümün mezunu \"Uygun Değil\" görebilir. Elle düzeltin ya da yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin."
+   ],
+   "id": "e06ee511995428361442",
+   "institution": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+   "title": "20 ELEKTRİK TEKNİSYENİ ALACAK",
+   "why": "sözlük: ilandaki bölüm ya da alan adı telefonun sözlüğünde yok, satır \"Kısmen – kontrol edin\" biçiminde yayımlandı; yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin (karşılık, olduğu gibi ya da belirsiz)"
   }
  ]
 }

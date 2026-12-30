@@ -1,0 +1,272 @@
+{
+ "imza": "fb6d23eb1a3d22d2",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T17:49:57Z",
+ "maliyet": 0.064,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Üniversitelerin en az 4 yıllık eğitim veren İngilizce Mütercim-Tercümanlık veya Çeviribilim bölümlerinden mezun olmak.",
+    "kaynak": "Üniversitelerin en az 4 yıllık eğitim veren İngilizce Mütercim-Tercümanlık veya Çeviribilim bölümlerinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Üniversitelerin en az 4 yıllık eğitim veren Fransızca Mütercim-Tercümanlık veya Çeviribilim bölümlerinden mezun olmak.",
+    "kaynak": "Üniversitelerin en az 4 yıllık eğitim veren Fransızca Mütercim-Tercümanlık veya Çeviribilim bölümlerinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "Yurt dışındaki üniversitelerden mezun olan adaylar YÖK denklik belgesine sahip olmalıdır.",
+    "kaynak": "Yurt dışındaki üniversitelerden mezun olan adaylar için YÖK denklik belgesine sahip olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS lisans düzeyinde KPSS-P3 puan türünden en az 60 puan almış olmak.",
+    "kaynak": "2026 yılı KPSS lisans düzeyinde KPSS-P3 puan türünden en az (60) puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "yas",
+    "metin": "Başvuru tarihi itibarıyla 36 yaşından gün almamış olmak (başvurular 09.01.2027 – 17.01.2027 tarihleri arasındadır).",
+    "kaynak": "Başvuru tarihi itibarıyla 36 yaşından gün almamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 36,
+        "gun": "ilk_gun",
+        "ek": "gun_almamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "dil",
+    "metin": "YDS/e-YDS'den veya ÖSYM tarafından denkliği kabul edilen uluslararası sınavlardan İngilizce dilinde A seviyesi (90-100 puan) almış olmak.",
+    "kaynak": "YDS/e-YDS'den (veya ÖSYM tarafından denkliği kabul edilen uluslararası sınavlardan) İngilizce dilinden A Seviyesi (90-100 Puan) almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 90,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS, e-YDS veya ÖSYM tarafından denkliği kabul edilen uluslararası sınavlar",
+        "isler": [],
+        "kodlar": [
+         "yokdil_haric"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "dil",
+    "metin": "YDS/e-YDS'den veya ÖSYM tarafından denkliği kabul edilen uluslararası sınavlardan Fransızca dilinde A seviyesi (90-100 puan) almış olmak.",
+    "kaynak": "YDS/e-YDS'den (veya ÖSYM tarafından denkliği kabul edilen uluslararası sınavlardan) Fransızca dilinden A Seviyesi (90-100 Puan) almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "Fransızca"
+        ],
+        "en_az": 90,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS, e-YDS veya ÖSYM tarafından denkliği kabul edilen uluslararası sınavlar",
+        "isler": [],
+        "kodlar": [
+         "yokdil_haric"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "dil",
+    "metin": "Yabancı dil puanı, başvuru tarihi itibarıyla son 5 yıl içinde alınmış olmalıdır.",
+    "kaynak": "Başvuru tarihi itibarıyla son 5 yıl içinde, YDS/e-YDS'den",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "dil",
+    "metin": "İngilizce-Türkçe dilleri arasında ileri düzeyde yazılı ve ardıl çeviri yapabilmek.",
+    "kaynak": "İngilizce-Türkçe dilleri arasında ileri düzeyde yazılı ve ardıl çeviri yapabilmek",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "dil",
+    "metin": "Fransızca-Türkçe dilleri arasında ileri düzeyde yazılı ve ardıl çeviri yapabilmek.",
+    "kaynak": "Fransızca-Türkçe dilleri arasında ileri düzeyde yazılı ve ardıl çeviri yapabilmek",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48'inci maddesinin (A) bendindeki devlet memurluğuna alınma genel şartlarını taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanununun 48'inci maddesinin (A) bendinde belirtilen şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Güvenlik soruşturması ve arşiv araştırması sonuçları olumlu olmak (sınavı kazanıp atanmaya hak kazanan adaylardan istenir).",
+    "kaynak": "Güvenlik soruşturması ve arşiv araştırması sonuçları olumlu olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Emniyet Teşkilatı Sağlık Şartları Yönetmeliğindeki sağlık şartlarını taşımak (sınavı kazanıp atanmaya hak kazanan adaylardan istenir).",
+    "kaynak": "Emniyet Teşkilatı Sağlık Şartları Yönetmeliğinde belirtilen sağlık şartlarını taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Yaş şartı 'başvuru tarihi itibarıyla' aranıyor; adayın başvurabileceği ilk gün (09.01.2027) esas alındı, daha geç başvuranlarda sonuç değişebilir. YÖKDİL belgede açıkça dışlanmıyor; ancak yalnızca YDS/e-YDS ve ÖSYM'ce denkliği kabul edilen uluslararası sınavlar sayıldığı için kabul edilmediği varsayıldı. Listede kişi sayısı yok; belgeye göre İngilizce 3 (Dış İlişkiler 2, İnterpol-Europol 1), Fransızca 2 (Dış İlişkiler 1, İnterpol-Europol 1). Bölüm listeleri belgeyle aynı. Atananların en az 3 yıl aynı birimde çalışması gerektiği belirtiliyor; atama sonrası yükümlülük olduğu için şart yazılmadı."
+ }
+}
