@@ -1,0 +1,233 @@
+{
+ "imza": "5d8d03f00a4c4588",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T06:46:17Z",
+ "maliyet": 0.059,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Enerji Sistemleri Mühendisliği veya Mekatronik Mühendisliği bölümünden lisans mezunu olmak.",
+    "kaynak": "Enerji Sistemleri Mühendisliği veya Mekatronik Mühendisliği Bölümü Lisans Mezunu Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Enerji Sistemleri Mühendisliği",
+         "Mekatronik Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "Enerji Sistemleri Mühendisliği veya Mekatronik Mühendisliği alanlarının birinde tezli yüksek lisans yapmış olmak.",
+    "kaynak": "İlgili alanların birinde tezli yüksek lisans yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Enerji Sistemleri Mühendisliği",
+         "Mekatronik Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "akademik",
+    "metin": "ALES'ten en az 70 puan almış olmak. Doktora, uzmanlık (tıp, diş hekimliği, eczacılık, veteriner hekimlik) veya sanatta yeterlik eğitimini tamamlamış olanlarda ve yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış ya da çalışmakta olanlarda bu şart aranmaz.",
+    "kaynak": "ALES'ten en az 70 puan almış olmak. … öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda … merkezi sınav şartı aranmaz.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "dil",
+    "metin": "Yükseköğretim Kurulunca kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puana denk bir puan almış olmak.",
+    "kaynak": "Yükseköğretim Kurulu tarafından kabul edilen Merkezi Yabancı Dil Sınavı’ndan en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 50,
+        "en_cok": null,
+        "gun": "",
+        "ek": "Yükseköğretim Kurulunca kabul edilen merkezi yabancı dil sınavı veya eşdeğeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerliğini yapmış (terhis olmuş), tecilli veya muaf olmak.",
+    "kaynak": "Erkek Adaylar için askerlikle ilgili terhis, tecil veya muaf olduğunu belirten belge",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirtilen suçlardan mahkûm olmamak, görevini yapmaya engel sağlık sorunu bulunmamak gibi) taşımak.",
+    "kaynak": "657 sayılı “Devlet Memurları Kanununun 48’inci maddesinde belirtilen şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ogrenim",
+    "metin": "Diplomasını yabancı bir ülkeden almış adayların diploma denkliğinin onaylanmış olması gerekir.",
+    "kaynak": "Yabancı ülkelerden alınan diplomaların denkliğinin onaylanmış olması gerekir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Adaylar aynı ilan dönemi içinde yalnızca 1 ilana başvurabilir.",
+    "kaynak": "Adaylar aynı ilan dönemi içerisinde sadece 1 (bir) ilana başvurabilecektir",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede kadronun bölüm listesi yok; bölümler belgeden yazıldı. \"İlgili alanların birinde\" ifadesi, lisans için sayılan iki alan (Enerji Sistemleri Mühendisliği, Mekatronik Mühendisliği) olarak okundu; yüksek lisans alanı ayrıca adlandırılmamış. ALES puan türü belirtilmemiş. Muafiyetteki \"merkezi sınav\" ALES olarak okundu, yabancı dil şartına muafiyet yazılmadı. Meslek yüksekokulu dil muafiyeti ve 80 dil puanı şartı bu kadroyu (Rektörlük uygulamalı birimi, dille ilgili değil) kapsamadığı için yazılmadı. Lisans ve yüksek lisansı birlikte veren programlar, istenen mühendislik lisansıyla bağdaşmadığından ayrı yol olarak eklenmedi. Yönetmeliğin 7. maddesinin 4. ve 5. fıkraları ile eczacılık ve veteriner hekimlik uzmanlığı muafiyeti ölçüyle ifade edilemedi. Askerlik şartı yalnızca istenen belgeler bölümünden çıkarıldı."
+ }
+}

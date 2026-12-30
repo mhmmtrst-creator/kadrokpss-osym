@@ -1,0 +1,917 @@
+{
+ "imza": "7bfc53677f6ccb58",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T06:46:16Z",
+ "maliyet": 0.1718,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum bulunmamak gibi) taşımak gerekir.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu'nun 48. Maddesi",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ozel",
+    "metin": "Adli sicil kaydı bulunmadığını gösteren belge (e-Devlet) vermek gerekir.",
+    "kaynak": "Herhangi bir adli sicil kaydı olmadığına dair belge (e-Devlet)",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ozel",
+    "metin": "Adayın devlet hizmeti yükümlülüğü bulunmamalıdır.",
+    "kaynak": "Adayların Devlet Hizmeti Yükümlülüğü bulunmaması gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar askerliğini yapmış, tecilli veya muaf olmalı; bakaya durumunda olmamalıdır.",
+    "kaynak": "Erkek Adaylar için askerlikle ilgili terhis, tecil veya muaf olduğunu belirten belge",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar askerlik yönünden mahkeme durumunda olmamalıdır.",
+    "kaynak": "erkek adayların askerlik yönünden mahkeme veya bakaya durumunda olmamaları gerekmektedir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "ALES belgesi vermek gerekir. Yönetmeliğe göre doktora, sanatta yeterlik veya uzmanlık eğitimini tamamlayanlar ile öğretim elemanı olarak çalışan ya da çalışmış olanlardan ALES aranmaz.",
+    "kaynak": "ALES belgesi",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "ALES puanı, öğretim üyesi dışındaki öğretim elemanı atama yönetmeliğindeki asgari puanı karşılamalıdır; ilan taban puanı ve puan türünü yazmıyor, başvurmadan önce üniversiteden öğrenin.",
+    "kaynak": "Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmeliği”nin ilgili maddelerine göre",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "dil",
+    "metin": "Yabancı dil belgesi (yabancı dil sınav sonucu) vermek gerekir.",
+    "kaynak": "Yabancı dil belgesi",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "dil",
+    "metin": "Yabancı dil puanı, öğretim üyesi dışındaki öğretim elemanı atama yönetmeliğindeki asgari puanı karşılamalıdır; ilan taban puanı ve dili yazmıyor, başvurmadan önce üniversiteden öğrenin.",
+    "kaynak": "Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmeliği”nin ilgili maddelerine göre",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "dil",
+    "metin": "Başvuru evrakları arasında yabancı dil belgesi isteniyor; ilan, meslek yüksekokulu kadrosu için bu belgenin zorunlu olup olmadığını ve taban puanı yazmıyor, üniversiteden öğrenin.",
+    "kaynak": "Yabancı dil belgesi",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Yalnızca bir kadroya başvurulabilir; birden fazla kadroya başvuranların başvuruları değerlendirmeye alınmaz.",
+    "kaynak": "Adayların tek bir kadro ilanına müracaat etmeleri gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Başvuru belgeleri eksiksiz olarak 13.01.2027 mesai bitimine kadar şahsen veya posta ile ilgili birime ulaşmalıdır; internetten başvuru alınmaz.",
+    "kaynak": "süreler içinde ilgili birimlere yapılamayan başvurular ile eksik belgeli başvurular dikkate alınmayacak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ogrenim",
+    "metin": "Yabancı yükseköğretim kurumu mezunlarının diplomalarının denkliği bulunmalıdır.",
+    "kaynak": "Yabancı yükseköğretim kurumu mezunlarının diplomalarının denkliğini gösterir belgenin fotokopisi",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ogrencilik",
+    "metin": "Lisansüstü eğitimde azami öğrenim süresini doldurmamış olmak gerekir; süresi dolanların başvurusu geçersiz sayılır.",
+    "kaynak": "lisansüstü eğitiminde azami öğrenim süresini dolduran aday/adayların başvuruları geçersiz sayılacak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ogrencilik",
+    "metin": "Kadronun özel şartları sonuç açıklama tarihine (28.01.2027) kadar taşınmalı, atama yapılırken de lisansüstü öğrencilik azami süre içinde devam etmelidir.",
+    "kaynak": "sonuç açıklama tarihine kadar ilan özel şartını taşımaları, atama işlemi gerçekleştirilirken de azami öğrenim süresi içinde lisansüstü öğrencilik durumunun da devam etmesi",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ogrenim",
+    "metin": "Fizik Eğitimi alanında lisans mezunu olmak.",
+    "kaynak": "Fizik Eğitimi alanında lisans ve yüksek lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Fizik Eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "akademik",
+    "metin": "Fizik Eğitimi alanında yüksek lisans mezunu olmak; öğretim görevlisi kadroları için Yönetmelik yüksek lisansın tezli olmasını arar.",
+    "kaynak": "Fizik Eğitimi alanında lisans ve yüksek lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Fizik Eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "Optisyenlik alanında refraksiyon kusurları konusunda yayını olmak.",
+    "kaynak": "Optisyenlik alanında refraksiyon kusurları konusunda yayını olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "deneyim",
+    "metin": "Optisyenlik alanında en az 5 yıl tecrübe sahibi olmak.",
+    "kaynak": "Optisyenlik alanında en az beş yıl tecrübe sahibi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Optisyenlik"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "saglik"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "ogrenim",
+    "metin": "Tarih bölümü lisans mezunu olmak.",
+    "kaynak": "Tarih bölümü lisans mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Tarih"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "akademik",
+    "metin": "Yakın Çağ Tarihi bilim dalında tezli yüksek lisans yapıyor olmak.",
+    "kaynak": "Yakın Çağ Tarihi bilim dalında tezli yüksek lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Yakın Çağ Tarihi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "ogrenim",
+    "metin": "Eczacılık Fakültesi lisans mezunu olmak.",
+    "kaynak": "Eczacılık fakültesi lisans mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Eczacılık Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "baslik": "akademik",
+    "metin": "Farmasötik Mikrobiyoloji alanında yüksek lisans yapıyor olmak.",
+    "kaynak": "Farmasötik Mikrobiyoloji alanında yüksek lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Farmasötik Mikrobiyoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar Mühendisliği veya Yazılım Mühendisliği lisans mezunu olmak.",
+    "kaynak": "Bilgisayar Mühendisliği veya Yazılım Mühendisliği lisans mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "baslik": "akademik",
+    "metin": "Hâlen yüksek lisans yapıyor olmak.",
+    "kaynak": "yüksek lisans yapıyor olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "akademik",
+    "metin": "Yüksek lisansın kadronun alanında yapılıyor olması gerekir; ilan yalnızca “alanında” diyor, kadronun ana bilim dalı Bilgi Güvenliği Teknolojisi'dir. Programınızın kabul edilip edilmediğini fakülteden öğrenin.",
+    "kaynak": "lisans mezunu olup, alanında yüksek lisans yapıyor olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 27,
+    "baslik": "ogrenim",
+    "metin": "İlahiyat Fakültesi veya İslami İlimler Fakültesi mezunu olmak.",
+    "kaynak": "İlahiyat veya İslami İlimler fakültesi mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "İlahiyat Fakültesi",
+         "İslami İlimler Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "akademik",
+    "metin": "Yüksek lisansın kadronun alanında yapılıyor olması gerekir; ilan yalnızca “alanında” diyor, kadronun ana bilim dalı Tasavvuf'tur. Programınızın kabul edilip edilmediğini fakülteden öğrenin.",
+    "kaynak": "fakültesi mezunu olup, alanında yüksek lisans yapıyor olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 29,
+    "baslik": "ogrenim",
+    "metin": "İngilizce Mütercim ve Tercümanlık lisans mezunu olmak.",
+    "kaynak": "İngilizce Mütercim ve Tercümanlık lisans mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "İngilizce Mütercim ve Tercümanlık"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "baslik": "akademik",
+    "metin": "İngilizce Mütercim ve Tercümanlık alanında yüksek lisans yapıyor olmak.",
+    "kaynak": "İngilizce Mütercim ve Tercümanlık lisans mezunu olup, alanında yüksek lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İngilizce Mütercim ve Tercümanlık"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "ogrenim",
+    "metin": "Elektrik-Elektronik Mühendisliği bölümünden lisans mezunu olmak.",
+    "kaynak": "Elektrik Elektronik Mühendisliği bölümünden lisans mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Elektrik-Elektronik Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "baslik": "akademik",
+    "metin": "Elektrik Makineleri veya Güç Elektroniği alanında tezli yüksek lisans yapıyor olmak.",
+    "kaynak": "Elektrik Makineleri veya Güç Elektroniği alanında tezli yüksek lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Elektrik Makineleri",
+         "Güç Elektroniği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "baslik": "akademik",
+    "metin": "Yüksek lisansın Kontrol-Otomasyon ve Robot Sistemleri konularında yapılıyor olması gerekir.",
+    "kaynak": "Kontrol-Otomasyon ve Robot Sistemleri konularında yüksek lisans yapıyor olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10,
+     11,
+     12,
+     13,
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     14,
+     15,
+     20,
+     21
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     14,
+     15,
+     22,
+     23
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     14,
+     15,
+     24,
+     25,
+     26
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     14,
+     15,
+     27,
+     25,
+     28
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     14,
+     15,
+     29,
+     30
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     14,
+     15,
+     31,
+     32
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     14,
+     15,
+     31,
+     25,
+     33
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede bölüm bilgisi yoktu; bölümler belgeden yazıldı. İlan ALES ve yabancı dil için taban puan yazmıyor, yalnızca belge istiyor ve Yönetmeliğe gönderme yapıyor; taban puanlar kontrol şartı yapıldı. ALES muafiyeti ve 2026/3 için yüksek lisansın tezli olması ilanda açıkça yazmıyor, Yönetmeliğe dayanıyor. 2026/3'te lisans “Fizik Eğitimi” diye geçiyor; Fizik Öğretmenliği adlı programların aynı sayılması olası, kurumdan doğrulanmalı. 2026/6 ve 2026/7'de “alanında yüksek lisans” ifadesinin hangi alanı kastettiği açık değil. 2026/5, 2026/6, 2026/7, 2026/8 ve 2026/10'da yüksek lisansın tezli olduğu yazmıyor. 2026/9'da istenen alanlar çoğu kez Elektrik-Elektronik Mühendisliği programının alt dalıdır; program adı farklı görünebilir. İlan, idarenin her aşamada iptal edebileceğini belirtiyor; iptal veya düzeltme duyurusu yok."
+ }
+}

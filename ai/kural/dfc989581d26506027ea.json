@@ -1,0 +1,473 @@
+{
+ "imza": "e76f7101b112afe3",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T06:46:17Z",
+ "maliyet": 0.0941,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları ve 2547 sayılı Yükseköğretim Kanunu ile öğretim üyeliğine yükseltilme ve atanma mevzuatındaki şartları taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesindeki şartları sağlamaları gerekmektedir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "ODTÜ'nün Öğretim Üyesi Atama ve Yükseltme Kriterleri'ndeki asgari kriterleri, başvurulan kadro için gereken asgari yayın koşulları dahil, sağlamak.",
+    "kaynak": "Üniversitemiz \"Öğretim Üyesi Atama ve Yükseltme Kriterleri\"nde belirtilen minimum kriterleri",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını almış olmak (profesör unvanı taşıyanlar da bu şartı karşılar).",
+    "kaynak": "Adayların; 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "akademik",
+    "metin": "Profesör kadrosu için 2547 sayılı Kanun gereği, doçentlik unvanını aldıktan sonra en az 5 yıl kadroyla ilgili bilim alanında çalışmış olmak.",
+    "kaynak": "Adayların; 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "dil",
+    "metin": "ODTÜ'de ilk kez öğretim üyesi olacakların YDS, ÜDS, KPDS veya YÖKDİL İngilizce sınavından en az 85 puanı ya da eşdeğer kabul edilen uluslararası sınavdan karşılığı puanı olmak; bu koşulu ODTÜ'de daha önce sağlamış olanlardan yeniden istenmez.",
+    "kaynak": "(YÖKDİL) Sınavından en az 85 puan veya eşdeğerliği kabul edilen uluslararası sınavlardan karşılığı olan puana sahip olmaları",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS, ÜDS, KPDS, YÖKDİL",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "dil",
+    "metin": "İngilizce sınav sonucunun son 3 yıl içinde alınmış olması; belgesinde daha kısa geçerlilik süresi yazan sınavlarda o süre geçerlidir. Dil koşulunu ODTÜ'de daha önce sağlamış olanlar bu şartın dışındadır.",
+    "kaynak": "İngilizce sınavlarının sonuçlarının geçerlilik süresi üç yıldır.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "dil",
+    "metin": "Eğitim ve araştırma yapacak ve yaptıracak düzeyde İngilizceye hâkim olmak.",
+    "kaynak": "adayların, eğitim, araştırma yapacak ve yaptıracak düzeyde İngilizce'ye hakim olmaları gerekli olup",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "İlandaki kadrolardan yalnızca birine başvurmak.",
+    "kaynak": "Adaylar, ilan edilen kadrolardan sadece bir kadroya başvuru yapabilecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "Hava-Uzay Araçlarında Titreşim ve Gürültü, Hava ve Uzay Araçları Yapıları ve Malzemeleri, Aeroelastisite ve Yükler alanlarında bilimsel yayınlar yapmış olmak; ODTÜ'nün asgari yayın koşulu bu alanlardaki yayınlarla sağlanmalıdır.",
+    "kaynak": "Hava-Uzay Araçlarında Titreşim ve Gürültü, Hava ve Uzay Araçları Yapıları ve Malzemeleri, Aeroelastisite ve Yükler alanlarında bilimsel yayınlar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "akademik",
+    "metin": "Üretim Teknolojileri, Mikro Elektro Mekanik Sistemler (MEMS), Algılayıcı ve Eyleyici Teknolojileri, Biyomedikal Enstrümantasyon alanlarında bilimsel yayınlar yapmış olmak; ODTÜ'nün asgari yayın koşulu bu alanlardaki yayınlarla sağlanmalıdır.",
+    "kaynak": "Üretim Teknolojileri, Mikro Elektro Mekanik Sistemler (MEMS), Algılayıcı ve Eyleyici Teknoljileri, Biyomedikal Enstrümantasyon alanlarında bilimsel yayınlar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "Ayırma İşlemleri, Çevresel ve Sürdürülebilir Süreçler, Termodinamik alanlarında bilimsel yayınlar yapmış olmak; ODTÜ'nün asgari yayın koşulu bu alanlardaki yayınlarla sağlanmalıdır.",
+    "kaynak": "Ayırma İşlemleri, Çevresel ve Sürdürülebilir Süreçler,Termodinamik alanlarında bilimsel yayınlar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "akademik",
+    "metin": "Yapay Zeka, Makine Öğrenmesi, Veri Madenciliği, Görüntü İşleme, Büyük Veri alanlarında bilimsel yayınlar yapmış olmak; ODTÜ'nün asgari yayın koşulu bu alanlardaki yayınlarla sağlanmalıdır.",
+    "kaynak": "Yapay Zeka, Makine Öğrenmesi, Veri Madenciliği, Görüntü İşleme, Büyük Veri alanlarında bilimsel yayınlar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "Kıyı Bilimleri ve Mühendisliği, Akışkanlar Mekaniği, Sayısal Modelleme alanlarında bilimsel yayınlar yapmış olmak; ODTÜ'nün asgari yayın koşulu bu alanlardaki yayınlarla sağlanmalıdır.",
+    "kaynak": "Kıyı Bilimleri ve Mühendisliği, Akışkanlar Mekaniği, Sayısal Modelleme alanlarında bilimsel yayınlar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "akademik",
+    "metin": "Kültür Varlıkları ve Kültürel Mirası Koruma, Restorasyon, Alan Yönetimi, Mimarlık Tarihi, Kent Tarihi alanlarında bilimsel yayınlar yapmış olmak; ODTÜ'nün asgari yayın koşulu bu alanlardaki yayınlarla sağlanmalıdır.",
+    "kaynak": "Kültür Varlıkları ve Kültürel Mirası Koruma, Restorasyon, Alan Yönetimi, Mimarlık Tarihi, Kent Tarihi alanlarında bilimsel yayınlar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Finansal Piyasalar ve Kurumlar, Finansal Tahmin ve Modelleme, Yatırımlar ve Portföy Yönetimi alanlarında bilimsel yayınlar yapmış olmak; ODTÜ'nün asgari yayın koşulu bu alanlardaki yayınlarla sağlanmalıdır.",
+    "kaynak": "Finansal Piyasalar ve Kurumlar, Finansal Tahmin ve Modelleme, Yatırımlar ve Portföy Yönetimi alanlarında bilimsel yayınlar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "akademik",
+    "metin": "Oyun Teorisi, Deneysel İktisat, Davranışsal İktisat alanlarında bilimsel yayınlar yapmış olmak; ODTÜ'nün asgari yayın koşulu bu alanlardaki yayınlarla sağlanmalıdır.",
+    "kaynak": "Oyun Teorisi, Deneysel İktisat, Davranışsal İktisat alanlarında bilimsel yayınlar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "akademik",
+    "metin": "Avrupa Birliği-Türkiye İlişkileri, Katılım ve Yönetişim alanlarında bilimsel yayınlar yapmış olmak; ODTÜ'nün asgari yayın koşulu bu alanlardaki yayınlarla sağlanmalıdır.",
+    "kaynak": "Avrupa Birliği-Türkiye İlişkileri, Katılım ve Yönetişim alanlarında bilimsel yayınlar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "Siyasi Düşünce Tarihi, Siyaset Felsefesi alanlarında bilimsel yayınlar yapmış olmak; ODTÜ'nün asgari yayın koşulu bu alanlardaki yayınlarla sağlanmalıdır.",
+    "kaynak": "Siyasi Düşünce Tarihi, Siyaset Felsefesi alanlarında bilimsel yayınlar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "akademik",
+    "metin": "Kültürel Çalışmalar alanında bilimsel yayınlar yapmış olmak; ODTÜ'nün asgari yayın koşulu bu alandaki yayınlarla sağlanmalıdır.",
+    "kaynak": "Kültürel Çalışmalar alanında bilimsel yayınlar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "akademik",
+    "metin": "İngiliz Dili Eğitimi ve Uygulamalı Dil Bilimi alanlarında bilimsel yayınlar yapmış olmak; ODTÜ'nün asgari yayın koşulu bu alanlardaki yayınlarla sağlanmalıdır.",
+    "kaynak": "İngiliz Dili Eğitimi ve Uygulamalı Dil Bilimi alanlarında bilimsel yayınlar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 21,
+    "baslik": "akademik",
+    "metin": "Egzersiz ve Spor Fizyolojisi alanında bilimsel yayınlar yapmış olmak; ODTÜ'nün asgari yayın koşulu bu alandaki yayınlarla sağlanmalıdır.",
+    "kaynak": "Egzersiz ve Spor Fizyolojisi alanında bilimsel yayınlar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 22,
+    "baslik": "akademik",
+    "metin": "Rehberlik ve Psikolojik Danışmanlık alanında bilimsel yayınlar yapmış olmak; ODTÜ'nün asgari yayın koşulu bu alandaki yayınlarla sağlanmalıdır.",
+    "kaynak": "Rehberlik ve Psikolojik Danışmanlık alanında bilimsel yayınlar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 23,
+    "baslik": "akademik",
+    "metin": "Sanal ve Artırılmış Gerçeklik, Yapay Zeka, Biyomekanik alanlarında bilimsel yayınlar yapmış olmak; ODTÜ'nün asgari yayın koşulu bu alanlardaki yayınlarla sağlanmalıdır.",
+    "kaynak": "Sanal ve Artırılmış Gerçeklik, Yapay Zeka, Biyomekanik alanlarında bilimsel yayınlar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 24,
+    "baslik": "akademik",
+    "metin": "Makine Öğrenmesi, Bilgisayarla Görme, İşaret İşleme alanlarında bilimsel yayınlar yapmış olmak; ODTÜ'nün asgari yayın koşulu bu alanlardaki yayınlarla sağlanmalıdır.",
+    "kaynak": "Makine Öğrenmesi, Bilgisayarla Görme, İşaret İşleme alanlarında bilimsel yayınlar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     11
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     12
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     13
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     14
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     15
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     16
+    ]
+   },
+   {
+    "no": 8,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     17
+    ]
+   },
+   {
+    "no": 9,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     18
+    ]
+   },
+   {
+    "no": 10,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     19
+    ]
+   },
+   {
+    "no": 11,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     20
+    ]
+   },
+   {
+    "no": 12,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     20
+    ]
+   },
+   {
+    "no": 13,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     21
+    ]
+   },
+   {
+    "no": 14,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     22
+    ]
+   },
+   {
+    "no": 15,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     23
+    ]
+   },
+   {
+    "no": 16,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     24
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Liste belgedeki 17 kadroyla uyuşuyor. Doçentlik unvanı ve profesörlük için 5 yıl şartı ilanda açık yazılmıyor; ilanın andığı 2547 sayılı Kanun'dan alındı. İlan lisans/doktora bölümü belirtmiyor, yalnızca yayın alanı istiyor. 85 dil puanı ODTÜ'de ilk kez öğretim üyesi olacaklar için; koşulu daha önce sağlamış olanlar hariç, bu istisna ölçüyle ifade edilemedi. Uluslararası sınavların karşılık puanları ilanda yok."
+ }
+}

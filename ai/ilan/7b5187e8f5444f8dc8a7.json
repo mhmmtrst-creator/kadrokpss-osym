@@ -1,0 +1,329 @@
+{
+ "schema": 2,
+ "id": "7b5187e8f5444f8dc8a7",
+ "institution": "OSMANİYE KORKUT ATA ÜNİVERSİTESİ",
+ "title": "1 ÖĞRETİM ELEMANI ALACAK",
+ "range": "30 Aralık - 15 Ocak",
+ "read_at": "2026-12-30T06:46:26Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": 1,
+  "academic": true,
+  "kpss_year": null,
+  "apply_start": "2026-12-30",
+  "apply_end": "2027-01-15",
+  "apply_end_hour": "17:00",
+  "positions": [],
+  "general_conditions": [],
+  "notes": "Akademik kadro ilanı: satırlar \"akademik\" alanında."
+ },
+ "reading": 3,
+ "akademik": {
+  "declared_total": 1,
+  "apply_start": "2026-12-30",
+  "apply_end": "2027-01-15",
+  "apply_end_hour": "17:00",
+  "pre_eval_date": "2027-01-21",
+  "exam_date": "2027-01-25",
+  "result_date": "2027-01-29",
+  "apply_method": "Akademik Personel Başvuru Sistemi üzerinden online olarak",
+  "apply_where": "https://apbs.osmaniye.edu.tr",
+  "general_conditions": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinde belirtilen şartları taşımak.",
+   "ALES'ten en az 70 puan almış olmak.",
+   "Merkezi Yabancı Dil Sınavı'ndan en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan muadili puan almış olmak.",
+   "Yabancı ülkelerden alınan diplomaların denkliğinin onaylanmış olması gerekir.",
+   "Öğretim görevlisi kadrosuna başvuracakların en az tezli yüksek lisans derecesine sahip olması veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olması gerekir.",
+   "Yabancı dille eğitim yapılan programlarda, bilim alanı yabancı dille ilgili kadrolarda ve zorunlu yabancı dil dersi verecek öğretim görevlisi kadrolarında ilgili dilde en az 80 YDS puanı veya eşdeğeri aranır.",
+   "Doktora, tıpta uzmanlık veya sanatta yeterlik eğitimini tamamlamış olanlarda merkezi sınav şartı aranmaz.",
+   "Meslek yüksekokullarında (6. maddenin dördüncü fıkrası kapsamındaki kadrolar hariç) yabancı dil şartı aranmaz."
+  ],
+  "application_rules": [
+   "Başvurular yalnızca Akademik Personel Başvuru Sistemi üzerinden online yapılır; şahsen veya posta ile yapılan başvurular geçerli kabul edilmez.",
+   "Sistem üzerinden tamamlanmayan taslak durumundaki başvurular kabul edilmez.",
+   "Adaylar aynı ilan dönemi içinde yalnızca 1 ilana başvurabilir.",
+   "Yüklenen evrakların PDF formatında ve görüntülenebilir olması adayın sorumluluğundadır."
+  ],
+  "rows": [
+   {
+    "no": "20261201",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "Öğretim Görevlisi (Ders Vermeyecek)",
+    "faculty": "Rektörlük",
+    "department": "Uygulamalı Birim (Yenilenebilir Enerji ve Batarya Teknolojileri İhtisaslaşma Koordinatörlüğü)",
+    "division": "",
+    "count": 1,
+    "grade": "5",
+    "conditions": "Enerji Sistemleri Mühendisliği veya Mekatronik Mühendisliği Bölümü Lisans Mezunu Olmak. İlgili alanların birinde tezli yüksek lisans yapmış olmak.",
+    "fields": [
+     "Enerji Sistemleri Mühendisliği / Enerji Sistemleri Müh. / Mekatronik Mühendisliği / Mekatronik Müh."
+    ],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
+    "ales_types": [],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": "",
+    "kural": [
+     8,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "fields_ilan": [
+     "Enerji Sistemleri Mühendisliği",
+     "Mekatronik Mühendisliği"
+    ]
+   }
+  ],
+  "notes": "Tabloda ALES türü belirtilmemiş. İlan başlığında 1 kadro yazıyor, tabloda adet 1. Kadro derecesi 5, adet 1, ALES 70, yabancı dil 50 olarak okundu.",
+  "surum": 1,
+  "talimat": 2,
+  "read_at": "2026-12-30T06:46:26Z",
+  "model": "claude-sonnet-5-5",
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "akademik",
+     "metin": "Enerji Sistemleri Mühendisliği veya Mekatronik Mühendisliği alanlarının birinde tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten en az 70 puan almış olmak. Doktora, uzmanlık (tıp, diş hekimliği, eczacılık, veteriner hekimlik) veya sanatta yeterlik eğitimini tamamlamış olanlarda ve yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış ya da çalışmakta olanlarda bu şart aranmaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yükseköğretim Kurulunca kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puana denk bir puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 50,
+        "ek": "Yükseköğretim Kurulunca kabul edilen merkezi yabancı dil sınavı veya eşdeğeri"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerliğini yapmış (terhis olmuş), tecilli veya muaf olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirtilen suçlardan mahkûm olmamak, görevini yapmaya engel sağlık sorunu bulunmamak gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Diplomasını yabancı bir ülkeden almış adayların diploma denkliğinin onaylanmış olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Adaylar aynı ilan dönemi içinde yalnızca 1 ilana başvurabilir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Enerji Sistemleri Mühendisliği veya Mekatronik Mühendisliği bölümünden lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Enerji Sistemleri Mühendisliği lisans diploması",
+         "Mekatronik Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 20261201",
+     "sinif": "kontrol"
+    }
+   ]
+  }
+ },
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-30T06:41:10Z"
+}
