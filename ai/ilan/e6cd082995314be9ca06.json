@@ -1,0 +1,155 @@
+{
+ "schema": 2,
+ "id": "e6cd082995314be9ca06",
+ "institution": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+ "title": "5 PSİKOLOG ALACAK",
+ "range": "9 Ocak - 17 Ocak",
+ "read_at": "2026-12-30T18:03:56Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": 5,
+  "academic": false,
+  "kpss_year": 2026,
+  "apply_start": "2027-01-09",
+  "apply_end": "2027-01-17",
+  "apply_end_hour": "23:59",
+  "age_ref_date": "2027-01-17",
+  "positions": [
+   {
+    "code": null,
+    "title": "PSİKOLOG",
+    "place": "Polis Akademisi Başkanlığı (Ankara)",
+    "count": 5,
+    "places": [],
+    "education": [
+     "LISANS"
+    ],
+    "kpss_types": [
+     "P3"
+    ],
+    "department_kpss": [],
+    "min_score": 70,
+    "departments": [
+     "Psikoloji"
+    ],
+    "any_department": false,
+    "gender": null,
+    "age_years": 36,
+    "age_rule": "36 yaşından gün almamış olmak",
+    "age_ref_date": "2027-01-17",
+    "license_classes": [],
+    "other_conditions": [
+     "Atamaya hak kazananlar, atandıkları birimde en az 3 yıl çalışmak zorundadır."
+    ],
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "general_conditions": [
+   "2026 yılı KPSS lisans düzeyinde KPSS-P3 puan türünden en az 70 puan almış olmak.",
+   "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinin (A) bendinde belirtilen şartları taşımak.",
+   "Güvenlik soruşturması ve arşiv araştırması sonuçları olumlu olmak.",
+   "Emniyet Teşkilatı Sağlık Şartları Yönetmeliğinde belirtilen sağlık şartlarını taşımak.",
+   "Emniyet Genel Müdürlüğünce yapılacak sözlü ve/veya uygulamalı sınavda başarılı olmak.",
+   "Atanmaya hak kazananlar atandıkları birimde en az 3 yıl çalışmak zorundadır.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
+  ],
+  "notes": "Başvuru yalnızca e-Devlet üzerinden Kariyer Kapısı'ndan yapılır. Yaş sınırı için 'başvuru tarihi itibariyle' denildiğinden son başvuru günü (2027-01-17) esas alınmıştır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS lisans düzeyinde KPSS-P3 puan türünden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "Başvuru tarihi (09.01.2027 – 17.01.2027 arasında başvurulan gün) itibarıyla 36 yaşından gün almamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 34,
+        "gun": "ilk_gun"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesinin (A) bendindeki memurluğa alınma genel şartlarını taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Güvenlik soruşturması ve arşiv araştırması sonucu olumlu olmak (sınavı kazanıp atanmaya hak kazananlardan istenir).",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Emniyet Teşkilatı Sağlık Şartları Yönetmeliğindeki sağlık şartlarını taşımak (sınavı kazanıp atanmaya hak kazananlardan istenir).",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Üniversitelerin psikoloji lisans bölümünden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Psikoloji"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-30",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "2026 yılı KPSS lisans düzeyinde KPSS-P3 puan türünden en az 70 puan almış olmak.",
+   "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinin (A) bendinde belirtilen şartları taşımak.",
+   "Güvenlik soruşturması ve arşiv araştırması sonuçları olumlu olmak.",
+   "Emniyet Teşkilatı Sağlık Şartları Yönetmeliğinde belirtilen sağlık şartlarını taşımak.",
+   "Emniyet Genel Müdürlüğünce yapılacak sözlü ve/veya uygulamalı sınavda başarılı olmak.",
+   "Atanmaya hak kazananlar atandıkları birimde en az 3 yıl çalışmak zorundadır."
+  ],
+  "genel_iz": "a8b5f32ee051"
+ },
+ "okuyucu_read_at": "2026-12-30T18:01:51Z"
+}
