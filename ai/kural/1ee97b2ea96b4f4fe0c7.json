@@ -1,0 +1,1039 @@
+{
+ "imza": "0b806d2b02ef61fa",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T09:19:58Z",
+ "maliyet": 0.1314,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesindeki genel şartları (vatandaşlık, kamu haklarından mahrum olmamak, mahkûmiyet bulunmaması gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanununun 48. maddesinde belirtilen şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "ALES sayısal puan türünden en az 70 almış olmak. Doktora, tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış veya çalışmakta olanlarda ALES şartı aranmaz.",
+    "kaynak": "SAY 70; ALES'ten en az 70 puan almış olmak gerekir; öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "SANATTA_YETERLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "akademik",
+    "metin": "ALES sayısal, sözel veya eşit ağırlık puan türlerinden birinden en az 70 almış olmak. Doktora, tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış veya çalışmakta olanlarda ALES şartı aranmaz.",
+    "kaynak": "SAY SÖZ EA 70; ALES'ten en az 70 puan almış olmak gerekir; çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL",
+         "SOZEL",
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "SANATTA_YETERLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "akademik",
+    "metin": "ALES puanı kullanılacaksa ALES sonuç belgesinin geçerliliği devam ediyor olmalıdır.",
+    "kaynak": "Geçerliliği bulunan ALES Sonuç Belgesi",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "dil",
+    "metin": "Yükseköğretim Kurulunca kabul edilen merkezi yabancı dil sınavından veya eşdeğerliği kabul edilen bir sınavdan en az 50 puan almış olmak.",
+    "kaynak": "Y. Dil 50; Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavı veya eşdeğerliği kabul edilen bir sınava ait sonuç belgesi",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 50,
+        "en_cok": null,
+        "gun": "",
+        "ek": "Yükseköğretim Kurulunca kabul edilen merkezi yabancı dil sınavı veya eşdeğeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "En az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan (tıp, diş hekimliği, eczacılık, veteriner) mezun olmak.",
+    "kaynak": "en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak şartı aranır.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Tıp Fakültesi",
+         "Diş Hekimliği Fakültesi",
+         "Veteriner Fakültesi",
+         "Eczacılık Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerliğini yapmış (terhis), tecilli veya muaf olmak.",
+    "kaynak": "Erkek adaylar için askerlikle ilgili terhis, tecilli veya muaf olduğunu belirten askerlik belgesi",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Adli sicil kaydı bulunmamak; bunu gösteren belge e-Devlet üzerinden alınıp başvuruya eklenir.",
+    "kaynak": "Herhangi bir adli sicil kaydı olmadığına dair belge (E-Devlet üzerinden alınan belge)",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Aynı ilan döneminde, özel şartları taşınan yalnızca bir kadroya başvurulabilir; birden fazla başvurusu olanların başvuruları iptal edilir.",
+    "kaynak": "Adaylar aynı ilan dönemi içerisinde özel şartlarını taşıdığı sadece bir ilana başvurabilecektir. Birden fazla ilana başvurusu bulunduğu tespit edilen adayların başvuruları iptal edilecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ogrenim",
+    "metin": "Diplomasını yurt dışından alanların, diploma denkliğinin Yükseköğretim Kurulu Başkanlığınca onaylanmış olması gerekir.",
+    "kaynak": "Yurt dışından alınmış diplomaların Yükseköğretim Kurulu Başkanlığınca denkliğinin onaylandığını gösterir belgenin",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Başvuruyu eksiksiz belgeyle, 13.01.2027 mesai bitimine kadar ilgili birime şahsen veya posta ile yapmak.",
+    "kaynak": "İlgili birimlere yapılmayan veya süresi içinde yapılmayan ya da eksik belgeyle yapılan başvurular işleme alınmayacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ogrenim",
+    "metin": "Fizyoterapi ve rehabilitasyon lisans mezunu olmak.",
+    "kaynak": "Fizyoterapi ve rehabilitasyon lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Fizyoterapi ve Rehabilitasyon"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "Fizyoterapi ve rehabilitasyon alanında en az tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Fizyoterapi ve rehabilitasyon alanında en az tezli yüksek lisans yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Fizyoterapi ve Rehabilitasyon"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Fizyoterapi ve Rehabilitasyon"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "deneyim",
+    "metin": "Pediatrik rehabilitasyon ve skolyoz rehabilitasyonu alanında en az 3 yıl deneyim sahibi olmak ve bunu belgelendirmek.",
+    "kaynak": "pediatrik rehabilitasyon ve skolyoz rehabilitasyonu alanında en az 3 (üç) yıl süre ile deneyim sahibi olmak ve bunu belgelendirmek.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Pediatrik rehabilitasyon ve skolyoz rehabilitasyonu"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "saglik"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "deneyim",
+    "metin": "Pediatrik rehabilitasyon ve skolyoz rehabilitasyonu alanındaki 3 yıllık deneyimin lisans mezuniyetinden sonra kazanılmış olması gerekir.",
+    "kaynak": "Lisans mezuniyeti sonrasında pediatrik rehabilitasyon ve skolyoz rehabilitasyonu alanında en az 3 (üç) yıl süre ile deneyim",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ogrenim",
+    "metin": "Kamu yönetimi bölümü lisans mezunu olmak.",
+    "kaynak": "Kamu yönetimi bölümü lisans mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Kamu Yönetimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "akademik",
+    "metin": "Kamu yönetimi alanında tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Kamu yönetimi bölümü lisans mezunu olup, aynı alanda tezli yüksek lisans ve doktora yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kamu Yönetimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "Kamu yönetimi alanında doktora yapmış olmak.",
+    "kaynak": "Kamu yönetimi bölümü lisans mezunu olup, aynı alanda tezli yüksek lisans ve doktora yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kamu Yönetimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "baslik": "deneyim",
+    "metin": "Dijital dönüşüm alanında en az 1 yıl tecrübe sahibi olmak ve bunu belgelendirmek.",
+    "kaynak": "en az 1 (bir) yıl süre ile dijital dönüşüm alanında tecrübe sahibi olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Dijital dönüşüm"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "bilisim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "deneyim",
+    "metin": "Dijital dönüşüm alanındaki 1 yıllık tecrübenin lisans mezuniyetinden sonra kazanılmış olması gerekir.",
+    "kaynak": "Lisans mezuniyeti sonrası en az 1 (bir) yıl süre ile dijital dönüşüm alanında tecrübe sahibi olup",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 21,
+    "baslik": "akademik",
+    "metin": "Dijital dönüşüm alanıyla ilgili akademik çalışmaları olmak ve bunları belgelendirmek.",
+    "kaynak": "bu alanla ile ilgili akademik çalışmaları olmak ve bunları belgelendirmek.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 22,
+    "baslik": "ogrenim",
+    "metin": "Endüstri mühendisliği lisans mezunu olmak.",
+    "kaynak": "Endüstri mühendisliği lisans mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Endüstri Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "baslik": "akademik",
+    "metin": "Endüstri mühendisliği alanında en az tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Endüstri mühendisliği lisans mezunu olup aynı alanda en az tezli yüksek lisans yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Endüstri Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Endüstri Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "deneyim",
+    "metin": "En az 10 yıl mesleki tecrübe sahibi olmak ve bunu belgelendirmek.",
+    "kaynak": "en az 10 (on) yıl süre ile mesleki tecrübe sahibi olmak ve bunu belgelendirmek.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Mesleki tecrübe (endüstri mühendisliği)"
+        ],
+        "en_az": 3600,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "baslik": "deneyim",
+    "metin": "10 yıllık mesleki tecrübenin lisans mezuniyetinden sonra kazanılmış olması gerekir.",
+    "kaynak": "Lisans mezuniyeti sonrası en az 10 (on) yıl süre ile mesleki tecrübe sahibi olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 26,
+    "baslik": "ogrenim",
+    "metin": "Tıp fakültesi, diş hekimliği fakültesi, veteriner fakültesi veya eczacılık fakültesinden mezun olmak.",
+    "kaynak": "Tıp fakültesi, diş hekimliği fakültesi, veteriner fakültesi veya eczacılık fakültesinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Tıp Fakültesi",
+         "Diş Hekimliği Fakültesi",
+         "Veteriner Fakültesi",
+         "Eczacılık Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarının moleküler biyoloji laboratuvarlarında hücre kültürü uygulamalarına ilişkin deneyim sahibi olmak ve bunu belgelendirmek (süre belirtilmemiştir).",
+    "kaynak": "yükseköğretim kurumlarının moleküler biyoloji laboratuvarlarında hücre kültürü uygulamalarına ilişkin deneyim sahibi olmak ve bunu belgelendirmek.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarının moleküler biyoloji laboratuvarlarında hücre kültürü uygulamaları"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "deneyim",
+    "metin": "Hücre kültürü deneyiminin lisans mezuniyetinden sonra ve bir yükseköğretim kurumunun moleküler biyoloji laboratuvarında kazanılmış olması gerekir.",
+    "kaynak": "Lisans mezuniyeti sonrası yükseköğretim kurumlarının moleküler biyoloji laboratuvarlarında hücre kültürü uygulamalarına ilişkin deneyim sahibi olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 29,
+    "baslik": "belge",
+    "metin": "Deney hayvanları kullanım sertifikasına sahip olmak.",
+    "kaynak": "Deney hayvanları kullanım sertifikasına sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Deney hayvanları kullanım sertifikası"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "baslik": "ogrenim",
+    "metin": "Lisans mezunu olmak.",
+    "kaynak": "Sağlık alanında lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "ogrenim",
+    "metin": "Lisans mezuniyetinin sağlık alanında bir programdan olması gerekir; ilan hangi bölümlerin kabul edildiğini tek tek saymamıştır.",
+    "kaynak": "Sağlık alanında lisans mezunu olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 32,
+    "baslik": "akademik",
+    "metin": "Biyokimya alanında en az tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Biyokimya alanında en az tezli yüksek lisans yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Biyokimya"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Biyokimya"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "baslik": "belge",
+    "metin": "Proje yazma ve patent yazma eğitimlerine ilişkin sertifikalara sahip olmak.",
+    "kaynak": "Proje ve patent yazma eğitimlerine ilişkin sertifikalara sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Proje yazma eğitimi sertifikası"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Patent yazma eğitimi sertifikası"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     29,
+     30,
+     31,
+     32,
+     33
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede kadroların bölüm listesi yoktu; bölümler belgeden yazıldı. Eczacılıkta ve veteriner hekimlikte uzmanlığı olanlar da ALES'ten muaftır, ancak bunun ölçüsü olmadığından yalnızca metinde belirtildi. 2 no'lu kadroda belge yalnızca 'Kamu yönetimi' diyor; 'Siyaset Bilimi ve Kamu Yönetimi' mezunlarının kabulü kuruma sorulmalı. 5 no'lu kadroda 'sağlık alanında lisans' için bölüm adı verilmemiş. 3 no'lu kadroda 'mesleki tecrübe'nin alanı açık yazılmamış, endüstri mühendisliği olarak anlaşıldı. Askerlik şartı istenen belgeler listesinden alındı."
+ }
+}

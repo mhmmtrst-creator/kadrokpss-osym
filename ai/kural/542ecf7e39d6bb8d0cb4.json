@@ -1,0 +1,662 @@
+{
+ "imza": "ac5a6dc0f66e743c",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T09:19:58Z",
+ "maliyet": 0.1057,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları taşımak gerekir.",
+    "kaynak": "657 Sayılı Kanunun 48. maddesinde belirtilen şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "ALES'ten en az 70 puan almış olmak gerekir. Doktorasını, sanatta yeterliğini veya tıpta, diş hekimliğinde, eczacılıkta ya da veteriner hekimlikte uzmanlığını tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış veya çalışmakta olanlarda ALES şartı aranmaz.",
+    "kaynak": "ALES'ten en az 70 ... yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda ... merkezi sınav şartı aranmaz.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "dil",
+    "metin": "Yükseköğretim Kurulunca kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puana denk puan almış olmak gerekir.",
+    "kaynak": "Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 50,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar Mühendisliği veya Yazılım Mühendisliği lisans mezunu olmak gerekir.",
+    "kaynak": "Bilgisayar Mühendisliği veya Yazılım Mühendisliği lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "akademik",
+    "metin": "Bilgisayar Mühendisliği veya Yazılım Mühendisliği Anabilim Dalında tezli yüksek lisans yapıyor olmak gerekir.",
+    "kaynak": "Bilgisayar Mühendisliği veya Yazılım Mühendisliği Anabilim Dalında tezli yüksek lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ogrenim",
+    "metin": "Makine Mühendisliği lisans mezunu olmak gerekir.",
+    "kaynak": "Makine Mühendisliği lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Makine Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "Makine Mühendisliği Anabilim Dalında tezli yüksek lisans yapıyor olmak gerekir.",
+    "kaynak": "Makine Mühendisliği Anabilim Dalında tezli yüksek lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Makine Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "ogrenim",
+    "metin": "Gastronomi ve Mutfak Sanatları lisans mezunu olmak gerekir.",
+    "kaynak": "Gastronomi ve Mutfak Sanatları lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Gastronomi ve Mutfak Sanatları"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "Gastronomi ve Mutfak Sanatları Anabilim Dalında tezli yüksek lisans yapıyor olmak gerekir.",
+    "kaynak": "Gastronomi ve Mutfak Sanatları Anabilim Dalında tezli yüksek lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Gastronomi ve Mutfak Sanatları"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "ogrenim",
+    "metin": "Antrenörlük Eğitimi lisans mezunu olmak gerekir.",
+    "kaynak": "Antrenörlük Eğitimi lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Antrenörlük Eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "Antrenörlük Eğitimi Anabilim Dalında tezli yüksek lisans yapıyor olmak gerekir.",
+    "kaynak": "Antrenörlük Eğitimi Anabilim Dalında tezli yüksek lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Antrenörlük Eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "akademik",
+    "metin": "Gastronomi ve Mutfak Sanatları Anabilim Dalında tezli yüksek lisans yapmış (mezun) olmak gerekir.",
+    "kaynak": "Gastronomi ve Mutfak Sanatları Anabilim Dalında tezli yüksek lisans yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Gastronomi ve Mutfak Sanatları"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "Pastacılık ve Ekmekçilik konusunda çalışma yapmış olmak gerekir.",
+    "kaynak": "Pastacılık ve Ekmekçilik konusunda çalışma yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, İstatistik ve Bilgisayar Bilimleri, Veri Bilimi veya Yazılım Geliştirme lisans mezunu olmak gerekir.",
+    "kaynak": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, İstatistik ve Bilgisayar Bilimleri, Bilişim Sistemleri Mühendisliği, Veri Bilimi ve Yazılım Geliştirme lisans mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "İstatistik ve Bilgisayar Bilimleri",
+         "Veri Bilimi",
+         "Yazılım Geliştirme"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, İstatistik ve Bilgisayar Bilimleri, Veri Bilimi veya Yazılım Geliştirme alanlarından birinde tezli yüksek lisans yapmış (mezun) olmak gerekir.",
+    "kaynak": "lisans mezunu olup bu alanlardan birinde tezli yüksek lisans yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "İstatistik ve Bilgisayar Bilimleri",
+         "Veri Bilimi",
+         "Yazılım Geliştirme"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "akademik",
+    "metin": "Büyük Veri, Veri Madenciliği veya Veri Analitiği konularında çalışma yapmış olmak gerekir.",
+    "kaynak": "Büyük Veri, Veri Madenciliği veya Veri Analitiği konularında çalışma yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "ozel",
+    "metin": "Aynı ilan döneminde yalnızca bir kadroya başvurulabilir; birden fazla kadroya başvuranların tüm başvuruları geçersiz sayılır.",
+    "kaynak": "Adaylar ilan edilen kadrolardan ancak birine başvuru yapabilir, aynı ilan dönemi içinde birden fazla kadroya başvurusu bulunduğu tespit edilen adayların tüm başvuruları geçersiz sayılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "ozel",
+    "metin": "Başvuru, istenen belgeler eksiksiz olarak 13.01.2027 tarihine kadar şahsen veya posta ile ilgili birimin yazı işlerine yapılmalıdır; e-posta ile başvuru kabul edilmez.",
+    "kaynak": "Başvurular şahsen veya posta ile yapılacak olup süresi içinde yapılmayan ya da eksik belgeli yapılan başvurular değerlendirmeye alınmayacaktır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "ogrenim",
+    "metin": "Yurt dışından alınan diplomaların denkliğinin onaylanmış olması gerekir.",
+    "kaynak": "Yurtdışından alınan diplomaların denkliğinin onaylanmış olması gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "ogrencilik",
+    "metin": "Lisansüstü eğitimde azami öğrenim süresini doldurup bu süresi 2016-2017 Güz Yarıyılından itibaren yeniden başlayan öğrenciler araştırma görevlisi kadrolarına başvuramaz.",
+    "kaynak": "azami öğrenim süresini dolduran ancak 2016-2017 Güz Yarıyılından itibaren azami öğrenim süresi yeniden başlayan öğrencilerin ... araştırma görevlisi kadrolarına başvuramamaları",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 21,
+    "baslik": "akademik",
+    "metin": "20.04.2016 ile 2017 Güz dönemi arasında azami öğrenim süresi dolduğu için kadrosuyla ilişiği kesilen ve öğrencilik süresi 2016-2017 Güz döneminde yeniden başlayan eski araştırma görevlileri araştırma görevlisi kadrolarına başvuramaz.",
+    "kaynak": "azami öğrenim sürelerinin dolması nedeniyle kadro ile ilişikleri kesilen araştırma görevlilerinin ... araştırma görevlisi kadro ilanlarına başvuramamaları",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     6,
+     7,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     8,
+     9,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     10,
+     11,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     8,
+     12,
+     13,
+     17,
+     18,
+     19
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede bölüm bilgisi verilmemişti; bölümler belgeden yazıldı. Kadro sayısı ve kişi sayısı (7) belgeyle uyumlu. ÖE-2026.14'te Bilişim Sistemleri Mühendisliği iki kez yazılmış; 'Veri Bilimi ve Yazılım Geliştirme' iki ayrı program olarak alındı, tek program adı da olabilir. ALES puan türü belgede belirtilmemiş. Eczacılıkta ve veteriner hekimlikte uzmanlık muafiyeti ölçülerle ifade edilemedi, yalnızca metinde yazıldı. Yönetmeliğin 7. maddesinin 4. ve 5. fıkralarına dayanan ALES muafiyetinin bu öğretim görevlisi kadrolarını kapsayıp kapsamadığı belgeden anlaşılmıyor. ÖE-2026.13 ve ÖE-2026.14 için dil sütununda 'Muaf' yazdığından dil şartı konmadı; 85 dil puanı şartı bu kadroları ilgilendirmiyor. Öğretim görevlisi için genel tezli yüksek lisans şartı, daha dar olan özel şartın içinde yer alıyor. 'Çalışma yapmış olmak' ifadesinin akademik çalışma mı iş deneyimi mi olduğu açık değil."
+ }
+}

@@ -4,7 +4,7 @@
  "institution": "AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
  "title": "4 ÖĞRETİM ELEMANI ALACAK",
  "range": "30 Aralık - 13 Ocak",
- "read_at": "2026-12-30T08:45:09Z",
+ "read_at": "2026-12-30T09:23:22Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 4,
@@ -64,7 +64,18 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
    },
    {
     "no": "2",
@@ -89,7 +100,18 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     2,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
    },
    {
     "no": "3",
@@ -115,7 +137,19 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     6,
+     7,
+     8,
+     13,
+     14,
+     15,
+     16
+    ]
    },
    {
     "no": "4",
@@ -128,8 +162,7 @@
     "grade": "5",
     "conditions": "Güzel Sanatlar Fakültesi Resim veya Grafik Tasarım Bölümü lisans mezunu olup Resim veya Grafik Tasarım alanında tezli yüksek lisans yapmış olmak. Bilgisayar destekli dijital tasarım modelleme ile ilgili akademik veya mesleki deneyime sahip olmak. Yükseköğretim Kurumlarında en az 5 yıl mesleki deneyime sahip olmak.",
     "fields": [
-     "Resim",
-     "Grafik Tasarım"
+     "Resim / Grafik Tasarım"
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
     "study": [],
@@ -141,15 +174,485 @@
     "foreign_language_post": false,
     "vocational": true,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     6,
+     7,
+     8,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "fields_ilan": [
+     "Resim",
+     "Grafik Tasarım"
+    ]
    }
   ],
   "notes": "Son başvuru günü için kapanış saati belirtilmemiş. Satır 1-3'te lisans/yüksek lisans alanı metinde 'doktora yapmış olmak' şeklinde belirtilmiş; 3. satırda yüksek lisansın tezli olup olmadığı yazılmamış, en düşük derece olarak tezli yüksek lisans alınmıştır. Muafiyet kapsamındakiler için ALES aranmaz.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-30T08:45:09Z",
+  "read_at": "2026-12-30T09:23:22Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel memurluk şartlarını (Türk vatandaşlığı, kamu haklarından mahrum olmamak, mahkûmiyet bulunmaması, görevine engel sağlık sorunu olmaması gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES sayısal puan türünden en az 70 almış olmak. Doktora, tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışanlarda ALES aranmaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yabancı dil sınavından en az 50 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 50
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Kimya Anabilim Dalında doktora yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Kimya doktorasının Fen Bilimleri Enstitüsünde yapılmış olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "İlaç kalıntı analiz yöntemlerinin geliştirilmesi ve validasyonu konularında çalışması olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Bu ilandaki kadrolardan yalnızca birine başvurmak; birden fazla başvuru yapanların başvuruları dikkate alınmaz.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Diplomasını yurt dışından alanların denkliğinin Yükseköğretim Kurulu Başkanlığınca onaylanmış olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu eksiksiz belgelerle 30.12.2026 - 13.01.2027 tarihleri arasında şahsen veya posta ile yapmak; postayla yapılan başvurunun son güne kadar Personel Daire Başkanlığına ulaşması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES eşit ağırlık puan türünden en az 70 almış olmak. Doktora, tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışanlarda ALES aranmaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Genel İşletme alanında doktora yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Genel İşletme"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Genel İşletme doktorasının Sosyal Bilimler Enstitüsünde yapılmış olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Veri ve metin madenciliği konularında çalışmaları olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Cerrahi Hastalıklar Hemşireliği alanında yüksek lisans yapmış olmak (öğretim görevlisi kadroları için yüksek lisansın tezli olması gerekir).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Cerrahi Hastalıklar Hemşireliği"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "5 yıl mesleki deneyime sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Hemşirelik mesleki deneyimi"
+        ],
+        "en_az": 1800,
+        "isler": [
+         "saglik"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Kalite konusunda deneyimli olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Hemşirelik lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Hemşirelik"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES sözel puan türünden en az 70 almış olmak. Doktora, uzmanlık veya sanatta yeterlik eğitimini tamamlamış olanlarda, yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışanlarda ve meslek yüksekokullarının YÖK'ün belirlediği uzmanlık alanlarına atanacaklarda ALES aranmaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SOZEL"
+        ],
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Resim veya Grafik Tasarım lisans bölümünün Güzel Sanatlar Fakültesine bağlı olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resim veya Grafik Tasarım alanında tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Bilgisayar destekli dijital tasarım modelleme ile ilgili akademik veya mesleki deneyime sahip olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "En az 5 yıl mesleki deneyime sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında mesleki deneyim"
+        ],
+        "en_az": 1800,
+        "isler": [
+         "egitim",
+         "diger"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "En az 5 yıllık mesleki deneyimin yükseköğretim kurumlarında (üniversitelerde) kazanılmış olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resim veya Grafik Tasarım Bölümü lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Resim lisans diploması",
+         "Grafik Tasarım lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-30T08:45:09Z"
 }

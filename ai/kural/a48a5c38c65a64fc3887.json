@@ -1,0 +1,296 @@
+{
+ "imza": "69cc486f3a67adf6",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T09:19:58Z",
+ "maliyet": 0.0571,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Yükseköğretim kurumlarının herhangi bir ön lisans programından mezun olmak.",
+    "kaynak": "Yükseköğretim Kurumlarının herhangi bir ön lisans programından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS (B) grubu sınavına girmiş ve ön lisans P93 puanı almış olmak (en düşük puan belirtilmemiştir).",
+    "kaynak": "2026 yılı KPSS (B) grubu puan türlerinden kendisine uygun olanı (Ön lisans mezunları için P93) esas alınarak başvuru yapabilecektir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "cinsiyet",
+    "metin": "Erkek olmak.",
+    "kaynak": "Cinsiyeti: Erkek",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "kaynak": "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "belge",
+    "metin": "Silahlı veya silahsız özel güvenlik görevlisi kimlik kartına sahip olmak.",
+    "kaynak": "geçerlilik süresi dolmamış silahlı/silahsız özel güvenlik görevlisi kimlik kartına sahip olduğunu belgelemek.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Silahlı özel güvenlik görevlisi kimlik kartı",
+         "Silahsız özel güvenlik görevlisi kimlik kartı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "belge",
+    "metin": "Özel güvenlik görevlisi kimlik kartının geçerlilik süresi, son başvuru tarihinde (13.01.2027) ve yerleşen adaylar için belgenin ibraz edildiği tarihte dolmamış olmalıdır.",
+    "kaynak": "İlana son başvuru tarihi ve yerleşen adaylar için ibraz tarihi itibarıyla geçerlilik süresi dolmamış",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "belge",
+    "metin": "Özel Güvenlik Görevlileri Sağlık Şartları Yönetmeliğine uygun, \"Özel Güvenlik Görevlisi Olarak Çalışır\" ibareli ve geçerlilik süresi devam eden sağlık kurulu raporuna sahip olmak.",
+    "kaynak": "\"Özel Güvenlik Görevlisi Olarak Çalışır\" ibareli geçerlilik süresi bulunan sağlık kurulu raporuna sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "boy_kilo",
+    "metin": "Boyu 170 cm'den kısa olmamak.",
+    "kaynak": "Erkeklerde 170 cm'den kısa boylu olmamak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "boy",
+        "degerler": [],
+        "en_az": 170,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "boy_kilo",
+    "metin": "Kilosu, boyunun santimetre olarak son iki rakamından en çok 15 fazla, en çok 13 eksik olmak (örneğin 170 cm boyundaki aday 57 kilodan az, 85 kilodan fazla olmamalıdır).",
+    "kaynak": "Boy uzunluğunun santimetre cinsinden son iki rakamı ile kilosu arasındaki fark 15'ten fazla, 13'ten az olmamak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kilo_farki",
+        "degerler": [],
+        "en_az": -13,
+        "en_cok": 15,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "boy_kilo",
+    "metin": "Resmî sağlık kuruluşundan başvuru süresi içinde (30.12.2026-13.01.2027) alınmış, boy ve kilo bilgilerini açıkça gösteren beden kitle endeksi belgesini sunmak.",
+    "kaynak": "Başvuru süresi içerisinde alınmış olması kaydıyla beden kitle endeksini gösterir belge sunmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, mahkûmiyet bulunmaması gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesinde belirtilen genel şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun'un 10. maddesinde özel güvenlik görevlileri için aranan şartları taşımak.",
+    "kaynak": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun'un 10 uncu maddesinde belirtilen şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Görevini devamlı yapmasına engel olabilecek sağlık sorunu veya bedensel engeli (şaşılık, körlük, topallık, işitme kaybı, yüzde sabit iz, uzuv noksanlığı, kekemelik ve benzeri) bulunmamak.",
+    "kaynak": "bedensel özürlü olmamak, şaşılık, körlük, topallık, işitme kaybı, çehrede sabit eser, uzuv noksanlığı, kekemelik ve benzeri engeller bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "7315 sayılı Kanun uyarınca yapılacak arşiv araştırmasının sonucu olumlu olmak.",
+    "kaynak": "7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca yaptırılacak olan arşiv araştırması sonucu olumlu olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ozel",
+    "metin": "Üniversitenin tüm yerleşkelerinde, iç ve dış mekânda, gece ve vardiyalı çalışmaya engel durumu bulunmamak.",
+    "kaynak": "Bu pozisyonda istihdam edilecek personel, vardiyalı çalışma usulüne göre çalıştırılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "Daha önce 4/B sözleşmeli personel olarak çalışıp sözleşmesi kurumca feshedilen, sözleşmesini istisnalar dışında tek taraflı fesheden veya yenilemeyenler için bir yıllık bekleme süresi geçmiş olmak.",
+    "kaynak": "sözleşmenin bitiminden itibaren bir yıl geçmedikçe kurumların sözleşmeli personel pozisyonlarında istihdam edilemezler.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "ozel",
+    "metin": "Kanun Hükmünde Kararname ile kamu görevinden çıkarılmamış veya ihraç edilmemiş olmak.",
+    "kaynak": "Kanun Hükmünde Kararname ile kamu görevinden çıkarılanlar/ihraç olanlar başvuruda bulunamazlar.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Liste ile belge arasında fark yok. Belgede en düşük KPSS puanı, yaş sınırı ve askerlik şartı ayrıca yazılmamış; yalnızca 657 m.48 ve 5188 m.10'a atıf var. Sağlık kurulu raporunun başvuru anında mı yoksa atama aşamasında mı isteneceği açık değil; bu yüzden \"kontrol\" yazıldı."
+ }
+}

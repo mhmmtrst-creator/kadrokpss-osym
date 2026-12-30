@@ -4,7 +4,7 @@
  "institution": "ANKARA MÜZİK VE GÜZEL SANATLAR ÜNİVERSİTESİ",
  "title": "5 ÖĞRETİM ELEMANI ALACAK",
  "range": "30 Aralık - 13 Ocak",
- "read_at": "2026-12-30T08:38:39Z",
+ "read_at": "2026-12-30T09:23:02Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -69,7 +69,20 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
    },
    {
     "no": "",
@@ -93,7 +106,22 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
    },
    {
     "no": "",
@@ -117,7 +145,22 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     11,
+     12,
+     16,
+     17,
+     18
+    ]
    },
    {
     "no": "",
@@ -140,7 +183,22 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     19,
+     20,
+     21,
+     22,
+     23
+    ]
    },
    {
     "no": "",
@@ -164,17 +222,643 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     24,
+     25,
+     26,
+     27,
+     28
+    ]
    }
   ],
   "notes": "Belge iki ayrı ilandan oluşuyor: 5 satırlık öğretim görevlisi ilanı ve 8 satırlık öğretim üyesi ilanı (toplam 13 satır, 13 kadro). İlan başlığı 5 kadro diyor, bu yüzden declared_total 5 yazıldı; satırların toplamı 13. Tarih tablosu (başvuru 30.12.2026-13.01.2027, ön değerlendirme 20.01.2027, giriş sınavı 26.01.2027, sonuç 29.01.2027) yalnızca öğretim görevlisi ilanı için verilmiş. Öğretim üyesi ilanında tarih yok, yalnızca 'Resmî Gazete'de yayımlandığı tarihten itibaren 15 gün' deniyor; saat 17:00 her iki ilanda ortak. ALES türü hiçbir satırda belirtilmemiş. Satırlarda numara yok. Öğretim görevlisi satırlarında dil puanı 50 ve ALES 70 satırda yazılı.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-30T08:38:39Z",
+  "read_at": "2026-12-30T09:23:02Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Kanunun 48. maddesindeki şartları ve kamu hizmetine girişte aranan genel şartları taşımak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Öğretim üyesi dışındaki öğretim elemanı kadrolarına atanma yönetmeliğinde başvurulan kadro için aranan atanma şartlarını sağlamak gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Yalnızca bir kadroya başvurulabilir; birden fazla kadroya başvuranların başvuruları değerlendirmeye alınmaz.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuru, istenen tüm belgeler eksiksiz yüklenerek 30.12.2026-13.01.2027 arasında, son gün saat 17:00'ye kadar personelilan.mgu.edu.tr üzerinden yapılmalıdır; şahsen veya postayla başvuru kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Yurt dışından alınan diploma ve belgelerin denkliği YÖK veya Üniversitelerarası Kurul tarafından onaylanmış olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten en az 70 puan almış olmak gerekir; doktora, sanatta yeterlik veya uzmanlık eğitimini tamamlayanlar ile yükseköğretim kurumlarında öğretim elemanı olarak çalışan ya da çalışmış olanlar bu sınavdan muaftır.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL",
+         "SOZEL",
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES sonucu geçerli olmalıdır; sonuçlar açıklanma tarihinden itibaren 5 yıl geçerlidir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yükseköğretim Kurulunca kabul edilen merkezi yabancı dil sınavından veya eşdeğer bir sınavdan en az 50 puan almış olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 50,
+        "ek": "YÖK tarafından kabul edilen merkezi yabancı dil sınavı veya eşdeğeri"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Müzik Eğitimi alanında tezli yüksek lisans mezunu olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Tezli yüksek lisans mezuniyetinden sonra caz ve popüler müzik alanında tuşlu çalgılarla repertuvar icrası, doğaçlama ve eşlik uygulamaları üzerine en az 3 yıl kurumsal ve sanatsal çalışma yapmış olmak ve bunu belgelemek gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Müzik Eğitimi alanında lisans mezunu olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Müzik Eğitimi lisans diploması"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Türk Müziği alanında tezli yüksek lisans mezunu olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Türk Müziği"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tezli yüksek lisans mezuniyetinden sonra Türk müziği klarnet icrası konusunda akademik çalışmalar yapmış olmak ve bunu belgelemek gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yükseköğretim kurumlarında en az 2 yıl ders vermiş olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında ders verme"
+        ],
+        "en_az": 720,
+        "isler": [
+         "egitim"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "En az 2 yıllık ders verme deneyimi yükseköğretim kurumlarında ve tezli yüksek lisans mezuniyetinden sonra kazanılmış olmalı ve belgelenmelidir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Çalgı Eğitimi alanında lisans mezunu olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Çalgı Eğitimi"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yükseköğretim kurumlarında en az 3 yıl mesleki deneyime sahip olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında mesleki deneyim"
+        ],
+        "en_az": 1080,
+        "isler": [
+         "egitim"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "En az 3 yıllık mesleki deneyim yükseköğretim kurumlarında ve tezli yüksek lisans mezuniyetinden sonra kazanılmış olmalı ve belgelenmelidir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Müzik Eğitimi alanında lisans mezunu olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Müzik Eğitimi"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Türk Din Musikisi alanında tezli yüksek lisans mezunu olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Lisans mezuniyetinden sonra erbanenin Türk din musikisindeki icrası ile ilgili akademik çalışmalar yapmış olmak ve bunu belgelemek gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "İlgili alanda ders verme tecrübesine sahip olmak gerekir; süre belirtilmemiştir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Erbane ve Türk din musikisi alanında ders verme"
+        ],
+        "isler": [
+         "egitim"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Ders verme tecrübesi erbanenin Türk din musikisindeki icrasıyla ilgili alanda ve lisans mezuniyetinden sonra kazanılmış olmalı ve belgelenmelidir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Türk Din Musikisi alanında lisans mezunu olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Türk Din Musikisi lisans diploması"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "İletişim Bilimleri alanında tezli yüksek lisans mezunu olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İletişim Bilimleri"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yapay zekâ ve gazetecilik alanında çalışmaları bulunmak gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Film yapım, yönetim ve animasyon çalışmalarında mesleki tecrübeye sahip olmak gerekir; süre belirtilmemiştir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Film yapım, yönetim ve animasyon çalışmaları"
+        ],
+        "isler": [
+         "diger"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Film yapım, yönetim ve animasyon tecrübesi tezli yüksek lisans mezuniyetinden sonra kazanılmış olmalı ve belgelenmelidir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Radyo, Televizyon ve Sinema alanında lisans mezunu olmak gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Radyo, Televizyon ve Sinema",
+         "Radyo, Televizyon ve Sinema Programı",
+         "Radyo, Televizyon ve Sinema Anabilim Dalı/Radyo, Televizyon ve Sinema Ana Bilim Dalı/Radyo, Televizyon ve Sinema Bilim Dalı/Radyo, Televizyon ve Sinema ABD",
+         "Radyo, Televizyon ve Sinema Bölümü/Radyo, Televizyon ve Sinema Lisans/Radyo, Televizyon ve Sinema Yüksek Lisans/Radyo, Televizyon ve Sinema Doktora"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Radyo Televizyon ve Sinema",
+         "Radyo Televizyon ve Sinema Anabilim Dalı",
+         "Radyo Televizyon ve Sinema Anabilim Dalı/Radyo Televizyon ve Sinema Ana Bilim Dalı/Radyo Televizyon ve Sinema Bilim Dalı/Radyo Televizyon ve Sinema ABD/Radyo Televizyon ve Sinema Bölümü/Radyo Televizyon ve Sinema Lisans/Radyo Televizyon ve Sinema Yüksek Lisans/Radyo Televizyon ve Sinema Doktora"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Radyo Televizyon ve Sinema"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-30T08:30:15Z",
  "ikiz": {
   "ilan": [
    "35d13e23899902984131"
@@ -369,6 +1053,5 @@
    "açıklanan toplam 5, satırların toplamı 13"
   ],
   "apply_end": "2027-01-13"
- },
- "okuyucu_read_at": "2026-12-30T08:30:15Z"
+ }
 }

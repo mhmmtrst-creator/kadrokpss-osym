@@ -4,7 +4,7 @@
  "institution": "KÜTAHYA SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
  "title": "5 ÖĞRETİM GÖREVLİSİ ALACAK",
  "range": "30 Aralık - 13 Ocak",
- "read_at": "2026-12-30T08:45:09Z",
+ "read_at": "2026-12-30T09:23:01Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -66,7 +66,23 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
    },
    {
     "no": "2",
@@ -93,7 +109,25 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
    },
    {
     "no": "3",
@@ -118,7 +152,23 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     21,
+     22,
+     23,
+     24
+    ]
    },
    {
     "no": "4",
@@ -146,7 +196,23 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     25,
+     26,
+     27,
+     28,
+     29
+    ]
    },
    {
     "no": "5",
@@ -172,15 +238,1054 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     31,
+     32,
+     33,
+     34
+    ]
    }
   ],
   "notes": "Son başvuru günü için kapanış saati yazılmamıştır ('mesai saati bitimine kadar'), bu yüzden apply_end_hour boş bırakılmıştır. 2. satırda Rektörlük/Kalite Koordinatörlüğü ve 3-5. satırlarda Rektörlük/Teknoloji Transfer Ofisi birleşik hücrelerinden alınmıştır. Tablodaki Y. Dil sütunu 50 olarak okunmuştur.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-30T08:45:09Z",
+  "read_at": "2026-12-30T09:23:01Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesindeki genel şartları (vatandaşlık, kamu haklarından mahrum olmamak, mahkûmiyet bulunmaması gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES sayısal puan türünden en az 70 almış olmak. Doktora, tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış veya çalışmakta olanlarda ALES şartı aranmaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "SANATTA_YETERLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES puanı kullanılacaksa ALES sonuç belgesinin geçerliliği devam ediyor olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yükseköğretim Kurulunca kabul edilen merkezi yabancı dil sınavından veya eşdeğerliği kabul edilen bir sınavdan en az 50 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 50,
+        "ek": "Yükseköğretim Kurulunca kabul edilen merkezi yabancı dil sınavı veya eşdeğeri"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "En az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan (tıp, diş hekimliği, eczacılık, veteriner) mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Tıp",
+         "Diş Hekimliği",
+         "Veteriner",
+         "Eczacılık",
+         "Veterinerlik",
+         "Veteriner Fakültesi",
+         "Veteriner Hekimliği",
+         "Tıp Anabilim Dalı/Tıp Ana Bilim Dalı/Tıp Bilim Dalı/Tıp ABD/Tıp Bölümü/Tıp Lisans/Tıp Yüksek Lisans/Tıp Doktora",
+         "Diş Hekimliği Anabilim Dalı/Diş Hekimliği Ana Bilim Dalı/Diş Hekimliği Bilim Dalı/Diş Hekimliği ABD/Diş Hekimliği Bölümü/Diş Hekimliği Lisans/Diş Hekimliği Yüksek Lisans/Diş Hekimliği Doktora",
+         "Veteriner Anabilim Dalı/Veteriner Ana Bilim Dalı/Veteriner Bilim Dalı/Veteriner ABD/Veteriner Bölümü/Veteriner Lisans/Veteriner Yüksek Lisans/Veteriner Doktora",
+         "Eczacılık Anabilim Dalı/Eczacılık Ana Bilim Dalı/Eczacılık Bilim Dalı/Eczacılık ABD/Eczacılık Bölümü/Eczacılık Lisans/Eczacılık Yüksek Lisans/Eczacılık Doktora",
+         "Veterinerlik Anabilim Dalı/Veterinerlik Ana Bilim Dalı/Veterinerlik Bilim Dalı/Veterinerlik ABD/Veterinerlik Bölümü/Veterinerlik Lisans/Veterinerlik Yüksek Lisans/Veterinerlik Doktora",
+         "Veteriner Hekimliği Anabilim Dalı/Veteriner Hekimliği Ana Bilim Dalı/Veteriner Hekimliği Bilim Dalı/Veteriner Hekimliği ABD/Veteriner Hekimliği Bölümü/Veteriner Hekimliği Lisans/Veteriner Hekimliği Yüksek Lisans/Veteriner Hekimliği Doktora"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerliğini yapmış (terhis), tecilli veya muaf olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Adli sicil kaydı bulunmamak; bunu gösteren belge e-Devlet üzerinden alınıp başvuruya eklenir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Aynı ilan döneminde, özel şartları taşınan yalnızca bir kadroya başvurulabilir; birden fazla başvurusu olanların başvuruları iptal edilir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Diplomasını yurt dışından alanların, diploma denkliğinin Yükseköğretim Kurulu Başkanlığınca onaylanmış olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu eksiksiz belgeyle, 13.01.2027 mesai bitimine kadar ilgili birime şahsen veya posta ile yapmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Fizyoterapi ve rehabilitasyon alanında en az tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Fizyoterapi ve Rehabilitasyon"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Fizyoterapi ve Rehabilitasyon"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Pediatrik rehabilitasyon ve skolyoz rehabilitasyonu alanında en az 3 yıl deneyim sahibi olmak ve bunu belgelendirmek.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Pediatrik rehabilitasyon ve skolyoz rehabilitasyonu"
+        ],
+        "en_az": 1080,
+        "isler": [
+         "saglik"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Pediatrik rehabilitasyon ve skolyoz rehabilitasyonu alanındaki 3 yıllık deneyimin lisans mezuniyetinden sonra kazanılmış olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Fizyoterapi ve rehabilitasyon lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Fizyoterapi ve Rehabilitasyon"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Fizyoterapi ve Rehabilitasyon"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Fizyoterapi ve Rehabilitasyon lisans diploması"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES sayısal, sözel veya eşit ağırlık puan türlerinden birinden en az 70 almış olmak. Doktora, tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış veya çalışmakta olanlarda ALES şartı aranmaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL",
+         "SOZEL",
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "SANATTA_YETERLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Kamu yönetimi alanında tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kamu Yönetimi"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Kamu yönetimi alanında doktora yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kamu Yönetimi"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Dijital dönüşüm alanında en az 1 yıl tecrübe sahibi olmak ve bunu belgelendirmek.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Dijital dönüşüm"
+        ],
+        "en_az": 360,
+        "isler": [
+         "bilisim"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Dijital dönüşüm alanındaki 1 yıllık tecrübenin lisans mezuniyetinden sonra kazanılmış olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Dijital dönüşüm alanıyla ilgili akademik çalışmaları olmak ve bunları belgelendirmek.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Kamu yönetimi bölümü lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Kamu Yönetimi"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Kamu Yönetimi"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Kamu Yönetimi lisans diploması"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Endüstri mühendisliği alanında en az tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Endüstri Mühendisliği"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Endüstri Mühendisliği"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "En az 10 yıl mesleki tecrübe sahibi olmak ve bunu belgelendirmek.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Mesleki tecrübe (endüstri mühendisliği)"
+        ],
+        "en_az": 3600,
+        "isler": [
+         "diger"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "10 yıllık mesleki tecrübenin lisans mezuniyetinden sonra kazanılmış olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Endüstri mühendisliği lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Endüstri Mühendisliği"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Endüstri Mühendisliği"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Endüstri Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "En az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan (tıp, diş hekimliği, eczacılık, veteriner) mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Tıp",
+         "Diş Hekimliği",
+         "Veteriner",
+         "Eczacılık",
+         "Tıp Fakültesi",
+         "Diş Hekimliği Fakültesi",
+         "Veteriner Fakültesi",
+         "Eczacılık Fakültesi",
+         "Veterinerlik",
+         "Veteriner Hekimliği",
+         "Tıp Anabilim Dalı/Tıp Ana Bilim Dalı/Tıp Bilim Dalı/Tıp ABD/Tıp Bölümü/Tıp Lisans/Tıp Yüksek Lisans/Tıp Doktora",
+         "Diş Hekimliği Anabilim Dalı/Diş Hekimliği Ana Bilim Dalı/Diş Hekimliği Bilim Dalı/Diş Hekimliği ABD/Diş Hekimliği Bölümü/Diş Hekimliği Lisans/Diş Hekimliği Yüksek Lisans/Diş Hekimliği Doktora",
+         "Veteriner Anabilim Dalı/Veteriner Ana Bilim Dalı/Veteriner Bilim Dalı/Veteriner ABD/Veteriner Bölümü/Veteriner Lisans/Veteriner Yüksek Lisans/Veteriner Doktora",
+         "Eczacılık Anabilim Dalı/Eczacılık Ana Bilim Dalı/Eczacılık Bilim Dalı/Eczacılık ABD/Eczacılık Bölümü/Eczacılık Lisans/Eczacılık Yüksek Lisans/Eczacılık Doktora",
+         "Veterinerlik Anabilim Dalı/Veterinerlik Ana Bilim Dalı/Veterinerlik Bilim Dalı/Veterinerlik ABD/Veterinerlik Bölümü/Veterinerlik Lisans/Veterinerlik Yüksek Lisans/Veterinerlik Doktora",
+         "Veteriner Hekimliği Anabilim Dalı/Veteriner Hekimliği Ana Bilim Dalı/Veteriner Hekimliği Bilim Dalı/Veteriner Hekimliği ABD/Veteriner Hekimliği Bölümü/Veteriner Hekimliği Lisans/Veteriner Hekimliği Yüksek Lisans/Veteriner Hekimliği Doktora"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yükseköğretim kurumlarının moleküler biyoloji laboratuvarlarında hücre kültürü uygulamalarına ilişkin deneyim sahibi olmak ve bunu belgelendirmek (süre belirtilmemiştir).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarının moleküler biyoloji laboratuvarlarında hücre kültürü uygulamaları"
+        ],
+        "isler": [
+         "diger"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Hücre kültürü deneyiminin lisans mezuniyetinden sonra ve bir yükseköğretim kurumunun moleküler biyoloji laboratuvarında kazanılmış olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Deney hayvanları kullanım sertifikasına sahip olmak.",
+     "sinif": "kontrol",
+     "yollar": [
+      [
+       {
+        "alan": "belge"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Tıp fakültesi, diş hekimliği fakültesi, veteriner fakültesi veya eczacılık fakültesinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Tıp",
+         "Diş Hekimliği",
+         "Veteriner",
+         "Eczacılık",
+         "Tıp Fakültesi",
+         "Diş Hekimliği Fakültesi",
+         "Veteriner Fakültesi",
+         "Eczacılık Fakültesi",
+         "Veterinerlik",
+         "Veteriner Hekimliği",
+         "Tıp Anabilim Dalı/Tıp Ana Bilim Dalı/Tıp Bilim Dalı/Tıp ABD/Tıp Bölümü/Tıp Lisans/Tıp Yüksek Lisans/Tıp Doktora",
+         "Diş Hekimliği Anabilim Dalı/Diş Hekimliği Ana Bilim Dalı/Diş Hekimliği Bilim Dalı/Diş Hekimliği ABD/Diş Hekimliği Bölümü/Diş Hekimliği Lisans/Diş Hekimliği Yüksek Lisans/Diş Hekimliği Doktora",
+         "Veteriner Anabilim Dalı/Veteriner Ana Bilim Dalı/Veteriner Bilim Dalı/Veteriner ABD/Veteriner Bölümü/Veteriner Lisans/Veteriner Yüksek Lisans/Veteriner Doktora",
+         "Eczacılık Anabilim Dalı/Eczacılık Ana Bilim Dalı/Eczacılık Bilim Dalı/Eczacılık ABD/Eczacılık Bölümü/Eczacılık Lisans/Eczacılık Yüksek Lisans/Eczacılık Doktora",
+         "Veterinerlik Anabilim Dalı/Veterinerlik Ana Bilim Dalı/Veterinerlik Bilim Dalı/Veterinerlik ABD/Veterinerlik Bölümü/Veterinerlik Lisans/Veterinerlik Yüksek Lisans/Veterinerlik Doktora",
+         "Veteriner Hekimliği Anabilim Dalı/Veteriner Hekimliği Ana Bilim Dalı/Veteriner Hekimliği Bilim Dalı/Veteriner Hekimliği ABD/Veteriner Hekimliği Bölümü/Veteriner Hekimliği Lisans/Veteriner Hekimliği Yüksek Lisans/Veteriner Hekimliği Doktora"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Deney hayvanları kullanım sertifikasına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Deney hayvanları kullanım sertifikası"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Lisans mezuniyetinin sağlık alanında bir programdan olması gerekir; ilan hangi bölümlerin kabul edildiğini tek tek saymamıştır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Biyokimya alanında en az tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Biyokimya"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Biyokimya"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Proje yazma ve patent yazma eğitimlerine ilişkin sertifikalara sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Proje yazma eğitimi sertifikası"
+        ],
+        "kimlik": [
+         []
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Patent yazma eğitimi sertifikası"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-30T08:45:09Z"
 }

@@ -1,0 +1,1359 @@
+{
+ "imza": "f60a9cb8c427c926",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T09:19:58Z",
+ "maliyet": 0.2387,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Kanunun 48. maddesindeki şartları ve kamu hizmetine girişte aranan genel şartları taşımak gerekir.",
+    "kaynak": "Adayların 657 Sayılı Kanunun 48. maddesinde belirtilen şartları taşıyor olmaları gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "Öğretim üyesi dışındaki öğretim elemanı kadrolarına atanma yönetmeliğinde başvurulan kadro için aranan atanma şartlarını sağlamak gerekir.",
+    "kaynak": "Yönetmelik’teki başvurulan kadroya ait atanma şartları ile ilanda belirtilen şartları sağlaması gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "akademik",
+    "metin": "Üniversitenin Öğretim Üyeliği Kadrolarına Yükseltilme ve Atanma Kriterleri Yönergesi ile ilgili kanun ve yönetmeliklerdeki nitelik ve şartları sağlamak gerekir.",
+    "kaynak": "Öğretim Üyeliği Kadrolarına Yükseltilme ve Atanma Kriterleri Yönergesinde belirtilen nitelik ve şartları sağlaması gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "ozel",
+    "metin": "Yalnızca bir kadroya başvurulabilir; birden fazla kadroya başvuranların başvuruları değerlendirmeye alınmaz.",
+    "kaynak": "Birden fazla kadroya başvuru yapan adayların her iki başvurusu da değerlendirmeye alınmaz.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Başvuru, istenen tüm belgeler eksiksiz yüklenerek 30.12.2026-13.01.2027 arasında, son gün saat 17:00'ye kadar personelilan.mgu.edu.tr üzerinden yapılmalıdır; şahsen veya postayla başvuru kabul edilmez.",
+    "kaynak": "son başvuru günü saat 17:00’de ilan başvuru sistemi kapanacaktır. Şahsen veya posta yoluyla yapılacak başvurular kabul edilmeyecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "ogrenim",
+    "metin": "Yurt dışından alınan diploma ve belgelerin denkliği YÖK veya Üniversitelerarası Kurul tarafından onaylanmış olmalıdır.",
+    "kaynak": "Yurtdışından alınmış ise denkliğinin YÖK/Üniversitelerarası Kurul tarafından onaylandığını gösterir belgelerle",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "ALES'ten en az 70 puan almış olmak gerekir; doktora, sanatta yeterlik veya uzmanlık eğitimini tamamlayanlar ile yükseköğretim kurumlarında öğretim elemanı olarak çalışan ya da çalışmış olanlar bu sınavdan muaftır.",
+    "kaynak": "ALES PUANI 70; Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL",
+         "SOZEL",
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "ALES sonucu geçerli olmalıdır; sonuçlar açıklanma tarihinden itibaren 5 yıl geçerlidir.",
+    "kaynak": "ALES Sonuç Belgesi (Sonuçların açıklanma tarihinden itibaren 5 yıl geçerlidir.)",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "dil",
+    "metin": "Yükseköğretim Kurulunca kabul edilen merkezi yabancı dil sınavından veya eşdeğer bir sınavdan en az 50 puan almış olmak gerekir.",
+    "kaynak": "YAB. DİL PUANI 50; Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavı veya eşdeğerliliği kabul edilen bir sınavdan alınan",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 50,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YÖK tarafından kabul edilen merkezi yabancı dil sınavı veya eşdeğeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "dil",
+    "metin": "YDS'den veya eşdeğerliği Yükseköğretim Kurulunca kabul edilen bir dil sınavından en az 60 puan almış olmak gerekir.",
+    "kaynak": "Doçent ve Profesör kadrosuna atanabilmek için en az 60 puan veya muadili puan almış olmak gerekir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS veya eşdeğerliği YÖK tarafından kabul edilen sınav",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "dil",
+    "metin": "YDS'den veya eşdeğerliği Yükseköğretim Kurulunca kabul edilen bir dil sınavından en az 55 puan almış olmak gerekir.",
+    "kaynak": "Doktor Öğretim Üyesi kadrosuna atanabilmek için en az 55",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 55,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS veya eşdeğerliği YÖK tarafından kabul edilen sınav",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "akademik",
+    "metin": "Hâlen profesör kadrosunda bulunanlar doçent kadrosuna başvuramaz.",
+    "kaynak": "Profesör kadrosundakilerin doçent ve doktor öğretim üyesi kadrolarına",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "Hâlen profesör veya doçent kadrosunda bulunanlar doktor öğretim üyesi kadrosuna başvuramaz.",
+    "kaynak": "Profesör kadrosundakilerin doçent ve doktor öğretim üyesi kadrolarına, doçent kadrosundakilerin doktor öğretim üyesi kadrolarına başvuruları kabul edilmeyecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ogrenim",
+    "metin": "Müzik Eğitimi alanında lisans mezunu olmak gerekir.",
+    "kaynak": "Müzik Eğitimi alanında Lisans",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Müzik Eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Müzik Eğitimi alanında tezli yüksek lisans mezunu olmak gerekir.",
+    "kaynak": "Müzik eğitimi alanında Lisans ve Tezli Yüksek Lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Müzik Eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "deneyim",
+    "metin": "Tezli yüksek lisans mezuniyetinden sonra caz ve popüler müzik alanında tuşlu çalgılarla repertuvar icrası, doğaçlama ve eşlik uygulamaları üzerine en az 3 yıl kurumsal ve sanatsal çalışma yapmış olmak ve bunu belgelemek gerekir.",
+    "kaynak": "tuşlu çalgılarla repertuvar icrası, doğaçlama ve eşlik uygulamaları üzerine en az 3(üç) yıl kurumsal ve sanatsal çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "ogrenim",
+    "metin": "Çalgı Eğitimi alanında lisans mezunu olmak gerekir.",
+    "kaynak": "Çalgı Eğitimi alanında Lisans",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Çalgı Eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "Türk Müziği alanında tezli yüksek lisans mezunu olmak gerekir.",
+    "kaynak": "Türk Müziği alanında Tezli Yüksek Lisans",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Türk Müziği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "baslik": "akademik",
+    "metin": "Tezli yüksek lisans mezuniyetinden sonra Türk müziği klarnet icrası konusunda akademik çalışmalar yapmış olmak ve bunu belgelemek gerekir.",
+    "kaynak": "Tezli Yüksek Lisans mezuniyeti sonrası Türk Müziği Klarnet İcrası konusunda akademik çalışmaları olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında en az 2 yıl ders vermiş olmak gerekir.",
+    "kaynak": "Yükseköğretim Kurumlarında en az 2 (iki) yıl ders vermiş olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında ders verme"
+        ],
+        "en_az": 720,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "deneyim",
+    "metin": "En az 2 yıllık ders verme deneyimi yükseköğretim kurumlarında ve tezli yüksek lisans mezuniyetinden sonra kazanılmış olmalı ve belgelenmelidir.",
+    "kaynak": "Belgelendirmek kaydıyla Tezli Yüksek Lisans mezuniyeti sonrası … Yükseköğretim Kurumlarında en az 2 (iki) yıl ders vermiş olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 22,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında en az 3 yıl mesleki deneyime sahip olmak gerekir.",
+    "kaynak": "Yükseköğretim Kurumlarında en az 3 (üç) yıl mesleki deneyime sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında mesleki deneyim"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "baslik": "deneyim",
+    "metin": "En az 3 yıllık mesleki deneyim yükseköğretim kurumlarında ve tezli yüksek lisans mezuniyetinden sonra kazanılmış olmalı ve belgelenmelidir.",
+    "kaynak": "Belgelendirmek kaydıyla Tezli Yüksek Lisans mezuniyeti sonrası … Yükseköğretim Kurumlarında en az 3 (üç) yıl mesleki deneyime sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 24,
+    "baslik": "deneyim",
+    "metin": "En az 3 yıllık mesleki deneyimin yükseköğretim kurumlarında geçmiş olması gerekir; başka kurumlardaki çalışma sayılmaz.",
+    "kaynak": "Yükseköğretim kurumlarında en az 3 (üç) yıl mesleki deneyime sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 25,
+    "baslik": "ogrenim",
+    "metin": "Türk Din Musikisi alanında lisans mezunu olmak gerekir.",
+    "kaynak": "Türk Din Musikisi alanında Lisans ve Tezli Yüksek Lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Türk Din Musikisi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "akademik",
+    "metin": "Türk Din Musikisi alanında tezli yüksek lisans mezunu olmak gerekir.",
+    "kaynak": "Türk Din Musikisi alanında Lisans ve Tezli Yüksek Lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Türk Din Musikisi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "baslik": "akademik",
+    "metin": "Lisans mezuniyetinden sonra erbanenin Türk din musikisindeki icrası ile ilgili akademik çalışmalar yapmış olmak ve bunu belgelemek gerekir.",
+    "kaynak": "Lisans mezuniyeti sonrası Erbânenin Türk Din Musikisindeki icrası ile ilgili akademik çalışmaları bulunmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 28,
+    "baslik": "deneyim",
+    "metin": "İlgili alanda ders verme tecrübesine sahip olmak gerekir; süre belirtilmemiştir.",
+    "kaynak": "ilgili alanda ders verme tecrübesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Erbane ve Türk din musikisi alanında ders verme"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "baslik": "deneyim",
+    "metin": "Ders verme tecrübesi erbanenin Türk din musikisindeki icrasıyla ilgili alanda ve lisans mezuniyetinden sonra kazanılmış olmalı ve belgelenmelidir.",
+    "kaynak": "Belgelendirmek kaydıyla Lisans mezuniyeti sonrası … ilgili alanda ders verme tecrübesine sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 30,
+    "baslik": "ogrenim",
+    "metin": "Radyo, Televizyon ve Sinema alanında lisans mezunu olmak gerekir.",
+    "kaynak": "Radyo, Televizyon ve Sinema alanında Lisans",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Radyo, Televizyon ve Sinema"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "akademik",
+    "metin": "İletişim Bilimleri alanında tezli yüksek lisans mezunu olmak gerekir.",
+    "kaynak": "İletişim Bilimleri alanında Tezli Yüksek lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İletişim Bilimleri"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "baslik": "ozel",
+    "metin": "Yapay zekâ ve gazetecilik alanında çalışmaları bulunmak gerekir.",
+    "kaynak": "Yapay zeka ve gazetecilik alanında çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 33,
+    "baslik": "deneyim",
+    "metin": "Film yapım, yönetim ve animasyon çalışmalarında mesleki tecrübeye sahip olmak gerekir; süre belirtilmemiştir.",
+    "kaynak": "Film yapım, yönetim ve animasyon çalışmalarında mesleki tecrübeye sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Film yapım, yönetim ve animasyon çalışmaları"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 34,
+    "baslik": "deneyim",
+    "metin": "Film yapım, yönetim ve animasyon tecrübesi tezli yüksek lisans mezuniyetinden sonra kazanılmış olmalı ve belgelenmelidir.",
+    "kaynak": "Belgelendirmek kaydıyla Tezli Yüksek Lisans mezuniyeti sonrası Film yapım, yönetim ve animasyon çalışmalarında mesleki tecrübeye sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 35,
+    "baslik": "akademik",
+    "metin": "Müzik alanında doçent unvanına sahip olmak gerekir.",
+    "kaynak": "Müzik alanında Doçent ünvanına sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Müzik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "baslik": "akademik",
+    "metin": "Türk müziği ve Batı müziği alanlarında bestecilik çalışmaları ve yayımlanmış akademik çalışmaları bulunmak gerekir.",
+    "kaynak": "Türk Müziği ve Batı Müziği alanlarında bestecilik çalışmaları ve yayımlanmış akademik çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 37,
+    "baslik": "ozel",
+    "metin": "Eserleri ulusal ve uluslararası etkinliklerde seslendirilmiş olmak gerekir.",
+    "kaynak": "Eserleri ulusal ve uluslararası etkinliklerde seslendirilmiş olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 38,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında bestecilik alanı ile ilgili dersler vermiş olmak gerekir; süre belirtilmemiştir.",
+    "kaynak": "Yükseköğretim Kurumlarında bestecilik alanı ile ilgili dersler vermiş olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında bestecilik alanı ile ilgili ders verme"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 39,
+    "baslik": "deneyim",
+    "metin": "Verilen derslerin bestecilik alanıyla ilgili olması ve yükseköğretim kurumlarında verilmiş olması gerekir.",
+    "kaynak": "Yükseköğretim Kurumlarında bestecilik alanı ile ilgili dersler vermiş olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 40,
+    "baslik": "ozel",
+    "metin": "Türk halk müziği ses icracısı olmak gerekir.",
+    "kaynak": "Türk Halk Müziği Ses İcracısı olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 41,
+    "baslik": "akademik",
+    "metin": "Türk halk müziği uzun havalar, vokal icra özellikleri ve bağlama eğitimi üzerine akademik ve sanatsal çalışmaları bulunmak gerekir.",
+    "kaynak": "Türk Halk Müziği uzun havalar, vokal icra özellikleri ve bağlama eğitimi üzerine akademik ve sanatsal çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 42,
+    "baslik": "ozel",
+    "metin": "Yorumculuk (piyano) alanında çalışmalar yapmış ve şan eşlikli konserler vermiş olmak gerekir.",
+    "kaynak": "Yorumculuk(piyano) alanında çalışmalar yapmış ve şan eşlikli konserler vermiş olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 43,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında en az 3 yıl korrepetisyon dersi vermiş olmak gerekir.",
+    "kaynak": "Yükseköğretim Kurumlarında en az 3 (üç) yıl korrepetisyon dersi vermiş olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında korrepetisyon dersi verme"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 44,
+    "baslik": "deneyim",
+    "metin": "En az 3 yıl verilen dersin korrepetisyon dersi olması ve yükseköğretim kurumlarında verilmiş olması gerekir.",
+    "kaynak": "Yükseköğretim Kurumlarında en az 3 (üç) yıl korrepetisyon dersi vermiş olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 45,
+    "baslik": "akademik",
+    "metin": "Türk Müziği alanında doktora mezunu olmak gerekir.",
+    "kaynak": "Türk Müziği alanında Tezli Yüksek Lisans ve Doktora mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Türk Müziği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 46,
+    "baslik": "ozel",
+    "metin": "Tar icracısı olmak, solo ve topluluk icraları bulunmak gerekir.",
+    "kaynak": "Tar icracısı olmak, solo ve topluluk icraları bulunmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 47,
+    "baslik": "akademik",
+    "metin": "Muğam müziği ve tar icracılığı konusunda akademik çalışmaları bulunmak gerekir.",
+    "kaynak": "Muğam Müziği ve tar icracılığı konusunda akademik çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 48,
+    "baslik": "ozel",
+    "metin": "Dört telli klasik kemençe icracısı olmak ve bu alanda akademik çalışmaları bulunmak gerekir.",
+    "kaynak": "Dört telli klasik kemençe icracısı olmak ve bu alanda akademik çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 49,
+    "baslik": "deneyim",
+    "metin": "Türk müziği solfej ve dikte konularında dersler yürütmüş olmak gerekir.",
+    "kaynak": "Türk Müziği solfej ve dikte konularında dersler yürütmüş olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 50,
+    "baslik": "ozel",
+    "metin": "Türk müziği vurmalı çalgılar icracısı olmak gerekir.",
+    "kaynak": "Türk Müziği Vurmalı Çalgılar icracısı olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 51,
+    "baslik": "deneyim",
+    "metin": "Türk müziği vurmalı çalgılar alanında yükseköğretim kurumlarında en az 5 yıl ders vermiş olmak gerekir.",
+    "kaynak": "bu alanda Yükseköğretim Kurumlarında en az 5 (beş) yıl ders vermiş olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında Türk müziği vurmalı çalgılar alanında ders verme"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 52,
+    "baslik": "deneyim",
+    "metin": "En az 5 yıl verilen derslerin Türk müziği vurmalı çalgılar alanında olması ve yükseköğretim kurumlarında verilmiş olması gerekir.",
+    "kaynak": "Türk Müziği Vurmalı Çalgılar icracısı olmak ve bu alanda Yükseköğretim Kurumlarında en az 5 (beş) yıl ders vermiş olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 53,
+    "baslik": "akademik",
+    "metin": "Türk müziğinde usul konusunda akademik çalışmaları bulunmak gerekir.",
+    "kaynak": "Türk Müziğinde usul konusunda akademik çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 54,
+    "baslik": "akademik",
+    "metin": "Müzik alanında doktora mezunu olmak gerekir.",
+    "kaynak": "Müzik alanında doktora mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Müzik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 55,
+    "baslik": "deneyim",
+    "metin": "Türk müziği çalgılarından en az birinin yapımında deneyim sahibi olmak gerekir.",
+    "kaynak": "Türk Müziği çalgılarında en az birinin yapımında deneyim sahibi olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 56,
+    "baslik": "akademik",
+    "metin": "Türk müziği çalgılarının akustik özellikleri üzerine deneysel çalışmaları bulunmak gerekir.",
+    "kaynak": "Akustik özellikleri üzerine deneysel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 57,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında en az 3 yıl çalgı akustiği alanında ders vermiş olmak gerekir.",
+    "kaynak": "Yükseköğretim Kurumlarında en az 3 (üç) yıl çalgı akustiği alanında ders vermiş olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında çalgı akustiği alanında ders verme"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 58,
+    "baslik": "deneyim",
+    "metin": "En az 3 yıl verilen derslerin çalgı akustiği alanında olması ve yükseköğretim kurumlarında verilmiş olması gerekir.",
+    "kaynak": "Yükseköğretim Kurumlarında en az 3 (üç) yıl çalgı akustiği alanında ders vermiş olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 59,
+    "baslik": "akademik",
+    "metin": "Müzik Eğitimi alanında doktora mezunu olmak gerekir.",
+    "kaynak": "Müzik Eğitimi alanında Lisans, Tezli Yüksek Lisans ve Doktora mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Müzik Eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 60,
+    "baslik": "akademik",
+    "metin": "Müzikte yapay zekâ üzerine çalışmaları olmak gerekir.",
+    "kaynak": "Müzikte yapay zekâ üzerine çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 61,
+    "baslik": "ozel",
+    "metin": "Uluslararası düzeyde kayıtlı solo albüm çalışması bulunmak gerekir.",
+    "kaynak": "Uluslararası düzeyde kayıtlı solo albüm çalışması bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 62,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında en az 3 yıl flüt dersi vermiş olmak gerekir.",
+    "kaynak": "Yükseköğretim Kurumlarında en az 3 yıl (üç) yıl Flüt dersi vermiş olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında flüt dersi verme"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 63,
+    "baslik": "deneyim",
+    "metin": "En az 3 yıl verilen dersin flüt dersi olması ve yükseköğretim kurumlarında verilmiş olması gerekir.",
+    "kaynak": "Yükseköğretim Kurumlarında en az 3 yıl (üç) yıl Flüt dersi vermiş olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     14,
+     18,
+     19,
+     22,
+     23
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     25,
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     31,
+     32,
+     33,
+     34
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     10,
+     35,
+     36,
+     37,
+     38,
+     39
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     10,
+     12,
+     35,
+     40,
+     41
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     10,
+     12,
+     35,
+     42,
+     43,
+     44
+    ]
+   },
+   {
+    "no": 8,
+    "sartlar": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     11,
+     13,
+     18,
+     45,
+     46,
+     47,
+     22,
+     24
+    ]
+   },
+   {
+    "no": 9,
+    "sartlar": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     11,
+     13,
+     18,
+     45,
+     48,
+     49,
+     22,
+     24
+    ]
+   },
+   {
+    "no": 10,
+    "sartlar": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     11,
+     13,
+     18,
+     45,
+     50,
+     51,
+     52,
+     53
+    ]
+   },
+   {
+    "no": 11,
+    "sartlar": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     11,
+     13,
+     54,
+     55,
+     56,
+     57,
+     58
+    ]
+   },
+   {
+    "no": 12,
+    "sartlar": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     11,
+     13,
+     14,
+     15,
+     59,
+     60,
+     61,
+     62,
+     63
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Başlıkta 5 öğretim elemanı yazıyor; belgede iki ayrı ilan var: 5 öğretim görevlisi ve 8 öğretim üyesi, toplam 13 kadro. Listede bölüm bilgisi yoktu, bölümler belgeden yazıldı. ALES puan türü belgede belirtilmemiş, üç tür de kabul edildi. ALES muafiyetinin kimleri kapsadığı belgede yazmıyor, ilgili yönetmeliğe göre yazıldı. Doktor öğretim üyesi kadrolarında aranan şart yalnızca 'Doktora' diyor; belge listesinde 'Doktora/Sanatta Yeterlik' geçiyor, sanatta yeterliğin kabul edilip edilmediği kuruma sorulmalı. 'Müzik Eğitimi' alanının Müzik Öğretmenliği programını kapsayıp kapsamadığı açıkça yazılmamış. 1 ve 2 numaralı kadrolarda 'mezuniyet sonrası' ifadesinin ders verme/deneyim süresini de kapsadığı kabul edildi. Ders verme süreleri SGK gününe çevrildi; ders saati ücretli çalışanlarda gün sayısı düşük görünebilir. Profesör kadrosu için kanundaki doçentlik sonrası bekleme süresi belgede açıkça yazılmamış. Askerlik için yalnızca belge isteniyor, ayrı bir şart yazılmamış."
+ }
+}

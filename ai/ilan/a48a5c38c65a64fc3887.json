@@ -4,7 +4,7 @@
  "institution": "MALATYA TURGUT ÖZAL ÜNİVERSİTESİ",
  "title": "3 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "30 Aralık - 13 Ocak",
- "read_at": "2026-12-30T08:45:11Z",
+ "read_at": "2026-12-30T09:23:18Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 3,
@@ -45,7 +45,35 @@
      "Belge: Başvuru süresi içerisinde resmi sağlık kuruluşlarından alınmış, boy uzunluğu ve kilo bilgilerini açıkça belirten, vücut kitle endeksini gösterir belge",
      "Vardiyalı çalışma usulüne göre çalıştırılacaktır."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    }
   ],
   "general_conditions": [
@@ -56,9 +84,204 @@
    "ÖSYM tarafından yapılan 2026 KPSS (B) Grubu Sınavına girmiş olmak.",
    "Kanun Hükmünde Kararname ile kamu görevinden çıkarılanlar/ihraç olanlar başvuruda bulunamazlar.",
    "Her aday sadece bir pozisyon için başvuruda bulunabilir.",
+   "Bu şekilde istihdam edilenlerden, hizmet sözleşmesi esaslarına aykırı hareket etmesi nedeniyle kurumlarca sözleşmelerinin feshedilmesi veya sözleşme dönemi içerisinde Cumhurbaşkanı kararı ile belirlenen istisnalar hariç sözleşmeyi tek taraflı feshetmeleri hâlinde fesih tarihinden, sözleşmeyi yenilememeleri hâlinde sözleşmenin bitiminden itibaren bir yıl geçmedikçe kurumların sözleşmeli personel pozisyonlarında istihdam edilemezler hükmünü sağlamak.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
+  ],
+  "notes": "Başvuru e-Devlet üzerinden Kariyer Kapısı ile yapılır. Ön değerlendirme sonuç ilanı 25.01.2027, nihai değerlendirme sonuç ilanı 01.02.2027. Asgari KPSS puanı ve yaş sınırı ilanda belirtilmemiştir. Ön lisans için KPSS P93 esas alınır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS (B) grubu sınavına girmiş ve ön lisans P93 puanı almış olmak (en düşük puan belirtilmemiştir).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Erkek olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "emekli_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Silahlı veya silahsız özel güvenlik görevlisi kimlik kartına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Silahlı özel güvenlik görevlisi kimlik kartı",
+         "Silahsız özel güvenlik görevlisi kimlik kartı"
+        ],
+        "kimlik": [
+         [
+          "ogg_silahli"
+         ],
+         [
+          "ogg"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Özel güvenlik görevlisi kimlik kartının geçerlilik süresi, son başvuru tarihinde (13.01.2027) ve yerleşen adaylar için belgenin ibraz edildiği tarihte dolmamış olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Özel Güvenlik Görevlileri Sağlık Şartları Yönetmeliğine uygun, \"Özel Güvenlik Görevlisi Olarak Çalışır\" ibareli ve geçerlilik süresi devam eden sağlık kurulu raporuna sahip olmak.",
+     "sinif": "kontrol",
+     "yollar": [
+      [
+       {
+        "alan": "belge"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Boyu 170 cm'den kısa olmamak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "boy",
+        "en_az": 170
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Kilosu, boyunun santimetre olarak son iki rakamından en çok 15 fazla, en çok 13 eksik olmak (örneğin 170 cm boyundaki aday 57 kilodan az, 85 kilodan fazla olmamalıdır).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kilo_farki",
+        "en_az": -13,
+        "en_cok": 15
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "boy_kilo",
+     "metin": "Resmî sağlık kuruluşundan başvuru süresi içinde (30.12.2026-13.01.2027) alınmış, boy ve kilo bilgilerini açıkça gösteren beden kitle endeksi belgesini sunmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, mahkûmiyet bulunmaması gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun'un 10. maddesinde özel güvenlik görevlileri için aranan şartları taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel olabilecek sağlık sorunu veya bedensel engeli (şaşılık, körlük, topallık, işitme kaybı, yüzde sabit iz, uzuv noksanlığı, kekemelik ve benzeri) bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "7315 sayılı Kanun uyarınca yapılacak arşiv araştırmasının sonucu olumlu olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Üniversitenin tüm yerleşkelerinde, iç ve dış mekânda, gece ve vardiyalı çalışmaya engel durumu bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Daha önce 4/B sözleşmeli personel olarak çalışıp sözleşmesi kurumca feshedilen, sözleşmesini istisnalar dışında tek taraflı fesheden veya yenilemeyenler için bir yıllık bekleme süresi geçmiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kanun Hükmünde Kararname ile kamu görevinden çıkarılmamış veya ihraç edilmemiş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Yükseköğretim kurumlarının herhangi bir ön lisans programından mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "her": true,
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-30",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesindeki genel şartları taşımak.",
+   "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+   "Tüm ünvanlarda görevini devamlı yapmasına engel olabilecek genel sağlık sorunu bulunmamak.",
+   "7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca yapılacak arşiv araştırması sonucu olumlu olmak.",
+   "ÖSYM tarafından yapılan 2026 KPSS (B) Grubu Sınavına girmiş olmak.",
+   "Kanun Hükmünde Kararname ile kamu görevinden çıkarılanlar/ihraç olanlar başvuruda bulunamazlar.",
+   "Her aday sadece bir pozisyon için başvuruda bulunabilir.",
    "Bu şekilde istihdam edilenlerden, hizmet sözleşmesi esaslarına aykırı hareket etmesi nedeniyle kurumlarca sözleşmelerinin feshedilmesi veya sözleşme dönemi içerisinde Cumhurbaşkanı kararı ile belirlenen istisnalar hariç sözleşmeyi tek taraflı feshetmeleri hâlinde fesih tarihinden, sözleşmeyi yenilememeleri hâlinde sözleşmenin bitiminden itibaren bir yıl geçmedikçe kurumların sözleşmeli personel pozisyonlarında istihdam edilemezler hükmünü sağlamak."
   ],
-  "notes": "Başvuru e-Devlet üzerinden Kariyer Kapısı ile yapılır. Ön değerlendirme sonuç ilanı 25.01.2027, nihai değerlendirme sonuç ilanı 01.02.2027. Asgari KPSS puanı ve yaş sınırı ilanda belirtilmemiştir. Ön lisans için KPSS P93 esas alınır."
+  "genel_iz": "458620fff631"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-12-30T08:45:11Z"
 }

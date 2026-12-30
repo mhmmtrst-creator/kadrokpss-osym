@@ -4,7 +4,7 @@
  "institution": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ",
  "title": "3 ADET ÖĞRETİM ELEMANI ALIMI",
  "range": "30 Aralık - 14 Ocak",
- "read_at": "2026-12-30T09:06:34Z",
+ "read_at": "2026-12-30T09:23:10Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 3,
@@ -55,11 +55,7 @@
     "grade": "6",
     "conditions": "Adayların; İngilizce öğretmenliği/İngiliz dili eğitimi veya İngiliz dili ve edebiyatı veya İngilizce mütercim-tercümanlık veya İngiliz dilbilimi veya Amerikan kültürü ve edebiyatı programlarının birinden lisans mezunu olması ve bu alanların birinde tezli yüksek lisans yapmış olması ve yükseköğretim kurumlarında bu alanların birinde en az 2 yıl ders vermiş olması gerekmektedir.",
     "fields": [
-     "İngilizce Öğretmenliği/İngiliz Dili Eğitimi",
-     "İngiliz Dili ve Edebiyatı",
-     "İngilizce Mütercim-Tercümanlık",
-     "İngiliz Dilbilimi",
-     "Amerikan Kültürü ve Edebiyatı"
+     "İngilizce Öğretmenliği / İngiliz Dili Eğitimi / İngiliz Dili ve Edebiyatı / İngilizce Mütercim-Tercümanlık / İngilizce Mütercim ve Tercümanlık / İngiliz Dilbilimi / İngiliz Dil Bilimi / İngiliz Dilbilim / Amerikan Kültürü ve Edebiyatı"
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
     "study": [],
@@ -69,7 +65,26 @@
     "foreign_language_post": true,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "fields_ilan": [
+     "İngilizce Öğretmenliği/İngiliz Dili Eğitimi",
+     "İngiliz Dili ve Edebiyatı",
+     "İngilizce Mütercim-Tercümanlık",
+     "İngiliz Dilbilimi",
+     "Amerikan Kültürü ve Edebiyatı"
+    ]
    },
    {
     "no": "",
@@ -82,12 +97,7 @@
     "grade": "6",
     "conditions": "Adayların; kimya, kimya mühendisliği, makine mühendisliği, çevre mühendisliği, malzeme bilimi ve mühendisliği veya metalurji ve malzeme mühendisliği lisans programlarının birinden lisans mezunu olması ve bu alanların birinde tezli yüksek lisans yapmış olması gerekmektedir.",
     "fields": [
-     "Kimya",
-     "Kimya Mühendisliği",
-     "Makine Mühendisliği",
-     "Çevre Mühendisliği",
-     "Malzeme Bilimi ve Mühendisliği",
-     "Metalurji ve Malzeme Mühendisliği"
+     "Kimya / Kimya Mühendisliği / Kimya Müh. / Makine Mühendisliği / Makina Mühendisliği / Makine Müh. / Çevre Mühendisliği / Çevre Müh. / Malzeme Bilimi ve Mühendisliği / Malzeme Bilimi ve Müh. / Metalurji ve Malzeme Mühendisliği / Metalurji ve Malzeme Müh."
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
     "study": [],
@@ -97,17 +107,445 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     7,
+     8,
+     10,
+     11,
+     12
+    ],
+    "fields_ilan": [
+     "Kimya",
+     "Kimya Mühendisliği",
+     "Makine Mühendisliği",
+     "Çevre Mühendisliği",
+     "Malzeme Bilimi ve Mühendisliği",
+     "Metalurji ve Malzeme Mühendisliği"
+    ]
    }
   ],
   "notes": "İlan başlığı 3 adet der, ancak tabloda 11 satır ve toplam 12 kadro var (9 satır 1 adet, Yabancı Diller Yüksekokulu 2, Rektörlük 1); declared_total başlığa göre 3 yazıldı, tutarsızlık var. Başvuru başlangıcı olarak duyuru tarihi (30.12.2026) alındı; son başvuru saati belirtilmemiş. Öğretim üyesi ilanı için 'ilanın yayımlandığı tarihten itibaren 15 gün' denmiş, öğretim görevlisi için son başvuru 14.01.2027. ALES puan türü belirtilmemiş, ales_types boş bırakıldı. Dr. Öğretim Üyesi için Ek 38 %30 kota kadrosu yoktur. Satırların numarası yok.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-30T09:06:34Z",
+  "read_at": "2026-12-30T09:23:10Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel memurluk şartlarını taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Adaylar, şartları uyan kadrolardan yalnızca birine başvurabilir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuru formu ve belgeler eksiksiz olarak en geç 14.01.2027 tarihine kadar Üniversiteye şahsen veya postayla ulaşmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "İngilizce öğretmenliği/İngiliz dili eğitimi, İngiliz dili ve edebiyatı, İngilizce mütercim-tercümanlık, İngiliz dilbilimi veya Amerikan kültürü ve edebiyatı alanlarının birinde tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yükseköğretim kurumlarında en az 2 yıl ders vermiş olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında ders verme"
+        ],
+        "en_az": 720,
+        "isler": [
+         "egitim"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "En az 2 yıllık ders verme deneyimi yükseköğretim kurumlarında ve İngilizce öğretmenliği/İngiliz dili eğitimi, İngiliz dili ve edebiyatı, İngilizce mütercim-tercümanlık, İngiliz dilbilimi veya Amerikan kültürü ve edebiyatı alanlarının birinde kazanılmış olmalıdır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "dil",
+     "metin": "YDS, KPDS, ÜDS veya YÖKDİL'den en az 93 puan ya da ÖSYM'nin eşdeğer kabul ettiği bir sınavdan bu puanın karşılığını almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 93,
+        "ek": "YDS, KPDS, ÜDS, YÖKDİL veya ÖSYM'ce eşdeğer kabul edilen sınav"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten en az 85 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL",
+         "SOZEL",
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 85
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "En az 85 olan ALES puanı, adayın mezun olduğu alanın veya programa öğrenci alınan alanın puan türünde (sayısal, sözel veya eşit ağırlık) alınmış olmalıdır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "İngilizce öğretmenliği/İngiliz dili eğitimi, İngiliz dili ve edebiyatı, İngilizce mütercim-tercümanlık, İngiliz dilbilimi veya Amerikan kültürü ve edebiyatı programlarının birinden lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "İngilizce Öğretmenliği lisans diploması",
+         "İngiliz Dili Eğitimi lisans diploması",
+         "İngiliz Dili ve Edebiyatı lisans diploması",
+         "İngilizce Mütercim-Tercümanlık lisans diploması",
+         "İngiliz Dilbilimi lisans diploması",
+         "Amerikan Kültürü ve Edebiyatı lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         [],
+         [],
+         [],
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Kimya, kimya mühendisliği, makine mühendisliği, çevre mühendisliği, malzeme bilimi ve mühendisliği veya metalurji ve malzeme mühendisliği alanlarının birinde tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "YDS, KPDS, ÜDS veya YÖKDİL'den en az 85 puan ya da ÖSYM'nin eşdeğer kabul ettiği bir sınavdan bu puanın karşılığını almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 85,
+        "ek": "YDS, KPDS, ÜDS, YÖKDİL veya ÖSYM'ce eşdeğer kabul edilen sınav"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Kimya, kimya mühendisliği, makine mühendisliği, çevre mühendisliği, malzeme bilimi ve mühendisliği veya metalurji ve malzeme mühendisliği programlarının birinden lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Seramik Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Kimya lisans diploması",
+         "Kimya Mühendisliği lisans diploması",
+         "Makine Mühendisliği lisans diploması",
+         "Çevre Mühendisliği lisans diploması",
+         "Malzeme Bilimi ve Mühendisliği lisans diploması",
+         "Metalurji ve Malzeme Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         [],
+         [],
+         [],
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-30T08:45:09Z",
  "ikiz": {
   "ilan": [
    "875e82a0573ba3d79cf7"
@@ -325,6 +763,5 @@
    "açıklanan toplam 3, satırların toplamı 12"
   ],
   "apply_end": "2027-01-14"
- },
- "okuyucu_read_at": "2026-12-30T08:45:09Z"
+ }
 }

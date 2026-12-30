@@ -1,0 +1,1534 @@
+{
+ "imza": "e832d7e3abfef7ef",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T09:22:57Z",
+ "maliyet": 0.216,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesindeki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, mahkûmiyet, askerlik durumu, sağlık gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu’nun 48'inci maddesindeki genel şartları taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "yas",
+    "metin": "01.01.1992 tarihinde veya sonrasında doğmuş olmak.",
+    "kaynak": "01.01.1992 tarihi ve sonrasında doğmuş olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ve_sonra",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "dil",
+    "metin": "İngilizceden YDS/e-YDS'den veya ÖSYM'ce eşdeğerliği kabul edilen ya da uluslararası geçerliliği bulunan yabancı dil sınavlarından en az 60 puan almış olmak.",
+    "kaynak": "İngilizce Yabancı Dil Bilgisi Seviye Tespit Sınavı (YDS/e-YDS) veya ... uluslararası geçerliliği bulunan yabancı dil sınavlarından en az 60 puan almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS, e-YDS, ÖSYM'ce eşdeğerliği kabul edilen veya uluslararası geçerliliği bulunan sınavlar",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "dil",
+    "metin": "İngilizce, Almanca, Fransızca veya İspanyolcadan YDS/e-YDS'den veya ÖSYM'ce eşdeğerliği kabul edilen ya da uluslararası geçerliliği bulunan yabancı dil sınavlarından en az 60 puan almış olmak.",
+    "kaynak": "İngilizce, Almanca, Fransızca veya İspanyolca Yabancı Dil Bilgisi Seviye Tespit Sınavı (YDS/e-YDS) veya ... en az 60 puan almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce",
+         "Almanca",
+         "Fransızca",
+         "İspanyolca"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS, e-YDS, ÖSYM'ce eşdeğerliği kabul edilen veya uluslararası geçerliliği bulunan sınavlar",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "dil",
+    "metin": "Yabancı dil puanının 2022 yılında veya sonrasında yapılan sınavdan alınmış olması gerekir.",
+    "kaynak": "ÖSYM tarafından 2022 yılı ve sonrasında yapılan Yabancı Dil Bilgisi Seviye Tespit Sınavı (YDS/e-YDS)",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "Sözlü sınavda başarılı olanların tam teşekküllü devlet hastanesinden, görevini devamlı yapmaya engel olabilecek akıl hastalığı bulunmadığına dair sağlık kurulu raporu alması gerekir.",
+    "kaynak": "“Görevini devamlı yapmaya engel olabilecek akıl hastalığı yoktur.” kararlı sağlık kurulu raporu almaları gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması gerekir.",
+    "kaynak": "sağlık raporu işlemleri ile güvenlik soruşturması ve arşiv araştırması aşamalarından oluşmaktadır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ogrenim",
+    "metin": "Öğrenimini yurt dışında tamamlayanların Yükseköğretim Kurulu onaylı denklik belgesine sahip olması ve bunu başvuruda sisteme yüklemesi gerekir.",
+    "kaynak": "Öğrenimlerini yurt dışında tamamlayan adaylar Yükseköğretim Kurulu onaylı denklik belgelerini “Eğitim Bilgisi Ekle” ekranından sisteme yüklemeleri gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Başvuru belgelerini son başvuru tarihi olan 01.02.2027'ye kadar sisteme tam ve okunaklı olarak yüklemek.",
+    "kaynak": "Son başvuru tarihi itibariyle belgelerini sisteme yüklemeyen veya okunaksız ve eksik yükleyen adayların başvurusu kabul edilmeyecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Her aday yalnızca bir kadro için tercih yapabilir.",
+    "kaynak": "Her adayın sadece bir tercih hakkı bulunmaktadır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "kpss",
+    "metin": "KPSS puanının 70 olan taban puanın üstünde olması gerekir.",
+    "kaynak": "nitelik tablosunda belirtilen ilgili puan türlerindeki taban puanın üstünde puan almış olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 KPSS'den P12, P13, P18, P23, P28, P29, P31, P34, P36, P43 veya P48 puan türlerinin birinde 70 taban puanını sağlamak.",
+    "kaynak": "KPSS P12, P13, P18, P23, P28, P29, P31, P34, P36, P43, P48; taban puan 70",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P12",
+         "P13",
+         "P18",
+         "P23",
+         "P28",
+         "P29",
+         "P31",
+         "P34",
+         "P36",
+         "P43",
+         "P48"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 KPSS'den P4 puan türünde 70 taban puanını sağlamak.",
+    "kaynak": "KPSS P4; taban puan 70",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P4"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 KPSS'den P1 puan türünde 70 taban puanını sağlamak.",
+    "kaynak": "KPSS P1; taban puan 70",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P1"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 KPSS'den P3 puan türünde 70 taban puanını sağlamak.",
+    "kaynak": "KPSS P3; taban puan 70",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 KPSS'den P7 veya P34 puan türünde 70 taban puanını sağlamak.",
+    "kaynak": "KPSS P7, P34; taban puan 70",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P7",
+         "P34"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 KPSS'den P7, P34 veya P35 puan türünde 70 taban puanını sağlamak.",
+    "kaynak": "KPSS P7, P34, P35; taban puan 70",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P7",
+         "P34",
+         "P35"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 KPSS'den P16, P18, P23 veya P43 puan türünde 70 taban puanını sağlamak.",
+    "kaynak": "KPSS P16, P18, P23, P43; taban puan 70",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P16",
+         "P18",
+         "P23",
+         "P43"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 KPSS'den P22, P23 veya P33 puan türünde 70 taban puanını sağlamak.",
+    "kaynak": "KPSS P22, P23, P33; taban puan 70",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P22",
+         "P23",
+         "P33"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "ogrenim",
+    "metin": "Uluslararası ilişkiler, siyaset bilimi, kamu yönetimi, işletme, iktisat, maliye, çalışma ekonomisi, ekonometri ve kadro için sayılan benzeri lisans programlarının birinden mezun olmak.",
+    "kaynak": "Uluslararası İlişkiler, ... Çalışma Ekonomisi ve Endüstri İlişkileri veya Ekonometri lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "ogrenim",
+    "metin": "Hukuk lisans programından mezun olmak.",
+    "kaynak": "Hukuk lisans programından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "ogrenim",
+    "metin": "Makine Mühendisliği, Makine ve İmalat Mühendisliği veya Mekatronik Mühendisliği lisans programlarının birinden mezun olmak.",
+    "kaynak": "Makine Mühendisliği, Makine ve İmalat Mühendisliği veya Mekatronik Mühendisliği lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "baslik": "ogrenim",
+    "metin": "Elektrik ve Elektronik, Elektrik-Elektronik, Elektrik, Elektronik veya Elektronik ve Haberleşme Mühendisliği lisans programlarının birinden mezun olmak.",
+    "kaynak": "Elektrik Mühendisliği, Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "ogrenim",
+    "metin": "Endüstri Mühendisliği, Endüstri Sistemleri Mühendisliği veya Endüstri ve Sistem Mühendisliği lisans programlarının birinden mezun olmak.",
+    "kaynak": "Endüstri Mühendisliği, Endüstri Sistemleri Mühendisliği veya Endüstri ve Sistem Mühendisliği lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar Mühendisliği, Bilişim Sistemleri Mühendisliği, Yazılım Mühendisliği veya Matematik Mühendisliği lisans programlarının birinden mezun olmak.",
+    "kaynak": "Bilgisayar Mühendisliği, Bilişim Sistemleri Mühendisliği, Yazılım Mühendisliği veya Matematik Mühendisliği lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "ogrenim",
+    "metin": "Halkla İlişkiler ve Tanıtım; Gazetecilik; Radyo, Televizyon ve Sinema; Yeni Medya ve İletişim lisans programlarının birinden mezun olmak.",
+    "kaynak": "Halkla İlişkiler ve Tanıtım, Gazetecilik, Radyo, Televizyon ve Sinema, Yeni Medya ve İletişim programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "baslik": "ogrenim",
+    "metin": "Uluslararası İlişkiler, Uluslararası İlişkiler ve Avrupa Birliği, Küresel ve Uluslararası İlişkiler, Küresel Siyaset ve Uluslararası İlişkiler veya Siyaset Bilimi ve Uluslararası İlişkiler lisans programlarının birinden mezun olmak.",
+    "kaynak": "Küresel ve Uluslararası İlişkiler, Küresel Siyaset ve Uluslararası İlişkiler, Siyaset Bilimi ve Uluslararası İlişkiler lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "ogrenim",
+    "metin": "İstatistik, İstatistik ve Bilgisayar Bilimleri veya Matematik ve İstatistik lisans programlarının birinden mezun olmak.",
+    "kaynak": "İstatistik, İstatistik ve Bilgisayar Bilimleri, Matematik ve İstatistik lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "baslik": "ogrenim",
+    "metin": "Uluslararası İlişkiler, Küresel Siyaset ve Uluslararası İlişkiler veya Siyaset Bilimi ve Uluslararası İlişkiler lisans programlarının birinden mezun olmak.",
+    "kaynak": "Uluslararası İlişkiler, Küresel Siyaset ve Uluslararası İlişkiler, Siyaset Bilimi ve Uluslararası İlişkiler lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "baslik": "ogrenim",
+    "metin": "İnşaat Mühendisliği lisans programından mezun olmak.",
+    "kaynak": "İnşaat Mühendisliği lisans programından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "ogrenim",
+    "metin": "İktisat, İşletme, Ekonometri, İşletme Yönetimi veya Çalışma Ekonomisi ve Endüstri İlişkileri lisans programlarının birinden mezun olmak.",
+    "kaynak": "İktisat, İşletme, Ekonometri, İşletme Yönetimi, Çalışma Ekonomisi ve Endüstri İlişkileri lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "baslik": "ogrenim",
+    "metin": "Elektrik ve Elektronik, Elektrik-Elektronik, Elektrik, Elektronik, Elektronik ve Haberleşme veya Telekomünikasyon Mühendisliği lisans programlarının birinden mezun olmak.",
+    "kaynak": "Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği, Telekomünikasyon Mühendisliği lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Yapay Zeka Mühendisliği lisans programlarının birinden mezun olmak.",
+    "kaynak": "Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yapay Zeka Mühendisliği lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 34,
+    "baslik": "ogrenim",
+    "metin": "Elektrik ve Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Elektronik Mühendisliği lisans programlarının birinden mezun olmak.",
+    "kaynak": "Elektrik ve Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği, Elektronik Mühendisliği lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 35,
+    "baslik": "ogrenim",
+    "metin": "Çevre Mühendisliği lisans programından mezun olmak.",
+    "kaynak": "Çevre Mühendisliği lisans programından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "baslik": "ogrenim",
+    "metin": "Maliye, İstatistik veya İktisat lisans programlarının birinden mezun olmak.",
+    "kaynak": "Maliye, İstatistik, İktisat lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 37,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar Mühendisliği veya Yazılım Mühendisliği lisans programlarının birinden mezun olmak.",
+    "kaynak": "Bilgisayar Mühendisliği veya Yazılım Mühendisliği lisans programlarının herhangi birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 38,
+    "baslik": "ogrenim",
+    "metin": "İnşaat, Elektrik-Elektronik, Makine, Makine ve İmalat veya Makine ve Malzeme Mühendisliği lisans programlarının birinden mezun olmak.",
+    "kaynak": "İnşaat Mühendisliği, Elektrik-Elektronik Mühendisliği, Makine Mühendisliği, Makine ve İmalat Mühendisliği veya Makine ve Malzeme Mühendisliği lisans programlarının herhangi birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 39,
+    "baslik": "ogrenim",
+    "metin": "Elektrik-Elektronik Mühendisliği, Bilgisayar Mühendisliği, Bilgisayar Bilimleri Mühendisliği veya Yazılım Mühendisliği lisans programlarının birinden mezun olmak.",
+    "kaynak": "Elektrik-Elektronik Mühendisliği, Bilgisayar Mühendisliği, Bilgisayar Bilimleri Mühendisliği veya Yazılım Mühendisliği lisans programlarının herhangi birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 40,
+    "baslik": "ogrenim",
+    "metin": "Elektrik-Elektronik Mühendisliği, Uçak Elektrik-Elektronik veya Havacılık Elektrik ve Elektroniği lisans programlarının birinden mezun olmak.",
+    "kaynak": "Elektrik-Elektronik Mühendisliği, Uçak Elektrik-Elektronik veya Havacılık Elektrik ve Elektroniği lisans programlarının herhangi birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     20
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     21
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     22
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     23
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     24
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     25
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     21
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     15,
+     26
+    ]
+   },
+   {
+    "no": 8,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     16,
+     27
+    ]
+   },
+   {
+    "no": 9,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     21
+    ]
+   },
+   {
+    "no": 10,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     28
+    ]
+   },
+   {
+    "no": 11,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     17,
+     29
+    ]
+   },
+   {
+    "no": 12,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     30
+    ]
+   },
+   {
+    "no": 13,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     18,
+     31
+    ]
+   },
+   {
+    "no": 14,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     32
+    ]
+   },
+   {
+    "no": 15,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     22
+    ]
+   },
+   {
+    "no": 16,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     33
+    ]
+   },
+   {
+    "no": 17,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     21
+    ]
+   },
+   {
+    "no": 18,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     34
+    ]
+   },
+   {
+    "no": 19,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     35
+    ]
+   },
+   {
+    "no": 20,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     19,
+     36
+    ]
+   },
+   {
+    "no": 21,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     37
+    ]
+   },
+   {
+    "no": 22,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     38
+    ]
+   },
+   {
+    "no": 23,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     39
+    ]
+   },
+   {
+    "no": 24,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     14,
+     40
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro ve bölüm listesi belgeyle uyumlu. Kılavuz KPSS'de taban puanın (70) \"üstünde\" puan istiyor; tam 70 alanın kabul edilip edilmeyeceği belirsiz, kural en az 70 olarak yazıldı. Silahlı Kuvvetler Uzman Yardımcısı (2) satırında \"lisans\" kelimesi geçmiyor; puan türü P3 olduğu için lisans kabul edildi. 2022 ve sonrası şartının YDS/e-YDS dışındaki eşdeğer sınavları da kapsayıp kapsamadığı açık değil. Bakanlık kılavuzda değişiklik yapabileceğini belirtiyor; belgede iptal veya düzeltme duyurusu yok."
+ }
+}

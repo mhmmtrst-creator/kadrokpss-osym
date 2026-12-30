@@ -1,0 +1,1407 @@
+{
+ "imza": "309a198f893c03ea",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T09:22:57Z",
+ "maliyet": 0.1766,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki devlet memurluğuna alınma şartlarının tümünü taşımak.",
+    "kaynak": "Adayların 657 Sayılı Kanun’un 48.maddesinin tüm şartlarını taşıyor olmaları gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Diploması yabancı ülkeden alınmışsa denkliği onaylanmış olmalıdır (lisans ve yüksek lisans için YÖK, doktora için ÜAK).",
+    "kaynak": "Yabancı ülkelerden alınan diplomaların denkliğinin (lisans ve yüksek lisans YÖK tarafından, doktora ÜAK tarafından) onaylanmış olması şarttır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ozel",
+    "metin": "İlan edilen kadrolardan yalnızca bir tanesine başvurulabilir.",
+    "kaynak": "Adaylar ilan edilen kadrolardan sadece bir tanesine başvuru yapabilirler.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "akademik",
+    "metin": "2547 sayılı Kanun, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ve Afyonkarahisar Sağlık Bilimleri Üniversitesinin yükseltilme ve atanma yönergesindeki şartları karşılamak.",
+    "kaynak": "Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesinin ilgili maddelerine göre öğretim üyesi alınacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Başvuru, ilanın Resmî Gazete'de yayımından itibaren 15 gün içinde, eksiksiz belgeyle ve şahsen Rektörlük Personel Daire Başkanlığına yapılmalıdır.",
+    "kaynak": "şahsen (08:30 – 17:00 saatleri arasında) yapılacak olup süresi içinde yapılmayan ya da eksik belgeli yapılan başvurular değerlendirmeye alınmayacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "1. dereceli kadroya atanma şartlarına sahip olmak.",
+    "kaynak": "Adayların başvuru yaptıkları ilandaki kadro derecelerine atanma şartlarına sahip olması gerekir.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "3. dereceli kadroya atanma şartlarına sahip olmak.",
+    "kaynak": "Adayların başvuru yaptıkları ilandaki kadro derecelerine atanma şartlarına sahip olması gerekir.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "4. dereceli kadroya atanma şartlarına sahip olmak.",
+    "kaynak": "Adayların başvuru yaptıkları ilandaki kadro derecelerine atanma şartlarına sahip olması gerekir.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "5. dereceli kadroya atanma şartlarına sahip olmak.",
+    "kaynak": "Adayların başvuru yaptıkları ilandaki kadro derecelerine atanma şartlarına sahip olması gerekir.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "akademik",
+    "metin": "Doçentliğini Kadın Hastalıkları ve Doğum alanında almış olmak.",
+    "kaynak": "Kadın Hastalıkları ve Doğum alanında doçentliğini almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kadın Hastalıkları ve Doğum"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "Polikistik over sendromu ve infertilite alanlarında bilimsel çalışma yapmış olmak.",
+    "kaynak": "Polikistik over sendromu ve infertilite alanlarında bilimsel çalışma yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "akademik",
+    "metin": "Doçentliğini Kalp ve Damar Cerrahisi alanında almış olmak.",
+    "kaynak": "Kalp ve Damar Cerrahisi alanında doçentliğini almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kalp ve Damar Cerrahisi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "deneyim",
+    "metin": "Atrial fibrilasyon cerrahisi konusunda deneyimli olmak.",
+    "kaynak": "Atrial Fibrilasyon Cerrahisi konusunda deneyimli olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlık derecesine sahip olmak.",
+    "kaynak": "Tıbbi Patoloji Uzmanı olmak. / Radyasyon Onkolojisi Uzmanı olmak. / İç Hastalıkları Uzmanı olmak. / Yan Dal Uzmanlığını almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlığın Tıbbi Patoloji alanında alınmış olması gerekir.",
+    "kaynak": "Tıbbi Patoloji Uzmanı olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "akademik",
+    "metin": "Doçentliğini Acil Tıp alanında almış olmak.",
+    "kaynak": "Doçentliğini Acil Tıp alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Acil Tıp"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "akademik",
+    "metin": "Travmalı hastalarda ultrasonografi konusunda çalışması olmak.",
+    "kaynak": "Travmalı hastalarda Ultrasonografi konusunda çalışması olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlığın Radyasyon Onkolojisi alanında alınmış olması gerekir.",
+    "kaynak": "Radyasyon Onkolojisi Uzmanı olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlığın İç Hastalıkları alanında alınmış olması gerekir.",
+    "kaynak": "İç Hastalıkları Uzmanı olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "akademik",
+    "metin": "Geriatri yan dal uzmanı olmak.",
+    "kaynak": "Geriatri Yan Dal Uzmanı olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 21,
+    "baslik": "akademik",
+    "metin": "Yenidoğan Yoğun Bakım alanında yan dal uzmanlığını almış olmak.",
+    "kaynak": "Yenidoğan Yoğun Bakım alanında Yan Dal uzmanlığını almış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 22,
+    "baslik": "akademik",
+    "metin": "Çocuk Nefroloji alanında yan dal uzmanlığını almış olmak.",
+    "kaynak": "Çocuk Nefroloji alanında Yan Dal Uzmanlığını almış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 23,
+    "baslik": "akademik",
+    "metin": "Çocuk Yoğun Bakım alanında yan dal uzmanlığını almış olmak.",
+    "kaynak": "Çocuk Yoğun Bakım alanında Yan Dal Uzmanlığını almış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 24,
+    "baslik": "ogrenim",
+    "metin": "Tıp Fakültesi mezunu olmak.",
+    "kaynak": "Tıp Fakültesi mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Tıp Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlığın Histoloji ve Embriyoloji alanında alınmış olması gerekir.",
+    "kaynak": "Histoloji ve Embriyoloji alanında Tıpta Uzmanlığını almış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 26,
+    "baslik": "belge",
+    "metin": "Üremeye Yardımcı Tedavi (ÜYTE) Klinik/Laboratuvar Uygulamaları Sertifikasına sahip olmak.",
+    "kaynak": "Üremeye Yardımcı Tedavi (ÜYTE) Klinik/Laboratuvar Uygulamaları Sertifikasına sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Üremeye Yardımcı Tedavi (ÜYTE) Klinik/Laboratuvar Uygulamaları Sertifikası"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Biyoloji bilim alanında almış olmak.",
+    "kaynak": "Doçentlik ünvanını Biyoloji bilim alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Biyoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "akademik",
+    "metin": "Hücresel ve moleküler düzeyde toksisite ve biyokimyasal analizler üzerine bilimsel çalışmalar yapmış olmak.",
+    "kaynak": "Hücresel ve moleküler düzeyde toksisite ve biyokimyasal analizler üzerine bilimsel çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 29,
+    "baslik": "akademik",
+    "metin": "Doçent unvanını Kimya alanından almış olmak.",
+    "kaynak": "Kimya alanından doçent ünvanı almış olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kimya"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "baslik": "akademik",
+    "metin": "Hedefli ilaç sistemleri, nanoilaç formülasyonları, polimer ilaç konjugatları ve lokorejyonel tedavi sistemleri ile ilgili çalışmalar yapmış olmak.",
+    "kaynak": "hedefli ilaç sistemleri, nanoilaç formülasyonları, polimer ilaç konjugatları ve lokorejyonel tedavi sistemleri ile ilgili çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 31,
+    "baslik": "ogrenim",
+    "metin": "Eczacılık Fakültesi lisans mezunu olmak.",
+    "kaynak": "Eczacılık fakültesi lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Eczacılık Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "baslik": "akademik",
+    "metin": "Farmasötik Mikrobiyoloji programında yüksek lisans yapmış olmak.",
+    "kaynak": "Farmasötik Mikrobiyoloji programında yüksek lisans ve doktora yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Farmasötik Mikrobiyoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "baslik": "akademik",
+    "metin": "Farmasötik Mikrobiyoloji programında doktora yapmış olmak.",
+    "kaynak": "Farmasötik Mikrobiyoloji programında yüksek lisans ve doktora yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Farmasötik Mikrobiyoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 34,
+    "baslik": "akademik",
+    "metin": "Bakteri metabolitlerinin antimikrobiyal özelliklerinin araştırılması konusunda çalışmalar yapmış olmak.",
+    "kaynak": "Bakteri metabolitlerinin antimikrobiyal özelliklerinin araştırılması konusunda çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 35,
+    "baslik": "akademik",
+    "metin": "Kök Hücre alanında doktora yapmış olmak.",
+    "kaynak": "Kök Hücre alanında doktora yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kök Hücre"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "baslik": "akademik",
+    "metin": "Hücre kültürü modellerinde antitümör etkilerin değerlendirilmesi ve eksozomlar üzerine bilimsel çalışmalar yapmış olmak.",
+    "kaynak": "Hücre kültürü modellerinde antitümör etkilerin değerlendirilmesi ve eksozomlar üzerine bilimsel çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 37,
+    "baslik": "deneyim",
+    "metin": "İleri tıbbi tedavi ürünleri ve iyi imalat uygulamaları konusunda deneyimli olmak.",
+    "kaynak": "İleri tıbbi tedavi ürünleri ve iyi imalat uygulamaları konusunda deneyimli olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 38,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında en az 5 yıl ders verme deneyimine sahip olmak.",
+    "kaynak": "Yükseköğretim kurumlarında en az 5 (beş) yıl ders verme deneyimine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında ders verme"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 39,
+    "baslik": "deneyim",
+    "metin": "5 yıllık deneyimin yükseköğretim kurumlarında ders vererek kazanılmış olması gerekir; başka eğitim işleri sayılmaz.",
+    "kaynak": "Yükseköğretim kurumlarında en az 5 (beş) yıl ders verme deneyimine sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 40,
+    "baslik": "akademik",
+    "metin": "Farmasötik Teknoloji alanında doktora yapmış olmak.",
+    "kaynak": "Farmasötik Teknoloji alanında doktora yapmış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Farmasötik Teknoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 41,
+    "baslik": "akademik",
+    "metin": "Kuru göz hastalığında oftalmik ilaç taşıyıcı sistemler üzerine bilimsel çalışmaları olmak.",
+    "kaynak": "kuru göz hastalığında oftalmik ilaç taşıyıcı sistemler üzerine bilimsel çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 42,
+    "baslik": "ogrenim",
+    "metin": "Sağlık Kurumları Yöneticiliği alanında lisans mezunu olmak.",
+    "kaynak": "Sağlık Kurumları Yöneticiliği alanında lisans",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Sağlık Kurumları Yöneticiliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 43,
+    "baslik": "akademik",
+    "metin": "Sağlık Yönetimi alanında yüksek lisans derecesine sahip olmak.",
+    "kaynak": "Sağlık Yönetimi alanında yüksek lisans ve doktora derecesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Sağlık Yönetimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 44,
+    "baslik": "akademik",
+    "metin": "Sağlık Yönetimi alanında doktora derecesine sahip olmak.",
+    "kaynak": "Sağlık Yönetimi alanında yüksek lisans ve doktora derecesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Sağlık Yönetimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 45,
+    "baslik": "akademik",
+    "metin": "Sağlık hizmetlerinde performans göstergeleri konusunda bilimsel çalışmaları olmak.",
+    "kaynak": "Sağlık hizmetlerinde performans göstergeleri konusunda bilimsel çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 46,
+    "baslik": "ogrenim",
+    "metin": "Lisans eğitimini İktisat alanında tamamlamış olmak.",
+    "kaynak": "Lisans, yüksek lisans ve doktora eğitimini İktisat alanında tamamlamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "İktisat"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 47,
+    "baslik": "akademik",
+    "metin": "Yüksek lisans eğitimini İktisat alanında tamamlamış olmak.",
+    "kaynak": "Lisans, yüksek lisans ve doktora eğitimini İktisat alanında tamamlamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İktisat"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 48,
+    "baslik": "akademik",
+    "metin": "Doktora eğitimini İktisat alanında tamamlamış olmak.",
+    "kaynak": "Lisans, yüksek lisans ve doktora eğitimini İktisat alanında tamamlamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İktisat"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 49,
+    "baslik": "akademik",
+    "metin": "Yapay zekâ ve istihdam ilişkisi konusunda bilimsel çalışmaları olmak.",
+    "kaynak": "Yapay zekâ ve istihdam ilişkisi konusunda bilimsel çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 50,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında en az 5 yıl deneyimi bulunmak.",
+    "kaynak": "Yükseköğretim Kurumlarında en az 5 yıl deneyimi bulunmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında çalışma"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "herhangi"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 51,
+    "baslik": "deneyim",
+    "metin": "5 yıllık deneyimin yükseköğretim kurumlarında geçmiş olması gerekir; başka kurum ve işyerlerindeki çalışma sayılmaz.",
+    "kaynak": "Yükseköğretim Kurumlarında en az 5 yıl deneyimi bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 52,
+    "baslik": "akademik",
+    "metin": "Rehberlik ve Psikolojik Danışmanlık alanında doktora yapmış olmak.",
+    "kaynak": "Rehberlik ve Psikolojik Danışmanlık alanında doktora yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Rehberlik ve Psikolojik Danışmanlık"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 53,
+    "baslik": "akademik",
+    "metin": "Dijital sağlık uygulamalarında kişisel sağlık verilerinin korunması konusunda bilimsel çalışmaları olmak.",
+    "kaynak": "Dijital sağlık uygulamalarında kişisel sağlık verilerinin korunması konusunda bilimsel çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 54,
+    "baslik": "akademik",
+    "metin": "Beden eğitimi ve spor alanında doktora yapmış olmak.",
+    "kaynak": "Beden eğitimi ve spor alanında doktora yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Beden eğitimi ve spor"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 55,
+    "baslik": "akademik",
+    "metin": "Sportif performans ve yüzme konusunda bilimsel çalışması olmak.",
+    "kaynak": "Sportif performans ve yüzme konusunda bilimsel çalışması olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 56,
+    "baslik": "akademik",
+    "metin": "Fizik Tedavi ve Rehabilitasyon alanında doktora yapmış olmak.",
+    "kaynak": "Fizik Tedavi ve Rehabilitasyon alanında doktora yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Fizik Tedavi ve Rehabilitasyon"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 57,
+    "baslik": "akademik",
+    "metin": "Adhesiv kapsülit ve vestibüler migren konularında bilimsel çalışmaları olmak.",
+    "kaynak": "Adhesiv kapsülit ve vestibüler migren konularında bilimsel çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     11
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     12,
+     13
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     14,
+     15
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     16,
+     17
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     14,
+     18
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     14,
+     19,
+     20
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     14,
+     21
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     14,
+     22
+    ]
+   },
+   {
+    "no": 8,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     14,
+     23
+    ]
+   },
+   {
+    "no": 9,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     14,
+     24,
+     25,
+     26
+    ]
+   },
+   {
+    "no": 10,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     27,
+     28
+    ]
+   },
+   {
+    "no": 11,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     29,
+     30
+    ]
+   },
+   {
+    "no": 12,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     31,
+     32,
+     33,
+     34
+    ]
+   },
+   {
+    "no": 13,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     35,
+     36,
+     37,
+     38,
+     39
+    ]
+   },
+   {
+    "no": 14,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     31,
+     40,
+     41
+    ]
+   },
+   {
+    "no": 15,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     38,
+     39,
+     42,
+     43,
+     44,
+     45
+    ]
+   },
+   {
+    "no": 16,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51
+    ]
+   },
+   {
+    "no": 17,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     52,
+     53
+    ]
+   },
+   {
+    "no": 18,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     9,
+     54,
+     55
+    ]
+   },
+   {
+    "no": 19,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     9,
+     56,
+     57
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listedeki 20 kadro belgeyle uyuşuyor; listede bölüm bilgisi yok, lisans şartları (ilan no 10, 13, 15, 16, 17) belgeden yazıldı. Tıpta uzmanlık ve yan dal alanı için ölçü bulunmadığından alanlar 'kontrol' olarak yazıldı. Kadro derecesine atanma şartının ayrıntısı belgede yok. Profesör kadroları için mevzuattaki doçentlik sonrası süre şartı belgede ayrıca yazılmamış. Belge KPSS, ALES, yabancı dil puanı, yaş veya askerlik şartını ayrıca yazmıyor. Yüksek lisansın tezli olması belirtilmediğinden tezli ve tezsiz kabul edildi."
+ }
+}
