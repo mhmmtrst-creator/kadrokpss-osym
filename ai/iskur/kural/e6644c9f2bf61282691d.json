@@ -1,0 +1,204 @@
+{
+ "imza": "2316953e849b8d51",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T21:27:53Z",
+ "maliyet": 0.0881,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Elektrik, elektronik, makine, mekatronik, raylı sistemler, iklimlendirme ve soğutma gibi kabul edilen önlisans bölümlerinden birinden mezun olmak.",
+    "kaynak": "Önlisans: Elektrik Enerjisi Üretim, İletim ve Dağıtımı; İklimlendirme ve Soğutma Teknolojisi; Makine; Elektrik; Elektronik Teknolojisi; Raylı Sistemler Elektrik ve Elektronik",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Kabul edilen bölümden en geç son başvuru tarihi itibarıyla mezun olmuş olmak.",
+    "kaynak": "son başvuru tarihi itibarıyla adayların belirtilen okul bölümlerinden mezun olmaları gerekmektedir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "kpss",
+    "metin": "Sonucu 30.10.2026 tarihinde açıklanan 2026 KPSS'den önlisans düzeyinde (P93) puan almış olmak. İlanda en düşük puan yazmıyor.",
+    "kaynak": "KPSS puanıyla başvuru kabul edilecektir … KPSS Sonuç Belgesi (30.10.2026 açıklama tarihli)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "cinsiyet",
+    "metin": "Erkek olmak; bu işe yalnızca erkek adaylar başvurabilir.",
+    "kaynak": "Sadece erkek adaylar başvuru yapacaktır.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "askerlik",
+    "metin": "Askerliğini yapmış (terhis), tecilli veya muaf olmak ve bunu askerlik durum belgesiyle göstermek.",
+    "kaynak": "Askerlik durum belgesi (terhis, tecil veya muaf olduğunu belirtir)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ikamet",
+    "metin": "Alım il düzeyinde yapıldığı için işyerinin bulunduğu ilde ikamet ediyor olmak.",
+    "kaynak": "İlanlar il düzeyinde olup KPSS puanıyla başvuru kabul edilecektir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ikamet",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "isyeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Nihai listedeki adaylardan istenen belgeler arasında eski hükümlü belgesi ve gerekçeli mahkeme kararı da sayılıyor; alımın yalnızca eski hükümlülere ayrılıp ayrılmadığını başvurmadan önce İŞKUR'dan kontrol edin.",
+    "kaynak": "Eski Hükümlü Belgesi fotokopisi ve gerekçeli mahkeme kararı (Cumhuriyet Savcılığından alınacak)",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "İlan edilen işgücü taleplerinden yalnızca birine başvurmak.",
+    "kaynak": "Adaylar, ilan edilen işgücü taleplerinden sadece birine müracaat edebilecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Ağır ve tehlikeli işlerde, kol gücüyle çalışmaya sağlık yönünden elverişli olmak; sözlü sınavı kazananlardan tam teşekküllü devlet veya resmi üniversite hastanesinden sağlık kurulu raporu istenir.",
+    "kaynak": "başarılı olan adaylardan tam teşekküllü Devlet Hastaneleri veya Resmi üniversite hastanelerinden sağlık kurul raporu istenecektir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Nihai listeye girince istenen belgeleri, duyurulan tarihler arasında TCDD Taşımacılık A.Ş. Genel Müdürlüğü İnsan Kaynakları ve Eğitim Dairesi Başkanlığı'na eksiksiz ve şahsen teslim etmek; teslim etmeyenler sözlü sınava alınmaz.",
+    "kaynak": "Belgelerini teslim etmeyen adaylar sözlü sınava alınmayacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Bölüm listesi belgeyle aynı. KPSS puan türü belgede yazmıyor; öğrenim düzeyi önlisans olduğu için P93 yazıldı. En düşük KPSS puanı belgede yok. KPSS yılı, 30.10.2026 açıklama tarihinden 2026 olarak alındı. İlan il düzeyinde, ancak işyerinin ili ve ikametin hangi tarihte aranacağı belgede yok. Eski hükümlü belgesi 'tüm adaylardan' istenenler arasında sayılıyor; alımın eski hükümlü kontenjanı olup olmadığı belgeden anlaşılmıyor. Askerlik şartı yalnızca istenen belgeler listesinden çıkarıldı. Yaş şartı belgede yok. Başvuru tarihleri ve kişi sayısı belgede yok."
+ }
+}

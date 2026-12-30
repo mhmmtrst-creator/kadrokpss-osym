@@ -340,5 +340,343 @@
   ],
   "notes": "Başvuru elektronik ortamda yapılır. Ön değerlendirme sonucu 21.01.2027, giriş sınavı 26.01.2027, nihai değerlendirme sonucu 29.01.2027. Yaş sınırı sınav yılı belli olmadığı için tarih olarak yazılmadı (sınav 26.01.2027 olduğundan 2027-01-01 olabilir, ancak belgede açıkça belirtilmemiştir). Öğretim Görevlisi kadrosu için yaş sınırı belirtilmemiştir. Kadro derece bilgisi (4, 5, 6) other_conditions içinde belirtildi."
  },
- "reading": 3
+ "reading": 3,
+ "akademik": {
+  "declared_total": 11,
+  "apply_start": "2026-12-31",
+  "apply_end": "2027-01-14",
+  "apply_end_hour": "",
+  "pre_eval_date": "2027-01-21",
+  "exam_date": "2027-01-26",
+  "result_date": "2027-01-29",
+  "apply_method": "https://ubs.ikc.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris adresinden elektronik ortamda",
+  "apply_where": "https://ubs.ikc.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris",
+  "general_conditions": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinde belirtilen şartları taşımak.",
+   "Araştırma Görevlisi kadrosu için giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak.",
+   "İlanda belirtilen ALES puan ve puan türü ile yabancı dil puanına sahip olmak (son beş yıl içinde alınmış olmalı; ALES muafiyetinden yararlananlar için puan 70 sayılır).",
+   "Öğretim Görevlisi kadrosu için en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak.",
+   "Araştırma Görevlisi kadrolarına başvuranların tezli yüksek lisans, doktora veya sanatta yeterlik öğrencisi olması gerekir.",
+   "Yurtdışından alınmış diplomaların YÖK/ÜAK tarafından denkliğinin onaylandığını gösterir belgeyi başvuru modülüne yüklemek."
+  ],
+  "application_rules": [
+   "Adaylar aynı ilan döneminde şartlarını taşıdığı yalnızca tek bir ilana başvurabilir.",
+   "Başvurular yalnızca elektronik ortamda yapılır; fiziksel belge ve posta yoluyla yapılan başvurular dikkate alınmaz.",
+   "Başvuruda beyan edilen ve yüklenen belgeler ile atama için ibraz edilecek belgeler arasında çelişki, eksiklik veya gerçeğe aykırı beyan olursa başvuru geçersiz sayılır ve atama yapılmaz.",
+   "Lisans, yüksek lisans ve doktora belgeleri başvuru döneminde alınmış e-Devlet karekodlu, aslı gibidir onaylı veya noter onaylı olmalıdır; onaysız belgeler geçersizdir."
+  ],
+  "rows": [
+   {
+    "no": "1",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "Araştırma Görevlisi",
+    "faculty": "Eczacılık",
+    "department": "Eczacılık Teknolojisi",
+    "division": "Radyofarmasi",
+    "count": 1,
+    "grade": "5",
+    "conditions": "Eczacılık Fakültesi mezunu olmak. Radyofarmasi veya Farmasötik Teknoloji alanında tezli yüksek lisans yapıyor olmak.",
+    "fields": [
+     "Eczacılık Fakültesi",
+     "Radyofarmasi",
+     "Farmasötik Teknoloji"
+    ],
+    "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 35,
+    "age_rule": "giriş sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+   },
+   {
+    "no": "2",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "Araştırma Görevlisi",
+    "faculty": "Eczacılık",
+    "department": "Temel Eczacılık Bilimleri",
+    "division": "Analitik Kimya",
+    "count": 1,
+    "grade": "4",
+    "conditions": "Eczacılık Fakültesi mezunu olmak. Analitik Kimya alanında tezli yüksek lisans yapıyor olmak.",
+    "fields": [
+     "Eczacılık Fakültesi",
+     "Analitik Kimya"
+    ],
+    "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 35,
+    "age_rule": "giriş sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+   },
+   {
+    "no": "3",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "Araştırma Görevlisi",
+    "faculty": "Hukuk",
+    "department": "Özel Hukuk",
+    "division": "Medeni Usul ve İcra İflas Hukuku",
+    "count": 1,
+    "grade": "5",
+    "conditions": "Hukuk Fakültesi mezunu olmak. Özel Hukuk alanında yüksek lisans yapıyor olmak.",
+    "fields": [
+     "Hukuk Fakültesi",
+     "Özel Hukuk"
+    ],
+    "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
+    "ales_types": [
+     "ESIT_AGIRLIK"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 35,
+    "age_rule": "giriş sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+   },
+   {
+    "no": "4",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "Araştırma Görevlisi",
+    "faculty": "Hukuk",
+    "department": "Özel Hukuk",
+    "division": "Bilişim ve Teknoloji Hukuku",
+    "count": 1,
+    "grade": "5",
+    "conditions": "Hukuk Fakültesi mezunu olmak. Özel Hukuk alanında yüksek lisans yapıyor olmak.",
+    "fields": [
+     "Hukuk Fakültesi",
+     "Özel Hukuk"
+    ],
+    "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
+    "ales_types": [
+     "ESIT_AGIRLIK"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 35,
+    "age_rule": "giriş sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+   },
+   {
+    "no": "5",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "Araştırma Görevlisi",
+    "faculty": "İktisadi ve İdari Bilimler",
+    "department": "Veri Bilimi ve Analitiği",
+    "division": "Veri Bilimi ve Analitiği",
+    "count": 1,
+    "grade": "5",
+    "conditions": "Bilgisayar Mühendisliği, Matematik veya İstatistik lisans programlarından birinden mezun olmak. Bilgisayar Mühendisliği, Matematik veya İstatistik programlarından birinde yüksek lisans yapıyor olmak.",
+    "fields": [
+     "Bilgisayar Mühendisliği",
+     "Matematik",
+     "İstatistik"
+    ],
+    "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 70,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 35,
+    "age_rule": "giriş sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+   },
+   {
+    "no": "6",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "Araştırma Görevlisi",
+    "faculty": "Mühendislik ve Mimarlık",
+    "department": "Metalurji ve Malzeme Mühendisliği",
+    "division": "Seramik Malzemeler",
+    "count": 1,
+    "grade": "5",
+    "conditions": "Metalurji ve Malzeme Mühendisliği Bölümü, Malzeme Bilimi ve Mühendisliği Bölümü veya Seramik Mühendisliği Bölümü lisans mezunu olmak. Metalurji ve Malzeme Mühendisliği veya Malzeme Bilimi ve Mühendisliği alanlarında tezli yüksek lisans yapıyor olmak.",
+    "fields": [
+     "Metalurji ve Malzeme Mühendisliği",
+     "Malzeme Bilimi ve Mühendisliği",
+     "Seramik Mühendisliği"
+    ],
+    "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 70,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 35,
+    "age_rule": "giriş sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+   },
+   {
+    "no": "7",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "Araştırma Görevlisi",
+    "faculty": "Mühendislik ve Mimarlık",
+    "department": "Makine Mühendisliği",
+    "division": "Mekanik",
+    "count": 1,
+    "grade": "4",
+    "conditions": "Makine Mühendisliği lisans mezunu olmak. Makine Mühendisliği alanında tezli yüksek lisans yapıyor olmak.",
+    "fields": [
+     "Makine Mühendisliği"
+    ],
+    "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 70,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 35,
+    "age_rule": "giriş sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+   },
+   {
+    "no": "8",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "Araştırma Görevlisi",
+    "faculty": "Mühendislik ve Mimarlık",
+    "department": "İnşaat Mühendisliği",
+    "division": "Yapı Malzemeleri",
+    "count": 1,
+    "grade": "4",
+    "conditions": "İnşaat Mühendisliği lisans mezunu olmak. İnşaat Mühendisliği alanında tezli yüksek lisans yapıyor olmak.",
+    "fields": [
+     "İnşaat Mühendisliği"
+    ],
+    "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 70,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 35,
+    "age_rule": "giriş sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+   },
+   {
+    "no": "9",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "Öğretim Görevlisi (Ders verecek)",
+    "faculty": "Sanat ve Tasarım",
+    "department": "Geleneksel Türk Sanatları",
+    "division": "Geleneksel Türk Sanatları",
+    "count": 1,
+    "grade": "6",
+    "conditions": "Geleneksel Türk Sanatları Ana Sanat Dalı Tezhip Sanatı programında tezli yüksek lisans yapmış olmak. Geleneksel Türk Sanatları Ana Sanat Dalı Tezhip Sanatı programında sanatta yeterlilik yapmış olmak.",
+    "fields": [
+     "Geleneksel Türk Sanatları Ana Sanat Dalı Tezhip Sanatı"
+    ],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
+    "ales_types": [
+     "SOZEL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": ""
+   },
+   {
+    "no": "10",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "Araştırma Görevlisi",
+    "faculty": "Sağlık Bilimleri",
+    "department": "Hemşirelik",
+    "division": "İç Hastalıkları Hemşireliği",
+    "count": 1,
+    "grade": "4",
+    "conditions": "Hemşirelik lisans mezunu olmak. İç Hastalıkları Hemşireliği alanında yüksek lisans yapıyor olmak.",
+    "fields": [
+     "Hemşirelik",
+     "İç Hastalıkları Hemşireliği"
+    ],
+    "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 35,
+    "age_rule": "giriş sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+   },
+   {
+    "no": "11",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "Araştırma Görevlisi",
+    "faculty": "Turizm",
+    "department": "Gastronomi ve Mutfak Sanatları",
+    "division": "Gastronomi ve Mutfak Sanatları",
+    "count": 1,
+    "grade": "6",
+    "conditions": "Gastronomi ve Mutfak Sanatları lisans mezunu olmak. Gastronomi ve Mutfak Sanatları alanında yüksek lisans yapıyor olmak.",
+    "fields": [
+     "Gastronomi ve Mutfak Sanatları"
+    ],
+    "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
+    "ales_types": [
+     "SOZEL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 35,
+    "age_rule": "giriş sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+   }
+  ],
+  "notes": "Başvuru bitiş saati ilanda yazılı değil. Birim adları (Eczacılık, Hukuk vb.) tabloda 'Fakülte' sütununda yazıldığı gibi alınmış, Hukuk satırlarında 'Özel Hukuk' birleşik hücre olarak her iki satır için bölüm kabul edilmiştir. Genel şartlarda Araştırma Görevlisi için tezli yüksek lisans, doktora veya sanatta yeterlik öğrencisi olmak aranır; satırlar tezli yüksek lisans veya yüksek lisans yapıyor olmayı istediğinden study YL alındı. Öğretim Görevlisi satırı için yaş sınırı yazılı değil.",
+  "surum": 1,
+  "talimat": 2,
+  "read_at": "2026-12-30T21:22:35Z",
+  "model": "claude-sonnet-5-5",
+  "uyarilar": []
+ }
 }
