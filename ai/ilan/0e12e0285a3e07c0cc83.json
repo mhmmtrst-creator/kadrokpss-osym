@@ -4,7 +4,7 @@
  "institution": "TÜRK PATENT VE MARKA KURUMU",
  "title": "18 SINAİ MÜLKİYET UZMAN YARDIMCISI ALACAK",
  "range": "31 Aralık - 30 Ocak",
- "read_at": "2026-12-30T10:09:17Z",
+ "read_at": "2026-12-30T10:24:10Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 18,
@@ -52,6 +52,15 @@
      "Belirtilen bölümlere denk sayılan bölümlerden mezun olanlar için YÖK onaylı denklik belgesi gerekir"
     ],
     "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
     "sozluk": {
      "yapilamadi": "kapali",
      "olu": [
@@ -91,6 +100,15 @@
      "Belirtilen bölümlere denk sayılan bölümlerden mezun olanlar için YÖK onaylı denklik belgesi gerekir"
     ],
     "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
     "yer_ilan": null
    },
    {
@@ -124,6 +142,15 @@
      "Belirtilen bölümlere denk sayılan bölümlerden mezun olanlar için YÖK onaylı denklik belgesi gerekir"
     ],
     "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     8
+    ],
     "yer_ilan": null
    },
    {
@@ -154,6 +181,15 @@
      "Belirtilen bölümlere denk sayılan bölümlerden mezun olanlar için YÖK onaylı denklik belgesi gerekir"
     ],
     "experience": null,
+    "kural": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     9,
+     10
+    ],
     "yer_ilan": null
    }
   ],
@@ -163,11 +199,253 @@
    "(A) grubu kadrolar için geçerliliği devam eden KPSS'de Tablo-1'de belirtilen puan türlerinden en az 70 puan almış olmak",
    "YDS İngilizce dilinden en az (C) düzeyinde veya ÖSYM tarafından eşdeğerliği kabul edilen sınavlardan buna denk puan almış olmak (YÖKDİL kabul edilmez)",
    "Giriş sınavının yapıldığı yılın ocak ayının birinci günü (01/01/2027) itibarıyla 35 yaşını doldurmamış olmak",
-   "Sağlık açısından engeli bulunmadığına dair yazılı beyan vermek"
+   "Sağlık açısından engeli bulunmadığına dair yazılı beyan vermek",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
   ],
-  "notes": "KPSS yılı belirtilmemiş (geçerliliği devam eden KPSS). Tabloda dereceler GİH 7. Tüm gruplarda YDS taban puanı 70. Bölümler dışındaki bölümlerden veya yurtdışı denk bölümlerden mezun olanlar e-devlet başvurusunda 'Denklik Gösterir Belge' yüklemelidir. Başvuru bitiş saati belirtilmemiş."
+  "notes": "KPSS yılı belirtilmemiş (geçerliliği devam eden KPSS). Tabloda dereceler GİH 7. Tüm gruplarda YDS taban puanı 70. Bölümler dışındaki bölümlerden veya yurtdışı denk bölümlerden mezun olanlar e-devlet başvurusunda 'Denklik Gösterir Belge' yüklemelidir. Başvuru bitiş saati belirtilmemiş.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 48 inci maddesinin (A) bendindeki şartları taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "Geçerliliği devam eden KPSS'de P1 puan türünden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P1"
+        ],
+        "en_az": 70
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "İngilizceden YDS'de en az 70 puan (C düzeyi) almış olmak ya da ÖSYM'nin denk saydığı uluslararası bir sınavdan buna denk puan almış olmak. YÖKDİL puanı kabul edilmez.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 70,
+        "ek": "YDS veya ÖSYM'nin eşdeğer kabul ettiği uluslararası geçerliliği olan sınav",
+        "kodlar": [
+         "yokdil_haric"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "1 Ocak 2027 itibarıyla 35 yaşını doldurmamış olmak (01/01/1992 ve sonrasında doğanlar başvurabilir).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dogum",
+        "degerler": [
+         "1992-01-01"
+        ],
+        "ek": "ve_sonra"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "İlandaki bölümlere denk sayılan bir bölümden mezun olanlar, YÖK tarafından onaylanmış denklik belgesini başvuru sırasında yüklemelidir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu 31.12.2026 - 30.01.2027 tarihleri arasında e-Devlet üzerinden Kariyer Kapısı - Kamu İşe Alım'dan yapmak; şahsen veya postayla başvuru kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık lisans eğitimi veren bilgisayar, yazılım, bilişim ya da yapay zekâ bölümlerinden (ilandaki 1. grup listesi) veya YÖK tarafından denk sayılan bir bölümden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Bilgisayar Bilimleri",
+         "Bilgisayar Bilimleri ve Mühendisliği",
+         "Bilgisayar Mühendisliği",
+         "Bilgisayar Teknolojisi ve Bilişim Sistemleri",
+         "Bilgisayar ve Yazılım Mühendisliği",
+         "Bilgisayar Sistemleri Mühendisliği",
+         "Bilişim Sistemleri ve Teknolojileri",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Yapay Zeka ve Veri Mühendisliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Bilgisayar ve Enformatik Mühendisliği",
+         "Kontrol ve Bilgisayar Mühendisliği"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Bilgisayar Bilimleri Bilgisayar Bilimleri ve Mühendisliği Bilgisayar Mühendisliği Bilgisayar ve Yazılım Mühendisliği Bilgisayar ve Enformatik Mühendisliği Kontrol ve Bilgisayar Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık lisans eğitimi veren elektrik, elektronik ya da elektronik ve haberleşme mühendisliği bölümlerinden (ilandaki 2. grup listesi) veya YÖK tarafından denk sayılan bir bölümden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektronik Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık lisans eğitimi veren endüstriyel tasarım, makine ya da mekatronik mühendisliği bölümlerinden (ilandaki 3. grup listesi) veya YÖK tarafından denk sayılan bir bölümden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Endüstriyel Tasarım Mühendisliği",
+         "Makine Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Mekatronik Sistemler Mühendisliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Makine ve İmalat Mühendisliği",
+         "Makine ve Üretim Mühendisliği",
+         "Makine ve Malzeme Mühendisliği"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Makine Mühendisliği Makine ve İmalat Mühendisliği Makine ve Üretim Mühendisliği Makine ve Malzeme Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "kpss",
+     "metin": "Geçerliliği devam eden KPSS'de P24 puan türünden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P24"
+        ],
+        "en_az": 70
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az dört yıllık lisans eğitimi veren İşletme bölümünden veya YÖK tarafından denk sayılan bir bölümden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İşletme"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İş İdaresi",
+         "İş İdaresi Programı"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İşletme İş İdaresi"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-30T10:00:14Z",
+ "gorev_ili": "Ankara",
  "sozluk": {
   "tarih": "2026-12-30",
   "cevrilen_satir": 0,
@@ -177,8 +455,18 @@
   ],
   "yapilamadi": [
    0
-  ]
- },
- "okuyucu_read_at": "2026-12-30T10:00:14Z",
- "gorev_ili": "Ankara"
+  ],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinin (A) bendindeki şartları taşımak",
+   "En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler, mühendislik, fen, fen edebiyat, eczacılık, güzel sanatlar fakülteleri veya fakültelerin tasarım bölümleri ya da bunlara denkliği YÖK tarafından kabul edilen yurtiçi veya yurtdışı öğretim kurumlarından mezun olmak",
+   "(A) grubu kadrolar için geçerliliği devam eden KPSS'de Tablo-1'de belirtilen puan türlerinden en az 70 puan almış olmak",
+   "YDS İngilizce dilinden en az (C) düzeyinde veya ÖSYM tarafından eşdeğerliği kabul edilen sınavlardan buna denk puan almış olmak (YÖKDİL kabul edilmez)",
+   "Giriş sınavının yapıldığı yılın ocak ayının birinci günü (01/01/2027) itibarıyla 35 yaşını doldurmamış olmak",
+   "Sağlık açısından engeli bulunmadığına dair yazılı beyan vermek"
+  ],
+  "genel_iz": "b4770474abed"
+ }
 }

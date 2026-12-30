@@ -4,7 +4,7 @@
  "institution": "BİLECİK ŞEYH EDEBALİ ÜNİVERSİTESİ",
  "title": "5 ÖĞRETİM ELEMANI ALACAK",
  "range": "30 Aralık - 13 Ocak",
- "read_at": "2026-12-30T10:00:12Z",
+ "read_at": "2026-12-30T10:24:12Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -65,7 +65,17 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     7,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
    },
    {
     "no": "2026/08",
@@ -98,7 +108,18 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 35,
-    "age_rule": "sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+    "age_rule": "sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak",
+    "kural": [
+     12,
+     0,
+     1,
+     2,
+     4,
+     8,
+     9,
+     10,
+     11
+    ]
    },
    {
     "no": "2026/09",
@@ -111,7 +132,7 @@
     "grade": "7",
     "conditions": "Makine Mühendisliği bölümü lisans mezunu olmak ve Makine Mühendisliği alanında tezli yüksek lisans veya doktora yapıyor olmak.",
     "fields": [
-     "Makine Mühendisliği"
+     "Makine Mühendisliği / Makina Mühendisliği / Makine Müh."
     ],
     "degree": "LISANS",
     "study": [
@@ -126,7 +147,22 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 35,
-    "age_rule": "sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+    "age_rule": "sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak",
+    "kural": [
+     15,
+     0,
+     1,
+     2,
+     3,
+     4,
+     8,
+     9,
+     13,
+     14
+    ],
+    "fields_ilan": [
+     "Makine Mühendisliği"
+    ]
    },
    {
     "no": "2026/10",
@@ -155,7 +191,19 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 35,
-    "age_rule": "sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+    "age_rule": "sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak",
+    "kural": [
+     18,
+     0,
+     1,
+     2,
+     3,
+     4,
+     8,
+     9,
+     16,
+     17
+    ]
    },
    {
     "no": "2026/11",
@@ -180,15 +228,601 @@
     "foreign_language_post": false,
     "vocational": true,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     21,
+     0,
+     1,
+     2,
+     3,
+     19,
+     20
+    ]
    }
   ],
   "notes": "İlan başlığında 5 öğretim elemanı yazıyor, tabloda 5 satır var, her biri 1 kadro. Başvuru bitiş saati belgede yazılmamış. ALES puan türü olarak 2026/08'de 'EA' yazıyor, ESIT_AGIRLIK alındı. Satır 2026/11'de yabancı dil puanı '-' olduğundan 0 alındı. Araştırma Görevlisi yaş sınırı genel bölümde yazıyor, satırlara uygulandı. 2026/07'de uzmanlık (diş hekimliği) için derece DOKTORA alındı; lisans şartı yazılmamış.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-30T10:00:12Z",
+  "read_at": "2026-12-30T10:24:12Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, belirtilen suçlardan mahkûm olmamak, erkeklerde askerlikle ilişiği bulunmamak gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Mezuniyet belgesi yabancı ülkeden alınmışsa denkliğinin Yükseköğretim Kurulu ve/veya Üniversitelerarası Kurul tarafından onaylanmış olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Her aday bu ilandaki kadrolardan yalnızca birine başvurabilir; birden çok kadroya başvuranların başvuruları geçersiz sayılır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES sayısal puan türünden en az 85 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 85
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "YDS, YÖKDİL veya eşdeğerliği ÖSYM tarafından kabul edilen bir yabancı dil sınavından en az 75 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 75,
+        "ek": "YDS, YÖKDİL veya eşdeğerliği ÖSYM tarafından kabul edilen sınav"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Diş hekimliğinde uzmanlık eğitimini tamamlamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Protetik Diş Tedavisi"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Diş hekimliğindeki uzmanlığın Protetik Diş Tedavisi alanında yapılmış olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026/07",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "yas",
+     "metin": "Araştırma görevlisi kadrosu için sınavın yapıldığı yılın ocak ayının birinci günü (01.01.2027) itibarıyla 35 yaşını doldurmamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 34,
+        "gun": "2027-01-01"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Araştırma görevlileri 2547 sayılı Kanun'un 50/d maddesine göre çalıştırılır; atamada lisansüstü azami öğrenim süreleri dikkate alınır. Afet veya salgın nedeniyle ek süre alanlar yeni azami sürelerini gösteren enstitü belgesiyle başvurmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES eşit ağırlık puan türünden en az 85 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 85
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "İşletme, Sayısal Yöntemler, Yöneylem Araştırması, İstatistik, Ekonometri veya Endüstri Mühendisliği alanlarının birinde tezli yüksek lisans veya doktora öğrencisi olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İşletme",
+         "Sayısal Yöntemler",
+         "Yöneylem Araştırması",
+         "İstatistik",
+         "Ekonometri",
+         "Endüstri Mühendisliği",
+         "İşletme Anabilim Dalı/İşletme Ana Bilim Dalı/İşletme Bilim Dalı/İşletme ABD/İşletme Bölümü/İşletme Lisans/İşletme Yüksek Lisans/İşletme Doktora",
+         "Sayısal Yöntemler Anabilim Dalı/Sayısal Yöntemler Ana Bilim Dalı/Sayısal Yöntemler Bilim Dalı/Sayısal Yöntemler ABD/Sayısal Yöntemler Bölümü/Sayısal Yöntemler Lisans/Sayısal Yöntemler Yüksek Lisans/Sayısal Yöntemler Doktora",
+         "Yöneylem Araştırması Anabilim Dalı/Yöneylem Araştırması Ana Bilim Dalı/Yöneylem Araştırması Bilim Dalı/Yöneylem Araştırması ABD/Yöneylem Araştırması Bölümü/Yöneylem Araştırması Lisans/Yöneylem Araştırması Yüksek Lisans/Yöneylem Araştırması Doktora",
+         "İstatistik Anabilim Dalı/İstatistik Ana Bilim Dalı/İstatistik Bilim Dalı/İstatistik ABD/İstatistik Bölümü/İstatistik Lisans/İstatistik Yüksek Lisans/İstatistik Doktora",
+         "Ekonometri Anabilim Dalı/Ekonometri Ana Bilim Dalı/Ekonometri Bilim Dalı/Ekonometri ABD/Ekonometri Bölümü/Ekonometri Lisans/Ekonometri Yüksek Lisans/Ekonometri Doktora",
+         "Endüstri Mühendisliği Anabilim Dalı/Endüstri Mühendisliği Ana Bilim Dalı/Endüstri Mühendisliği Bilim Dalı/Endüstri Mühendisliği ABD/Endüstri Mühendisliği Bölümü/Endüstri Mühendisliği Lisans/Endüstri Mühendisliği Yüksek Lisans/Endüstri Mühendisliği Doktora"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İşletme",
+         "Sayısal Yöntemler",
+         "Yöneylem Araştırması",
+         "İstatistik",
+         "Ekonometri",
+         "Endüstri Mühendisliği",
+         "İşletme Anabilim Dalı/İşletme Ana Bilim Dalı/İşletme Bilim Dalı/İşletme ABD/İşletme Bölümü/İşletme Lisans/İşletme Yüksek Lisans/İşletme Doktora",
+         "Sayısal Yöntemler Anabilim Dalı/Sayısal Yöntemler Ana Bilim Dalı/Sayısal Yöntemler Bilim Dalı/Sayısal Yöntemler ABD/Sayısal Yöntemler Bölümü/Sayısal Yöntemler Lisans/Sayısal Yöntemler Yüksek Lisans/Sayısal Yöntemler Doktora",
+         "Yöneylem Araştırması Anabilim Dalı/Yöneylem Araştırması Ana Bilim Dalı/Yöneylem Araştırması Bilim Dalı/Yöneylem Araştırması ABD/Yöneylem Araştırması Bölümü/Yöneylem Araştırması Lisans/Yöneylem Araştırması Yüksek Lisans/Yöneylem Araştırması Doktora",
+         "İstatistik Anabilim Dalı/İstatistik Ana Bilim Dalı/İstatistik Bilim Dalı/İstatistik ABD/İstatistik Bölümü/İstatistik Lisans/İstatistik Yüksek Lisans/İstatistik Doktora",
+         "Ekonometri Anabilim Dalı/Ekonometri Ana Bilim Dalı/Ekonometri Bilim Dalı/Ekonometri ABD/Ekonometri Bölümü/Ekonometri Lisans/Ekonometri Yüksek Lisans/Ekonometri Doktora",
+         "Endüstri Mühendisliği Anabilim Dalı/Endüstri Mühendisliği Ana Bilim Dalı/Endüstri Mühendisliği Bilim Dalı/Endüstri Mühendisliği ABD/Endüstri Mühendisliği Bölümü/Endüstri Mühendisliği Lisans/Endüstri Mühendisliği Yüksek Lisans/Endüstri Mühendisliği Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026/08",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Makine Mühendisliği alanında tezli yüksek lisans veya doktora öğrencisi olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Makine Mühendisliği bölümü lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Makine Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026/09",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Çocuk Sağlığı ve Hastalıkları Hemşireliği alanında tezli yüksek lisans veya doktora öğrencisi olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çocuk Sağlığı ve Hastalıkları Hemşireliği"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çocuk Sağlığı ve Hastalıkları Hemşireliği"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Hemşirelik bölümü lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Hemşirelik"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026/10",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Hemşirelik alanında tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Hemşirelik bölümü lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Hemşirelik lisans diploması"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026/11",
+     "sinif": "kontrol"
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-30T10:00:12Z"
 }

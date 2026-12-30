@@ -4,7 +4,7 @@
  "institution": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
  "title": "5 ALACAK",
  "range": "30 Aralık - 18 Ocak",
- "read_at": "2026-12-30T10:00:14Z",
+ "read_at": "2026-12-30T10:24:13Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -213,7 +213,18 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 35,
-    "age_rule": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak."
+    "age_rule": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak.",
+    "kural": [
+     8,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
    },
    {
     "no": "2026/AG/02",
@@ -242,7 +253,18 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 35,
-    "age_rule": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak."
+    "age_rule": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak.",
+    "kural": [
+     10,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9
+    ]
    },
    {
     "no": "2026/AG/03",
@@ -271,7 +293,18 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 35,
-    "age_rule": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak."
+    "age_rule": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak.",
+    "kural": [
+     12,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     11
+    ]
    },
    {
     "no": "2026/AG/04",
@@ -300,7 +333,18 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 35,
-    "age_rule": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak."
+    "age_rule": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak.",
+    "kural": [
+     14,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     13
+    ]
    },
    {
     "no": "2026/AG/05",
@@ -313,9 +357,7 @@
     "grade": "7",
     "conditions": "-Felsefe, Din Felsefesi veya İslam Felsefesi alanında tezli yüksek lisans eğitimine devam ediyor olmak. -Yükseköğretim Kurulu tarafından kabul edilen merkezî yabancı dil sınavından İngilizce alanında en az 70 (yetmiş) puan veya eşdeğerliği kabul edilen bir sınavdan bu puana eşdeğer puan almış olmak.",
     "fields": [
-     "Felsefe",
-     "Din Felsefesi",
-     "İslam Felsefesi"
+     "Felsefe / Din Felsefesi / İslam Felsefesi"
     ],
     "degree": "",
     "study": [
@@ -329,14 +371,339 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 35,
-    "age_rule": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak."
+    "age_rule": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak.",
+    "kural": [
+     20,
+     1,
+     4,
+     5,
+     6,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "fields_ilan": [
+     "Felsefe",
+     "Din Felsefesi",
+     "İslam Felsefesi"
+    ]
    }
   ],
   "notes": "İlan başlığında 5 kadro yazıyor; tabloda 5 satır var. Giriş sınavı tarihi yalnızca ön değerlendirme sonuçlarında ilan edilecek; sonuç tarihi yazılı değil. 2026/AG/05 için ayrıca İngilizce dışında ikinci bir yabancı dil yeterliği isteniyor (70 puan veya eşdeğeri, ülke/lisans-lisansüstü mezuniyeti ya da B2 belgesi); bu şart conditions alanına eklenmedi çünkü ayrı sütunda yazılı. İlk dört satırda dil şartı İngilizce ve Arapça için ayrı ayrı 70 puan. Başvuru bitiş saati '23.59' olarak yazılmış.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-30T10:04:04Z",
+  "read_at": "2026-12-30T10:24:13Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
- }
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "akademik",
+     "metin": "Hadis alanında tezli yüksek lisans eğitimine devam ediyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Hadis"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tezli yüksek lisans öğrenciliği son başvuru tarihi olan 18 Ocak 2027 itibarıyla sürüyor olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yükseköğretim Kurulunca geçerli kabul edilen İngilizce ve Arapça dil sınavlarının her birinden en az 70 puan veya eşdeğer kabul edilen bir sınavdan buna denk puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 70
+       },
+       {
+        "alan": "dil",
+        "degerler": [
+         "Arapça"
+        ],
+        "en_az": 70
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES sözel puan türünden en az 70 almış olmak. Doktora, sanatta yeterlik, tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık eğitimini tamamlayanlar ile yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışmakta olanlarda ALES aranmaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SOZEL"
+        ],
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES sonuç belgesinin geçerlilik süresi son başvuru tarihi olan 18 Ocak 2027 itibarıyla dolmamış olmalıdır (ALES'ten muaf olanlar hariç).",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "yas",
+     "metin": "Giriş sınavının yapıldığı yılın 1 Ocak günü (sınav 2027'de yapılacağından 1 Ocak 2027) itibarıyla 35 yaşını doldurmamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 34,
+        "gun": "2027-01-01"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Devlet memurluğuna girişin genel şartlarını taşımak (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, memurluğa engel mahkûmiyeti bulunmamak, askerlikle ilişiği olmamak, görevine engel sağlık sorunu bulunmamak gibi).",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "İlahiyat Fakültesi veya İslami İlimler Fakültesi lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İlahiyat Fakültesi",
+         "İslami İlimler Fakültesi",
+         "İlahiyat",
+         "İlahiyat Anabilim Dalı/İlahiyat Ana Bilim Dalı/İlahiyat Bilim Dalı/İlahiyat ABD/İlahiyat Bölümü/İlahiyat Lisans/İlahiyat Yüksek Lisans/İlahiyat Doktora"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026/AG/01",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "İslam Hukuku alanında tezli yüksek lisans eğitimine devam ediyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İslam Hukuku"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026/AG/02",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tefsir alanında tezli yüksek lisans eğitimine devam ediyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Tefsir"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026/AG/03",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tasavvuf alanında tezli yüksek lisans eğitimine devam ediyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Tasavvuf"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026/AG/04",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Felsefe, Din Felsefesi veya İslam Felsefesi alanında tezli yüksek lisans eğitimine devam ediyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yükseköğretim Kurulunca kabul edilen merkezî yabancı dil sınavından İngilizcede en az 70 puan veya eşdeğer kabul edilen bir sınavdan buna denk puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 70
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "İngilizce dışında ikinci bir yabancı dili şunlardan biriyle belgelemek: merkezî dil sınavından en az 70 veya denk puan; o dilin resmî dil olduğu ülkede, o dilde öğretim yapan programdan lisans/lisansüstü mezuniyet; o ülkedeki bir üniversitenin dil merkezinden en az B2 belgesi.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES eşit ağırlık puan türünden en az 70 almış olmak. Doktora, sanatta yeterlik, tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık eğitimini tamamlayanlar ile yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışmakta olanlarda ALES aranmaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az lisans mezunu olmak (tezli yüksek lisans öğrencisi olmanın gereği); lisans bölümü için sınırlama yoktur.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026/AG/05",
+     "sinif": "kontrol"
+    }
+   ]
+  }
+ },
+ "okuyucu_read_at": "2026-12-30T10:00:14Z"
 }

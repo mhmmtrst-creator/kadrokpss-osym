@@ -1,0 +1,573 @@
+{
+ "imza": "8460ee49ca600b25",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T10:24:08Z",
+ "maliyet": 0.0873,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "İlahiyat Fakültesi veya İslami İlimler Fakültesi lisans mezunu olmak.",
+    "kaynak": "İlahiyat veya İslami İlimler Fakültesi lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "İlahiyat Fakültesi",
+         "İslami İlimler Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "En az lisans mezunu olmak (tezli yüksek lisans öğrencisi olmanın gereği); lisans bölümü için sınırlama yoktur.",
+    "kaynak": "Felsefe, Din Felsefesi veya İslam Felsefesi alanında tezli yüksek lisans eğitimine devam ediyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "akademik",
+    "metin": "Hadis alanında tezli yüksek lisans eğitimine devam ediyor olmak.",
+    "kaynak": "Hadis alanında tezli yüksek lisans eğitimine devam ediyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Hadis"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "akademik",
+    "metin": "İslam Hukuku alanında tezli yüksek lisans eğitimine devam ediyor olmak.",
+    "kaynak": "İslam Hukuku alanında tezli yüksek lisans eğitimine devam ediyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İslam Hukuku"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "akademik",
+    "metin": "Tefsir alanında tezli yüksek lisans eğitimine devam ediyor olmak.",
+    "kaynak": "Tefsir alanında tezli yüksek lisans eğitimine devam ediyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Tefsir"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "Tasavvuf alanında tezli yüksek lisans eğitimine devam ediyor olmak.",
+    "kaynak": "Tasavvuf alanında tezli yüksek lisans eğitimine devam ediyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Tasavvuf"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "Felsefe, Din Felsefesi veya İslam Felsefesi alanında tezli yüksek lisans eğitimine devam ediyor olmak.",
+    "kaynak": "Felsefe, Din Felsefesi veya İslam Felsefesi alanında tezli yüksek lisans eğitimine devam ediyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Felsefe",
+         "Din Felsefesi",
+         "İslam Felsefesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "Tezli yüksek lisans öğrenciliği son başvuru tarihi olan 18 Ocak 2027 itibarıyla sürüyor olmalıdır.",
+    "kaynak": "Son başvuru tarihi itibarıyla ilanda belirtilen alanlarda tezli yüksek lisans öğrencisi olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "dil",
+    "metin": "Yükseköğretim Kurulunca geçerli kabul edilen İngilizce ve Arapça dil sınavlarının her birinden en az 70 puan veya eşdeğer kabul edilen bir sınavdan buna denk puan almış olmak.",
+    "kaynak": "İngilizce ve Arapça dil sınavlarının her birinden en az 70 (yetmiş) puan veya eşdeğerliği kabul edilen bir sınavdan bu puana eşdeğer puanlar almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "dil",
+        "degerler": [
+         "Arapça"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "dil",
+    "metin": "Yükseköğretim Kurulunca kabul edilen merkezî yabancı dil sınavından İngilizcede en az 70 puan veya eşdeğer kabul edilen bir sınavdan buna denk puan almış olmak.",
+    "kaynak": "merkezî yabancı dil sınavından İngilizce alanında en az 70 (yetmiş) puan veya eşdeğerliği kabul edilen bir sınavdan bu puana eşdeğer puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "dil",
+    "metin": "İngilizce dışında ikinci bir yabancı dili şunlardan biriyle belgelemek: merkezî dil sınavından en az 70 veya denk puan; o dilin resmî dil olduğu ülkede, o dilde öğretim yapan programdan lisans/lisansüstü mezuniyet; o ülkedeki bir üniversitenin dil merkezinden en az B2 belgesi.",
+    "kaynak": "Adayların, İngilizce dışında ikinci bir yabancı dil yeterliğine sahip olmaları ve bu yeterliklerini aşağıdaki şartlardan en az biriyle belgelendirmeleri gerekmektedir",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "akademik",
+    "metin": "ALES sözel puan türünden en az 70 almış olmak. Doktora, sanatta yeterlik, tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık eğitimini tamamlayanlar ile yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışmakta olanlarda ALES aranmaz.",
+    "kaynak": "Merkezi sınav muafiyeti kapsamında bulunan adaylar hariç olmak üzere, ilgili ALES puan türünden en az 70 puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SOZEL"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "ALES eşit ağırlık puan türünden en az 70 almış olmak. Doktora, sanatta yeterlik, tıpta, diş hekimliğinde, eczacılıkta veya veteriner hekimlikte uzmanlık eğitimini tamamlayanlar ile yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışmakta olanlarda ALES aranmaz.",
+    "kaynak": "Merkezi sınav muafiyeti kapsamında bulunan adaylar hariç olmak üzere, ilgili ALES puan türünden en az 70 puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "akademik",
+    "metin": "ALES sonuç belgesinin geçerlilik süresi son başvuru tarihi olan 18 Ocak 2027 itibarıyla dolmamış olmalıdır (ALES'ten muaf olanlar hariç).",
+    "kaynak": "Son başvuru tarihi itibarıyla geçerlilik süresi dolmamış ALES sonuç belgesi (ALES muafiyeti kapsamında bulunan adaylar hariç).",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "yas",
+    "metin": "Giriş sınavının yapıldığı yılın 1 Ocak günü (sınav 2027'de yapılacağından 1 Ocak 2027) itibarıyla 35 yaşını doldurmamış olmak.",
+    "kaynak": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 35,
+        "gun": "2027-01-01",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "Devlet memurluğuna girişin genel şartlarını taşımak (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, memurluğa engel mahkûmiyeti bulunmamak, askerlikle ilişiği olmamak, görevine engel sağlık sorunu bulunmamak gibi).",
+    "kaynak": "657 sayılı Kanunun 48’inci maddesinde belirtilen şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     3,
+     8,
+     9,
+     12,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     4,
+     8,
+     9,
+     12,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     5,
+     8,
+     9,
+     12,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     6,
+     8,
+     9,
+     12,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     2,
+     7,
+     8,
+     10,
+     11,
+     13,
+     14,
+     15,
+     16
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede bölüm bilgisi yoktu; bölümler belgeden yazıldı. 2026/AG/05 için belgede lisans bölümü belirtilmemiş, yalnızca tezli yüksek lisans alanı var; lisans şartı buradan çıkarıldı. Giriş sınavı tarihi belgede yok; ön değerlendirme sonuçları 27 Ocak 2027'de açıklanacağı için sınav yılı 2027 kabul edildi ve yaş 1 Ocak 2027'ye göre yazıldı. Eczacılıkta ve veteriner hekimlikte uzmanlık da ALES muafiyeti sağlıyor, ancak ölçülerde karşılığı olmadığından yalnızca metinde yer alıyor. 2026/AG/05'in ikinci yabancı dil şartındaki yurt dışı mezuniyeti ve B2 belgesi yolları ölçülemediği için şart kontrol olarak yazıldı."
+ }
+}

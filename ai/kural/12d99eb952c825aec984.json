@@ -1,0 +1,555 @@
+{
+ "imza": "58e408f00c8de5db",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T10:24:08Z",
+ "maliyet": 0.0915,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, belirtilen suçlardan mahkûm olmamak, erkeklerde askerlikle ilişiği bulunmamak gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde belirtilen şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Mezuniyet belgesi yabancı ülkeden alınmışsa denkliğinin Yükseköğretim Kurulu ve/veya Üniversitelerarası Kurul tarafından onaylanmış olması gerekir.",
+    "kaynak": "Yabancı ülkelerden alınan mezuniyet belgelerinin Yükseköğretim Kurulu ve/veya Üniversitelerarası Kurul tarafından denkliğinin onaylanmış olması şarttır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ozel",
+    "metin": "Her aday bu ilandaki kadrolardan yalnızca birine başvurabilir; birden çok kadroya başvuranların başvuruları geçersiz sayılır.",
+    "kaynak": "Her aday sadece bir kadroya müracaat edebilecektir. Birden çok kadroya müracaat eden adayların başvuruları geçersiz sayılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "yas",
+    "metin": "Araştırma görevlisi kadrosu için sınavın yapıldığı yılın ocak ayının birinci günü (01.01.2027) itibarıyla 35 yaşını doldurmamış olmak.",
+    "kaynak": "sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 35,
+        "gun": "2027-01-01",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "akademik",
+    "metin": "Araştırma görevlileri 2547 sayılı Kanun'un 50/d maddesine göre çalıştırılır; atamada lisansüstü azami öğrenim süreleri dikkate alınır. Afet veya salgın nedeniyle ek süre alanlar yeni azami sürelerini gösteren enstitü belgesiyle başvurmalıdır.",
+    "kaynak": "yapılacak atamalarda Lisansüstü Eğitim ve Öğretim Yönetmeliği'nde geçen azami öğrenim süreleri dikkate alınacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "ALES sayısal puan türünden en az 85 puan almış olmak.",
+    "kaynak": "Ales Puanı/Türü: 85 SAY",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "ALES eşit ağırlık puan türünden en az 85 puan almış olmak.",
+    "kaynak": "Ales Puanı/Türü: 85 EA",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "dil",
+    "metin": "YDS, YÖKDİL veya eşdeğerliği ÖSYM tarafından kabul edilen bir yabancı dil sınavından en az 75 puan almış olmak.",
+    "kaynak": "Yabancı Dil Puanı: 75; (YDS), YÖKDİL veya eşdeğerliği ÖSYM tarafından kabul edilen bir sınavın sonuç belgesi",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 75,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS, YÖKDİL veya eşdeğerliği ÖSYM tarafından kabul edilen sınav",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "Diş hekimliğinde uzmanlık eğitimini tamamlamış olmak.",
+    "kaynak": "Protetik Diş Tedavisi alanında uzmanlık yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "akademik",
+    "metin": "Diş hekimliğindeki uzmanlığın Protetik Diş Tedavisi alanında yapılmış olması gerekir.",
+    "kaynak": "Protetik Diş Tedavisi alanında uzmanlık yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "İşletme, Sayısal Yöntemler, Yöneylem Araştırması, İstatistik, Ekonometri veya Endüstri Mühendisliği alanlarının birinde tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "kaynak": "İşletme, Sayısal Yöntemler, Yöneylem Araştırması, İstatistik, Ekonometri veya Endüstri Mühendisliği alanlarının birinde tezli yüksek lisans veya doktora yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İşletme",
+         "Sayısal Yöntemler",
+         "Yöneylem Araştırması",
+         "İstatistik",
+         "Ekonometri",
+         "Endüstri Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İşletme",
+         "Sayısal Yöntemler",
+         "Yöneylem Araştırması",
+         "İstatistik",
+         "Ekonometri",
+         "Endüstri Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "ogrenim",
+    "metin": "Makine Mühendisliği bölümü lisans mezunu olmak.",
+    "kaynak": "Makine Mühendisliği bölümü lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Makine Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "Makine Mühendisliği alanında tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "kaynak": "Makine Mühendisliği alanında tezli yüksek lisans veya doktora yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Makine Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Makine Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "ogrenim",
+    "metin": "Hemşirelik bölümü lisans mezunu olmak.",
+    "kaynak": "Hemşirelik bölümü lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Hemşirelik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Çocuk Sağlığı ve Hastalıkları Hemşireliği alanında tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "kaynak": "Çocuk Sağlığı ve Hastalıkları Hemşireliği alanında tezli yüksek lisans veya doktora yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çocuk Sağlığı ve Hastalıkları Hemşireliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çocuk Sağlığı ve Hastalıkları Hemşireliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "akademik",
+    "metin": "Hemşirelik alanında tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Hemşirelik alanında tezli yüksek lisans yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Hemşirelik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     6,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     11
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     12,
+     13
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     14,
+     15
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     6,
+     14,
+     16
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro listesi belgeyle uyumlu; listede bölüm bilgisi yoktu, bölümler belgeden yazıldı. 2026/07 (Protetik Diş Tedavisi): ilan 85 SAY ALES istiyor; ilgili yönetmelikte uzmanlığını tamamlayanlar ve öğretim elemanı olarak çalışmış olanlar için ALES muafiyeti olabilir, ancak ilanda muafiyet yazmadığından kurala konmadı, üniversiteden teyit edilmeli. Aynı kadroda uzmanlık yerine doktoranın kabul edilip edilmediği yazmıyor. 2026/08 için lisans bölümü belirtilmemiş. 2026/11 için yabancı dil puanı istenmiyor ('-'). Araştırma görevlisi genel şartındaki öğrencilik koşulu, kadroların daha dar olan özel şartlarının içinde yazıldı; sanatta yeterlik özel şartlarda geçmiyor. Yaş günü, giriş sınavı 25.01.2027 olduğu için 01.01.2027 alındı."
+ }
+}
