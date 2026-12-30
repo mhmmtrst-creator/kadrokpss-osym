@@ -4,7 +4,7 @@
  "institution": "MUŞ ALPARSLAN ÜNİVERSİTESİ",
  "title": "DÜZELTME İLANI",
  "range": "29 Aralık - 12 Ocak",
- "read_at": "2026-12-30T06:35:32Z",
+ "read_at": "2026-12-30T07:16:57Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -62,11 +62,61 @@
      "Türkçe Öğretmenliği Lisans mezunu olmak.",
      "Türkçe Eğitimi alanında tezli yüksek lisans yapmış olmak."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1
+    ]
    }
   ],
   "general_conditions": [],
-  "notes": "Bu ilan, 29.12.2026 tarih ve 33475 sayılı Resmi Gazete'de yayımlanan öğretim elemanı alımı ilanının özel şartlarına ait bir düzeltme ilanıdır; yalnızca iki kadro satırı içerir. Kadro dereceleri: sıra 35 için 1, sıra 5 için 6. Başvuru tarihleri ve genel şartlar bu düzeltme ilanında yer almamaktadır."
+  "notes": "Bu ilan, 29.12.2026 tarih ve 33475 sayılı Resmi Gazete'de yayımlanan öğretim elemanı alımı ilanının özel şartlarına ait bir düzeltme ilanıdır; yalnızca iki kadro satırı içerir. Kadro dereceleri: sıra 35 için 1, sıra 5 için 6. Başvuru tarihleri ve genel şartlar bu düzeltme ilanında yer almamaktadır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "akademik",
+     "metin": "Türkçe Eğitimi alanında tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Türkçe Eğitimi"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Türkçe Öğretmenliği lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Türkçe Öğretmenliği"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
- "reading": 3
+ "reading": 3,
+ "okuyucu_read_at": "2026-12-30T06:35:32Z"
 }

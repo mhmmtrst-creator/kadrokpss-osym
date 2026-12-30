@@ -1,0 +1,1002 @@
+{
+ "imza": "07ebe0c12fa7dcb9",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T07:16:51Z",
+ "maliyet": 0.1599,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak gibi) taşımak.",
+    "kaynak": "İlgililerin 657 sayılı Kanun’un 48. maddesindeki genel şartları taşımaları gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "Alanya Alaaddin Keykubat Üniversitesi Akademik Yükseltme ve Atama Kriterlerini sağlamak.",
+    "kaynak": "“Alanya Alaaddin Keykubat Üniversitesi Akademik Yükseltme ve Atama Kriterleri”ne uygun olmayan başvurular kabul edilmeyecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "belge",
+    "metin": "Başvuru belgelerini 30.12.2026 - 20.01.2027 tarihleri arasında, mesai bitimine kadar eksiksiz teslim etmek.",
+    "kaynak": "Eksik belge ile yapılan başvurular kabul edilmeyecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "ogrenim",
+    "metin": "Diplomasını yabancı ülkeden alanların, denkliğinin Yükseköğretim Kurulu veya Üniversitelerarası Kurul tarafından onaylanmış olması gerekir.",
+    "kaynak": "Yabancı ülkelerde alınan diplomaların Yükseköğretim Kurulunca/Üniversitelerarası Kurulca denkliğinin onaylandığına dair belgeler",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "askerlik",
+    "metin": "Erkek adayların askerliğini yapmış (terhis), tecilli veya muaf olması gerekir.",
+    "kaynak": "Askerlik Durum Belgesi (e-Devlet kapısı üzerinden veya askerlik şubesinden alınan; terhis, tecilli veya muaf olduğu gösterir belge)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "dil",
+    "metin": "Yabancı dil sonuç veya yeterlilik belgesine sahip olmak (ilanda dil ve en az puan yazılmamıştır).",
+    "kaynak": "Yabancı Dil Sonuç/Yeterlilik Belgesi",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "deneyim",
+    "metin": "Üniversitede ya da alanı ile ilgili bilimsel bir araştırma kuruluşunda en az 2 yıl fiilen çalışmış olmak ve bunu belgelemek.",
+    "kaynak": "Çalışma Belgesi (Üniversite ya da alanı ile ilgili bilimsel bir araştırma kuruluşunda en az 2 (iki) yıl süre ile fiilen çalıştığına ilişkin belge)",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "Hâlen profesör kadrosunda bulunmamak; profesör kadrosunda olanlar doçent kadrosuna başvuramaz.",
+    "kaynak": "Profesör kadrosundakiler doçent kadrosuna, doçent unvanını alanlar ise doktor öğretim üyesi kadrosuna başvuramazlar.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "Doçent unvanını almamış olmak; doçent unvanını alanlar doktor öğretim üyesi kadrosuna başvuramaz.",
+    "kaynak": "doçent unvanını alanlar ise doktor öğretim üyesi kadrosuna başvuramazlar.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Muhasebe ve Finansman alanında almış olmak.",
+    "kaynak": "Doçentlik Ünvanını Muhasebe ve Finansman Alanında Almış Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Muhasebe ve Finansman"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "Çağdaş maliyet yöntemleri ve bu yöntemlerin uygulamalı entegrasyonu ile yapay zekâ ve yeni nesil teknolojilerin muhasebe alanına entegrasyonu üzerine bilimsel çalışmalar yapmış olmak.",
+    "kaynak": "Yapay Zekâ ve Yeni Nesil Teknolojilerin Muhasebe Alanına Entegrasyonu Üzerine Bilimsel Çalışmalar Yapmış Olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Uluslararası Ticaret alanında almış olmak.",
+    "kaynak": "Doçentlik Ünvanını Uluslararası Ticaret Alanında Almış Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Uluslararası Ticaret"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "Küresel plastik atık ticareti, konteyner yük taşımacılığı, küresel tedarik ağlarında yeniden konumlandırma yaklaşımları ve yeşil lojistik konularında bilimsel çalışmalar yapmış olmak.",
+    "kaynak": "Küresel Plastik Atık Ticareti, Konteyner Yük Taşımacılığı, Küresel Tedarik Ağlarında Yeniden Konumlandırma Yaklaşımları ve Yeşil Lojistik Konularında Bilimsel Çalışmalar Yapmış Olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ogrenim",
+    "metin": "Lisans derecesini Uluslararası Ticaret alanında almış olmak.",
+    "kaynak": "Lisans, Yüksek Lisans ve Doktora Derecelerini Uluslararası Ticaret Alanında Almış Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Uluslararası Ticaret"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Yüksek lisans derecesini Uluslararası Ticaret alanında almış olmak.",
+    "kaynak": "Lisans, Yüksek Lisans ve Doktora Derecelerini Uluslararası Ticaret Alanında Almış Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Uluslararası Ticaret"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "akademik",
+    "metin": "Doktora derecesini Uluslararası Ticaret alanında almış olmak.",
+    "kaynak": "Lisans, Yüksek Lisans ve Doktora Derecelerini Uluslararası Ticaret Alanında Almış Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Uluslararası Ticaret"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "akademik",
+    "metin": "Uluslararası ticaret ve çevre politikaları ilişkisi, küresel tedarik zincirlerinin yeniden yapılanması ve uluslararası lojistik performans değerlendirmesi konularında akademik çalışmalar yapmış olmak.",
+    "kaynak": "Küresel Tedarik Zincirlerinin Yeniden Yapılanması ve Uluslararası Lojistik Performans Değerlendirmesi Konularında Akademik Çalışmalar Yapmış Olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "Doktorasını Siyaset Bilimi alanında yapmış olmak.",
+    "kaynak": "Doktorasını ve Doçentliğini Siyaset Bilimi Alanında Almış.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Siyaset Bilimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "baslik": "akademik",
+    "metin": "Doçentliğini Siyaset Bilimi alanında almış olmak.",
+    "kaynak": "Doktorasını ve Doçentliğini Siyaset Bilimi Alanında Almış.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Siyaset Bilimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "akademik",
+    "metin": "Türk dış politikasının farklı konularında/alanlarında uluslararası kitap yazarlığı ve editörlüğü yapmış olmak.",
+    "kaynak": "Türk Dış Politikasının Farklı Konularında/Alanlarında Uluslararası Kitap Yazar ve Editörlüğü Yapmış Olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 21,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Ağız, Diş ve Çene Radyolojisi alanında almış olmak.",
+    "kaynak": "Ağız, Diş ve Çene Radyolojisi; Doçentlik Ünvanını İlgili Alanda Almış Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Ağız, Diş ve Çene Radyolojisi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "akademik",
+    "metin": "Periimplant defektlerinin değerlendirilmesinde USG (ultrasonografi) kullanımı konusunda çalışma yapmış olmak.",
+    "kaynak": "Periimplant Defektlerinin Değerlendirilmesinde USG Kullanımı Konusunda Çalışma Yapmış Olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 23,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Pedodonti alanında almış olmak.",
+    "kaynak": "Pedodonti; Doçentlik Ünvanını İlgili Alanda Almış Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Pedodonti"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "akademik",
+    "metin": "Çocuk diş hekimliğinde anksiyete, ağrı kontrolü ve ilaç kullanımı konularında çalışmalar yapmış olmak.",
+    "kaynak": "Çocuk Diş Hekimliğinde Anksiyete, Ağrı Kontrolü ve İlaç Kullanımı Konularında Çalışmalar Yapmış Olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 25,
+    "baslik": "akademik",
+    "metin": "Uzmanlık eğitimini Ağız, Diş ve Çene Cerrahisi alanında yapmış olmak.",
+    "kaynak": "Uzmanlık Eğitimini Ağız, Diş ve Çene Cerrahisi Alanında Yapmış Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Ağız, Diş ve Çene Cerrahisi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "akademik",
+    "metin": "Ortognatik cerrahinin temporomandibular eklem yapıları üzerindeki biyomekanik etkilerinin sonlu elemanlar analizi yöntemiyle incelenmesi konusunda bilimsel çalışma yapmış olmak.",
+    "kaynak": "Ortognatik Cerrahinin Temporomandibular Eklem Yapıları Üzerindeki Biyomekanik Etkilerinin Sonlu Elemanlar Analizi Yöntemiyle İncelenmesi Konusunda Bilimsel Çalışma Yapmış Olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 27,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Nöroloji alanında almış olmak.",
+    "kaynak": "Nöroloji; Doçentlik Ünvanını İlgili Alanda Almış Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Nöroloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "akademik",
+    "metin": "Nörodejeneratif ve psikiyatrik hastalıklarda bilişsel işlevlerin patofizyolojisi, tanı ve tedavisinde nöromodülasyon ve fonksiyonel nörogörüntüleme yöntemleri konusunda çalışmalar yapmış olmak.",
+    "kaynak": "Bilişsel İşlevlerin Patofizyolojisi, Tanı ve Tedavisinde Nöromodülasyon ve Fonksiyonel Nörogörüntüleme Yöntemleri Konusunda Çalışmalar Yapmış Olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 29,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlığını İç Hastalıkları alanında almış olmak.",
+    "kaynak": "İç Hastalıkları; Uzmanlığını İlgili Alanda Almış Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İç Hastalıkları"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "baslik": "akademik",
+    "metin": "Primer hiperparatiroidizm hastalarında kapiller değişiklikler konusunda çalışma yapmış olmak.",
+    "kaynak": "Primer Hiperparatiroidizm Hastalarında Kapiller Değişiklikler Konusunda Çalışma Yapmış Olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 31,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Anatomi alanında almış olmak.",
+    "kaynak": "Anatomi; Doçentlik Ünvanını İlgili Alanda Almış Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Anatomi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "baslik": "akademik",
+    "metin": "Koku alma ve vestibüler sistem bozukluklarında beyin MR görüntülerinden serebellar hacim analizi konusunda ve anatomik yapıların demografik değişkenlere göre morfometrik analizi üzerine çalışmalar yapmış olmak.",
+    "kaynak": "Beyin MR Görüntülerinden Serebellar Hacim Analizi Konusunda ve Anatomik Yapıların Demografik Değişkenlere Göre Morfometrik Analizi Üzerine Çalışmalar Yapmış Olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 33,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Biyofizik alanında almış olmak.",
+    "kaynak": "Biyofizik; Doçentlik Ünvanını İlgili Alanda Almış Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Biyofizik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 34,
+    "baslik": "akademik",
+    "metin": "Endotel fonksiyonlarının noninvaziv değerlendirilmesine yönelik klinik çalışmalar yapmış olmak.",
+    "kaynak": "Endotel Fonksiyonlarının Noninvaziv Değerlendirilmesine Yönelik Klinik Çalışmalar Yapmış Olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 35,
+    "baslik": "akademik",
+    "metin": "Doçentlik unvanını Tıbbi Biyokimya alanında almış olmak.",
+    "kaynak": "Tıbbi Biyokimya; Doçentlik Ünvanını İlgili Alanda Almış Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Tıbbi Biyokimya"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "baslik": "akademik",
+    "metin": "Oksidatif stres, gen ekspresyonu, hücre ölümünün moleküler mekanizmaları ve klinik tanıda biyobelirteçler üzerine çalışmalar yapmış olmak.",
+    "kaynak": "Oksidatif Stres, Gen Ekspresyonu, Hücre Ölümünün Moleküler Mekanizmaları ve Klinik Tanıda Biyobelirteçler Üzerine Çalışmalar Yapmış Olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 37,
+    "baslik": "akademik",
+    "metin": "İç Hastalıkları Hemşireliği alanında doktora mezunu olmak.",
+    "kaynak": "İç Hastalıkları Hemşireliği Alanında Doktora Mezunu Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İç Hastalıkları Hemşireliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 38,
+    "baslik": "akademik",
+    "metin": "Yaşlı bireylerde mindfulness (bilinçli farkındalık), sağlıklı yaşlanma ve hipertansiyonu önleme tutumları konusunda çalışması olmak.",
+    "kaynak": "Yaşlı Bireylerde Mindfullness, Sağlıklı Yaşlanma ve Hipertansiyonu Önleme Tutumları Konusunda Çalışması Olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10,
+     11
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     12,
+     13
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     9,
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     21,
+     22
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     23,
+     24
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     9,
+     25,
+     26
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     27,
+     28
+    ]
+   },
+   {
+    "no": 8,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     9,
+     29,
+     30
+    ]
+   },
+   {
+    "no": 9,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     31,
+     32
+    ]
+   },
+   {
+    "no": 10,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     33,
+     34
+    ]
+   },
+   {
+    "no": 11,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     35,
+     36
+    ]
+   },
+   {
+    "no": 12,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     9,
+     37,
+     38
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listedeki 13 kadro belgeyle aynı. İlan no 4'te anabilim dalı Ticaret Hukuku iken doktora ve doçentlik Siyaset Bilimi alanında isteniyor; belgedeki gibi yazıldı, kurumdan teyit edilmeli. Askerlik, yabancı dil ve profesörler için 2 yıl çalışma şartları gerekli belgeler listesinden çıkarıldı; dil için puan ve dil adı verilmemiş. 'İlgili alan' ifadesi kadronun anabilim dalı olarak okundu. Uzmanlık alanı için ayrı ek değeri olmadığından ilan no 7 ve 9'da alan DOKTORA ekiyle yazıldı. Lisans programı yalnız ilan no 3'te belirtilmiş. İptal veya düzeltme duyurusu yok."
+ }
+}

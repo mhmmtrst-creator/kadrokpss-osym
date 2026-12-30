@@ -1,0 +1,689 @@
+{
+ "imza": "8b0bb9c9a94aa0ea",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T07:16:51Z",
+ "maliyet": 0.109,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar, bilişim, yazılım, elektrik-elektronik, endüstri veya matematik mühendisliği gibi ilanda tek tek sayılan 18 programdan birinden lisans mezunu olmak.",
+    "kaynak": "Bilgisayar Bilimleri, Bilgisayar Mühendisliği, Bilişim Sistemleri ve Teknolojileri … veya Elektronik Öğretmenliği lisans mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Bilgisayar Bilimleri",
+         "Bilgisayar Mühendisliği",
+         "Bilişim Sistemleri ve Teknolojileri",
+         "Elektrik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Bilgisayar Mühendisliği",
+         "Endüstri Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Matematik Mühendisliği",
+         "Bilgisayar Teknolojisi ve Bilişim Sistemleri",
+         "Yönetim Bilişim Sistemleri",
+         "Matematik ve Bilgisayar Bilimleri",
+         "Yazılım Geliştirme",
+         "Yazılım Mühendisliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Elektronik Öğretmenliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "Lisans için kabul edilen 18 alandan (bilgisayar, bilişim, yazılım, elektrik-elektronik, endüstri, matematik mühendisliği ve benzerleri) birinde tezli yüksek lisans yapmış olmak.",
+    "kaynak": "bu alanlardan birinde tezli yüksek lisans yapmış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Bilimleri",
+         "Bilgisayar Mühendisliği",
+         "Bilişim Sistemleri ve Teknolojileri",
+         "Elektrik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Bilgisayar Mühendisliği",
+         "Endüstri Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Matematik Mühendisliği",
+         "Bilgisayar Teknolojisi ve Bilişim Sistemleri",
+         "Yönetim Bilişim Sistemleri",
+         "Matematik ve Bilgisayar Bilimleri",
+         "Yazılım Geliştirme",
+         "Yazılım Mühendisliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Elektronik Öğretmenliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "deneyim",
+    "metin": "Yapay zeka destekli web tasarımı ve kodlama alanında en az bir yıl sektör deneyimine sahip olmak.",
+    "kaynak": "yapay zeka destekli web tasarımı ve kodlama alanında en az bir yıl sektör deneyimine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yapay zeka destekli web tasarımı ve kodlama"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "bilisim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "deneyim",
+    "metin": "Bir yıllık sektör deneyiminin lisans mezuniyetinden sonra kazanılmış olması gerekir.",
+    "kaynak": "lisans mezuniyeti sonrasında olmak kaydıyla",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "akademik",
+    "metin": "ALES'ten sayısal puan türünde en az 70 almış olmak. Doktora, sanatta yeterlik veya uzmanlık eğitimini tamamlayanlar ile öğretim elemanı olarak çalışmış ya da çalışanlar ALES'ten muaftır.",
+    "kaynak": "70 SAY; ALES Sonuç Belgesi (Muafiyet talep edenler için muafiyete esas belgesinin Aslı/Aslı Gibidir onaylı örneği)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "ALES'ten sözel puan türünde en az 70 almış olmak. Doktora, sanatta yeterlik veya uzmanlık eğitimini tamamlayanlar ile öğretim elemanı olarak çalışmış ya da çalışanlar ALES'ten muaftır.",
+    "kaynak": "70 SÖZ; ALES Sonuç Belgesi (Muafiyet talep edenler için muafiyete esas belgesinin Aslı/Aslı Gibidir onaylı örneği)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SOZEL"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "dil",
+    "metin": "YDS'den veya eşdeğeri bir yabancı dil sınavından en az 50 puan almış olmak.",
+    "kaynak": "Yab. Dil 50; YDS veya Eşdeğeri Sınav Sonuç Belgesi (İlan şartına göre zorunlu)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 50,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS veya eşdeğeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "ogrenim",
+    "metin": "İlahiyat Fakültesi veya İslami İlimler Fakültesi lisans mezunu olmak.",
+    "kaynak": "İlahiyat Fakültesi veya İslami İlimler Fakültesi lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "İlahiyat Fakültesi",
+         "İslami İlimler Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "Tefsir alanında tezli yüksek lisans öğrencisi olmak.",
+    "kaynak": "Tefsir alanında tezli yüksek lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Tefsir"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "ogrenim",
+    "metin": "Elektrik Mühendisliği veya Elektrik Elektronik Mühendisliği lisans mezunu olmak.",
+    "kaynak": "Elektrik Mühendisliği veya Elektrik Elektronik Mühendisliği lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Elektrik Mühendisliği",
+         "Elektrik Elektronik Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "Elektrik Mühendisliği veya Elektrik Elektronik Mühendisliği programında tezli yüksek lisans öğrencisi olmak.",
+    "kaynak": "Bu programlardan birinde tezli yüksek lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Elektrik Mühendisliği",
+         "Elektrik Elektronik Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "ogrenim",
+    "metin": "Fizyoterapi ve Rehabilitasyon Bölümü lisans mezunu olmak.",
+    "kaynak": "Fizyoterapi ve Rehabilitasyon Bölümü lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Fizyoterapi ve Rehabilitasyon"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "Ortopedik Fizyoterapi ve Rehabilitasyon alanında tezli yüksek lisans öğrencisi olmak.",
+    "kaynak": "Ortopedik Fizyoterapi ve Rehabilitasyon alanında tezli yüksek lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Ortopedik Fizyoterapi ve Rehabilitasyon"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "akademik",
+    "metin": "Nörolojik Fizyoterapi ve Rehabilitasyon alanında tezli yüksek lisans öğrencisi olmak.",
+    "kaynak": "Nörolojik Fizyoterapi ve Rehabilitasyon alanında tezli yüksek lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Nörolojik Fizyoterapi ve Rehabilitasyon"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar askerlik yönünden mahkeme veya bakaya durumunda olmamalıdır.",
+    "kaynak": "Erkek adayların askerlik yönünden Mahkeme veya Bakaya durumunda olmamaları gerekmektedir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI",
+         "CAGI_GELMEMIS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları ve 2547 sayılı Yükseköğretim Kanunu ile ilgili mevzuattaki şartları taşımak.",
+    "kaynak": "2547 sayılı Yükseköğretim Kanunu ve 657 sayılı Devlet Memurları Kanunu'nun 48. maddesi hükümleri uyarınca personel alınacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "ozel",
+    "metin": "Bu alımdaki kadrolardan yalnızca birine başvurulabilir.",
+    "kaynak": "Adaylar ilan edilen kadrolardan sadece birine başvurabilirler.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "ogrenim",
+    "metin": "Diplomasını yurt dışından alanların onaylı denklik belgesi bulunmalıdır.",
+    "kaynak": "yurt dışından alınan diplomalar için onaylı diplomayla birlikte onaylı denklik belgesi de eklenmelidir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "ozel",
+    "metin": "Başvuru, istenen belgelerle birlikte 30.12.2026 - 13.01.2027 tarihleri arasında ubys.bandirma.edu.tr adresinden online olarak eksiksiz tamamlanmalıdır.",
+    "kaynak": "Sistem üzerinden tamamlanmayan taslak durumundaki başvurular kabul edilmeyecek olup başvurunun süresi içinde eksiksiz tamamlanması tamamen adayın sorumluluğundadır.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     8,
+     9,
+     6,
+     7,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     10,
+     11,
+     5,
+     7,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     12,
+     13,
+     5,
+     7,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     12,
+     14,
+     5,
+     7,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Verilen listede bölüm listesi yoktu; bölümler belgeden yazıldı. Belgede 'Kadro Sayısı' sütunu boş, listedeki 1 kişi bilgisi belgeden doğrulanamıyor. ALES muafiyetinin kimleri kapsadığı belgede yazılı değil; belge yalnızca muafiyet talebinden söz ediyor, muafiyet yolları ilanın dayandığı yönetmeliğe göre yazıldı. Askerlikte belge yalnızca mahkeme ve bakaya durumunu dışlıyor; askerliğini yapmamış ve tecilsiz olup bakaya sayılmayan adayın durumu belirsiz. ÖE26.03.001'de 'sektör deneyimi' özel sektörle sınırlı yazılmadığı için sektör kısıtı konmadı."
+ }
+}

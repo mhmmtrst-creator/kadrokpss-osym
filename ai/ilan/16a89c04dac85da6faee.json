@@ -4,7 +4,7 @@
  "institution": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
  "title": "5 ÖĞRETİM ELEMANI ALACAK",
  "range": "30 Aralık - 13 Ocak",
- "read_at": "2026-12-30T06:41:10Z",
+ "read_at": "2026-12-30T07:16:54Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -84,7 +84,20 @@
     "foreign_language_post": false,
     "vocational": true,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     10,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
    },
    {
     "no": "ÖE26.03.002",
@@ -113,7 +126,19 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     15,
+     4,
+     5,
+     6,
+     7,
+     8,
+     11,
+     12,
+     13,
+     14
+    ]
    },
    {
     "no": "ÖE26.03.003",
@@ -126,8 +151,7 @@
     "grade": "",
     "conditions": "Elektrik Mühendisliği veya Elektrik Elektronik Mühendisliği lisans mezunu olmak. Bu programlardan birinde tezli yüksek lisans yapıyor olmak.",
     "fields": [
-     "Elektrik Mühendisliği",
-     "Elektrik Elektronik Mühendisliği"
+     "Elektrik Mühendisliği / Elektrik Müh. / Elektrik Elektronik Mühendisliği / Elektrik ve Elektronik Mühendisliği / Elektrik-elektronik Mühendisliği / Elektrik Elektronik Müh."
     ],
     "degree": "LISANS",
     "study": [
@@ -141,7 +165,23 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     18,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     13,
+     16,
+     17
+    ],
+    "fields_ilan": [
+     "Elektrik Mühendisliği",
+     "Elektrik Elektronik Mühendisliği"
+    ]
    },
    {
     "no": "ÖE26.03.004",
@@ -169,7 +209,19 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     21,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     13,
+     19,
+     20
+    ]
    },
    {
     "no": "ÖE26.03.005",
@@ -197,15 +249,843 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     23,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     13,
+     20,
+     22
+    ]
    }
   ],
   "notes": "Kadro sayısı tabloda yazılı değil, her satır 1 kadro kabul edildi. Son başvuru saati belirtilmemiş. Öğretim görevlisi satırında yabancı dil puanı '-' olduğundan 0 alındı.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-30T06:41:10Z",
+  "read_at": "2026-12-30T07:16:54Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "akademik",
+     "metin": "Lisans için kabul edilen 18 alandan (bilgisayar, bilişim, yazılım, elektrik-elektronik, endüstri, matematik mühendisliği ve benzerleri) birinde tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Bilimleri",
+         "Bilgisayar Mühendisliği",
+         "Bilişim Sistemleri ve Teknolojileri",
+         "Elektrik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Bilgisayar Mühendisliği",
+         "Endüstri Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Matematik Mühendisliği",
+         "Bilgisayar Teknolojisi ve Bilişim Sistemleri",
+         "Yönetim Bilişim Sistemleri",
+         "Matematik ve Bilgisayar Bilimleri",
+         "Yazılım Geliştirme",
+         "Yazılım Mühendisliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Bilgisayar Bilimleri Anabilim Dalı/Bilgisayar Bilimleri Ana Bilim Dalı/Bilgisayar Bilimleri Bilim Dalı/Bilgisayar Bilimleri ABD/Bilgisayar Bilimleri Bölümü/Bilgisayar Bilimleri Lisans/Bilgisayar Bilimleri Yüksek Lisans/Bilgisayar Bilimleri Doktora",
+         "Bilgisayar Mühendisliği Anabilim Dalı/Bilgisayar Mühendisliği Ana Bilim Dalı/Bilgisayar Mühendisliği Bilim Dalı/Bilgisayar Mühendisliği ABD/Bilgisayar Mühendisliği Bölümü/Bilgisayar Mühendisliği Lisans/Bilgisayar Mühendisliği Yüksek Lisans/Bilgisayar Mühendisliği Doktora",
+         "Bilişim Sistemleri ve Teknolojileri Anabilim Dalı/Bilişim Sistemleri ve Teknolojileri Ana Bilim Dalı/Bilişim Sistemleri ve Teknolojileri Bilim Dalı/Bilişim Sistemleri ve Teknolojileri ABD",
+         "Bilişim Sistemleri ve Teknolojileri Bölümü/Bilişim Sistemleri ve Teknolojileri Lisans/Bilişim Sistemleri ve Teknolojileri Yüksek Lisans/Bilişim Sistemleri ve Teknolojileri Doktora",
+         "Elektrik Mühendisliği Anabilim Dalı/Elektrik Mühendisliği Ana Bilim Dalı/Elektrik Mühendisliği Bilim Dalı/Elektrik Mühendisliği ABD/Elektrik Mühendisliği Bölümü/Elektrik Mühendisliği Lisans/Elektrik Mühendisliği Yüksek Lisans/Elektrik Mühendisliği Doktora",
+         "Elektronik Mühendisliği Anabilim Dalı/Elektronik Mühendisliği Ana Bilim Dalı/Elektronik Mühendisliği Bilim Dalı/Elektronik Mühendisliği ABD/Elektronik Mühendisliği Bölümü/Elektronik Mühendisliği Lisans/Elektronik Mühendisliği Yüksek Lisans/Elektronik Mühendisliği Doktora",
+         "Elektrik-Elektronik Mühendisliği Anabilim Dalı/Elektrik-Elektronik Mühendisliği Ana Bilim Dalı/Elektrik-Elektronik Mühendisliği Bilim Dalı/Elektrik-Elektronik Mühendisliği ABD",
+         "Elektrik-Elektronik Mühendisliği Bölümü/Elektrik-Elektronik Mühendisliği Lisans/Elektrik-Elektronik Mühendisliği Yüksek Lisans/Elektrik-Elektronik Mühendisliği Doktora",
+         "Elektronik ve Haberleşme Mühendisliği Anabilim Dalı/Elektronik ve Haberleşme Mühendisliği Ana Bilim Dalı/Elektronik ve Haberleşme Mühendisliği Bilim Dalı/Elektronik ve Haberleşme Mühendisliği ABD",
+         "Elektronik ve Haberleşme Mühendisliği Bölümü/Elektronik ve Haberleşme Mühendisliği Lisans/Elektronik ve Haberleşme Mühendisliği Yüksek Lisans/Elektronik ve Haberleşme Mühendisliği Doktora",
+         "Kontrol ve Bilgisayar Mühendisliği Anabilim Dalı/Kontrol ve Bilgisayar Mühendisliği Ana Bilim Dalı/Kontrol ve Bilgisayar Mühendisliği Bilim Dalı/Kontrol ve Bilgisayar Mühendisliği ABD",
+         "Kontrol ve Bilgisayar Mühendisliği Bölümü/Kontrol ve Bilgisayar Mühendisliği Lisans/Kontrol ve Bilgisayar Mühendisliği Yüksek Lisans/Kontrol ve Bilgisayar Mühendisliği Doktora",
+         "Endüstri Mühendisliği Anabilim Dalı/Endüstri Mühendisliği Ana Bilim Dalı/Endüstri Mühendisliği Bilim Dalı/Endüstri Mühendisliği ABD/Endüstri Mühendisliği Bölümü/Endüstri Mühendisliği Lisans/Endüstri Mühendisliği Yüksek Lisans/Endüstri Mühendisliği Doktora",
+         "Bilişim Sistemleri Mühendisliği Anabilim Dalı/Bilişim Sistemleri Mühendisliği Ana Bilim Dalı/Bilişim Sistemleri Mühendisliği Bilim Dalı/Bilişim Sistemleri Mühendisliği ABD",
+         "Bilişim Sistemleri Mühendisliği Bölümü/Bilişim Sistemleri Mühendisliği Lisans/Bilişim Sistemleri Mühendisliği Yüksek Lisans/Bilişim Sistemleri Mühendisliği Doktora",
+         "Matematik Mühendisliği Anabilim Dalı/Matematik Mühendisliği Ana Bilim Dalı/Matematik Mühendisliği Bilim Dalı/Matematik Mühendisliği ABD/Matematik Mühendisliği Bölümü/Matematik Mühendisliği Lisans/Matematik Mühendisliği Yüksek Lisans/Matematik Mühendisliği Doktora",
+         "Bilgisayar Teknolojisi ve Bilişim Sistemleri Anabilim Dalı/Bilgisayar Teknolojisi ve Bilişim Sistemleri Ana Bilim Dalı/Bilgisayar Teknolojisi ve Bilişim Sistemleri Bilim Dalı/Bilgisayar Teknolojisi ve Bilişim Sistemleri ABD",
+         "Bilgisayar Teknolojisi ve Bilişim Sistemleri Bölümü/Bilgisayar Teknolojisi ve Bilişim Sistemleri Lisans/Bilgisayar Teknolojisi ve Bilişim Sistemleri Yüksek Lisans/Bilgisayar Teknolojisi ve Bilişim Sistemleri Doktora",
+         "Yönetim Bilişim Sistemleri Anabilim Dalı/Yönetim Bilişim Sistemleri Ana Bilim Dalı/Yönetim Bilişim Sistemleri Bilim Dalı/Yönetim Bilişim Sistemleri ABD/Yönetim Bilişim Sistemleri Bölümü/Yönetim Bilişim Sistemleri Lisans/Yönetim Bilişim Sistemleri Yüksek Lisans/Yönetim Bilişim Sistemleri Doktora",
+         "Matematik ve Bilgisayar Bilimleri Anabilim Dalı/Matematik ve Bilgisayar Bilimleri Ana Bilim Dalı/Matematik ve Bilgisayar Bilimleri Bilim Dalı/Matematik ve Bilgisayar Bilimleri ABD",
+         "Matematik ve Bilgisayar Bilimleri Bölümü/Matematik ve Bilgisayar Bilimleri Lisans/Matematik ve Bilgisayar Bilimleri Yüksek Lisans/Matematik ve Bilgisayar Bilimleri Doktora",
+         "Yazılım Geliştirme Anabilim Dalı/Yazılım Geliştirme Ana Bilim Dalı/Yazılım Geliştirme Bilim Dalı/Yazılım Geliştirme ABD/Yazılım Geliştirme Bölümü/Yazılım Geliştirme Lisans/Yazılım Geliştirme Yüksek Lisans/Yazılım Geliştirme Doktora",
+         "Yazılım Mühendisliği Anabilim Dalı/Yazılım Mühendisliği Ana Bilim Dalı/Yazılım Mühendisliği Bilim Dalı/Yazılım Mühendisliği ABD/Yazılım Mühendisliği Bölümü/Yazılım Mühendisliği Lisans/Yazılım Mühendisliği Yüksek Lisans/Yazılım Mühendisliği Doktora",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Anabilim Dalı/Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Ana Bilim Dalı/Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Bilim Dalı/Bilgisayar ve Öğretim Teknolojileri Öğretmenliği ABD",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Bölümü/Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Lisans/Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Yüksek Lisans/Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Doktora",
+         "Elektronik Öğretmenliği Anabilim Dalı/Elektronik Öğretmenliği Ana Bilim Dalı/Elektronik Öğretmenliği Bilim Dalı/Elektronik Öğretmenliği ABD/Elektronik Öğretmenliği Bölümü/Elektronik Öğretmenliği Lisans/Elektronik Öğretmenliği Yüksek Lisans/Elektronik Öğretmenliği Doktora"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yapay zeka destekli web tasarımı ve kodlama alanında en az bir yıl sektör deneyimine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yapay zeka destekli web tasarımı ve kodlama"
+        ],
+        "en_az": 360,
+        "isler": [
+         "bilisim"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Bir yıllık sektör deneyiminin lisans mezuniyetinden sonra kazanılmış olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten sayısal puan türünde en az 70 almış olmak. Doktora, sanatta yeterlik veya uzmanlık eğitimini tamamlayanlar ile öğretim elemanı olarak çalışmış ya da çalışanlar ALES'ten muaftır.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar askerlik yönünden mahkeme veya bakaya durumunda olmamalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları ve 2547 sayılı Yükseköğretim Kanunu ile ilgili mevzuattaki şartları taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Bu alımdaki kadrolardan yalnızca birine başvurulabilir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Diplomasını yurt dışından alanların onaylı denklik belgesi bulunmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuru, istenen belgelerle birlikte 30.12.2026 - 13.01.2027 tarihleri arasında ubys.bandirma.edu.tr adresinden online olarak eksiksiz tamamlanmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Bilgisayar, bilişim, yazılım, elektrik-elektronik, endüstri veya matematik mühendisliği gibi ilanda tek tek sayılan 18 programdan birinden lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Bilgisayar Bilimleri",
+         "Bilgisayar Mühendisliği",
+         "Bilişim Sistemleri ve Teknolojileri",
+         "Elektrik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Bilgisayar Mühendisliği",
+         "Endüstri Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Matematik Mühendisliği",
+         "Bilgisayar Teknolojisi ve Bilişim Sistemleri",
+         "Yönetim Bilişim Sistemleri",
+         "Matematik ve Bilgisayar Bilimleri",
+         "Yazılım Geliştirme",
+         "Yazılım Mühendisliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Bilgisayar Bilimleri Anabilim Dalı/Bilgisayar Bilimleri Ana Bilim Dalı/Bilgisayar Bilimleri Bilim Dalı/Bilgisayar Bilimleri ABD/Bilgisayar Bilimleri Bölümü/Bilgisayar Bilimleri Lisans/Bilgisayar Bilimleri Yüksek Lisans/Bilgisayar Bilimleri Doktora",
+         "Bilgisayar Mühendisliği Anabilim Dalı/Bilgisayar Mühendisliği Ana Bilim Dalı/Bilgisayar Mühendisliği Bilim Dalı/Bilgisayar Mühendisliği ABD/Bilgisayar Mühendisliği Bölümü/Bilgisayar Mühendisliği Lisans/Bilgisayar Mühendisliği Yüksek Lisans/Bilgisayar Mühendisliği Doktora",
+         "Bilişim Sistemleri ve Teknolojileri Anabilim Dalı/Bilişim Sistemleri ve Teknolojileri Ana Bilim Dalı/Bilişim Sistemleri ve Teknolojileri Bilim Dalı/Bilişim Sistemleri ve Teknolojileri ABD",
+         "Bilişim Sistemleri ve Teknolojileri Bölümü/Bilişim Sistemleri ve Teknolojileri Lisans/Bilişim Sistemleri ve Teknolojileri Yüksek Lisans/Bilişim Sistemleri ve Teknolojileri Doktora",
+         "Elektrik Mühendisliği Anabilim Dalı/Elektrik Mühendisliği Ana Bilim Dalı/Elektrik Mühendisliği Bilim Dalı/Elektrik Mühendisliği ABD/Elektrik Mühendisliği Bölümü/Elektrik Mühendisliği Lisans/Elektrik Mühendisliği Yüksek Lisans/Elektrik Mühendisliği Doktora",
+         "Elektronik Mühendisliği Anabilim Dalı/Elektronik Mühendisliği Ana Bilim Dalı/Elektronik Mühendisliği Bilim Dalı/Elektronik Mühendisliği ABD/Elektronik Mühendisliği Bölümü/Elektronik Mühendisliği Lisans/Elektronik Mühendisliği Yüksek Lisans/Elektronik Mühendisliği Doktora",
+         "Elektrik-Elektronik Mühendisliği Anabilim Dalı/Elektrik-Elektronik Mühendisliği Ana Bilim Dalı/Elektrik-Elektronik Mühendisliği Bilim Dalı/Elektrik-Elektronik Mühendisliği ABD",
+         "Elektrik-Elektronik Mühendisliği Bölümü/Elektrik-Elektronik Mühendisliği Lisans/Elektrik-Elektronik Mühendisliği Yüksek Lisans/Elektrik-Elektronik Mühendisliği Doktora",
+         "Elektronik ve Haberleşme Mühendisliği Anabilim Dalı/Elektronik ve Haberleşme Mühendisliği Ana Bilim Dalı/Elektronik ve Haberleşme Mühendisliği Bilim Dalı/Elektronik ve Haberleşme Mühendisliği ABD",
+         "Elektronik ve Haberleşme Mühendisliği Bölümü/Elektronik ve Haberleşme Mühendisliği Lisans/Elektronik ve Haberleşme Mühendisliği Yüksek Lisans/Elektronik ve Haberleşme Mühendisliği Doktora",
+         "Kontrol ve Bilgisayar Mühendisliği Anabilim Dalı/Kontrol ve Bilgisayar Mühendisliği Ana Bilim Dalı/Kontrol ve Bilgisayar Mühendisliği Bilim Dalı/Kontrol ve Bilgisayar Mühendisliği ABD",
+         "Kontrol ve Bilgisayar Mühendisliği Bölümü/Kontrol ve Bilgisayar Mühendisliği Lisans/Kontrol ve Bilgisayar Mühendisliği Yüksek Lisans/Kontrol ve Bilgisayar Mühendisliği Doktora",
+         "Endüstri Mühendisliği Anabilim Dalı/Endüstri Mühendisliği Ana Bilim Dalı/Endüstri Mühendisliği Bilim Dalı/Endüstri Mühendisliği ABD/Endüstri Mühendisliği Bölümü/Endüstri Mühendisliği Lisans/Endüstri Mühendisliği Yüksek Lisans/Endüstri Mühendisliği Doktora",
+         "Bilişim Sistemleri Mühendisliği Anabilim Dalı/Bilişim Sistemleri Mühendisliği Ana Bilim Dalı/Bilişim Sistemleri Mühendisliği Bilim Dalı/Bilişim Sistemleri Mühendisliği ABD",
+         "Bilişim Sistemleri Mühendisliği Bölümü/Bilişim Sistemleri Mühendisliği Lisans/Bilişim Sistemleri Mühendisliği Yüksek Lisans/Bilişim Sistemleri Mühendisliği Doktora",
+         "Matematik Mühendisliği Anabilim Dalı/Matematik Mühendisliği Ana Bilim Dalı/Matematik Mühendisliği Bilim Dalı/Matematik Mühendisliği ABD/Matematik Mühendisliği Bölümü/Matematik Mühendisliği Lisans/Matematik Mühendisliği Yüksek Lisans/Matematik Mühendisliği Doktora",
+         "Bilgisayar Teknolojisi ve Bilişim Sistemleri Anabilim Dalı/Bilgisayar Teknolojisi ve Bilişim Sistemleri Ana Bilim Dalı/Bilgisayar Teknolojisi ve Bilişim Sistemleri Bilim Dalı/Bilgisayar Teknolojisi ve Bilişim Sistemleri ABD",
+         "Bilgisayar Teknolojisi ve Bilişim Sistemleri Bölümü/Bilgisayar Teknolojisi ve Bilişim Sistemleri Lisans/Bilgisayar Teknolojisi ve Bilişim Sistemleri Yüksek Lisans/Bilgisayar Teknolojisi ve Bilişim Sistemleri Doktora",
+         "Yönetim Bilişim Sistemleri Anabilim Dalı/Yönetim Bilişim Sistemleri Ana Bilim Dalı/Yönetim Bilişim Sistemleri Bilim Dalı/Yönetim Bilişim Sistemleri ABD/Yönetim Bilişim Sistemleri Bölümü/Yönetim Bilişim Sistemleri Lisans/Yönetim Bilişim Sistemleri Yüksek Lisans/Yönetim Bilişim Sistemleri Doktora",
+         "Matematik ve Bilgisayar Bilimleri Anabilim Dalı/Matematik ve Bilgisayar Bilimleri Ana Bilim Dalı/Matematik ve Bilgisayar Bilimleri Bilim Dalı/Matematik ve Bilgisayar Bilimleri ABD",
+         "Matematik ve Bilgisayar Bilimleri Bölümü/Matematik ve Bilgisayar Bilimleri Lisans/Matematik ve Bilgisayar Bilimleri Yüksek Lisans/Matematik ve Bilgisayar Bilimleri Doktora",
+         "Yazılım Geliştirme Anabilim Dalı/Yazılım Geliştirme Ana Bilim Dalı/Yazılım Geliştirme Bilim Dalı/Yazılım Geliştirme ABD/Yazılım Geliştirme Bölümü/Yazılım Geliştirme Lisans/Yazılım Geliştirme Yüksek Lisans/Yazılım Geliştirme Doktora",
+         "Yazılım Mühendisliği Anabilim Dalı/Yazılım Mühendisliği Ana Bilim Dalı/Yazılım Mühendisliği Bilim Dalı/Yazılım Mühendisliği ABD/Yazılım Mühendisliği Bölümü/Yazılım Mühendisliği Lisans/Yazılım Mühendisliği Yüksek Lisans/Yazılım Mühendisliği Doktora",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Anabilim Dalı/Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Ana Bilim Dalı/Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Bilim Dalı/Bilgisayar ve Öğretim Teknolojileri Öğretmenliği ABD",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Bölümü/Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Lisans/Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Yüksek Lisans/Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Doktora",
+         "Elektronik Öğretmenliği Anabilim Dalı/Elektronik Öğretmenliği Ana Bilim Dalı/Elektronik Öğretmenliği Bilim Dalı/Elektronik Öğretmenliği ABD/Elektronik Öğretmenliği Bölümü/Elektronik Öğretmenliği Lisans/Elektronik Öğretmenliği Yüksek Lisans/Elektronik Öğretmenliği Doktora"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Yapay Zeka Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği",
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Bilgisayar Bilimleri",
+         "Bilgisayar Mühendisliği",
+         "Bilişim Sistemleri ve Teknolojileri",
+         "Elektrik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektrik-Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Bilgisayar Mühendisliği",
+         "Endüstri Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Matematik Mühendisliği",
+         "Bilgisayar Teknolojisi ve Bilişim Sistemleri",
+         "Yönetim Bilişim Sistemleri",
+         "Matematik ve Bilgisayar Bilimleri",
+         "Yazılım Geliştirme",
+         "Yazılım Mühendisliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Bilgisayar Bilimleri Anabilim Dalı/Bilgisayar Bilimleri Ana Bilim Dalı/Bilgisayar Bilimleri Bilim Dalı/Bilgisayar Bilimleri ABD/Bilgisayar Bilimleri Bölümü/Bilgisayar Bilimleri Lisans/Bilgisayar Bilimleri Yüksek Lisans/Bilgisayar Bilimleri Doktora",
+         "Bilgisayar Mühendisliği Anabilim Dalı/Bilgisayar Mühendisliği Ana Bilim Dalı/Bilgisayar Mühendisliği Bilim Dalı/Bilgisayar Mühendisliği ABD/Bilgisayar Mühendisliği Bölümü/Bilgisayar Mühendisliği Lisans/Bilgisayar Mühendisliği Yüksek Lisans/Bilgisayar Mühendisliği Doktora",
+         "Bilişim Sistemleri ve Teknolojileri Anabilim Dalı/Bilişim Sistemleri ve Teknolojileri Ana Bilim Dalı/Bilişim Sistemleri ve Teknolojileri Bilim Dalı/Bilişim Sistemleri ve Teknolojileri ABD",
+         "Bilişim Sistemleri ve Teknolojileri Bölümü/Bilişim Sistemleri ve Teknolojileri Lisans/Bilişim Sistemleri ve Teknolojileri Yüksek Lisans/Bilişim Sistemleri ve Teknolojileri Doktora",
+         "Elektrik Mühendisliği Anabilim Dalı/Elektrik Mühendisliği Ana Bilim Dalı/Elektrik Mühendisliği Bilim Dalı/Elektrik Mühendisliği ABD/Elektrik Mühendisliği Bölümü/Elektrik Mühendisliği Lisans/Elektrik Mühendisliği Yüksek Lisans/Elektrik Mühendisliği Doktora",
+         "Elektronik Mühendisliği Anabilim Dalı/Elektronik Mühendisliği Ana Bilim Dalı/Elektronik Mühendisliği Bilim Dalı/Elektronik Mühendisliği ABD/Elektronik Mühendisliği Bölümü/Elektronik Mühendisliği Lisans/Elektronik Mühendisliği Yüksek Lisans/Elektronik Mühendisliği Doktora",
+         "Elektrik-Elektronik Mühendisliği Anabilim Dalı/Elektrik-Elektronik Mühendisliği Ana Bilim Dalı/Elektrik-Elektronik Mühendisliği Bilim Dalı/Elektrik-Elektronik Mühendisliği ABD",
+         "Elektrik-Elektronik Mühendisliği Bölümü/Elektrik-Elektronik Mühendisliği Lisans/Elektrik-Elektronik Mühendisliği Yüksek Lisans/Elektrik-Elektronik Mühendisliği Doktora",
+         "Elektronik ve Haberleşme Mühendisliği Anabilim Dalı/Elektronik ve Haberleşme Mühendisliği Ana Bilim Dalı/Elektronik ve Haberleşme Mühendisliği Bilim Dalı/Elektronik ve Haberleşme Mühendisliği ABD",
+         "Elektronik ve Haberleşme Mühendisliği Bölümü/Elektronik ve Haberleşme Mühendisliği Lisans/Elektronik ve Haberleşme Mühendisliği Yüksek Lisans/Elektronik ve Haberleşme Mühendisliği Doktora",
+         "Kontrol ve Bilgisayar Mühendisliği Anabilim Dalı/Kontrol ve Bilgisayar Mühendisliği Ana Bilim Dalı/Kontrol ve Bilgisayar Mühendisliği Bilim Dalı/Kontrol ve Bilgisayar Mühendisliği ABD",
+         "Kontrol ve Bilgisayar Mühendisliği Bölümü/Kontrol ve Bilgisayar Mühendisliği Lisans/Kontrol ve Bilgisayar Mühendisliği Yüksek Lisans/Kontrol ve Bilgisayar Mühendisliği Doktora",
+         "Endüstri Mühendisliği Anabilim Dalı/Endüstri Mühendisliği Ana Bilim Dalı/Endüstri Mühendisliği Bilim Dalı/Endüstri Mühendisliği ABD/Endüstri Mühendisliği Bölümü/Endüstri Mühendisliği Lisans/Endüstri Mühendisliği Yüksek Lisans/Endüstri Mühendisliği Doktora",
+         "Bilişim Sistemleri Mühendisliği Anabilim Dalı/Bilişim Sistemleri Mühendisliği Ana Bilim Dalı/Bilişim Sistemleri Mühendisliği Bilim Dalı/Bilişim Sistemleri Mühendisliği ABD",
+         "Bilişim Sistemleri Mühendisliği Bölümü/Bilişim Sistemleri Mühendisliği Lisans/Bilişim Sistemleri Mühendisliği Yüksek Lisans/Bilişim Sistemleri Mühendisliği Doktora",
+         "Matematik Mühendisliği Anabilim Dalı/Matematik Mühendisliği Ana Bilim Dalı/Matematik Mühendisliği Bilim Dalı/Matematik Mühendisliği ABD/Matematik Mühendisliği Bölümü/Matematik Mühendisliği Lisans/Matematik Mühendisliği Yüksek Lisans/Matematik Mühendisliği Doktora",
+         "Bilgisayar Teknolojisi ve Bilişim Sistemleri Anabilim Dalı/Bilgisayar Teknolojisi ve Bilişim Sistemleri Ana Bilim Dalı/Bilgisayar Teknolojisi ve Bilişim Sistemleri Bilim Dalı/Bilgisayar Teknolojisi ve Bilişim Sistemleri ABD",
+         "Bilgisayar Teknolojisi ve Bilişim Sistemleri Bölümü/Bilgisayar Teknolojisi ve Bilişim Sistemleri Lisans/Bilgisayar Teknolojisi ve Bilişim Sistemleri Yüksek Lisans/Bilgisayar Teknolojisi ve Bilişim Sistemleri Doktora",
+         "Yönetim Bilişim Sistemleri Anabilim Dalı/Yönetim Bilişim Sistemleri Ana Bilim Dalı/Yönetim Bilişim Sistemleri Bilim Dalı/Yönetim Bilişim Sistemleri ABD/Yönetim Bilişim Sistemleri Bölümü/Yönetim Bilişim Sistemleri Lisans/Yönetim Bilişim Sistemleri Yüksek Lisans/Yönetim Bilişim Sistemleri Doktora",
+         "Matematik ve Bilgisayar Bilimleri Anabilim Dalı/Matematik ve Bilgisayar Bilimleri Ana Bilim Dalı/Matematik ve Bilgisayar Bilimleri Bilim Dalı/Matematik ve Bilgisayar Bilimleri ABD",
+         "Matematik ve Bilgisayar Bilimleri Bölümü/Matematik ve Bilgisayar Bilimleri Lisans/Matematik ve Bilgisayar Bilimleri Yüksek Lisans/Matematik ve Bilgisayar Bilimleri Doktora",
+         "Yazılım Geliştirme Anabilim Dalı/Yazılım Geliştirme Ana Bilim Dalı/Yazılım Geliştirme Bilim Dalı/Yazılım Geliştirme ABD/Yazılım Geliştirme Bölümü/Yazılım Geliştirme Lisans/Yazılım Geliştirme Yüksek Lisans/Yazılım Geliştirme Doktora",
+         "Yazılım Mühendisliği Anabilim Dalı/Yazılım Mühendisliği Ana Bilim Dalı/Yazılım Mühendisliği Bilim Dalı/Yazılım Mühendisliği ABD/Yazılım Mühendisliği Bölümü/Yazılım Mühendisliği Lisans/Yazılım Mühendisliği Yüksek Lisans/Yazılım Mühendisliği Doktora",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Anabilim Dalı/Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Ana Bilim Dalı/Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Bilim Dalı/Bilgisayar ve Öğretim Teknolojileri Öğretmenliği ABD",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Bölümü/Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Lisans/Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Yüksek Lisans/Bilgisayar ve Öğretim Teknolojileri Öğretmenliği Doktora",
+         "Elektronik Öğretmenliği Anabilim Dalı/Elektronik Öğretmenliği Ana Bilim Dalı/Elektronik Öğretmenliği Bilim Dalı/Elektronik Öğretmenliği ABD/Elektronik Öğretmenliği Bölümü/Elektronik Öğretmenliği Lisans/Elektronik Öğretmenliği Yüksek Lisans/Elektronik Öğretmenliği Doktora"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Bilgisayar Bilimleri lisans diploması",
+         "Bilgisayar Mühendisliği lisans diploması",
+         "Bilişim Sistemleri ve Teknolojileri lisans diploması",
+         "Elektrik Mühendisliği lisans diploması",
+         "Elektronik Mühendisliği lisans diploması",
+         "Elektrik-Elektronik Mühendisliği lisans diploması",
+         "Elektronik ve Haberleşme Mühendisliği lisans diploması",
+         "Kontrol ve Bilgisayar Mühendisliği lisans diploması",
+         "Endüstri Mühendisliği lisans diploması",
+         "Bilişim Sistemleri Mühendisliği lisans diploması",
+         "Matematik Mühendisliği lisans diploması",
+         "Bilgisayar Teknolojisi ve Bilişim Sistemleri lisans diploması",
+         "Yönetim Bilişim Sistemleri lisans diploması",
+         "Matematik ve Bilgisayar Bilimleri lisans diploması",
+         "Yazılım Geliştirme lisans diploması",
+         "Yazılım Mühendisliği lisans diploması",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği lisans diploması",
+         "Elektronik Öğretmenliği lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         [],
+         [],
+         [],
+         [],
+         [],
+         [],
+         [],
+         [],
+         [],
+         [],
+         [],
+         [],
+         [],
+         [],
+         [],
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: ÖE26.03.001",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tefsir alanında tezli yüksek lisans öğrencisi olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Tefsir"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten sözel puan türünde en az 70 almış olmak. Doktora, sanatta yeterlik veya uzmanlık eğitimini tamamlayanlar ile öğretim elemanı olarak çalışmış ya da çalışanlar ALES'ten muaftır.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SOZEL"
+        ],
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "YDS'den veya eşdeğeri bir yabancı dil sınavından en az 50 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 50,
+        "ek": "YDS veya eşdeğeri"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "İlahiyat Fakültesi veya İslami İlimler Fakültesi lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İlahiyat Fakültesi",
+         "İslami İlimler Fakültesi"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: ÖE26.03.002",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Elektrik Mühendisliği veya Elektrik Elektronik Mühendisliği programında tezli yüksek lisans öğrencisi olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Elektrik Mühendisliği veya Elektrik Elektronik Mühendisliği lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Elektrik Mühendisliği lisans diploması",
+         "Elektrik Elektronik Mühendisliği lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: ÖE26.03.003",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Ortopedik Fizyoterapi ve Rehabilitasyon alanında tezli yüksek lisans öğrencisi olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Ortopedik Fizyoterapi ve Rehabilitasyon"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Fizyoterapi ve Rehabilitasyon Bölümü lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Fizyoterapi ve Rehabilitasyon"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: ÖE26.03.004",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Nörolojik Fizyoterapi ve Rehabilitasyon alanında tezli yüksek lisans öğrencisi olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Nörolojik Fizyoterapi ve Rehabilitasyon"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: ÖE26.03.005",
+     "sinif": "kontrol"
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-30T06:41:10Z"
 }

@@ -4,7 +4,7 @@
  "institution": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ",
  "title": "6 ÖĞRETİM ELEMANI ALACAK",
  "range": "30 Aralık - 13 Ocak",
- "read_at": "2026-12-30T06:41:10Z",
+ "read_at": "2026-12-30T07:16:51Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 6,
@@ -59,9 +59,7 @@
     "grade": "7",
     "conditions": "Büro Yönetimi Eğitimi, Bilgi ve Belge Yönetimi veya Sosyal Bilgiler Eğitimi/Öğretmenliği Lisans Mezunu Olmak. Bu Alanların Birinde Tezli Yüksek Lisans Yapmış Olmak. Tezli Yüksek Lisans Eğitiminden Sonra Belgelendirmek Kaydıyla Yükseköğretim Kurumlarında En Az 4 (Dört) Dönem Ders Verme Deneyimine Sahip Olmak.",
     "fields": [
-     "Büro Yönetimi Eğitimi",
-     "Bilgi ve Belge Yönetimi",
-     "Sosyal Bilgiler Eğitimi/Öğretmenliği"
+     "Büro Yönetimi Eğitimi / Bilgi ve Belge Yönetimi / Sosyal Bilgiler Eğitimi / Sosyal Bilgiler Öğretmenliği"
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
     "study": [],
@@ -71,7 +69,24 @@
     "foreign_language_post": false,
     "vocational": true,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "fields_ilan": [
+     "Büro Yönetimi Eğitimi",
+     "Bilgi ve Belge Yönetimi",
+     "Sosyal Bilgiler Eğitimi/Öğretmenliği"
+    ]
    },
    {
     "no": "2",
@@ -95,7 +110,21 @@
     "foreign_language_post": false,
     "vocational": true,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
    },
    {
     "no": "3",
@@ -120,7 +149,19 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     7,
+     8,
+     10,
+     18,
+     19,
+     20,
+     21,
+     22
+    ]
    },
    {
     "no": "4",
@@ -143,7 +184,21 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     7,
+     8,
+     18,
+     23,
+     24,
+     25,
+     26,
+     27
+    ]
    },
    {
     "no": "1",
@@ -171,7 +226,20 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 35,
-    "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibariyle otuz beş yaşını doldurmamış olmak"
+    "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibariyle otuz beş yaşını doldurmamış olmak",
+    "kural": [
+     32,
+     0,
+     1,
+     2,
+     7,
+     8,
+     18,
+     28,
+     29,
+     30,
+     31
+    ]
    },
    {
     "no": "2",
@@ -196,15 +264,1300 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 35,
-    "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibariyle otuz beş yaşını doldurmamış olmak"
+    "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibariyle otuz beş yaşını doldurmamış olmak",
+    "kural": [
+     35,
+     0,
+     1,
+     2,
+     7,
+     8,
+     18,
+     28,
+     29,
+     33,
+     34
+    ]
    }
   ],
   "notes": "Son başvuru günü için 'mesai bitimine kadar' yazıyor; kapanış saati yazılı değil, 17:00 varsayıldı. Tabloda ilan numaraları Öğretim Görevlisi (1-4) ve Araştırma Görevlisi (1-2) için ayrı ayrı verilmiş. Öğretim Görevlisi 1 ve 2 için yabancı dil puanı 'Muaf' olarak yazıyor, bu yüzden language_min 0. Satır 3 ve 4'te ALES puan türü yazılı değil, genel şartlara göre belirlenir. Rektörlük satırlarında birim 'Rektörlük' olarak yazıldığından faculty alanına birim metni aynen konuldu. Araştırma Görevlisi için 35 yaş sınırı genel şartlardan alındı.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-30T06:41:10Z",
+  "read_at": "2026-12-30T07:16:51Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel memuriyet şartlarını (vatandaşlık, kamu haklarından mahrum olmamak, mahkûmiyet bulunmaması gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten en az 70 puan almış olmak. Doktora, tıpta veya diş hekimliğinde uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda ve yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış veya çalışmakta olanlarda ALES şartı aranmaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL",
+         "SOZEL",
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "SANATTA_YETERLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten muaf olmayanların ALES puanı, sonuç açıklama tarihi olan 29.01.2027 itibarıyla 5 yıllık geçerlilik süresini doldurmamış olmalıdır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten muaf olmayanların 70 puanı, lisans mezuniyet alanının ya da ilan edilen bölüm/programın öğrenci aldığı alanın ALES puan türünde olmalıdır (adayın tercihine göre). Özel yetenekle veya yabancı dil puanıyla öğrenci alan programlarda en yüksek ALES puanı kullanılır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Büro Yönetimi Eğitimi, Bilgi ve Belge Yönetimi veya Sosyal Bilgiler Eğitimi/Öğretmenliği alanlarının birinde tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yükseköğretim kurumlarında ders verme deneyimine sahip olmak ve bunu belgelendirmek.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında ders verme"
+        ],
+        "isler": [
+         "egitim"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yükseköğretim kurumlarındaki ders verme deneyimi en az 4 dönem olmalı ve tezli yüksek lisans eğitiminden sonra kazanılmış olmalıdır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Bu alımdaki kadrolardan yalnızca birine başvurulabilir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Diplomasını yurt dışından alanların diploma denkliği Yükseköğretim Kurulu Başkanlığınca kabul edilmiş olmalıdır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Büro Yönetimi Eğitimi, Bilgi ve Belge Yönetimi veya Sosyal Bilgiler Eğitimi/Öğretmenliği lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Büro Yönetimi Eğitimi lisans diploması",
+         "Bilgi ve Belge Yönetimi lisans diploması",
+         "Sosyal Bilgiler Eğitimi lisans diploması",
+         "Sosyal Bilgiler Öğretmenliği lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         [],
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES puanı kullanılacaksa sonuç açıklama tarihi 29.01.2027 itibarıyla 5 yıllık süresi dolmamış ve lisans alanının ya da ilan edilen programın puan türünde olmalıdır. Bu kadroda doktora şart olduğundan adaylar ALES'ten muaftır; muafiyet isteyenin puanı 70 sayılır.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Bilgisayar Mühendisliği veya Bilgisayar ve Öğretim Teknolojileri Eğitimi alanlarının birinde tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Bilgisayar ve Öğretim Teknolojileri Eğitimi",
+         "Bilgisayar Mühendisliği Anabilim Dalı/Bilgisayar Mühendisliği Ana Bilim Dalı/Bilgisayar Mühendisliği Bilim Dalı/Bilgisayar Mühendisliği ABD/Bilgisayar Mühendisliği Bölümü/Bilgisayar Mühendisliği Lisans/Bilgisayar Mühendisliği Yüksek Lisans/Bilgisayar Mühendisliği Doktora",
+         "Bilgisayar ve Öğretim Teknolojileri Eğitimi Anabilim Dalı/Bilgisayar ve Öğretim Teknolojileri Eğitimi Ana Bilim Dalı/Bilgisayar ve Öğretim Teknolojileri Eğitimi Bilim Dalı/Bilgisayar ve Öğretim Teknolojileri Eğitimi ABD",
+         "Bilgisayar ve Öğretim Teknolojileri Eğitimi Bölümü/Bilgisayar ve Öğretim Teknolojileri Eğitimi Lisans/Bilgisayar ve Öğretim Teknolojileri Eğitimi Yüksek Lisans/Bilgisayar ve Öğretim Teknolojileri Eğitimi Doktora"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Bilgisayar Mühendisliği veya Bilgisayar ve Öğretim Teknolojileri Eğitimi alanlarının birinde doktora yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Bilgisayar ve Öğretim Teknolojileri Eğitimi",
+         "Bilgisayar Mühendisliği Anabilim Dalı/Bilgisayar Mühendisliği Ana Bilim Dalı/Bilgisayar Mühendisliği Bilim Dalı/Bilgisayar Mühendisliği ABD/Bilgisayar Mühendisliği Bölümü/Bilgisayar Mühendisliği Lisans/Bilgisayar Mühendisliği Yüksek Lisans/Bilgisayar Mühendisliği Doktora",
+         "Bilgisayar ve Öğretim Teknolojileri Eğitimi Anabilim Dalı/Bilgisayar ve Öğretim Teknolojileri Eğitimi Ana Bilim Dalı/Bilgisayar ve Öğretim Teknolojileri Eğitimi Bilim Dalı/Bilgisayar ve Öğretim Teknolojileri Eğitimi ABD",
+         "Bilgisayar ve Öğretim Teknolojileri Eğitimi Bölümü/Bilgisayar ve Öğretim Teknolojileri Eğitimi Lisans/Bilgisayar ve Öğretim Teknolojileri Eğitimi Yüksek Lisans/Bilgisayar ve Öğretim Teknolojileri Eğitimi Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yükseköğretim kurumlarında alanında en az 5 yıl deneyime sahip olmak ve bunu belgelendirmek.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında alanında deneyim"
+        ],
+        "en_az": 1800,
+        "isler": [
+         "egitim",
+         "bilisim"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "En az 5 yıllık deneyim, tezli yüksek lisans eğitiminden sonra, yükseköğretim kurumlarında ve adayın kendi alanında kazanılmış olmalıdır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yükseköğretim kurumlarında ders verme deneyimine sahip olmak ve bunu belgelendirmek (süre belirtilmemiştir).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında ders verme"
+        ],
+        "isler": [
+         "egitim"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yükseköğretim kurumlarındaki ders verme deneyimi doktora eğitiminden sonra kazanılmış olmalıdır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Bilgisayar Mühendisliği veya Bilgisayar ve Öğretim Teknolojileri Eğitimi lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Bilgisayar Mühendisliği",
+         "Bilgisayar ve Öğretim Teknolojileri Eğitimi",
+         "Bilgisayar Mühendisliği Anabilim Dalı/Bilgisayar Mühendisliği Ana Bilim Dalı/Bilgisayar Mühendisliği Bilim Dalı/Bilgisayar Mühendisliği ABD/Bilgisayar Mühendisliği Bölümü/Bilgisayar Mühendisliği Lisans/Bilgisayar Mühendisliği Yüksek Lisans/Bilgisayar Mühendisliği Doktora",
+         "Bilgisayar ve Öğretim Teknolojileri Eğitimi Anabilim Dalı/Bilgisayar ve Öğretim Teknolojileri Eğitimi Ana Bilim Dalı/Bilgisayar ve Öğretim Teknolojileri Eğitimi Bilim Dalı/Bilgisayar ve Öğretim Teknolojileri Eğitimi ABD",
+         "Bilgisayar ve Öğretim Teknolojileri Eğitimi Bölümü/Bilgisayar ve Öğretim Teknolojileri Eğitimi Lisans/Bilgisayar ve Öğretim Teknolojileri Eğitimi Yüksek Lisans/Bilgisayar ve Öğretim Teknolojileri Eğitimi Doktora"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Bilgisayar Mühendisliği",
+         "Bilgisayar ve Öğretim Teknolojileri Eğitimi",
+         "Bilgisayar Mühendisliği Anabilim Dalı/Bilgisayar Mühendisliği Ana Bilim Dalı/Bilgisayar Mühendisliği Bilim Dalı/Bilgisayar Mühendisliği ABD/Bilgisayar Mühendisliği Bölümü/Bilgisayar Mühendisliği Lisans/Bilgisayar Mühendisliği Yüksek Lisans/Bilgisayar Mühendisliği Doktora",
+         "Bilgisayar ve Öğretim Teknolojileri Eğitimi Anabilim Dalı/Bilgisayar ve Öğretim Teknolojileri Eğitimi Ana Bilim Dalı/Bilgisayar ve Öğretim Teknolojileri Eğitimi Bilim Dalı/Bilgisayar ve Öğretim Teknolojileri Eğitimi ABD",
+         "Bilgisayar ve Öğretim Teknolojileri Eğitimi Bölümü/Bilgisayar ve Öğretim Teknolojileri Eğitimi Lisans/Bilgisayar ve Öğretim Teknolojileri Eğitimi Yüksek Lisans/Bilgisayar ve Öğretim Teknolojileri Eğitimi Doktora"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Bilgisayar Mühendisliği lisans diploması",
+         "Bilgisayar ve Öğretim Teknolojileri Eğitimi lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Yabancı dil sınavından en az 50 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 50
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Eğitim Yönetimi, Eğitim Yönetimi Teftişi Planlaması ve Ekonomisi veya Eğitim Programları ve Öğretim alanlarından birinde doktora yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Eğitim Yönetimi",
+         "Eğitim Yönetimi Teftişi Planlaması ve Ekonomisi",
+         "Eğitim Programları ve Öğretim",
+         "Eğitim Yönetimi Anabilim Dalı/Eğitim Yönetimi Ana Bilim Dalı/Eğitim Yönetimi Bilim Dalı/Eğitim Yönetimi ABD/Eğitim Yönetimi Bölümü/Eğitim Yönetimi Lisans/Eğitim Yönetimi Yüksek Lisans/Eğitim Yönetimi Doktora",
+         "Eğitim Yönetimi Teftişi Planlaması ve Ekonomisi Anabilim Dalı/Eğitim Yönetimi Teftişi Planlaması ve Ekonomisi Ana Bilim Dalı/Eğitim Yönetimi Teftişi Planlaması ve Ekonomisi Bilim Dalı/Eğitim Yönetimi Teftişi Planlaması ve Ekonomisi ABD",
+         "Eğitim Yönetimi Teftişi Planlaması ve Ekonomisi Bölümü/Eğitim Yönetimi Teftişi Planlaması ve Ekonomisi Lisans/Eğitim Yönetimi Teftişi Planlaması ve Ekonomisi Yüksek Lisans/Eğitim Yönetimi Teftişi Planlaması ve Ekonomisi Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yükseköğretim kurumlarında en az 3 yıl görev yapmış olmak ve bunu belgelendirmek.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında kalite komisyonu/kurulu/koordinatörlüğünde görev"
+        ],
+        "en_az": 1080,
+        "isler": [
+         "egitim",
+         "buro"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "En az 3 yıllık görev, lisans eğitiminden sonra yükseköğretim kurumlarında kalite komisyonu, kurulu veya koordinatörlüğünde ve program geliştirme, ölçme ve değerlendirme, mesleki gelişim alanlarının birinde yapılmış olmalıdır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Lisans mezunu olmak; lisans programı için bölüm sınırı yoktur.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Tezli yüksek lisans, adayın kendi alanında (Resim-İş Öğretmenliği alanında) yapılmış olmalıdır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Üniversitelerde akademik deneyime sahip olmak ve bunu belgelendirmek (süre belirtilmemiştir).",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Üniversitelerdeki akademik deneyim, yüksek lisans eğitiminden sonra kazanılmış olmalıdır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Resim-İş Öğretmenliği Bölümü lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Resim-İş Öğretmenliği",
+         "Resim-İş Öğretmenliği Programı",
+         "Resim-İş Öğretmenliği Anabilim Dalı/Resim-İş Öğretmenliği Ana Bilim Dalı/Resim-İş Öğretmenliği Bilim Dalı/Resim-İş Öğretmenliği ABD/Resim-İş Öğretmenliği Bölümü/Resim-İş Öğretmenliği Lisans/Resim-İş Öğretmenliği Yüksek Lisans/Resim-İş Öğretmenliği Doktora"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Resim İş Öğretmenliği"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Su Ürünleri Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Resim-İş Öğretmenliği",
+         "Resim-İş Öğretmenliği Programı",
+         "Resim-İş Öğretmenliği Anabilim Dalı/Resim-İş Öğretmenliği Ana Bilim Dalı/Resim-İş Öğretmenliği Bilim Dalı/Resim-İş Öğretmenliği ABD/Resim-İş Öğretmenliği Bölümü/Resim-İş Öğretmenliği Lisans/Resim-İş Öğretmenliği Yüksek Lisans/Resim-İş Öğretmenliği Doktora"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Resim-İş Öğretmenliği lisans diploması"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Resim İş Öğretmenliği"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Resim-İş Öğretmenliği lisans diploması"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten muaf olmayanların 70 puanı, ilan edilen bölüm/anabilim dalının öğrenci aldığı alanın ALES puan türünde olmalıdır. Alan türü değişen programlardan mezun olanlar beyan ederse lisansa başladıkları puan türü dikkate alınır.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "yas",
+     "metin": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü (01.01.2027) itibarıyla 35 yaşını doldurmamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 34,
+        "gun": "2027-01-01"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "İnsan Kaynakları Yönetimi, Örgütsel Davranış veya Yönetim ve Organizasyon anabilim dallarından birinde hâlen tezli yüksek lisans yapıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İnsan Kaynakları Yönetimi",
+         "Örgütsel Davranış",
+         "Yönetim ve Organizasyon",
+         "İnsan Kaynakları Yönetimi Anabilim Dalı/İnsan Kaynakları Yönetimi Ana Bilim Dalı/İnsan Kaynakları Yönetimi Bilim Dalı/İnsan Kaynakları Yönetimi ABD/İnsan Kaynakları Yönetimi Bölümü/İnsan Kaynakları Yönetimi Lisans/İnsan Kaynakları Yönetimi Yüksek Lisans/İnsan Kaynakları Yönetimi Doktora",
+         "Örgütsel Davranış Anabilim Dalı/Örgütsel Davranış Ana Bilim Dalı/Örgütsel Davranış Bilim Dalı/Örgütsel Davranış ABD/Örgütsel Davranış Bölümü/Örgütsel Davranış Lisans/Örgütsel Davranış Yüksek Lisans/Örgütsel Davranış Doktora",
+         "Yönetim ve Organizasyon Anabilim Dalı/Yönetim ve Organizasyon Ana Bilim Dalı/Yönetim ve Organizasyon Bilim Dalı/Yönetim ve Organizasyon ABD/Yönetim ve Organizasyon Bölümü/Yönetim ve Organizasyon Lisans/Yönetim ve Organizasyon Yüksek Lisans/Yönetim ve Organizasyon Doktora"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "İnsan Kaynakları Yönetimi veya İşletme lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İnsan Kaynakları Yönetimi",
+         "İşletme",
+         "İnsan Kaynakları Yönetimi Anabilim Dalı/İnsan Kaynakları Yönetimi Ana Bilim Dalı/İnsan Kaynakları Yönetimi Bilim Dalı/İnsan Kaynakları Yönetimi ABD/İnsan Kaynakları Yönetimi Bölümü/İnsan Kaynakları Yönetimi Lisans/İnsan Kaynakları Yönetimi Yüksek Lisans/İnsan Kaynakları Yönetimi Doktora",
+         "İşletme Anabilim Dalı/İşletme Ana Bilim Dalı/İşletme Bilim Dalı/İşletme ABD/İşletme Bölümü/İşletme Lisans/İşletme Yüksek Lisans/İşletme Doktora"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İnsan Kaynakları Yönetimi",
+         "İşletme",
+         "İnsan Kaynakları Yönetimi Anabilim Dalı/İnsan Kaynakları Yönetimi Ana Bilim Dalı/İnsan Kaynakları Yönetimi Bilim Dalı/İnsan Kaynakları Yönetimi ABD/İnsan Kaynakları Yönetimi Bölümü/İnsan Kaynakları Yönetimi Lisans/İnsan Kaynakları Yönetimi Yüksek Lisans/İnsan Kaynakları Yönetimi Doktora",
+         "İşletme Anabilim Dalı/İşletme Ana Bilim Dalı/İşletme Bilim Dalı/İşletme ABD/İşletme Bölümü/İşletme Lisans/İşletme Yüksek Lisans/İşletme Doktora"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "İnsan Kaynakları Yönetimi lisans diploması",
+         "İşletme lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 1",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Çocuk Gelişimi Anabilim Dalında hâlen tezli yüksek lisans yapıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Çocuk Gelişimi Bölümü lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Çocuk Gelişimi lisans diploması"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2",
+     "sinif": "kontrol"
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-30T06:41:10Z"
 }

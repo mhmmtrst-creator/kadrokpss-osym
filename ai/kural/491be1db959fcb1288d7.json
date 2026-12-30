@@ -1,0 +1,1218 @@
+{
+ "imza": "9245a527a153e1c0",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T07:16:51Z",
+ "maliyet": 0.2028,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48'inci maddesindeki genel memuriyet şartlarını taşımak.",
+    "kaynak": "657 sayılı Kanunun 48’inci maddesinde belirtilen şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "ALES sayısal puan türünden en az 70 puan almış olmak. Doktora, sanatta yeterlik veya tıpta, diş hekimliğinde, eczacılıkta, veteriner hekimlikte uzmanlık eğitimini tamamlayanlar ile öğretim elemanı kadrosunda çalışmış veya çalışanlarda ALES aranmaz.",
+    "kaynak": "Merkezi sınav muafiyeti kapsamında bulunan adaylar hariç olmak üzere, ilgili ALES puan türünden en az 70 puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "akademik",
+    "metin": "ALES sayısal, sözel veya eşit ağırlık puan türlerinin birinden en az 70 puan almış olmak. Doktora, sanatta yeterlik veya tıpta, diş hekimliğinde, eczacılıkta, veteriner hekimlikte uzmanlık eğitimini tamamlayanlar ile öğretim elemanı kadrosunda çalışmış veya çalışanlarda ALES aranmaz.",
+    "kaynak": "Merkezi sınav muafiyeti kapsamında bulunan adaylar hariç olmak üzere, ilgili ALES puan türünden en az 70 puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL",
+         "SOZEL",
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "akademik",
+    "metin": "ALES sözel puan türünden en az 70 puan almış olmak. Doktora, sanatta yeterlik veya tıpta, diş hekimliğinde, eczacılıkta, veteriner hekimlikte uzmanlık eğitimini tamamlayanlar ile öğretim elemanı kadrosunda çalışmış veya çalışanlarda ALES aranmaz.",
+    "kaynak": "Merkezi sınav muafiyeti kapsamında bulunan adaylar hariç olmak üzere, ilgili ALES puan türünden en az 70 puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SOZEL"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "akademik",
+    "metin": "ALES sonucunun geçerlilik süresi son başvuru tarihi olan 18 Ocak 2027 itibarıyla dolmamış olmalıdır (ALES'ten muaf olanlar hariç).",
+    "kaynak": "Son başvuru tarihi itibarıyla geçerlilik süresi dolmamış ALES sonuç belgesi (ALES muafiyeti kapsamında bulunan adaylar hariç).",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar Bilimleri alanında yüksek lisans eğitimini tamamlamış olmak.",
+    "kaynak": "Bilgisayar Bilimleri alanında yüksek lisans ve doktora eğitimini tamamlamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Bilimleri"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar Bilimleri alanında doktora eğitimini tamamlamış olmak.",
+    "kaynak": "Bilgisayar Bilimleri alanında yüksek lisans ve doktora eğitimini tamamlamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Bilimleri"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "deneyim",
+    "metin": "Yapay zeka ve algoritma alanında mesleki tecrübeye sahip olmak (süre belirtilmemiştir).",
+    "kaynak": "Yapay Zeka ve algoritma alanında lisans mezuniyeti sonrası mesleki tecrübeye sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yapay zeka ve algoritma alanında mesleki tecrübe"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "bilisim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında ders verme tecrübesi bulunmak.",
+    "kaynak": "Yükseköğretim kurumlarında lisans mezuniyeti sonrası alanında en az 2 (iki) yarıyıl ders verme tecrübesi bulunmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında ders verme"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarındaki ders verme tecrübesi adayın kendi alanında ve en az 2 yarıyıl olmalıdır.",
+    "kaynak": "Yükseköğretim kurumlarında lisans mezuniyeti sonrası alanında en az 2 (iki) yarıyıl ders verme tecrübesi bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "deneyim",
+    "metin": "Kadro için aranan deneyim, lisans mezuniyetinden sonra kazanılmış olmalıdır.",
+    "kaynak": "lisans mezuniyeti sonrası",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Yurt dışındaki üniversitelerde en az 2 yarıyıl bulunmuş olmak.",
+    "kaynak": "Yurt dışındaki üniversitelerde en az 2 (iki) yarıyılda bulunmuş olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "dil",
+    "metin": "Öğretim elemanı alımına ilişkin Yönetmeliğin 6'ncı maddesinin birinci ve dördüncü fıkralarındaki yabancı dil şartlarını taşımak. Bu kadro için ilanda ayrı bir dil puanı yazılmamıştır; üniversiteye sorulmalıdır.",
+    "kaynak": "6 ncı maddesinin birinci ve dördüncü fıkralarında öngörülen yabancı dil şartları ile Senato tarafından belirlenen ve ilanda belirtilen yabancı dil şartlarını taşımak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ogrenim",
+    "metin": "Herhangi bir alanda en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan (Tıp, Diş Hekimliği, Eczacılık, Veteriner) mezun olmak.",
+    "kaynak": "en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "dil",
+    "metin": "YÖK'ün kabul ettiği merkezî yabancı dil sınavında hem Arapçadan hem İngilizceden en az 85'er puan veya eşdeğerliği kabul edilen bir sınavdan bu puana eşdeğer puanlar almış olmak.",
+    "kaynak": "Arapça ve İngilizce dillerinin her birinden en az 85 (seksen beş) puan veya eşdeğerliği kabul edilen bir sınavdan bu puana eşdeğer puanlar almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "Arapça"
+        ],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "ogrenim",
+    "metin": "Sosyoloji alanında doktora yapmış olmak.",
+    "kaynak": "Sosyoloji alanında doktora yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Sosyoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "akademik",
+    "metin": "Bilgisayar destekli nitel ve nicel veri analizi ile eğitim sosyolojisi üzerine çalışmaları bulunmak.",
+    "kaynak": "Bilgisayar destekli nitel ve nicel veri analizi ile eğitim sosyolojisi üzerine çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "Ulusal veya uluslararası kurum ve kuruluşlarca desteklenen bilimsel araştırma projelerinde görev almış veya alıyor olmak.",
+    "kaynak": "Ulusal veya uluslararası kurum ve kuruluşlar tarafından desteklenen bilimsel araştırma projelerinde görev almış veya alıyor olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "dil",
+    "metin": "YÖK'ün kabul ettiği merkezî yabancı dil sınavından İngilizcede en az 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puana eşdeğer puan almış olmak.",
+    "kaynak": "İngilizce alanında en az 85 (seksen beş) puan veya eşdeğerliği kabul edilen bir sınavdan bu puana eşdeğer puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "ogrenim",
+    "metin": "İngilizce Eğitimi/Öğretmenliği, İngiliz Dili ve Edebiyatı, İngiliz Dilbilimi veya Mütercim ve Tercümanlık (İngilizce) lisans programlarının birinden mezun olmak.",
+    "kaynak": "İngilizce Eğitimi/Öğretmenliği, İngiliz Dili ve Edebiyatı, İngiliz Dilbilimi veya Mütercim ve Tercümanlık (İngilizce) lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "İngilizce Eğitimi",
+         "İngilizce Öğretmenliği",
+         "İngiliz Dili ve Edebiyatı",
+         "İngiliz Dilbilimi",
+         "Mütercim ve Tercümanlık (İngilizce)"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "ogrenim",
+    "metin": "İngilizce Eğitimi/Öğretmenliği, İngiliz Dili ve Edebiyatı, İngiliz Dilbilimi veya Mütercim ve Tercümanlık (İngilizce) alanlarının birinde tezli yüksek lisans yapmış olmak.",
+    "kaynak": "İlgili alanların birinde tezli yüksek lisans yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İngilizce Eğitimi",
+         "İngilizce Öğretmenliği",
+         "İngiliz Dili ve Edebiyatı",
+         "İngiliz Dilbilimi",
+         "Mütercim ve Tercümanlık (İngilizce)"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "deneyim",
+    "metin": "Üniversitelerin İngilizce hazırlık programlarında en az 10 yıl ders verme deneyimine sahip olmak ve bunu belgelendirmek.",
+    "kaynak": "Belgelendirmek kaydıyla lisans mezuniyeti sonrası üniversitelerin İngilizce hazırlık programlarında en az 10 (on) yıl ders verme deneyimine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Üniversitelerin İngilizce hazırlık programlarında ders verme"
+        ],
+        "en_az": 3600,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "baslik": "dil",
+    "metin": "YÖK'ün kabul ettiği merkezî yabancı dil sınavından İngilizcede en az 95 puan veya eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından bu puana eşdeğer puan almış olmak.",
+    "kaynak": "İngilizce alanında en az 95 (doksan beş) puan veya eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından bu puana eşdeğer bir puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 95,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "ogrenim",
+    "metin": "Arap Dili ve Edebiyatı lisans programından mezun olmak.",
+    "kaynak": "Arap Dili ve Edebiyatı lisans programından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Arap Dili ve Edebiyatı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "baslik": "ogrenim",
+    "metin": "Arap Dili ve Edebiyatı alanında tezli yüksek lisans yapmış olmak.",
+    "kaynak": "İlgili alanda tezli yüksek lisans yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Arap Dili ve Edebiyatı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "deneyim",
+    "metin": "Üniversitelerin Arapça hazırlık programlarında en az 10 yıl ders verme deneyimine sahip olmak ve bunu belgelendirmek.",
+    "kaynak": "Belgelendirmek kaydıyla lisans mezuniyeti sonrası üniversitelerin Arapça hazırlık programlarında en az 10 (on) yıl ders verme deneyimine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Üniversitelerin Arapça hazırlık programlarında ders verme"
+        ],
+        "en_az": 3600,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "baslik": "dil",
+    "metin": "YÖK'ün kabul ettiği merkezî yabancı dil sınavından Arapçada en az 95 puan veya eşdeğerliği kabul edilen bir sınavdan bu puana eşdeğer puan almış olmak.",
+    "kaynak": "Arapça alanında en az 95 (doksan beş) puan veya eşdeğerliği kabul edilen bir sınavdan bu puana eşdeğer puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "Arapça"
+        ],
+        "en_az": 95,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "ogrenim",
+    "metin": "Türk Dili ve Edebiyatı alanında lisans eğitimini tamamlamış olmak.",
+    "kaynak": "Türk Dili ve Edebiyatı alanında lisans, tezli yüksek lisans ve doktora eğitimini tamamlamış bulunmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Türk Dili ve Edebiyatı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "baslik": "ogrenim",
+    "metin": "Türk Dili ve Edebiyatı alanında tezli yüksek lisans eğitimini tamamlamış olmak.",
+    "kaynak": "Türk Dili ve Edebiyatı alanında lisans, tezli yüksek lisans ve doktora eğitimini tamamlamış bulunmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Türk Dili ve Edebiyatı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "baslik": "ogrenim",
+    "metin": "Türk Dili ve Edebiyatı alanında doktora eğitimini tamamlamış olmak.",
+    "kaynak": "Türk Dili ve Edebiyatı alanında lisans, tezli yüksek lisans ve doktora eğitimini tamamlamış bulunmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Türk Dili ve Edebiyatı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "dil",
+    "metin": "YÖK'ün kabul ettiği merkezî yabancı dil sınavından İngilizcede en az 75 puan veya eşdeğerliği kabul edilen bir sınavdan bu puana eşdeğer puan almış olmak.",
+    "kaynak": "İngilizce alanında en az 75 (yetmiş beş) puan veya eşdeğerliği kabul edilen bir sınavdan bu puana eşdeğer puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 75,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "baslik": "deneyim",
+    "metin": "Yabancılara Türkçe öğretimi alanında en az 5 yıl ders verme deneyimi bulunmak.",
+    "kaynak": "Yabancılara Türkçe öğretimi alanında lisans mezuniyeti sonrası en az 5 (beş) yıl ders verme deneyimi bulunmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yabancılara Türkçe öğretimi alanında ders verme"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "baslik": "deneyim",
+    "metin": "Türk dilinin yurt dışında öğretimine yönelik uluslararası düzeyde faaliyet yürüten kurum veya kuruluşlarda, lisans mezuniyetinden sonra kazanılmış ve belgelendirilen tecrübeye sahip olmak.",
+    "kaynak": "lisans mezuniyetinden sonra Türk dilinin yurt dışında öğretimine yönelik uluslararası düzeyde faaliyet yürüten kurum veya kuruluşlarda tecrübeye sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 34,
+    "baslik": "belge",
+    "metin": "Yabancılara Türkçe Öğretimi Sertifikasına sahip olmak.",
+    "kaynak": "Yabancılara Türkçe Öğretimi Sertifikasına sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Yabancılara Türkçe Öğretimi Sertifikası"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 35,
+    "baslik": "ogrenim",
+    "metin": "Grafik, Grafik Tasarımı, Görsel İletişim Tasarımı, İletişim Yönetimi ve Tasarımı, İletişim ve Tasarımı veya Görsel Sanatlar ve Görsel İletişim Tasarımı lisans programlarının birinden mezun olmak.",
+    "kaynak": "Grafik, Grafik Tasarımı, Görsel İletişim Tasarımı, İletişim Yönetimi ve Tasarımı, İletişim ve Tasarımı veya Görsel Sanatlar ve Görsel İletişim Tasarımı lisans programlarının birinden",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Grafik",
+         "Grafik Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "İletişim Yönetimi ve Tasarımı",
+         "İletişim ve Tasarımı",
+         "Görsel Sanatlar ve Görsel İletişim Tasarımı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "baslik": "dil",
+    "metin": "YÖK'ün kabul ettiği merkezî yabancı dil sınavından Arapça veya İngilizcede en az 65 puan veya eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından bu puana eşdeğer puan almış olmak.",
+    "kaynak": "Arapça veya İngilizce alanında en az 65 (altmış beş) puan veya eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından bu puana eşdeğer bir puan",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "Arapça",
+         "İngilizce"
+        ],
+        "en_az": 65,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 37,
+    "baslik": "deneyim",
+    "metin": "Grafik tasarımı, kurumsal kimlik tasarımı veya dijital içerik üretimi alanlarında en az 2 yıl mesleki deneyime sahip olmak ve bunu belgelendirmek.",
+    "kaynak": "lisans mezuniyeti sonrası grafik tasarımı, kurumsal kimlik tasarımı veya dijital içerik üretimi alanlarında en az 2 (iki) yıl mesleki deneyime sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Grafik tasarımı",
+         "Kurumsal kimlik tasarımı",
+         "Dijital içerik üretimi"
+        ],
+        "en_az": 720,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 38,
+    "baslik": "dil",
+    "metin": "Kadro için yazılan dil puanının yanında, öğretim elemanı alımına ilişkin Yönetmeliğin 6'ncı maddesinin birinci ve dördüncü fıkralarındaki yabancı dil şartlarını da taşımak.",
+    "kaynak": "6 ncı maddesinin birinci ve dördüncü fıkralarında öngörülen yabancı dil şartları ile Senato tarafından belirlenen ve ilanda belirtilen yabancı dil şartlarını taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 39,
+    "baslik": "ozel",
+    "metin": "Başvuruyu ve istenen belgeleri 30 Aralık 2026 ile 18 Ocak 2027 saat 23.59 arasında ÜBYS üzerinden çevrim içi olarak eksiksiz tamamlamak; posta veya şahsen başvuru kabul edilmez.",
+    "kaynak": "Tamamlanmamış veya taslak olarak bırakılmış başvurular değerlendirmeye alınmayacaktır. Posta veya şahsen yapılan başvurular dikkate alınmayacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     39
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     3,
+     5,
+     12,
+     14,
+     15,
+     38,
+     39
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     3,
+     5,
+     12,
+     16,
+     17,
+     18,
+     19,
+     38,
+     39
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     4,
+     5,
+     11,
+     20,
+     21,
+     22,
+     23,
+     38,
+     39
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     4,
+     5,
+     11,
+     12,
+     24,
+     25,
+     26,
+     27,
+     38,
+     39
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     4,
+     5,
+     11,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     38,
+     39
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     4,
+     5,
+     11,
+     14,
+     35,
+     36,
+     37,
+     38,
+     39
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listedeki 7 kadro belgeyle uyuşuyor; listede bölüm bilgisi verilmediği için bölümler belgeden yazıldı. 2026/ÖG/01 için ilanda dil puanı yok, yalnızca Yönetmeliğin 6. maddesine atıf var; kontrol olarak yazıldı. Aynı kadroda yüksek lisansın tezli olup olmadığı belirtilmemiş, ikisi de kabul edildi; Bilgisayar Mühendisliği gibi yakın alanların 'Bilgisayar Bilimleri' sayılıp sayılmayacağı belirsiz. 2026/ÖG/02 ve 07'de özel şart yalnızca 'tezli yüksek lisans' diyor; genel şarttaki 'en az' ifadesi ve bütünleşik program (Tıp, Diş Hekimliği, Eczacılık, Veteriner) seçeneği de eklendi. 2026/ÖG/04 ve 05'te 'ilgili alan' lisans için sayılan alanlar olarak yorumlandı. ALES muafiyetinde eczacılık ve veteriner hekimlikte uzmanlık ile Yönetmeliğin 7. maddesinin 4. ve 5. fıkraları ölçüye konulamadı. '2 yarıyıl' ders verme süresi güne çevrilmedi, kontrol olarak yazıldı. İptal veya düzeltme duyurusu yok; üniversite ilanı iptal etme veya değiştirme hakkını saklı tutuyor."
+ }
+}

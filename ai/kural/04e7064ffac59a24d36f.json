@@ -1,0 +1,932 @@
+{
+ "imza": "4bf5b4a9fb4eb070",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T07:16:51Z",
+ "maliyet": 0.1709,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel memuriyet şartlarını (vatandaşlık, kamu haklarından mahrum olmamak, mahkûmiyet bulunmaması gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinde belirtilen şartları taşımak gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "ALES'ten en az 70 puan almış olmak. Doktora, tıpta veya diş hekimliğinde uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda ve yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış veya çalışmakta olanlarda ALES şartı aranmaz.",
+    "kaynak": "ALES’ten en az 70 puan almış olmak gerekli olup, merkezi sınav muafiyetinden yararlanmayı talep edenlerin",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL",
+         "SOZEL",
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "SANATTA_YETERLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "akademik",
+    "metin": "ALES'ten muaf olmayanların ALES puanı, sonuç açıklama tarihi olan 29.01.2027 itibarıyla 5 yıllık geçerlilik süresini doldurmamış olmalıdır.",
+    "kaynak": "ALES puanının geçerlilik süresi sonuç açıklama tarihi itibariyle 5 yıldır.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "akademik",
+    "metin": "ALES'ten muaf olmayanların 70 puanı, lisans mezuniyet alanının ya da ilan edilen bölüm/programın öğrenci aldığı alanın ALES puan türünde olmalıdır (adayın tercihine göre). Özel yetenekle veya yabancı dil puanıyla öğrenci alan programlarda en yüksek ALES puanı kullanılır.",
+    "kaynak": "Adayların lisans mezuniyeti hangi alanda ise o alandaki ALES puan türü ya da ilan edilen bölüm/anabilim dalı/program hangi alandan öğrenci alıyorsa",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "akademik",
+    "metin": "ALES'ten muaf olmayanların 70 puanı, ilan edilen bölüm/anabilim dalının öğrenci aldığı alanın ALES puan türünde olmalıdır. Alan türü değişen programlardan mezun olanlar beyan ederse lisansa başladıkları puan türü dikkate alınır.",
+    "kaynak": "İlan edilen bölüm/anabilim dalı/program hangi alandan öğrenci alıyorsa o alandaki ALES puan türü kullanılacaktır.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "ALES puanı kullanılacaksa sonuç açıklama tarihi 29.01.2027 itibarıyla 5 yıllık süresi dolmamış ve lisans alanının ya da ilan edilen programın puan türünde olmalıdır. Bu kadroda doktora şart olduğundan adaylar ALES'ten muaftır; muafiyet isteyenin puanı 70 sayılır.",
+    "kaynak": "ALES puanının geçerlilik süresi sonuç açıklama tarihi itibariyle 5 yıldır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "dil",
+    "metin": "Yabancı dil sınavından en az 50 puan almış olmak.",
+    "kaynak": "YAB. DİL PUANI 50",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 50,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "yas",
+    "metin": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü (01.01.2027) itibarıyla 35 yaşını doldurmamış olmak.",
+    "kaynak": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibariyle otuz beş yaşını doldurmamış olmak gerekir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 35,
+        "gun": "2027-01-01",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "ogrenim",
+    "metin": "Büro Yönetimi Eğitimi, Bilgi ve Belge Yönetimi veya Sosyal Bilgiler Eğitimi/Öğretmenliği lisans mezunu olmak.",
+    "kaynak": "Büro Yönetimi Eğitimi, Bilgi ve Belge Yönetimi veya Sosyal Bilgiler Eğitimi/Öğretmenliği Lisans Mezunu Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Büro Yönetimi Eğitimi",
+         "Bilgi ve Belge Yönetimi",
+         "Sosyal Bilgiler Eğitimi",
+         "Sosyal Bilgiler Öğretmenliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "akademik",
+    "metin": "Büro Yönetimi Eğitimi, Bilgi ve Belge Yönetimi veya Sosyal Bilgiler Eğitimi/Öğretmenliği alanlarının birinde tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Bu Alanların Birinde Tezli Yüksek Lisans Yapmış Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Büro Yönetimi Eğitimi",
+         "Bilgi ve Belge Yönetimi",
+         "Sosyal Bilgiler Eğitimi",
+         "Sosyal Bilgiler Öğretmenliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında ders verme deneyimine sahip olmak ve bunu belgelendirmek.",
+    "kaynak": "Yükseköğretim Kurumlarında En Az 4 (Dört) Dönem Ders Verme Deneyimine Sahip Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında ders verme"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarındaki ders verme deneyimi en az 4 dönem olmalı ve tezli yüksek lisans eğitiminden sonra kazanılmış olmalıdır.",
+    "kaynak": "Tezli Yüksek Lisans Eğitiminden Sonra Belgelendirmek Kaydıyla Yükseköğretim Kurumlarında En Az 4 (Dört) Dönem Ders Verme Deneyimine Sahip Olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar Mühendisliği veya Bilgisayar ve Öğretim Teknolojileri Eğitimi lisans mezunu olmak.",
+    "kaynak": "Bilgisayar Mühendisliği veya Bilgisayar ve Öğretim Teknolojileri Eğitimi Lisans Mezunu Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Bilgisayar ve Öğretim Teknolojileri Eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "akademik",
+    "metin": "Bilgisayar Mühendisliği veya Bilgisayar ve Öğretim Teknolojileri Eğitimi alanlarının birinde tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Bu Alanların Birinde Tezli Yüksek Lisans ve Doktora Yapmış Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Bilgisayar ve Öğretim Teknolojileri Eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Bilgisayar Mühendisliği veya Bilgisayar ve Öğretim Teknolojileri Eğitimi alanlarının birinde doktora yapmış olmak.",
+    "kaynak": "Bu Alanların Birinde Tezli Yüksek Lisans ve Doktora Yapmış Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Mühendisliği",
+         "Bilgisayar ve Öğretim Teknolojileri Eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında alanında en az 5 yıl deneyime sahip olmak ve bunu belgelendirmek.",
+    "kaynak": "Yükseköğretim Kurumlarında Alanında En Az 5 (Beş) Yıl Deneyime Sahip Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında alanında deneyim"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim",
+         "bilisim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "deneyim",
+    "metin": "En az 5 yıllık deneyim, tezli yüksek lisans eğitiminden sonra, yükseköğretim kurumlarında ve adayın kendi alanında kazanılmış olmalıdır.",
+    "kaynak": "Belgelendirmek Kaydıyla Tezli Yüksek Lisans Eğitiminden Sonra Yükseköğretim Kurumlarında Alanında En Az 5 (Beş) Yıl Deneyime Sahip Olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında ders verme deneyimine sahip olmak ve bunu belgelendirmek (süre belirtilmemiştir).",
+    "kaynak": "Yükseköğretim Kurumlarında Ders Verme Deneyimine Sahip Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında ders verme"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarındaki ders verme deneyimi doktora eğitiminden sonra kazanılmış olmalıdır.",
+    "kaynak": "Belgelendirmek Kaydıyla Doktora Eğitiminden Sonra Yükseköğretim Kurumlarında Ders Verme Deneyimine Sahip Olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "ogrenim",
+    "metin": "Lisans mezunu olmak; lisans programı için bölüm sınırı yoktur.",
+    "kaynak": "Belgelendirmek Kaydıyla Lisans Eğitiminden Sonra",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "akademik",
+    "metin": "Eğitim Yönetimi, Eğitim Yönetimi Teftişi Planlaması ve Ekonomisi veya Eğitim Programları ve Öğretim alanlarından birinde doktora yapmış olmak.",
+    "kaynak": "Eğitim Yönetimi, Eğitim Yönetimi Teftişi Planlaması ve Ekonomisi veya Eğitim Programları ve Öğretim Alanlarından Birinde Doktora Yapmış Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Eğitim Yönetimi",
+         "Eğitim Yönetimi Teftişi Planlaması ve Ekonomisi",
+         "Eğitim Programları ve Öğretim"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında en az 3 yıl görev yapmış olmak ve bunu belgelendirmek.",
+    "kaynak": "Yükseköğretim Kurumlarında En Az 3 (Üç) Yıl",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında kalite komisyonu/kurulu/koordinatörlüğünde görev"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim",
+         "buro"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "baslik": "deneyim",
+    "metin": "En az 3 yıllık görev, lisans eğitiminden sonra yükseköğretim kurumlarında kalite komisyonu, kurulu veya koordinatörlüğünde ve program geliştirme, ölçme ve değerlendirme, mesleki gelişim alanlarının birinde yapılmış olmalıdır.",
+    "kaynak": "Kalite Komisyonu/Kurulu/Koordinatörlüğünde ve Program Geliştirme, Ölçme ve Değerlendirme, Mesleki Gelişim Alanlarının Birinde Görev Yapmış Olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 24,
+    "baslik": "ogrenim",
+    "metin": "Resim-İş Öğretmenliği Bölümü lisans mezunu olmak.",
+    "kaynak": "Resim-İş Öğretmenliği Bölümü Lisans Mezunu Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Resim-İş Öğretmenliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "baslik": "akademik",
+    "metin": "Tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Alanında Tezli Yüksek Lisans Yapmış Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "akademik",
+    "metin": "Tezli yüksek lisans, adayın kendi alanında (Resim-İş Öğretmenliği alanında) yapılmış olmalıdır.",
+    "kaynak": "Alanında Tezli Yüksek Lisans Yapmış Olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 27,
+    "baslik": "deneyim",
+    "metin": "Üniversitelerde akademik deneyime sahip olmak ve bunu belgelendirmek (süre belirtilmemiştir).",
+    "kaynak": "Üniversitelerde Akademik Deneyime Sahip Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "deneyim",
+    "metin": "Üniversitelerdeki akademik deneyim, yüksek lisans eğitiminden sonra kazanılmış olmalıdır.",
+    "kaynak": "Belgelendirmek Kaydı ile Yüksek Lisans Eğitiminden Sonra Üniversitelerde Akademik Deneyime Sahip Olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 29,
+    "baslik": "ogrenim",
+    "metin": "İnsan Kaynakları Yönetimi veya İşletme lisans mezunu olmak.",
+    "kaynak": "İnsan Kaynakları Yönetimi veya İşletme Lisans Mezunu Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "İnsan Kaynakları Yönetimi",
+         "İşletme"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "baslik": "akademik",
+    "metin": "İnsan Kaynakları Yönetimi, Örgütsel Davranış veya Yönetim ve Organizasyon anabilim dallarından birinde hâlen tezli yüksek lisans yapıyor olmak.",
+    "kaynak": "İnsan Kaynakları Yönetimi, Örgütsel Davranış veya Yönetim ve Organizasyon Anabilim Dallarından Birinde Tezli Yüksek Lisans Yapıyor Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İnsan Kaynakları Yönetimi",
+         "Örgütsel Davranış",
+         "Yönetim ve Organizasyon"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "ogrenim",
+    "metin": "Çocuk Gelişimi Bölümü lisans mezunu olmak.",
+    "kaynak": "Çocuk Gelişimi Bölümü Lisans Mezunu Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Çocuk Gelişimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "baslik": "akademik",
+    "metin": "Çocuk Gelişimi Anabilim Dalında hâlen tezli yüksek lisans yapıyor olmak.",
+    "kaynak": "Çocuk Gelişimi Anabilim Dalında Tezli Yüksek Lisans Yapıyor Olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çocuk Gelişimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "baslik": "ozel",
+    "metin": "Bu alımdaki kadrolardan yalnızca birine başvurulabilir.",
+    "kaynak": "Adaylar ilanda belirtilen kadrolardan sadece birine başvuruda bulunabilir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 34,
+    "baslik": "ogrenim",
+    "metin": "Diplomasını yurt dışından alanların diploma denkliği Yükseköğretim Kurulu Başkanlığınca kabul edilmiş olmalıdır.",
+    "kaynak": "yurt dışından alınmış diplomalar için, Yükseköğretim Kurulu Başkanlığınca denkliğinin kabul edildiğini gösteren belge eklenmelidir.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     9,
+     10,
+     11,
+     12,
+     33,
+     34
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     6,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     33,
+     34
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     6,
+     7,
+     20,
+     21,
+     22,
+     23,
+     33,
+     34
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     24,
+     25,
+     26,
+     27,
+     28,
+     33,
+     34
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     7,
+     8,
+     29,
+     30,
+     33,
+     34
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     7,
+     8,
+     31,
+     32,
+     33,
+     34
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede bölüm bilgisi yoktu; bölümler belgeden yazıldı. Kadro sayısı ve unvanlar belgeyle uyumlu. Genel şartlardaki en az 85 yabancı dil puanı, yabancı dille ilgili kadrolar içindir; tabloda 1 ve 2 no.lu öğretim görevlisi kadroları 'Muaf', diğerleri 50 olduğundan uygulanmadı. ALES puan türü her kadro için açıkça yazılmamış; üç tür de kabul edilip ayrıca kontrol şartı yazıldı. Meslek yüksekokullarının YÖK'çe belirlenen bazı uzmanlık alanlarındaki ALES muafiyetinin Akseki MYO kadrolarına uygulanıp uygulanmadığı belirtilmemiş. Eczacılık ve veteriner hekimlikte uzmanlık da ALES'ten muaftır, ölçü listesinde karşılığı yok. Askerlik yalnızca istenen belgelerde geçiyor (terhis, tecilli veya muaf); ayrı şart yazılmadı. '4 dönem' ders verme süresi güne çevrilmedi, kontrol şartı yapıldı. 3 no.lu öğretim görevlisi kadrosunda lisans bölümü belirtilmemiş; deneyim cümlesindeki 've' bağlacının kapsamı tam açık değil. 4 no.lu kadroda yüksek lisans için yalnızca 'alanında' denmiş."
+ }
+}
