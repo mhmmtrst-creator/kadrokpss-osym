@@ -1,0 +1,648 @@
+{
+ "imza": "690faec0e82d679a",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T08:17:48Z",
+ "maliyet": 0.115,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Lisans eğitimini Mekatronik Mühendisliği alanında yapmış olmak.",
+    "kaynak": "Lisans eğitimini Mekatronik Mühendisliği alanında yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Mekatronik Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "Mekatronik Mühendisliği alanında tezli yüksek lisans öğrencisi olmak.",
+    "kaynak": "Yüksek lisans eğitimini Mekatronik Mühendisliği alanında yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Mekatronik Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "Veteriner Fakültesi mezunu olmak.",
+    "kaynak": "Veteriner Fakültesi mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Veteriner Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "akademik",
+    "metin": "Dölerme ve Suni Tohumlama alanında doktora öğrencisi olmak.",
+    "kaynak": "Doktora eğitimini Dölerme ve Suni Tohumlama alanında yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Dölerme ve Suni Tohumlama"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ogrenim",
+    "metin": "Lisans eğitimini Gıda Mühendisliği alanında yapmış olmak.",
+    "kaynak": "Lisans ve yüksek lisans eğitimini Gıda Mühendisliği alanında yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Gıda Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "Gıda Mühendisliği alanında tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Lisans ve yüksek lisans eğitimini Gıda Mühendisliği alanında yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Gıda Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Konya coğrafi işaretli gıdalar, citrus ürünleri kullanılarak üretilen tahin helvası ve biyoaktif bileşenlerin insan sağlığı üzerine etkileri konularında çalışmaları olmak.",
+    "kaynak": "Konya coğrafi işaretli gıdalar, citrus ürünleri kullanılarak üretilen tahin helvası ve biyoaktif bileşenlerin insan sağlığı üzerine etkileri konularında çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "Diş hekimliğinde uzmanlık eğitimini tamamlamış olmak.",
+    "kaynak": "Uzmanlık eğitimini",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "Uzmanlık eğitimini Çocuk Diş Hekimliği (Pedodonti) alanında yapmış olmak.",
+    "kaynak": "Uzmanlık eğitimini Çocuk Diş Hekimliği (Pedodonti) alanında yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Dental kaygı ve ağrı yönetimi konularında çalışmaları olmak.",
+    "kaynak": "Dental kaygı ve ağrı yönetimi konularında çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "Uzmanlık eğitimini Periodontoloji alanında yapmış olmak.",
+    "kaynak": "Uzmanlık eğitimini Periodontoloji alanında yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Sistemik hastalıkların oral floraya etkisi üzerine çalışması olmak.",
+    "kaynak": "Sistemik hastalıkların oral floraya etkisi üzerine çalışması olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlık eğitimini tamamlamış olmak.",
+    "kaynak": "Uzmanlık eğitimini",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "akademik",
+    "metin": "Uzmanlık eğitimini Anesteziyoloji ve Reanimasyon alanında yapmış olmak.",
+    "kaynak": "Uzmanlık eğitimini Anesteziyoloji ve Reanimasyon alanında yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ozel",
+    "metin": "Abdominal laparoskopik cerrahide kompliyans indeks ve postoperatif ağrı üzerine çalışması olmak.",
+    "kaynak": "Abdominal laparoskopik cerrahide kompliyans indeks ve postoperatif ağrı üzerine çalışması olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "Palyatif bakım ve postoperatif ajitasyon konularında çalışmaları olmak.",
+    "kaynak": "Palyatif bakım ve postoperatif ajitasyon konularında çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "akademik",
+    "metin": "Uzmanlık eğitimini Kadın Hastalıkları ve Doğum alanında yapmış olmak.",
+    "kaynak": "Uzmanlık eğitimini Kadın Hastalıkları ve Doğum alanında yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "ozel",
+    "metin": "Gebelerde steroid kullanımının fetal pulmoner arter üzerine etkisi konusunda çalışması olmak.",
+    "kaynak": "Gebelerde steroid kullanımının fetal pulmoner arter üzerine etkisi konusunda çalışması olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "akademik",
+    "metin": "Uzmanlık eğitimini Kulak Burun Boğaz Hastalıkları alanında yapmış olmak.",
+    "kaynak": "Uzmanlık eğitimini Kulak Burun Boğaz Hastalıkları alanında yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "ozel",
+    "metin": "Deneysel nazal septum perforasyonu konusunda çalışmaları olmak.",
+    "kaynak": "Deneysel nazal septum perforasyonunu konusunda çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 21,
+    "baslik": "ozel",
+    "metin": "Nazal septum perforasyonu konusunda çalışmaları olmak.",
+    "kaynak": "Nazal septum perforasyonunu konusunda çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 22,
+    "baslik": "akademik",
+    "metin": "Uzmanlık eğitimini Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları alanında yapmış olmak.",
+    "kaynak": "Uzmanlık eğitimini Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları alanında yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 23,
+    "baslik": "ozel",
+    "metin": "Bipolar bozuklukta ağ metaanalizi konusunda çalışması olmak.",
+    "kaynak": "Bipolar bozuklukta ağ metaanalizi konusunda çalışması olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 24,
+    "baslik": "ozel",
+    "metin": "Dikkat eksikliği hiperaktivite bozukluğu ve riskli siber davranışlar konusunda çalışması olmak.",
+    "kaynak": "Dikkat eksikliği hiperaktivite bozukluğu ve riskli siber davranışlar konusunda çalışması olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 25,
+    "baslik": "akademik",
+    "metin": "Uzmanlık eğitimini Tıbbi Onkoloji alanında yapmış olmak.",
+    "kaynak": "Uzmanlık eğitimini Tıbbi Onkoloji alanında yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 26,
+    "baslik": "ozel",
+    "metin": "Renal hücreli karsinomda ve akciğer kanserinde immunoterapi ile proton pompa inhibitörü kullanımının sağkalım üzerine etkisi konusunda çalışması olmak.",
+    "kaynak": "Renal hücreli karsinomda ve akciğer kanserinde immunoterapi ile proton pompa inhibitörün kullanımının sağkalımı üzerine etkisi konusunda çalışması olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 27,
+    "baslik": "akademik",
+    "metin": "Uzmanlık eğitimini Nöroloji alanında yapmış olmak.",
+    "kaynak": "Uzmanlık eğitimini Nöroloji alanında yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 28,
+    "baslik": "ozel",
+    "metin": "Radyasyon onkolojisi alanında görüntü kılavuzlu jinekolojik brakiterapide adaptif planlama ve dozimetrik değerlendirme konularında çalışmaları olmak.",
+    "kaynak": "Radyasyon onkolojisi alanında görüntü kılavuzlu jinekolojik brakiterapide adaptif planlama ve dozimetrik değerlendirme konularında çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 29,
+    "baslik": "akademik",
+    "metin": "Doktora eğitimini tamamlamış olmak.",
+    "kaynak": "Doktora eğitiminden sonra 3. basamak sağlık kuruluşunda en az 3 yıl tecrübe sahibi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "baslik": "deneyim",
+    "metin": "Sağlık kuruluşunda en az 3 yıl tecrübe sahibi olmak.",
+    "kaynak": "3. basamak sağlık kuruluşunda en az 3 yıl tecrübe sahibi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "3. basamak sağlık kuruluşunda tecrübe"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "saglik"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "deneyim",
+    "metin": "En az 3 yıllık tecrübenin doktora eğitiminden sonra ve 3. basamak sağlık kuruluşunda kazanılmış olması.",
+    "kaynak": "Doktora eğitiminden sonra 3. basamak sağlık kuruluşunda en az 3 yıl tecrübe sahibi olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 32,
+    "baslik": "akademik",
+    "metin": "Uzmanlık eğitimini Ruh Sağlığı ve Hastalıkları alanında yapmış olmak.",
+    "kaynak": "Uzmanlık eğitimini Ruh Sağlığı ve Hastalıkları alanında yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 33,
+    "baslik": "ozel",
+    "metin": "Erişkin dikkat eksikliği hiperaktivite bozukluğu ve nöromodülasyon konularında çalışmaları olmak.",
+    "kaynak": "Erişkin dikkat eksikliği hiperaktivite bozukluğu ve nöromodülasyon konularında çalışmaları olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     3,
+     4
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     8,
+     11,
+     12
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     13,
+     14,
+     16
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     13,
+     17,
+     18
+    ]
+   },
+   {
+    "no": 8,
+    "sartlar": [
+     13,
+     19,
+     20
+    ]
+   },
+   {
+    "no": 9,
+    "sartlar": [
+     13,
+     19,
+     21
+    ]
+   },
+   {
+    "no": 10,
+    "sartlar": [
+     13,
+     22,
+     23
+    ]
+   },
+   {
+    "no": 11,
+    "sartlar": [
+     13,
+     22,
+     24
+    ]
+   },
+   {
+    "no": 12,
+    "sartlar": [
+     13,
+     25,
+     26
+    ]
+   },
+   {
+    "no": 13,
+    "sartlar": [
+     13,
+     27
+    ]
+   },
+   {
+    "no": 14,
+    "sartlar": [
+     28,
+     29,
+     30,
+     31
+    ]
+   },
+   {
+    "no": 15,
+    "sartlar": [
+     13,
+     32,
+     33
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Belge yalnızca kadro tablosundan oluşuyor; genel şartlar, ALES, yabancı dil puanı ve başvuru tarihleri belgede yok, bu yüzden kural yazılmadı. Bu şartlar ilanın ana metninde aranmalı. Uzmanlık alanını taşıyan bir ölçü olmadığından uzmanlık derecesi karşılaştırılıyor, alanı kontrol olarak yazıldı. 261215 için lisans veya doktora alanı belirtilmemiş; doktora şartı tecrübe cümlesinden çıkarıldı, tıpta uzmanlığın doktora yerine sayılıp sayılmayacağı belirsiz. 261201 ve 261203'te belge yalnız 'yüksek lisans' diyor; tezli olması yönetmelik gereği yazıldı. Kadro listesi belgeyle uyumlu; listede bölüm (mezuniyet) bilgisi yoktu, belgeden yazıldı."
+ }
+}
