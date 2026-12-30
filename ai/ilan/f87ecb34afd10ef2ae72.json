@@ -1,0 +1,128 @@
+{
+ "schema": 2,
+ "id": "f87ecb34afd10ef2ae72",
+ "institution": "RECEP TAYYİP ERDOĞAN ÜNİVERSİTESİ",
+ "title": "3 ÖĞRETİM ELEMANI ALACAK",
+ "range": "31 Aralık - 14 Ocak",
+ "read_at": "2026-12-30T22:19:20Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": 3,
+  "academic": true,
+  "kpss_year": null,
+  "apply_start": "2026-12-31",
+  "apply_end": "2027-01-14",
+  "apply_end_hour": null,
+  "positions": [],
+  "general_conditions": [],
+  "notes": "Akademik kadro ilanı: satırlar \"akademik\" alanında."
+ },
+ "reading": 3,
+ "akademik": {
+  "declared_total": 3,
+  "apply_start": "2026-12-31",
+  "apply_end": "2027-01-14",
+  "apply_end_hour": "",
+  "pre_eval_date": "2027-01-22",
+  "exam_date": "2027-01-26",
+  "result_date": "2027-02-02",
+  "apply_method": "https://basvuru.erdogan.edu.tr adresinden çevrim içi (elektronik ortamda)",
+  "apply_where": "basvuru.erdogan.edu.tr",
+  "general_conditions": [
+   "657 sayılı Kanunun 48. maddesinde belirtilen şartları taşımak.",
+   "ALES muafiyetinden yararlanmayı talep edenlerin ALES puanı ön değerlendirme ve nihai değerlendirme aşamalarında 70 kabul edilir.",
+   "Yabancı ülkelerden alınan diplomaların denkliğinin onaylanmış olması gerekir."
+  ],
+  "application_rules": [
+   "Başvurular yalnızca çevrim içi basvuru.erdogan.edu.tr adresinden yapılır; şahsen veya posta ile yapılan başvurular geçerli kabul edilmez.",
+   "İstenen belgelerin barkodlu, noter onaylı veya resmi kurumlarca onaylanmış mühürlü örneklerinin sisteme yüklenmesi gerekir."
+  ],
+  "rows": [
+   {
+    "no": "2026/9",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "ÖĞRETİM GÖREVLİSİ (Uygulamalı Birim)",
+    "faculty": "REKTÖRLÜK",
+    "department": "",
+    "division": "",
+    "count": 1,
+    "grade": "1",
+    "conditions": "Dış İlişkiler Biriminde görevlendirilmek üzere; Hukuk Fakültesi lisans mezunu olup Kamu Hukuku alanında tezli yüksek lisans yapmış olmak. Lisans mezuniyeti sonrası yükseköğretim kurumlarında en az iki yıl deneyime sahip olmak.",
+    "fields": [
+     "Hukuk Fakültesi",
+     "Kamu Hukuku"
+    ],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
+    "ales_types": [
+     "ESIT_AGIRLIK"
+    ],
+    "ales_min": 70,
+    "language_min": 85,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": ""
+   },
+   {
+    "no": "2026/10",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "ÖĞRETİM GÖREVLİSİ (Ders Verecek)",
+    "faculty": "SAĞLIK HİZMETLERİ MESLEK YÜKSEKOKULU",
+    "department": "SAĞLIK BAKIM HİZMETLERİ BÖLÜMÜ",
+    "division": "YAŞLI BAKIMI PR.",
+    "count": 1,
+    "grade": "1",
+    "conditions": "Hemşirelik bölümü lisans mezunu olup hemşirelik alanında tezli yüksek lisans yapmış olmak. Lisans mezuniyeti sonrası en az iki yıl hemşirelik deneyimine sahip olmak.",
+    "fields": [
+     "Hemşirelik"
+    ],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 0,
+    "foreign_language_post": false,
+    "vocational": true,
+    "age_limit": 0,
+    "age_rule": ""
+   },
+   {
+    "no": "2026/11",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "ÖĞRETİM GÖREVLİSİ (Ders Verecek)",
+    "faculty": "TEKNİK BİLİMLER MESLEK YÜKSEKOKULU",
+    "department": "ELEKTRONİK VE OTOMASYON",
+    "division": "ELEKTRONİK TEKNOLOJİSİ PR.",
+    "count": 1,
+    "grade": "1",
+    "conditions": "Elektrik-Elektronik Mühendisliği, Elektronik Mühendisliği veya Elektronik Öğretmenliği lisans programlarının birinden mezun olup bu alanların birinde tezli yüksek lisans yapmış olmak.",
+    "fields": [
+     "Elektrik-Elektronik Mühendisliği",
+     "Elektronik Mühendisliği",
+     "Elektronik Öğretmenliği"
+    ],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 0,
+    "foreign_language_post": false,
+    "vocational": true,
+    "age_limit": 0,
+    "age_rule": ""
+   }
+  ],
+  "notes": "Son başvuru günü için kapanış saati belgede yazmıyor, boş bırakıldı. Yabancı dil puanı 2026/9 için 85; 2026/10 ve 2026/11 için MUAF yazıyor, bu yüzden language_min 0 verildi. Başvuru, ilanın Resmî Gazete'de yayımlandığı tarihten itibaren 15 gün içinde yapılacak; tablodaki tarihler esas alındı.",
+  "surum": 1,
+  "talimat": 2,
+  "read_at": "2026-12-30T22:19:20Z",
+  "model": "claude-sonnet-5-5",
+  "uyarilar": []
+ },
+ "akademik_yalniz": true
+}
