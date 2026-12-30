@@ -109,6 +109,7 @@ def why_not(rec: dict | None, lid: str, s: dict) -> str:
 
 def submit(client, listings: list, metas: dict, s: dict, dry: bool = False) -> list:
     todo = [l for l in listings if not why_not(okuyucu.stored(l["id"]), l["id"], s)]
+    todo.sort(key=lambda l: bool(okuyucu.stored(l["id"])["result"].get("academic")))      # memur ilanları önce: akademik ilanların çok olduğu günde beklemesinler
     if dry or not todo:
         return [l["id"] for l in todo]
     month = okuyucu.month()

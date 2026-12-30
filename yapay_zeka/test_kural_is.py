@@ -104,6 +104,18 @@ class Job(unittest.TestCase):
         self.assertFalse(kural_is.step(c, self.listings, {}))
         self.assertEqual((1, again), (len(c.sent), self.file.read_bytes()))
 
+    def test_memur_listings_go_first(self):
+        """Akademik ilanların çok olduğu günde memur ilanları kural sırasında arkada kalmaz (30 Aralık 2026: 24 ilanın 18., 20. ve 23.'süydüler)."""
+        ids = [c * 20 for c in "abc"]
+        for lid, academic in zip(ids, (True, True, False)):
+            rec = reading(id=lid)
+            rec["result"]["academic"] = academic
+            (okuyucu.RESULTS / f"{lid}.json").write_text(json.dumps(rec, ensure_ascii=False), encoding="utf-8")
+        c = Client(json.dumps(raw()))
+        with mock.patch.object(kural_is, "PER_RUN", 2):
+            kural_is.step(c, [dict(self.listings[0], id=i) for i in ids], {})
+        self.assertEqual([ids[2], ids[0]], [r["custom_id"] for r in c.sent[0]])
+
     def test_a_new_listing_waits_a_little_for_its_rules(self):
         """Yeni ilan kurallarıyla birlikte yayınlanır; toplu iş uzarsa kuralsız çıkar, sonraki çalıştırma beklemeden toplar."""
         self.assertTrue(kural_is.step(Client(json.dumps(raw()), slow=3), self.listings, {}))
