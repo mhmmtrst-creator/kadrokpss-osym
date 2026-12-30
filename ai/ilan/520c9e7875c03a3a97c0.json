@@ -4,7 +4,7 @@
  "institution": "MUŞ ALPARSLAN ÜNİVERSİTESİ",
  "title": "DÜZELTME İLANI",
  "range": "29 Aralık - 12 Ocak",
- "read_at": "2026-12-30T10:09:31Z",
+ "read_at": "2026-12-30T10:39:30Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -104,7 +104,13 @@
     "foreign_language_post": false,
     "vocational": true,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     3,
+     0,
+     1,
+     2
+    ]
    },
    {
     "no": "5",
@@ -128,14 +134,107 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     6,
+     4,
+     5
+    ]
    }
   ],
   "notes": "Düzeltme ilanıdır; yalnızca iki kadronun özel şartları düzeltilmiştir. Başvuru tarihleri, genel şartlar ve toplam kadro sayısı bu belgede yoktur. Asıl ilan 29.12.2026 tarih ve 33475 sayılı Resmi Gazete'de yayımlanmıştır. Kadro derecesi ve adedi sütunları satırlarda 1/1 ve 6/1 olarak okunmuştur. TÖMER satırında yabancılara Türkçe öğretimi nedeniyle yabancı dil alanı kabul edilmiştir; bu konuda tereddüt vardır.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-30T10:09:31Z",
+  "read_at": "2026-12-30T10:39:30Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "akademik",
+     "metin": "Doktor unvanını Hemşirelik alanında almış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Fiziksel engelli çocuk anneleri ve depremden etkilenen kadınlarda farkındalık temelli stres azaltma üzerine bilimsel çalışmaları bulunmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora, sanatta yeterlik veya uzmanlık",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "her": true
+       },
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 35",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Türkçe Eğitimi alanında tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Türkçe Eğitimi"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Türkçe Öğretmenliği lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Türkçe Öğretmenliği"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 5",
+     "sinif": "kontrol"
+    }
+   ]
+  }
  }
 }
