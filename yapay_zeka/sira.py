@@ -6,8 +6,9 @@ saatlerde Opus'a giden 17 paketin hepsi 8 dakikadan kısa sürdü: modellerin s�
 
 Kural: LATE dakikada bitmeyen paket iptal edilir, yanıtı gelmemiş ilanları AYNI FİYATTAKİ öteki modelin sırasına gönderilir. Ek ücret
 yoktur: modele gitmeden iptal edilen istek ücretsizdir, iptalden önce yanıtlananlar toplanır. Tıkanan sıra REST saat dinlenir; o arada
-açılan ilanlar hiç beklemeden öteki sıraya gider. Açık başka sıra kalmadıysa paket iptal edilmez, bulunduğu yerde bekler (her yer yavaşken
-oradan oraya taşınıp hiç okunmamasın). Doğrudan okutmak ilan başına yaklaşık 0,05 $ ek tutar; kullanıcı: "şimdilik kalsın".
+açılan ilanlar hiç beklemeden öteki sıraya gider, sonra yeni açılan ilan onu yeniden yoklar. Bekleyen paket ise ancak son bir günde
+tıkanmamış (ya da tıkandıktan sonra yanıt vermiş, flows) bir sıra varsa çekilir; yoksa bulunduğu yerde bekler: her yer yavaşken oradan
+oraya taşınan ilan hep sıranın sonuna döner, hiç okunmazdı. Doğrudan okutmak ilan başına yaklaşık 0,05 $ ek tutar; kullanıcı: "şimdilik kalsın".
 
 Taşınmak hiçbir ilana zarar vermez: yedek modelin okuyamadığı ilanın hakkı yanmaz, sonraki sıra dener (unable); sıradan dönen ilanın belgesi
 o an indirilemezse bir gün boyunca yeniden denenir (recent); hesabın hatası (kredi) yedek sıraları kapatmaz (send).
@@ -17,7 +18,7 @@ Okuyucu (okuyucu.py, akademik.py) ve kural işi (kural_is.py) aynı işlevleri k
   "okuyamadi"  {ilan: onu okuyamamış yedek modeller}
   pending[i]   "model" (hangi sırada; yoksa ilk sıra), "iptal" (iptalin istendiği an), "donen" (yeniden gönderilebilecek ilanlar),
                "geri" (gönderilirken ilan kaydında değişen işaretlerin eski hali), "birakilan" (iptali bitmeyen paketten alınan ilanlar),
-               "bekler" (ilanlarını okuyacak başka sıra yok: iptal edilmez)
+               "yol" (ilanlarını okuyamamış modeller varsa: gidebileceği öteki sıralar; boşsa iptal edilmez)
   listings[i]  "dondu" (tıkanan sıradan en son ne zaman döndüğü), "belge" (kaç ek belgeyle gönderildiği); okununca silinir
 ON = False: paketler eskisi gibi bitene kadar beklenir."""
 from __future__ import annotations
@@ -30,6 +31,7 @@ LATE = 10           # dakika. Aralık'ın normal günlerinde 152 paketin 151'i d
 REST = 6            # saat
 CANCEL_WAIT = 90    # saniye: iptal, denemede 15 saniyede bitti
 STEP = 10           # saniye: iptal beklenirken iki bakış arası
+DAY = 24 * 60       # dakika: tıkanma işareti bekleyen paketler için bu kadar geçerli; sıradan dönen ilanın indirilemeyen belgesi bu kadar denenir
 GIVE_UP = 20        # dakika: iptali bu sürede bitmeyen paketin ilanları yine de öteki sıraya gider (modele gitmiş en uzun yanıt bile bundan önce biter)
 UNSENT = ("canceled", "expired")    # modele hiç gitmemiş, ücreti olmayan istekler
 CLOSED = ("not_found_error", "permission_error")    # yedek model kalkmış ya da hesabımıza kapalı
@@ -100,8 +102,8 @@ def send(client, state: dict, queues, requests: list, fit, record, key=str) -> N
             if refused and jams(state) != before:
                 state["sira"] = before      # asıl sıra da almıyor: sorun sıralarda değil, hesapta (kredi bitti) ya da istekte
             raise
-        alone = all(m == model or m in unfit(state, key(i)) for i in ids for m in queues)
-        record({"batch": batch, "ids": ids, "sent": now(), "model": model, **({"bekler": True} if alone else {})})
+        ways = [m for m in queues if m != model and any(m not in unfit(state, key(i)) for i in ids)]
+        record({"batch": batch, "ids": ids, "sent": now(), "model": model, **({"yol": ways} if len(ways) < len(queues) - 1 else {})})
         left = [r for r in left if to[r["custom_id"]] != model]
 
 
@@ -127,9 +129,16 @@ def returned(state: dict, p: dict, lid: str, queues, kind: str = "canceled") -> 
         meta["dondu"] = now()
 
 
+def flows(state: dict, p: dict, queues) -> None:
+    """Paket kendiliğinden bitti ve yanıt getirdi: tıkandıktan sonra gönderildiyse sırası yeniden akıyordur, işareti kalkar."""
+    model = queue_of(p, queues)
+    if not p.get("iptal") and str(p.get("sent") or "") > str(jams(state).get(model) or "~"):
+        state["sira"] = {m: at for m, at in jams(state).items() if m != model}
+
+
 def recent(meta: dict) -> bool:
     """Tıkanan sıradan son bir günde dönmüş ilan: gönderilmişken geri alındı; belgesi o an indirilemezse hakkı yanmaz, yeniden denenir."""
-    return minutes(meta.get("dondu")) < 24 * 60
+    return minutes(meta.get("dondu")) < DAY
 
 
 def unable(state: dict, p: dict, lid: str, queues, key: str = "", kind: str = "") -> bool:
@@ -172,14 +181,16 @@ def cancel(client, p: dict) -> None:
     print(f"Paket {minutes(p.get('sent')):.0f} dakikadır bitmedi, iptal istendi: {len(p['ids'])} ilan ({p.get('model') or 'ilk sıra'})")
 
 
-def unblock(client, state: dict, queues, late: int, collect, save) -> None:
+def unblock(client, state: dict, queues, late: int, collect, save, may=lambda p: True) -> None:
     """late dakikadır bitmeyen paketleri, gidecek açık bir sıra varsa iptal eder ve iptalin bitmesini en çok CANCEL_WAIT saniye bekler.
     collect: biten paketlerin yanıtlarını toplayıp onları "pending"den çıkaran işlev (modele gitmemişleri returned ile bildirir); save:
-    durumu kaydeden işlev. İptali bitmeyen paketin ilanları yerinde kalır (iki kez ödenmesin); GIVE_UP dakika sonra yine de alınır."""
+    durumu kaydeden işlev. İptali bitmeyen paketin ilanları yerinde kalır (iki kez ödenmesin); GIVE_UP dakika sonra yine de alınır.
+    may(paket): ilanları şimdi yeniden gönderilebilir mi (ayın sınırı dolduysa hayır: iptal edilirse yeni aya kadar okunmazdı)."""
     def stuck(p: dict) -> bool:
-        if not p.get("ids") or p.get("bekler") and not p.get("iptal"):
-            return False
-        return bool(p.get("iptal")) or minutes(p.get("sent")) >= late and any(m != queue_of(p, queues) and not resting(state, m) for m in queues)
+        if not p.get("ids") or p.get("iptal"):
+            return bool(p.get("ids"))
+        ways = [m for m in p.get("yol", queues) if m != queue_of(p, queues)]
+        return minutes(p.get("sent")) >= late and may(p) and any(minutes(jams(state).get(m)) >= DAY for m in ways)
 
     late_ones = [p for p in state["pending"] if stuck(p)] if ON else []
     if not late_ones:

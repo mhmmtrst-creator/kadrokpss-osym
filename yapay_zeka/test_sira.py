@@ -539,12 +539,61 @@ class Harmless(Case):
                 self.answers(change)
                 waited = self.play([(l, 0)], 290)
                 p = okuyucu.load_state()["pending"][0]
-                self.assertEqual((MAIN, True, None), (p["model"], p.get("bekler"), p.get("iptal")))
+                self.assertEqual((MAIN, [], None), (p["model"], p.get("yol"), p.get("iptal")))
                 self.assertEqual("okunuyor", akademik.status(l, okuyucu.load_state()) if kind else okuyucu.ai_status(l, okuyucu.load_state()))
                 waited = self.play([(l, 0)], 330)
                 self.assertEqual([MAIN, SECOND, THIRD, MAIN], self.claude.sent(l["id"]))
                 self.assertTrue(waited)
                 self.untouched(l["id"])
+
+    def test_one_backup_cannot_read_it_and_the_others_are_shut(self):
+        """Okuyamamış model çıkış yolu sayılmaz: ilan tıkalı iki sıra arasında gidip gelmez."""
+        for title, _ in self.KINDS:
+            with self.subTest(title):
+                self.restart()
+                self.shut(MAIN, 0, 780)
+                self.shut(THIRD, 0, 780)
+                l = listing(ids(1)[0], title)
+
+                def change(model, a):
+                    if model == SECOND and a.result.type == "succeeded":
+                        a.result.message.stop_reason = "max_tokens"
+                self.answers(change)
+                waited = self.play([(l, 0)], 1000)
+                self.assertEqual([MAIN, SECOND, THIRD], self.claude.sent(l["id"]))
+                self.assertLess(waited[l["id"]], 800)
+                self.untouched(l["id"])
+
+    def test_every_queue_is_slow_for_hours(self):
+        """Her sıra 7 saatte yanıtlıyor: dinlenme süresi (REST) biten sıra, bekleyen paketi yerinden oynatmaz."""
+        real = self.claude.start
+        self.claude.start = lambda model, lid: real(model, lid) + 7 * 3600      # yanıt değil sıra uzun: iptal edilen sona döner
+        l = listing(ids(1)[0])
+        waited = self.play([(l, 0)], 1000)
+        self.assertEqual([MAIN, SECOND, THIRD], self.claude.sent(l["id"]))
+        self.assertLess(waited[l["id"]], 8 * 60)
+
+    def test_a_queue_that_answers_again_is_open_again(self):
+        self.shut(MAIN, 0, 60)
+        a, b, c = (listing(i) for i in ids(3))
+        self.play([(a, 0), (b, 400)], 420)
+        self.assertEqual(([MAIN, SECOND], [MAIN], {}), (self.claude.sent(a["id"]), self.claude.sent(b["id"]), okuyucu.load_state()["sira"]))
+        self.shut(MAIN, 420, 900)
+        self.shut(SECOND, 420, 900)
+        self.play([(a, 0), (b, 0), (c, 420)], 460)
+        self.assertEqual([MAIN, SECOND, THIRD], self.claude.sent(c["id"]))
+
+    def test_nothing_is_cancelled_when_the_months_limit_is_full(self):
+        self.shut(MAIN, 0, 300)
+        l = listing(ids(1)[0])
+        self.clock.off = self.t0 + 60
+        self.one_run([l])
+        s = okuyucu.load_state()
+        s["spent"][okuyucu.month()] = okuyucu.MONTHLY_LIMIT_USD
+        okuyucu.save_state(s)
+        self.play([(l, 0)], 330)
+        self.assertEqual(([], [MAIN]), (self.claude.cancels, self.claude.sent(l["id"])))
+        self.assertTrue(okuyucu.stored(l["id"]))
 
     def test_the_main_models_own_failures_still_count(self):
         def change(model, a):

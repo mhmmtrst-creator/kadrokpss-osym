@@ -117,12 +117,22 @@ class Job(unittest.TestCase):
         with mock.patch.object(kural_is, "collect", lambda *_: 0), mock.patch.object(kural_is, "WAIT", 0):
             kural_is.step(c, self.listings, {})
         s = kural_is.load_state()
-        self.assertEqual(("claude-opus-5-6", True), (s["pending"][0]["model"], s["pending"][0]["bekler"]))
+        self.assertEqual(("claude-opus-5-6", []), (s["pending"][0]["model"], s["pending"][0]["yol"]))
         s["pending"][0]["sent"] = "2026-12-20T00:00:00Z"
         kural_is.save_state(s)
         self.assertTrue(kural_is.step(c, self.listings, {}))
         s = kural_is.load_state()
         self.assertEqual((1, [], {}, {}), (len(c.sent), s["pending"], s["attempts"], s["okuyamadi"]))
+
+    def test_a_packet_that_could_not_be_sent_again_stays_where_it_is(self):
+        """Ayın sınırı paket beklerken dolduysa iptal edilen ilan yeni aya kadar kuralsız kalırdı."""
+        (okuyucu.RESULTS / f"{LID}.json").write_text(json.dumps(reading(okuyucu_read_at="2026-12-20T00:00:00Z"), ensure_ascii=False), encoding="utf-8")
+        academic = reading(okuyucu_read_at="2026-12-20T00:00:00Z")
+        academic["result"]["academic"] = True
+        p = {"ids": [LID]}
+        for rec, spent, may in ((reading(), 0, True), (reading(), 39, True), (reading(), 40, False), (academic, 35, True), (academic, 39, False)):
+            (okuyucu.RESULTS / f"{LID}.json").write_text(json.dumps(rec, ensure_ascii=False), encoding="utf-8")
+            self.assertEqual(may, kural_is.affordable(p, {"spent": {okuyucu.month(): spent}}), spent)
 
     def test_a_stuck_packet_moves_to_the_other_model(self):
         """Opus'un sırası tıkanırsa (30 Aralık 2026'da Sonnet'inki tıkandı) kural paketi sonraki çalıştırmada aynı fiyattaki öteki modele geçer."""

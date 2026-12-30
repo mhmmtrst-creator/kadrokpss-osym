@@ -1465,6 +1465,8 @@ def collect(client, state: dict, quiet: bool = False) -> None:
                 sira.undo(state, p, lid)  # bağlantılı belgeleriyle yeniden gönderilebilsin
             elif not sira.unable(state, p, lid, QUEUES):
                 state["attempts"][lid] = state["attempts"].get(lid, 0) + 1
+        if answered:
+            sira.flows(state, p, QUEUES)
         if answered or (failed and not err):
             health(state, True)
         elif err or not p.get("iptal"):  # sırası tıkandığı için iptal ettiğimiz paket başarısızlık değildir: ilanları öteki sıraya gider
@@ -1868,7 +1870,8 @@ def rule_pass(client, state: dict, listings: list) -> bool:
 
 def unblock(client, state: dict) -> None:
     """Sırada takılmış paketleri iptal ettirir (sira.py); dönen ilanları submit öteki sıraya gönderir."""
-    sira.unblock(client, state, QUEUES, sira.LATE, lambda: collect(client, state, quiet=True), lambda: save_state(state))
+    sira.unblock(client, state, QUEUES, sira.LATE, lambda: collect(client, state, quiet=True), lambda: save_state(state),
+                 lambda p: state["spent"].get(month(), 0.0) < MONTHLY_LIMIT_USD)
 
 
 def run(client, state: dict, listings: list, wait_minutes: int, portal: bool = True) -> None:

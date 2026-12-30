@@ -117,6 +117,11 @@ def waits(rec: dict, s: dict) -> bool:
     return bool(rec["result"].get("academic")) and s["spent"].get(okuyucu.month(), 0.0) >= MONTHLY_LIMIT_USD - RESERVE_USD
 
 
+def affordable(p: dict, s: dict) -> bool:
+    """Paketin ilanları iptal edilirse bu ay yeniden gönderilebilir mi (sınır, waits)."""
+    return s["spent"].get(okuyucu.month(), 0.0) < MONTHLY_LIMIT_USD and not any(waits(rec, s) for lid in p["ids"] if (rec := okuyucu.stored(lid)))
+
+
 def submit(client, listings: list, metas: dict, s: dict, dry: bool = False) -> list:
     due = [l for l in listings if not why_not(okuyucu.stored(l["id"]), l["id"], s)]
     todo = [l for l in due if not waits(okuyucu.stored(l["id"]), s)]
@@ -161,8 +166,10 @@ def collect(client, s: dict) -> int:
     for p in list(s["pending"]):
         if client.messages.batches.retrieve(p["batch"]).processing_status != "ended":
             continue
+        any_answer = False
         for r in client.messages.batches.results(p["batch"]):
             lid = r.custom_id
+            any_answer |= r.result.type == "succeeded"
             if lid in p.setdefault("toplanan", []):
                 continue
             p["toplanan"].append(lid)
@@ -195,6 +202,8 @@ def collect(client, s: dict) -> int:
                         {"imza": p["imza"].get(lid), "model": msg.model, "okundu": okuyucu.now_iso(), "maliyet": round(paid, 4), "yanit": raw}, ensure_ascii=False, indent=1))
                     got += 1
             save_state(s)
+        if any_answer:
+            sira.flows(s, p, QUEUES)
         s["pending"].remove(p)
         save_state(s)
     return got
@@ -310,7 +319,7 @@ def step(client, listings: list, metas: dict) -> bool:
         s, sent = load_state(), []
         try:
             collect(client, s)
-            sira.unblock(client, s, QUEUES, LATE, lambda: collect(client, s), lambda: save_state(s))
+            sira.unblock(client, s, QUEUES, LATE, lambda: collect(client, s), lambda: save_state(s), lambda p: affordable(p, s))
             sent, until = submit(client, listings, metas, s), time.time() + WAIT
             while sent and any(p["ids"] for p in s["pending"]) and time.time() < until:
                 time.sleep(POLL)
