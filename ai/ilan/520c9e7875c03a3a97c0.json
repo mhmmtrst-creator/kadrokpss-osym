@@ -4,7 +4,7 @@
  "institution": "MUŞ ALPARSLAN ÜNİVERSİTESİ",
  "title": "DÜZELTME İLANI",
  "range": "29 Aralık - 12 Ocak",
- "read_at": "2026-12-30T07:16:57Z",
+ "read_at": "2026-12-30T10:09:31Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -62,61 +62,80 @@
      "Türkçe Öğretmenliği Lisans mezunu olmak.",
      "Türkçe Eğitimi alanında tezli yüksek lisans yapmış olmak."
     ],
-    "experience": null,
-    "kural": [
-     0,
-     1
-    ]
+    "experience": null
    }
   ],
   "general_conditions": [],
-  "notes": "Bu ilan, 29.12.2026 tarih ve 33475 sayılı Resmi Gazete'de yayımlanan öğretim elemanı alımı ilanının özel şartlarına ait bir düzeltme ilanıdır; yalnızca iki kadro satırı içerir. Kadro dereceleri: sıra 35 için 1, sıra 5 için 6. Başvuru tarihleri ve genel şartlar bu düzeltme ilanında yer almamaktadır.",
-  "kurallar": {
-   "surum": 1,
-   "sartlar": [
-    {
-     "baslik": "akademik",
-     "metin": "Türkçe Eğitimi alanında tezli yüksek lisans yapmış olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "akademik_derece",
-        "degerler": [
-         "TEZLI_YUKSEK_LISANS"
-        ]
-       },
-       {
-        "alan": "akademik_alan",
-        "degerler": [
-         "Türkçe Eğitimi"
-        ],
-        "ek": "YUKSEK_LISANS"
-       }
-      ]
-     ]
-    },
-    {
-     "baslik": "ogrenim",
-     "metin": "Türkçe Öğretmenliği lisans mezunu olmak.",
-     "sinif": "karsilastir",
-     "yollar": [
-      [
-       {
-        "alan": "egitim",
-        "degerler": [
-         "LISANS"
-        ],
-        "bolum": [
-         "Türkçe Öğretmenliği"
-        ]
-       }
-      ]
-     ]
-    }
-   ]
-  }
+  "notes": "Bu ilan, 29.12.2026 tarih ve 33475 sayılı Resmi Gazete'de yayımlanan öğretim elemanı alımı ilanının özel şartlarına ait bir düzeltme ilanıdır; yalnızca iki kadro satırı içerir. Kadro dereceleri: sıra 35 için 1, sıra 5 için 6. Başvuru tarihleri ve genel şartlar bu düzeltme ilanında yer almamaktadır."
  },
  "reading": 3,
- "okuyucu_read_at": "2026-12-30T06:35:32Z"
+ "okuyucu_read_at": "2026-12-30T06:35:32Z",
+ "akademik": {
+  "declared_total": 0,
+  "apply_start": "",
+  "apply_end": "",
+  "apply_end_hour": "",
+  "pre_eval_date": "",
+  "exam_date": "",
+  "result_date": "",
+  "apply_method": "",
+  "apply_where": "",
+  "general_conditions": [],
+  "application_rules": [],
+  "rows": [
+   {
+    "no": "35",
+    "rank": "DR_OGR_UYESI",
+    "rank_text": "Dr. Öğr. Üyesi",
+    "faculty": "Varto Gıyasettin Bingöl Meslek Yüksekokulu",
+    "department": "Tıbbi Hizmetler ve Teknikler",
+    "division": "İlk ve Acil Yardım",
+    "count": 1,
+    "grade": "1",
+    "conditions": "Doktor unvanını Hemşirelik alanında almış olmak. Fiziksel engelli çocuk anneleri ve depremden etkilenen kadınlarda farkındalık temelli stres azaltma üzerine bilimsel çalışmaları bulunmak.",
+    "fields": [
+     "Hemşirelik"
+    ],
+    "degree": "DOKTORA",
+    "study": [],
+    "ales_types": [],
+    "ales_min": 0,
+    "language_min": 0,
+    "foreign_language_post": false,
+    "vocational": true,
+    "age_limit": 0,
+    "age_rule": ""
+   },
+   {
+    "no": "5",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "Öğr. Gör. (Ders Verecek)",
+    "faculty": "Rektörlük (Türkçe ve Yabancı Dil Öğretimi Uygulama ve Araştırma Merkezi) TÖMER",
+    "department": "",
+    "division": "",
+    "count": 1,
+    "grade": "6",
+    "conditions": "Türkçe Öğretmenliği Lisans mezunu olmak. Türkçe Eğitimi alanında tezli yüksek lisans yapmış olmak.",
+    "fields": [
+     "Türkçe Öğretmenliği",
+     "Türkçe Eğitimi"
+    ],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
+    "ales_types": [],
+    "ales_min": 0,
+    "language_min": 0,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": ""
+   }
+  ],
+  "notes": "Düzeltme ilanıdır; yalnızca iki kadronun özel şartları düzeltilmiştir. Başvuru tarihleri, genel şartlar ve toplam kadro sayısı bu belgede yoktur. Asıl ilan 29.12.2026 tarih ve 33475 sayılı Resmi Gazete'de yayımlanmıştır. Kadro derecesi ve adedi sütunları satırlarda 1/1 ve 6/1 olarak okunmuştur. TÖMER satırında yabancılara Türkçe öğretimi nedeniyle yabancı dil alanı kabul edilmiştir; bu konuda tereddüt vardır.",
+  "surum": 1,
+  "talimat": 2,
+  "read_at": "2026-12-30T10:09:31Z",
+  "model": "claude-sonnet-5-5",
+  "uyarilar": []
+ }
 }

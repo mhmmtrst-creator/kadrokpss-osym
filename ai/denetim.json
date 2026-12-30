@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-29T21:14:38Z",
+ "checked_at": "2026-12-30T10:10:10Z",
  "schema": 1,
  "unresolved": [
   {
@@ -100,13 +100,33 @@
   {
    "first_seen": "2026-12-28T07:03:47Z",
    "flags": [
-    "\"İKİNCİ KAPTAN\" kadrosunda ilandaki 1 ad telefonun sözlüğünde yok (Güverte Mühendisliği): güvenli geri dönüş yok (geri dönüş kapalı (sozluk.GERI_DONUS)), okuma olduğu gibi bırakıldı: adı listede tutmayan bölümün mezunu \"Uygun Değil\" görebilir. Elle düzeltin ya da yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin.",
-    "\"İKİNCİ MÜHENDİS\" kadrosunda ilandaki 1 ad telefonun sözlüğünde yok (Gemi İnşaat Mühendisliği): güvenli geri dönüş yok (geri dönüş kapalı (sozluk.GERI_DONUS)), okuma olduğu gibi bırakıldı: adı listede tutmayan bölümün mezunu \"Uygun Değil\" görebilir. Elle düzeltin ya da yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin."
+    "\"İKİNCİ KAPTAN\" kadrosunda ilandaki 1 ad telefonun sözlüğünde yok (Güverte Mühendisliği): güvenli geri dönüş yok (geri dönüş kapalı (sozluk.GERI_DONUS)), okuma olduğu gibi bırakıldı: adı listede tutmayan bölümün mezunu \"Uygun Değil\" görebilir. Elle düzeltin ya da yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin."
    ],
    "id": "f1643606f25a9830951e",
    "institution": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
    "title": "48 SüREKLİ İŞÇİ ALACAK",
    "why": "sözlük: ilandaki bölüm ya da alan adı telefonun sözlüğünde yok, satır \"Kısmen – kontrol edin\" biçiminde yayımlandı; yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin (karşılık, olduğu gibi ya da belirsiz)"
+  },
+  {
+   "first_seen": "2026-12-30T10:10:10Z",
+   "flags": [
+    "\"SINAİ MÜLKİYET UZMAN YARDIMCISI (1. GRUP)\" kadrosunda ilandaki 1 ad telefonun sözlüğünde yok (Bilgisayar Sistemleri Mühendisliği): güvenli geri dönüş yok (geri dönüş kapalı (sozluk.GERI_DONUS)), okuma olduğu gibi bırakıldı: adı listede tutmayan bölümün mezunu \"Uygun Değil\" görebilir. Elle düzeltin ya da yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin."
+   ],
+   "id": "0e12e0285a3e07c0cc83",
+   "institution": "TÜRK PATENT VE MARKA KURUMU",
+   "title": "18 SINAİ MÜLKİYET UZMAN YARDIMCISI ALACAK",
+   "why": "sözlük: ilandaki bölüm ya da alan adı telefonun sözlüğünde yok, satır \"Kısmen – kontrol edin\" biçiminde yayımlandı; yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin (karşılık, olduğu gibi ya da belirsiz)"
+  },
+  {
+   "first_seen": "2026-12-30T10:10:10Z",
+   "flags": [
+    "\"SÖZLEŞMELİ GÜMRÜK MUHAFAZA MEMURU (ERKEK)\" kadrosunda boy şartı var, telefon bu şartı görmüyor (şartı taşımayan adayın sonucu: BLOCKED): En az 172 cm boyunda olmak (sözlü sınav öncesi boy ölçümü yapılacak, şartı sağlamayanlar sınava alınmayacaktır)",
+    "\"SÖZLEŞMELİ GÜMRÜK MUHAFAZA MEMURU (KADIN)\" kadrosunda boy şartı var, telefon bu şartı görmüyor (şartı taşımayan adayın sonucu: BLOCKED): En az 165 cm boyunda olmak (sözlü sınav öncesi boy ölçümü yapılacak, şartı sağlamayanlar sınava alınmayacaktır)"
+   ],
+   "id": "dc2b99179cf3b3ec2971",
+   "institution": "TİCARET BAKANLIĞI",
+   "title": "245 PERSONEL ALACAK",
+   "why": "kapı: ilanda duran bir şartı telefon görmüyor (şartı taşımayan aday olduğundan iyi çıkıyor); yapay_zeka/kalip.py'ye kural ya da sözlüğe girdi ekleyin, sonra `python yapay_zeka/kapi.py` ile yeniden bakın"
   }
  ]
 }

@@ -1,0 +1,396 @@
+{
+ "imza": "25663429cd340882",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T10:09:06Z",
+ "maliyet": 0.0782,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel memurluk şartlarını (Türk vatandaşlığı, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak gibi) taşımak.",
+    "kaynak": "657 Sayılı Devlet Memurları Kanunun 48. maddesinde belirtilen şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "En az lisans mezunu olmak (lisans bölümü için sınırlama yoktur).",
+    "kaynak": "E-devletten alınan karekodlu Lisans ve tezli yüksek lisans mezuniyet belgeleri",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "akademik",
+    "metin": "En az tezli yüksek lisans mezunu olmak (alan sınırlaması yoktur). Lisans ve yüksek lisans derecesini birlikte veren Tıp, Diş Hekimliği, Eczacılık ve Veteriner fakültesi mezunları bu şartı karşılar.",
+    "kaynak": "Lisans ve tezli yüksek lisans mezunu olup;",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Tıp Fakültesi",
+         "Diş Hekimliği Fakültesi",
+         "Eczacılık Fakültesi",
+         "Veteriner Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "akademik",
+    "metin": "Endüstri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yönetim Bilişim Sistemleri veya Kalite Yönetimi alanlarından birinde tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Endüstri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Yönetim Bilişim Sistemleri veya Kalite Yönetimi alanlarından birinde tezli yüksek lisans yapmış olup;",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Endüstri Mühendisliği",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yönetim Bilişim Sistemleri",
+         "Kalite Yönetimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "akademik",
+    "metin": "ALES'ten en az 70 puan almış olmak. Doktora, sanatta yeterlik veya tıpta, diş hekimliğinde, eczacılıkta, veteriner hekimlikte uzmanlık eğitimini tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış ya da çalışmakta olanlarda ALES aranmaz.",
+    "kaynak": "ALES’ten en az 70 ... yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "ALES belgesi, sınav sonucunun açıklandığı tarihe göre son beş yıl içinde alınmış ve geçerli olmalıdır.",
+    "kaynak": "Sınav sonucunun açıklandığı tarih itibariyle son beş yıllık ALES belgesi geçerlidir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "dil",
+    "metin": "Yükseköğretim Kurulunca kabul edilen merkezi yabancı dil sınavından (YÖKDİL, YDS, KPDS, ÜDS) en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan buna denk puan almış olmak.",
+    "kaynak": "merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 50,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YÖKDİL, YDS, KPDS, ÜDS veya eşdeğeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "deneyim",
+    "metin": "Oyun Geliştirme ve Programlama alanında en az 3 yıl mesleki deneyime sahip olmak.",
+    "kaynak": "ilgili alanda (Oyun Geliştirme ve Programlama) lisans sonrası en az 3 (üç) yıl mesleki deneyime sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Oyun Geliştirme ve Programlama"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "bilisim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "deneyim",
+    "metin": "İstenen en az 3 yıllık mesleki deneyimin tamamı lisans mezuniyetinden sonra kazanılmış olmalıdır.",
+    "kaynak": "lisans sonrası en az 3 (üç) yıl mesleki deneyime sahip olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "deneyim",
+    "metin": "Kalite yönetimi, akreditasyon veya yazılım geliştirme alanında en az 2 yıl mesleki deneyime sahip olmak.",
+    "kaynak": "kalite yönetimi, akreditasyon veya yazılım geliştirme alanında en az 2 (iki) yıl mesleki deneyime sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Kalite yönetimi",
+         "Akreditasyon",
+         "Yazılım geliştirme"
+        ],
+        "en_az": 720,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "bilisim",
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "deneyim",
+    "metin": "Kurumsal yazılım mimarileri, backend/frontend geliştirme, API entegrasyonu, siber güvenlik, yapay zeka ve büyük veri analizi veya sistem yönetimi alanlarından birinde en az 2 yıl mesleki deneyime sahip olmak.",
+    "kaynak": "kurumsal yazılım mimarileri, backend/frontend geliştirme, API entegrasyonu, siber güvenlik, yapay zeka ve büyük veri analizi veya sistem yönetimi alanlarından birinde",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Kurumsal yazılım mimarileri",
+         "Backend/frontend geliştirme",
+         "API entegrasyonu",
+         "Siber güvenlik",
+         "Yapay zeka ve büyük veri analizi",
+         "Sistem yönetimi"
+        ],
+        "en_az": 720,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "bilisim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "deneyim",
+    "metin": "İstenen en az 2 yıllık mesleki deneyimin tamamı lisans eğitiminden sonra kazanılmış olmalıdır.",
+    "kaynak": "lisans eğitimi sonrası",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Bu ilandaki kadrolardan yalnızca birine başvurmak; birden fazla kadroya başvuranların başvuruları geçersiz sayılır.",
+    "kaynak": "İlanda belirtilen kadrolardan birden fazla kadroya başvuran adayların başvuruları geçersiz sayılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ogrenim",
+    "metin": "Diplomasını yurt dışından alanların, diplomalarının denkliği Yükseköğretim Kurulu Başkanlığınca onaylanmış olmalıdır.",
+    "kaynak": "Yurtdışından alınmış diplomaların Yükseköğretim Kurulu Başkanlığınca denkliğinin onaylandığını gösterir belgenin aslının veya onaylı suretinin başvurulara eklenmesi gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     8,
+     9,
+     13,
+     14
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     10,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     11,
+     12,
+     13,
+     14
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Liste belgeyle uyumlu, eksik kadro yok. ALES puan türü belgede yazmıyor. Kadro 0 (meslek yüksekokulu, ders verecek) için tabloda yabancı dil puanı boş ve C-2 maddesi muafiyet tanıyor; bu yüzden dil şartı yazılmadı. Eczacılıkta ve veteriner hekimlikte uzmanlık da ALES'ten muaf, ancak ölçülerde karşılığı olmadığından yalnızca metinde yer aldı. Kadro 1'de lisans bölümü sınırlanmamış, alan şartı yalnızca tezli yüksek lisans için. Tıp, Diş Hekimliği, Eczacılık ve Veteriner mezunlarının tezli yüksek lisans şartını karşıladığı ilanda yazmıyor, yönetmelik uygulamasına göre eklendi."
+ }
+}

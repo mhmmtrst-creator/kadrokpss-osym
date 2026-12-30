@@ -1,0 +1,1011 @@
+{
+ "imza": "25dbbde795bf1ca0",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T10:09:07Z",
+ "maliyet": 0.1684,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesindeki Devlet memuru olma genel şartlarını taşımak gerekir.",
+    "kaynak": "Başvuran adayların 657 sayılı DMK’nun 48 inci maddesi uyarınca Devlet hizmetine girmede aranan şartlara haiz olmaları gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ozel",
+    "metin": "Bu ilanda yalnızca bir kadroya başvurulabilir; birden fazla kadroya başvuranların başvuruları değerlendirmeye alınmaz.",
+    "kaynak": "adayların yalnızca bir kadroya başvurmaları gerekmekte olup, birden fazla kadroya başvuran adayların başvuruları değerlendirmeye alınmayacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ozel",
+    "metin": "Başvuru evrakının 13/01/2027 mesai bitiminden önce, posta yoluyla veya şahsen ilgili birime ulaşmış olması gerekir.",
+    "kaynak": "Son başvuru tarihi mesai bitiminden önce başvuru evraklarının ilgili birimde olması gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "ogrenim",
+    "metin": "Diplomasını yabancı bir yükseköğretim kurumundan alanların diploma denkliğinin Üniversitelerarası Kurulca kabul edilmiş olması gerekir.",
+    "kaynak": "Yabancı yükseköğretim kurumu mezunlarının diplomalarının Üniversitelerarası Kurulca denkliğini gösterir belgenin onaylı fotokopisi",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "ogrenim",
+    "metin": "Radyo, Televizyon ve Sinema Bölümü lisans mezunu olmak gerekir.",
+    "kaynak": "Radyo, Televizyon ve Sinema Bölümü lisans ve tezli yüksek lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Radyo, Televizyon ve Sinema"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "Radyo, Televizyon ve Sinema alanında tezli yüksek lisans mezunu olmak gerekir.",
+    "kaynak": "Radyo, Televizyon ve Sinema Bölümü lisans ve tezli yüksek lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Radyo, Televizyon ve Sinema"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "deneyim",
+    "metin": "Radyo, televizyon ve sinema alanında en az 1 yıl iş tecrübesine sahip olmak gerekir.",
+    "kaynak": "Belgelemek kaydıyla lisans öğrenimi sonrası alanında en az 1 yıl iş tecrübesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Radyo, televizyon ve sinema alanında iş tecrübesi"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "deneyim",
+    "metin": "Aranan iş deneyiminin tamamı lisans mezuniyetinden sonra kazanılmış olmalı ve belgelenebilmelidir.",
+    "kaynak": "Belgelemek kaydıyla lisans öğrenimi sonrası",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "belge",
+    "metin": "En az 4. seviye kameramanlık sertifikasına sahip olmak gerekir.",
+    "kaynak": "En az 4. Seviye Kameramanlık ve Kısa Film yapımı sertifikalarına sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "En az 4. Seviye Kameramanlık sertifikası"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "belge",
+    "metin": "Kısa film yapımı sertifikasına sahip olmak gerekir.",
+    "kaynak": "En az 4. Seviye Kameramanlık ve Kısa Film yapımı sertifikalarına sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Kısa Film yapımı sertifikası"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "ALES sözel puan türünden en az 70 puan almış olmak gerekir.",
+    "kaynak": "tabloda belirtilen ALES puan türünden en az 70 puan almaları ... SÖZ",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SOZEL"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "dil",
+    "metin": "Yükseköğretim Kurulunca kabul edilen merkezi yabancı dil sınavından veya eşdeğer bir sınavdan en az 50 puan almış olmak gerekir.",
+    "kaynak": "Rektörlük Öğretim Görevlisi ve Araştırma Görevlisi kadroları için en az 50 puan almış olmak gerekir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 50,
+        "en_cok": null,
+        "gun": "",
+        "ek": "Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavı veya eşdeğerliği kabul edilen bir sınav",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "ogrenim",
+    "metin": "Gastronomi ve Mutfak Sanatları, Turizm İşletmeciliği veya Konaklama İşletmeciliği lisans programlarından birinden mezun olmak gerekir.",
+    "kaynak": "Gastronomi ve Mutfak Sanatları, Turizm İşletmeciliği veya Konaklama İşletmeciliği lisans programlarından herhangi birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Gastronomi ve Mutfak Sanatları",
+         "Turizm İşletmeciliği",
+         "Konaklama İşletmeciliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "akademik",
+    "metin": "En az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren bir programdan (Tıp, Diş Hekimliği, Eczacılık, Veteriner) mezun olmak gerekir.",
+    "kaynak": "en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak şartı aranır.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Tıp Fakültesi",
+         "Diş Hekimliği Fakültesi",
+         "Eczacılık Fakültesi",
+         "Veteriner Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "deneyim",
+    "metin": "Gastronomi ve mutfak sanatları, turizm işletmeciliği veya konaklama işletmeciliği alanında en az 5 yıl iş tecrübesine sahip olmak gerekir.",
+    "kaynak": "Belgelemek kaydıyla lisans öğrenimi sonrası alanında en az 5 yıl iş tecrübesine",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Gastronomi ve mutfak sanatları alanında iş tecrübesi",
+         "Turizm işletmeciliği alanında iş tecrübesi",
+         "Konaklama işletmeciliği alanında iş tecrübesi"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "asci",
+         "garson"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "belge",
+    "metin": "Aşçılık alanında Millî Eğitim Bakanlığı (MEB) ustalık belgesine sahip olmak gerekir.",
+    "kaynak": "Aşçılık alanında MEB Ustalık Belgesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Aşçılık alanında MEB Ustalık Belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "ogrenim",
+    "metin": "Sağlık Kurumları İşletmeciliği, Sağlık Yöneticiliği veya İşletme alanında lisans mezunu olmak gerekir.",
+    "kaynak": "Sağlık Kurumları İşletmeciliği, Sağlık Yöneticiliği ya da İşletme alanında lisans ve tezli yüksek lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Sağlık Kurumları İşletmeciliği",
+         "Sağlık Yöneticiliği",
+         "İşletme"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "Sağlık Kurumları İşletmeciliği, Sağlık Yöneticiliği veya İşletme alanında tezli yüksek lisans mezunu olmak gerekir.",
+    "kaynak": "Sağlık Kurumları İşletmeciliği, Sağlık Yöneticiliği ya da İşletme alanında lisans ve tezli yüksek lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Sağlık Kurumları İşletmeciliği",
+         "Sağlık Yöneticiliği",
+         "İşletme"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "baslik": "deneyim",
+    "metin": "Sağlık kurumları işletmeciliği, sağlık yöneticiliği veya işletme alanlarının birinde en az 5 yıl mesleki deneyime sahip olmak gerekir.",
+    "kaynak": "lisans öğrenimi sonrası ilgili alanların birinde en az 5 yıl mesleki deneyime sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Sağlık kurumları işletmeciliği alanında mesleki deneyim",
+         "Sağlık yöneticiliği alanında mesleki deneyim",
+         "İşletme alanında mesleki deneyim"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "saglik",
+         "buro",
+         "muhasebe"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "belge",
+    "metin": "Tıbbi (Medikal) Cihazlar Kalite Yönetim Sistemi temel eğitimi sertifikasına sahip olmak gerekir.",
+    "kaynak": "Tıbbi (Medikal) Cihazlar Kalite Yönetim Sistemi temel eğitimi sertifikasına sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Tıbbi (Medikal) Cihazlar Kalite Yönetim Sistemi temel eğitimi sertifikası"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "belge",
+    "metin": "Tıbbi Cihazlar Kalite Yönetim Sistemi temel eğitimi sertifikasının TÜRKAK onaylı bir kurumca verilmiş olması gerekir.",
+    "kaynak": "TÜRKAK onaylı kurumlarca verilmiş Tıbbi (Medikal) Cihazlar Kalite Yönetim Sistemi temel eğitimi sertifikasına",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 22,
+    "baslik": "akademik",
+    "metin": "ALES eşit ağırlık puan türünden en az 70 puan almış olmak gerekir.",
+    "kaynak": "tabloda belirtilen ALES puan türünden en az 70 puan almaları ... EA",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "baslik": "ogrenim",
+    "metin": "Lisans mezunu olmak gerekir.",
+    "kaynak": "Sağlık Bilimleri alanlarının birinde lisans ve tezli yüksek lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "ogrenim",
+    "metin": "Hem lisans hem tezli yüksek lisans mezuniyetinin sağlık bilimleri alanlarından birinde olması gerekir; ilan bölümleri tek tek saymamıştır.",
+    "kaynak": "Sağlık Bilimleri alanlarının birinde lisans ve tezli yüksek lisans mezunu olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 25,
+    "baslik": "belge",
+    "metin": "Bilgi güvenliği yönetim sistemi eğitim sertifikasına sahip olmak gerekir.",
+    "kaynak": "Bilgi güvenliği yönetim sistemi ve sağlıkta yapay zekâ eğitim sertifikalarına sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Bilgi güvenliği yönetim sistemi eğitim sertifikası"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "belge",
+    "metin": "Sağlıkta yapay zekâ eğitim sertifikasına sahip olmak gerekir.",
+    "kaynak": "Bilgi güvenliği yönetim sistemi ve sağlıkta yapay zekâ eğitim sertifikalarına sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Sağlıkta yapay zekâ eğitim sertifikası"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "baslik": "akademik",
+    "metin": "ALES sayısal veya eşit ağırlık puan türünden en az 70 puan almış olmak gerekir.",
+    "kaynak": "tabloda belirtilen ALES puan türünden en az 70 puan almaları ... SAY / EA",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL",
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "ogrenim",
+    "metin": "Yönetim Bilişim Sistemleri lisans mezunu olmak gerekir.",
+    "kaynak": "Yönetim Bilişim Sistemleri lisans, Yapay Zekâ ve Robotik alanında tezli yüksek lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Yönetim Bilişim Sistemleri"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "baslik": "akademik",
+    "metin": "Yapay Zekâ ve Robotik alanında tezli yüksek lisans mezunu olmak gerekir.",
+    "kaynak": "Yapay Zekâ ve Robotik alanında tezli yüksek lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Yapay Zekâ ve Robotik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "baslik": "belge",
+    "metin": "Hastane Sekreterliği Eğitimi sertifikasına sahip olmak gerekir.",
+    "kaynak": "Hastane Sekreterliği Eğitimi sertifikasına sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Hastane Sekreterliği Eğitimi sertifikası"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "ogrenim",
+    "metin": "İşletme programı lisans mezunu olmak gerekir.",
+    "kaynak": "İşletme programı lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "İşletme"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "baslik": "akademik",
+    "metin": "İşletme veya Muhasebe Finansman anabilim dalında hâlen tezli yüksek lisans öğrencisi olmak gerekir.",
+    "kaynak": "İşletme veya Muhasebe Finansman anabilim dalında tezli yüksek lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İşletme",
+         "Muhasebe Finansman"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "baslik": "akademik",
+    "metin": "ALES eşit ağırlık puanına sahip olmak gerekir.",
+    "kaynak": "Ales Puan Türü ... Araştırma Görevlisi 5 1 EA 50",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 34,
+    "baslik": "akademik",
+    "metin": "İlan, araştırma görevlisi kadrosu için ALES alt puanını yazmamıştır; ilanın dayandığı yönetmelik en az 70 puan aradığından puanınızın yeterli olduğunu üniversiteden doğrulayın.",
+    "kaynak": "Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik hükümlerine göre",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 35,
+    "baslik": "yas",
+    "metin": "Giriş sınavının yapıldığı yılın ocak ayının birinci günü (01/01/2027) itibarıyla 35 yaşını doldurmamış olmak gerekir.",
+    "kaynak": "Giriş Sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmuş olanlar",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 35,
+        "gun": "2027-01-01",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "baslik": "ogrencilik",
+    "metin": "Lisansüstü eğitimde azami öğrencilik süresi dolmuş ve yönetmelik gereği azami süresi yeniden başlamış olanlar başvuramaz.",
+    "kaynak": "lisansüstü eğitim öğrencilik azami süresi dolan ve ilgili Yönetmelikler gereğince azami süreleri yeniden başlayanlar",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 37,
+    "baslik": "ozel",
+    "metin": "Daha önce araştırma görevlisiyken azami süresi dolduğu için kadroyla ilişiği kesilmiş olanlar başvuramaz.",
+    "kaynak": "azami sürelerinin dolması nedeniyle kadro ile ilişikleri kesilen araştırma görevlileri",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     13,
+     14,
+     15,
+     8,
+     16
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     17,
+     18,
+     19,
+     8,
+     20,
+     21,
+     22
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     23,
+     24,
+     14,
+     25,
+     26,
+     27
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     28,
+     29,
+     30,
+     27
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     31,
+     32,
+     33,
+     34,
+     12,
+     35,
+     36,
+     37
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede bölüm bilgisi yoktu; bölümler belgeden yazıldı, kadrolar belgeyle aynı. 2026/013: nitelik yalnız lisans istiyor, ALES ve dil muaf; ancak genel bölüm bütün öğretim görevlileri için en az tezli yüksek lisans arıyor. Genel hüküm yazıldı; bu kadronun yüksek lisanstan da muaf olup olmadığı üniversiteye sorulmalı. 2026/015: 'Sağlık Bilimleri alanları' için bölüm listesi yok, kontrol olarak yazıldı. 2026/017: ALES 70 alt puanı ilanda yalnız öğretim görevlileri için yazılı. ALES'ten kişisel muafiyet (doktora mezunu, öğretim elemanı) ilanda geçmiyor, yazılmadı. Deneyimin 'alanı' 2026/012 ve 2026/013'te açık tanımlanmamış; istenen lisans alanları esas alındı."
+ }
+}

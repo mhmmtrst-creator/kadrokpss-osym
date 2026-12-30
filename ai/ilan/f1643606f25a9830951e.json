@@ -4,7 +4,7 @@
  "institution": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
  "title": "48 SüREKLİ İŞÇİ ALACAK",
  "range": "28 Aralık - 4 Ocak",
- "read_at": "2026-12-28T07:03:42Z",
+ "read_at": "2026-12-30T10:09:51Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 48,
@@ -79,7 +79,7 @@
     "departments": [
      "Gemi Makineleri İşletme Mühendisliği",
      "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
-     "Gemi İnşaat Mühendisliği",
+     "Gemi İnşaatı Mühendisliği",
      "Makine Mühendisliği"
     ],
     "any_department": false,
@@ -94,10 +94,20 @@
      "Üniversitelerin en az lisans düzeyinde eğitim veren denizcilikle ilgili fakültelerinden mezun olmak"
     ],
     "experience": null,
+    "departments_ilan": [
+     "Gemi Makineleri İşletme Mühendisliği",
+     "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+     "Gemi İnşaat Mühendisliği",
+     "Makine Mühendisliği"
+    ],
     "sozluk": {
-     "yapilamadi": "kapali",
-     "olu": [
-      "Gemi İnşaat Mühendisliği"
+     "cevrildi": [
+      {
+       "ilan": "Gemi İnşaat Mühendisliği",
+       "telefon": [
+        "Gemi İnşaatı Mühendisliği"
+       ]
+      }
      ]
     },
     "kural": [
@@ -261,7 +271,7 @@
         "bolum": [
          "Gemi Makineleri İşletme Mühendisliği",
          "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
-         "Gemi İnşaat Mühendisliği",
+         "Gemi İnşaatı Mühendisliği",
          "Makine Mühendisliği"
         ]
        }
@@ -273,7 +283,6 @@
          "LISANS"
         ],
         "bolum": [
-         "Gemi İnşaatı Mühendisliği",
          "Makine ve İmalat Mühendisliği",
          "Makine ve Üretim Mühendisliği",
          "Makine ve Malzeme Mühendisliği",
@@ -296,18 +305,16 @@
   }
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-28T07:01:55Z",
  "sozluk": {
-  "tarih": "2026-12-28",
-  "cevrilen_satir": 0,
+  "tarih": "2026-12-30",
+  "cevrilen_satir": 1,
   "geri_donulen": [],
   "olu": [
-   "Güverte Mühendisliği",
-   "Gemi İnşaat Mühendisliği"
+   "Güverte Mühendisliği"
   ],
   "yapilamadi": [
-   0,
-   1
+   0
   ]
- },
- "okuyucu_read_at": "2026-12-28T07:01:55Z"
+ }
 }
