@@ -1,0 +1,245 @@
+{
+ "schema": 2,
+ "id": "eb18952766522418ff5a",
+ "institution": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+ "title": "5 MEMUR ALACAK",
+ "range": "9 Ocak - 17 Ocak",
+ "read_at": "2026-12-30T17:34:34Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": 5,
+  "academic": false,
+  "kpss_year": 2026,
+  "apply_start": "2027-01-09",
+  "apply_end": "2027-01-17",
+  "apply_end_hour": "23:59",
+  "age_ref_date": "2027-01-17",
+  "positions": [
+   {
+    "code": null,
+    "title": "AVUKAT",
+    "place": null,
+    "count": null,
+    "places": [
+     {
+      "place": "Hukuk Müşavirliği",
+      "count": 4
+     },
+     {
+      "place": "Mardin",
+      "count": 1
+     }
+    ],
+    "education": [
+     "LISANS"
+    ],
+    "kpss_types": [
+     "P3"
+    ],
+    "department_kpss": [],
+    "min_score": 70,
+    "departments": [
+     "Hukuk"
+    ],
+    "any_department": false,
+    "gender": null,
+    "age_years": 36,
+    "age_rule": "Başvuru tarihi itibariyle 36 yaşından gün almamış olmak",
+    "age_ref_date": "2027-01-17",
+    "license_classes": [],
+    "other_conditions": [
+     "Belge: Avukatlık Ruhsatnamesi",
+     "En az 3 (üç) yıl süreli mesleki tecrübeye sahip olmak (staj süresi hariç).",
+     "Belge: Fiili olarak en az üç yıl avukatlık yaptığını gösteren, kayıtlı olunan barodan alınacak belge (staj süresi hariç); kamuda avukat veya hukuk müşaviri olarak çalışanlar için ilgili kurumdan alınacak hizmet belgesi",
+     "Belge: Avukatın veya avukatlık ortaklığındaki avukatların disiplin ve adli yönden herhangi bir cezası olmadığını gösteren baro belgesi",
+     "Atamaları yapılan birimde en az 3 yıl çalışmak zorunda olmak."
+    ],
+    "experience": {
+     "min_days": 1080,
+     "jobs": [
+      "diger"
+     ],
+     "job_text": "avukatlık",
+     "sgk_codes": [],
+     "sector": "HEPSI",
+     "proof": "Baro belgesi veya kamu kurumundan alınan hizmet belgesi",
+     "cutoff_ref": null,
+     "cutoff": null,
+     "instead": null
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "departments_ilan": [
+     "Hukuk Fakültesi"
+    ],
+    "sozluk": {
+     "cevrildi": [
+      {
+       "ilan": "Hukuk Fakültesi",
+       "telefon": [
+        "Hukuk"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "general_conditions": [
+   "2026 yılı KPSS lisans düzeyinde KPSS-P3 puan türünden en az 70 puan almış olmak.",
+   "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinin (A) bendinde belirtilen şartları taşımak.",
+   "Güvenlik soruşturması ve arşiv araştırması sonuçları olumlu olmak.",
+   "Emniyet Teşkilatı Sağlık Şartları Yönetmeliğinde belirtilen sağlık şartlarını taşımak.",
+   "Emniyet Genel Müdürlüğünce yapılacak sözlü ve/veya uygulamalı sınavda başarılı olmak.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz."
+  ],
+  "notes": "Başvuru son günü saat 23.59'a kadar Kariyer Kapısı üzerinden e-Devlet ile yapılır. Yaş sınırı için başvuru tarihi esas alınmış, son başvuru günü 17.01.2027 kabul edilmiştir. Tercih birimleri: Hukuk Müşavirliği (4), Mardin (1); toplam 5.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "kpss",
+     "metin": "2026 yılı KPSS lisans düzeyinde P3 puan türünden en az 70 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "Başvuru tarihi itibarıyla (başvurular 09.01.2027 - 17.01.2027 arasında) 36 yaşından gün almamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 34,
+        "gun": "ilk_gun"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Avukat olarak veya avukatlık ruhsatnamesine sahip hukuk müşaviri olarak en az 3 yıl mesleki tecrübeye sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Avukatlık",
+         "Avukatlık ruhsatnamesine sahip hukuk müşavirliği"
+        ],
+        "en_az": 1080,
+        "isler": [
+         "diger"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "3 yıllık mesleki tecrübeye avukatlık stajında geçen süre sayılmaz; süre, barodan veya çalışılan kamu kurumundan alınacak belgeyle gösterilebilmelidir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "belge",
+     "metin": "Avukatlık Ruhsatnamesi sahibi olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Avukatlık Ruhsatnamesi"
+        ],
+        "kimlik": [
+         [
+          "avukatlik"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Disiplin ve adli yönden herhangi bir cezası bulunmadığını barodan alınacak belgeyle ispatlamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesinin (A) bendindeki genel memurluk şartlarını taşımak (Türk vatandaşlığı, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak, askerlikle ilişiği bulunmamak gibi).",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Güvenlik soruşturması ve arşiv araştırması sonucu olumlu olmak (sınavı kazanıp atanmaya hak kazananlardan istenir).",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Emniyet Teşkilatı Sağlık Şartları Yönetmeliğindeki sağlık şartlarını taşımak (sınavı kazanıp atanmaya hak kazananlardan istenir).",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Hukuk Fakültesinden lisans düzeyinde mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Hukuk"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "okuyucu_read_at": "2026-12-30T17:31:48Z",
+ "sozluk": {
+  "tarih": "2026-12-30",
+  "cevrilen_satir": 1,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "2026 yılı KPSS lisans düzeyinde KPSS-P3 puan türünden en az 70 puan almış olmak.",
+   "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinin (A) bendinde belirtilen şartları taşımak.",
+   "Güvenlik soruşturması ve arşiv araştırması sonuçları olumlu olmak.",
+   "Emniyet Teşkilatı Sağlık Şartları Yönetmeliğinde belirtilen sağlık şartlarını taşımak.",
+   "Emniyet Genel Müdürlüğünce yapılacak sözlü ve/veya uygulamalı sınavda başarılı olmak."
+  ],
+  "genel_iz": "169479a32bf5"
+ }
+}

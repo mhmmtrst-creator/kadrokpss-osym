@@ -1,0 +1,205 @@
+{
+ "imza": "40adc999d50d3faf",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T17:34:02Z",
+ "maliyet": 0.068,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Hukuk Fakültesinden lisans düzeyinde mezun olmak.",
+    "kaynak": "Hukuk Fakültesinden mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS lisans düzeyinde P3 puan türünden en az 70 puan almış olmak.",
+    "kaynak": "2026 yılı KPSS lisans düzeyinde KPSS-P3 puan türünden en az (70) puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "yas",
+    "metin": "Başvuru tarihi itibarıyla (başvurular 09.01.2027 - 17.01.2027 arasında) 36 yaşından gün almamış olmak.",
+    "kaynak": "Başvuru tarihi itibariyle 36 yaşından gün almamış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 36,
+        "gun": "ilk_gun",
+        "ek": "gun_almamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "deneyim",
+    "metin": "Avukat olarak veya avukatlık ruhsatnamesine sahip hukuk müşaviri olarak en az 3 yıl mesleki tecrübeye sahip olmak.",
+    "kaynak": "En az 3 (üç) yıl süreli mesleki tecrübeye sahip olmak (staj süresi hariç)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Avukatlık",
+         "Avukatlık ruhsatnamesine sahip hukuk müşavirliği"
+        ],
+        "en_az": 1080,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "deneyim",
+    "metin": "3 yıllık mesleki tecrübeye avukatlık stajında geçen süre sayılmaz; süre, barodan veya çalışılan kamu kurumundan alınacak belgeyle gösterilebilmelidir.",
+    "kaynak": "Fiili olarak en az üç (3) yıl Avukatlık yaptığını gösteren kayıtlı olduğu barodan alınacak belgeyi, (Staj süresi hariç)",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "belge",
+    "metin": "Avukatlık Ruhsatnamesi sahibi olmak.",
+    "kaynak": "Avukatlık Ruhsatnamesi sahibi olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Avukatlık Ruhsatnamesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Disiplin ve adli yönden herhangi bir cezası bulunmadığını barodan alınacak belgeyle ispatlamak.",
+    "kaynak": "Avukatın veya avukatlık ortaklığındaki avukatların, disiplin ve adli yönden herhangi bir cezası olmadığını barodan alınacak belgeyle ispatlamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesinin (A) bendindeki genel memurluk şartlarını taşımak (Türk vatandaşlığı, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak, askerlikle ilişiği bulunmamak gibi).",
+    "kaynak": "657 sayılı Devlet Memurları Kanununun 48'inci maddesinin (A) bendinde belirtilen şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "Güvenlik soruşturması ve arşiv araştırması sonucu olumlu olmak (sınavı kazanıp atanmaya hak kazananlardan istenir).",
+    "kaynak": "Güvenlik soruşturması ve arşiv araştırması sonuçları olumlu olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Emniyet Teşkilatı Sağlık Şartları Yönetmeliğindeki sağlık şartlarını taşımak (sınavı kazanıp atanmaya hak kazananlardan istenir).",
+    "kaynak": "Emniyet Teşkilatı Sağlık Şartları Yönetmeliğinde belirtilen sağlık şartlarını taşımak",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Yaş şartı \"başvuru tarihi itibariyle\" yazılmış, kesin gün verilmemiş; başvurunun ilk günü (09.01.2027) esas alındı. 09-17 Ocak 2027 arasında 35 yaşını dolduranlar için başvurunun yapıldığı gün belirleyici olabilir. Listede kişi sayısı yok; belgede Hukuk Müşavirliği 4, Mardin 1, toplam 5 avukat. İlan başlığı \"5 memur\", belgede unvan avukat. Atananların atandıkları birimde en az 3 yıl çalışması gerekiyor; bu, atama sonrası yükümlülük olduğundan şart yazılmadı. Askerlik şartı belgede ayrıca yazılmamış, yalnızca kazananlardan askerlik durum belgesi isteniyor."
+ }
+}
