@@ -1,0 +1,253 @@
+{
+ "schema": 2,
+ "id": "04899d19691cfe1ad123",
+ "institution": "KIRIKKALE ÜNİVERSİTESİ",
+ "title": "1 ÖĞRETİM GÖREVLİSİ ALACAK",
+ "range": "30 Aralık - 13 Ocak",
+ "read_at": "2026-12-30T08:38:35Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": 1,
+  "academic": true,
+  "kpss_year": null,
+  "apply_start": "2026-12-30",
+  "apply_end": "2027-01-13",
+  "apply_end_hour": "18:00",
+  "positions": [],
+  "general_conditions": [],
+  "notes": "Akademik kadro ilanı: satırlar \"akademik\" alanında."
+ },
+ "reading": 3,
+ "akademik": {
+  "declared_total": 1,
+  "apply_start": "2026-12-30",
+  "apply_end": "2027-01-13",
+  "apply_end_hour": "18:00",
+  "pre_eval_date": "2027-01-22",
+  "exam_date": "2027-01-26",
+  "result_date": "2027-02-01",
+  "apply_method": "https://pdbilan.kku.edu.tr/ adresinden çevrim içi olarak",
+  "apply_where": "https://pdbilan.kku.edu.tr/",
+  "general_conditions": [],
+  "application_rules": [
+   "Şahsen veya posta ile yapılan başvurular kabul edilmeyecektir."
+  ],
+  "rows": [
+   {
+    "no": "",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "Öğretim Görevlisi",
+    "faculty": "Yabancı Diller Yüksekokulu",
+    "department": "Yabancı Diller Bölümü",
+    "division": "Yabancı Diller ABD",
+    "count": 1,
+    "grade": "",
+    "conditions": "Fars Dili ve Edebiyatı veya Farsça Mütercim Tercümanlık Bölümlerinden lisans mezunu olmak. Doğu Dilleri ve Edebiyatları veya Fars Dili ve Edebiyatı alanında yüksek lisans yapmış olmak.",
+    "fields": [
+     "Doğu Dilleri ve Edebiyatları / Fars Dili ve Edebiyatı"
+    ],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
+    "ales_types": [],
+    "ales_min": 0,
+    "language_min": 0,
+    "foreign_language_post": true,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": "",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fields_ilan": [
+     "Fars Dili ve Edebiyatı",
+     "Farsça Mütercim Tercümanlık",
+     "Doğu Dilleri ve Edebiyatları"
+    ]
+   }
+  ],
+  "notes": "Başvuru süresi Resmi Gazete'de yayımlanma tarihinden itibaren 15 gün olarak yazılmış; tablodaki ilan tarihi (30.12.2026) başlangıç, son başvuru tarihi 13.01.2027 alınmıştır. Belgede ALES ve yabancı dil puanı şartı yazılmamıştır. Yüksek lisansın tezli olduğu belirtilmemiş, derece en düşük yüksek lisans olarak TEZLI_YUKSEK_LISANS işaretlendi. Toplam kadro sayısı tabloda boş, başlıkta 1 yazıyor.",
+  "surum": 1,
+  "talimat": 2,
+  "read_at": "2026-12-30T08:38:35Z",
+  "model": "claude-sonnet-5-5",
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "akademik",
+     "metin": "Doğu Dilleri ve Edebiyatları veya Fars Dili ve Edebiyatı alanında yüksek lisans yapmış olmak (öğretim görevlisi kadrosu için yüksek lisansın tezli olması gerekir).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Öğretim görevlisi kadroları için aranan merkezi sınav (ALES) puanı şartını sağlamak veya bu sınavdan muaf olmak; ilan metninde asgari puan ve puan türü yazmıyor, üniversitenin başvuru kılavuzundan kontrol edilmelidir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Öğretim görevlisi kadroları için aranan yabancı dil puanı şartını sağlamak; ilan metninde dil ve asgari puan yazmıyor, üniversitenin başvuru kılavuzundan kontrol edilmelidir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Öğretim elemanı kadrolarına atanmak için mevzuatta aranan genel şartları taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvuruyu 30.12.2026 saat 09.00 ile 13.01.2027 saat 18.00 arasında https://pdbilan.kku.edu.tr/ adresinden çevrim içi yapmak; şahsen veya postayla başvuru kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Fars Dili ve Edebiyatı veya Farsça Mütercim Tercümanlık bölümünden lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Fars Dili ve Edebiyatı lisans diploması",
+         "Farsça Mütercim Tercümanlık lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-30T08:30:11Z"
+}

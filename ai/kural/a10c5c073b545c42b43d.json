@@ -1,0 +1,1050 @@
+{
+ "imza": "10667340f7f0867b",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T08:38:35Z",
+ "maliyet": 0.1472,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (vatandaşlık, kamu haklarından mahrum olmama, mahkûmiyet, sağlık vb.) taşımak.",
+    "kaynak": "Adayların 657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesinde belirtilen şartları taşımaları gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ozel",
+    "metin": "Bu ilandaki kadrolardan yalnızca birine başvurmak; birden fazla kadroya başvuranların başvuruları değerlendirmeye alınmaz.",
+    "kaynak": "Adaylar ilan edilen kadrolardan yalnızca bir kadroya müracaatta bulunabilirler.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 30.12.2026 - 15.01.2027 tarihleri arasında şahsen veya posta ile, eksiksiz belgeyle yapmak; postanın son başvuru gününe kadar ilgili birime ulaşması gerekir.",
+    "kaynak": "İlanda belirtilen süreler içinde yapılmayan başvurular ve eksik belgeli başvurular kabul edilmeyecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "yas",
+    "metin": "Sınavın yapıldığı yılın Ocak ayının birinci günü (01.01.2027) itibarıyla 35 yaşını doldurmamış olmak.",
+    "kaynak": "sınavın yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak gerekir",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 35,
+        "gun": "2027-01-01",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ogrencilik",
+    "metin": "Lisansüstü eğitimde azami süresi dolup süresi yeniden başlatılmış olmamak ve azami süresi dolduğu için araştırma görevlisi kadrosuyla ilişiği kesilmiş olmamak.",
+    "kaynak": "azami süreleri yeniden başlayanlar ile azami sürelerinin dolması nedeniyle kadro ile ilişkileri kesilen araştırma görevlileri ilan edilen araştırma görevlisi kadrolarına müracaat edemezler",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "ALES'ten eşit ağırlık (EA) puan türünde en az 75 puan almış olmak.",
+    "kaynak": "ALES 75, ALES PUAN TÜRÜ EA",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 75,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "ALES'ten sözel (SÖZ) puan türünde en az 75 puan almış olmak.",
+    "kaynak": "ALES 75, ALES PUAN TÜRÜ SÖZ",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SOZEL"
+        ],
+        "en_az": 75,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "ALES'ten sayısal (SAY) puan türünde en az 75 puan almış olmak.",
+    "kaynak": "ALES 75, ALES PUAN TÜRÜ SAY",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 75,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "ALES'ten eşit ağırlık, sözel veya sayısal puan türlerinin birinde en az 75 puan almış olmak.",
+    "kaynak": "ALES 75, ALES PUAN TÜRÜ EA SÖZ SAY",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "ESIT_AGIRLIK",
+         "SOZEL",
+         "SAYISAL"
+        ],
+        "en_az": 75,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "dil",
+    "metin": "Yabancı dil sınavından en az 85 puan almış olmak.",
+    "kaynak": "İlahiyat Fakültesi* YABANCI DİL PUANI 85",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "dil",
+    "metin": "İlan 85 yabancı dil puanının hangi dilden olacağını yazmıyor; kadro Arap Dili ve Belagatı alanında olduğu için puanın Arapçadan istenip istenmediğini üniversiteye sorun.",
+    "kaynak": "(*) ... Yönetmelik'in 6 ncı maddesinin dördüncü fıkrası gereğince.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "dil",
+    "metin": "Yabancı dil sınavından en az 80 puan almış olmak.",
+    "kaynak": "Mühendislik Fakültesi** YABANCI DİL PUANI 80",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 80,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "dil",
+    "metin": "Yabancı dil sınavından en az 60 puan almış olmak.",
+    "kaynak": "YABANCI DİL PUANI 60",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "dil",
+    "metin": "İngilizce yabancı dil sınavından en az 90 puan almış olmak.",
+    "kaynak": "Yabancı Diller Yüksekokulu** İngilizce YABANCI DİL PUANI 90",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 90,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "ogrenim",
+    "metin": "Uluslararası Ticaret ve Lojistik veya Siyaset Bilimi ve Uluslararası İlişkiler alanında lisans mezunu olmak.",
+    "kaynak": "Uluslararası Ticaret ve Lojistik veya Siyaset Bilimi ve Uluslararası İlişkiler alanında lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Uluslararası Ticaret ve Lojistik",
+         "Siyaset Bilimi ve Uluslararası İlişkiler"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "akademik",
+    "metin": "Uluslararası Ticaret ve Lojistik veya Siyaset Bilimi ve Uluslararası İlişkiler alanında tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Aynı alanlarda tezli yüksek lisans yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Uluslararası Ticaret ve Lojistik",
+         "Siyaset Bilimi ve Uluslararası İlişkiler"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "ogrenim",
+    "metin": "Lisans mezunu olmak; ilanda lisans bölümü için bir sınırlama yoktur, alan şartı yüksek lisans için aranır.",
+    "kaynak": "Arap Dili ve Belagatı veya Arap Dili ve Edebiyatı alanında tezli yüksek lisans yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "Arap Dili ve Belagatı veya Arap Dili ve Edebiyatı alanında tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Arap Dili ve Belagatı veya Arap Dili ve Edebiyatı alanında tezli yüksek lisans yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Arap Dili ve Belagatı",
+         "Arap Dili ve Edebiyatı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "baslik": "ogrenim",
+    "metin": "Elektrik-Elektronik Mühendisliği veya Elektronik ve Haberleşme Mühendisliği lisans mezunu olmak.",
+    "kaynak": "Elektrik-Elektronik Mühendisliği veya Elektronik ve Haberleşme Mühendisliği lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Elektrik-Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "akademik",
+    "metin": "Elektrik-Elektronik Mühendisliği veya Elektronik ve Haberleşme Mühendisliği Anabilim Dalında tezli yüksek lisans öğrencisi olmak.",
+    "kaynak": "Elektrik-Elektronik Mühendisliği veya Elektronik ve Haberleşme Mühendisliği Anabilim Dalında tezli yüksek lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Elektrik-Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "ogrenim",
+    "metin": "Beden Eğitimi ve Spor Bölümü lisans mezunu olmak.",
+    "kaynak": "Beden Eğitimi ve Spor Bölümü lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Beden Eğitimi ve Spor"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "akademik",
+    "metin": "Beden Eğitimi ve Spor Anabilim Dalında tezli yüksek lisans veya doktora öğrencisi olmak.",
+    "kaynak": "Beden Eğitimi ve Spor Anabilim dalında tezli yüksek lisans veya doktora yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Beden Eğitimi ve Spor"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Beden Eğitimi ve Spor"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "baslik": "ogrenim",
+    "metin": "İktisadi ve İdari Bilimler Fakültelerinin herhangi bir bölümünden lisans mezunu olmak.",
+    "kaynak": "İktisadi ve İdari Bilimler Fakültelerinin herhangi bir bölümünden lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "İktisadi ve İdari Bilimler Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "baslik": "akademik",
+    "metin": "Tezli yüksek lisans yapmış olmak.",
+    "kaynak": "alanında tezli yüksek lisans yapmış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "baslik": "akademik",
+    "metin": "Tezli yüksek lisansı, mezun olunan İktisadi ve İdari Bilimler Fakültesi bölümünün alanında yapmış olmak.",
+    "kaynak": "alanında tezli yüksek lisans yapmış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 26,
+    "baslik": "deneyim",
+    "metin": "Uluslararası ve/veya sanayi işbirlikli proje tecrübesi olmak ve bunu belgelendirmek.",
+    "kaynak": "Belgelendirmek kaydıyla uluslararası ve/veya sanayi işbirlikli proje tecrübesi olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 27,
+    "baslik": "ogrenim",
+    "metin": "Lisans düzeyinde mezun olmak; ilan ayrıca bir lisans bölümü yazmaz, tıpta uzmanlık şartı arar.",
+    "kaynak": "Fiziksel Tıp ve Rehabilitasyon uzmanı olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlık eğitimini tamamlamış, uzman hekim olmak.",
+    "kaynak": "Fiziksel Tıp ve Rehabilitasyon uzmanı olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TIPTA_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "baslik": "akademik",
+    "metin": "Tıpta uzmanlığı Fiziksel Tıp ve Rehabilitasyon alanında olmak.",
+    "kaynak": "Fiziksel Tıp ve Rehabilitasyon uzmanı olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 30,
+    "baslik": "belge",
+    "metin": "Eğiticinin Eğitimi Sertifikası almış olmak.",
+    "kaynak": "Eğiticinin Eğitimi Sertifikası almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Eğiticinin Eğitimi Sertifikası"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "belge",
+    "metin": "PedRehabFTR Eğitim Programını tamamlamış olmak.",
+    "kaynak": "PedRehabFTR Eğitim Programını tamamlamış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "PedRehabFTR Eğitim Programı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "baslik": "belge",
+    "metin": "Miyofasyal Gevşetme Teknikleri Kursu almış olmak.",
+    "kaynak": "Miyofasyal Gevşetme Teknikleri Kursu almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Miyofasyal Gevşetme Teknikleri Kursu"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "baslik": "ogrenim",
+    "metin": "İngilizce öğretmenliği, mütercim tercümanlık, İngiliz veya Amerikan dili, kültürü ve edebiyatı ya da İngiliz dilbilimi alanlarında sayılan yedi bölümden birinden lisans mezunu olmak.",
+    "kaynak": "Amerikan Kültürü ve Edebiyatı, İngiliz Dilbilimi bölümlerinin birinden lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "İngilizce Öğretmenliği",
+         "İngilizce Mütercim Tercümanlık",
+         "İngiliz Dili ve Edebiyatı",
+         "İngiliz Dili Eğitimi",
+         "Amerikan Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "İngiliz Dilbilimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 34,
+    "baslik": "akademik",
+    "metin": "İngilizce Öğretmenliği, İngilizce Mütercim Tercümanlık, İngiliz Dili ve Edebiyatı, İngiliz Dili Eğitimi, Amerikan Dili ve Edebiyatı, Amerikan Kültürü ve Edebiyatı veya İngiliz Dilbilimi alanlarının birinde tezli yüksek lisans yapmış olmak.",
+    "kaynak": "bu alanların birinde tezli yüksek lisans yapmış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İngilizce Öğretmenliği",
+         "İngilizce Mütercim Tercümanlık",
+         "İngiliz Dili ve Edebiyatı",
+         "İngiliz Dili Eğitimi",
+         "Amerikan Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "İngiliz Dilbilimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 35,
+    "baslik": "deneyim",
+    "metin": "En az 5 yıl çalışmış olmak.",
+    "kaynak": "yükseköğretim kurumlarında en az 5 (beş) yıl çalışmış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında çalışma"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "herhangi"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "baslik": "deneyim",
+    "metin": "En az 5 yıllık çalışmanın tamamı yükseköğretim kurumlarında (üniversitelerde) geçmiş ve belgelendirilebilir olmak.",
+    "kaynak": "Belgelendirmek kaydıyla yükseköğretim kurumlarında en az 5 (beş) yıl çalışmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     6,
+     15,
+     16
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     7,
+     10,
+     11,
+     17,
+     18
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     12,
+     19,
+     20
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     9,
+     13,
+     21,
+     22
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     6,
+     13,
+     23,
+     24,
+     25,
+     26
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     8,
+     13,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     7,
+     14,
+     33,
+     34,
+     35,
+     36
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     2,
+     3,
+     7,
+     14,
+     33,
+     34
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede kadroların bölüm listesi yoktu; bölümler belgeden yazıldı. ÖE202602 yabancı dilden muaftır. ÖE202603'te 85 puanın hangi dilden olacağı yazmıyor (Arapça olabilir). ÖE202608 ve ÖE202609'da dil, kadronun İngilizce olmasından çıkarıldı. İlan ALES muafiyetinden (tıpta uzmanlık, doktora, öğretim elemanlığı) söz etmiyor; yönetmelikteki muafiyetler kurala yazılmadı, özellikle ÖE202607 için üniversiteye sorulmalı. ÖE202604 yalnız tezli yüksek lisans öğrencisi istiyor; genel açıklamadaki doktora ve sanatta yeterlik öğrenciliği bu kadroda yazmıyor. Genel öğrencilik şartı kadroların kendi şartlarına işlendi. İlan numaraları ÖE202602'den başlıyor, ÖE202601 belgede yok."
+ }
+}
