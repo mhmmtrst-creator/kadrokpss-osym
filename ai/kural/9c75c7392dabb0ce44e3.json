@@ -1,0 +1,667 @@
+{
+ "imza": "afed7686cb35812e",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T07:36:03Z",
+ "maliyet": 0.1162,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak gibi) taşımak.",
+    "kaynak": "657 sayılı Kanunun 48. maddesi, 2547 sayılı Kanun ile Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "2547 sayılı Kanun, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ile Anadolu Üniversitesi Öğretim Üyeliği Kadrolarına Yükseltme ve Atama Ölçütlerinde başvurulan kadro için istenen koşulları sağlamak.",
+    "kaynak": "Anadolu Üniversitesi Öğretim Üyeliği Kadrolarına Yükseltme ve Atama Ölçütlerinde başvurulan kadro için istenen koşulları sağlamadığı tespit edilen adayların başvuruları kabul edilmeyecektir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ozel",
+    "metin": "Adaylar, şartları uyan kadrolardan yalnızca birine başvurabilir.",
+    "kaynak": "Adaylar; şartları uyan kadrolardan sadece birine başvurabilecek olup",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "ozel",
+    "metin": "Başvuruyu ve istenen belgeleri, ilanın yayımlandığı tarihten itibaren 15 gün içinde yalnızca internet üzerinden, https://basvuru.anadolu.edu.tr adresine e-Devlet ile giriş yaparak tamamlamak.",
+    "kaynak": "ilanın yayımlandığı tarihten itibaren 15 gün içinde, https://basvuru.anadolu.edu.tr internet adresine e-Devlet hesaplarıyla giriş yaparak yüklemeleri gerekmektedir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "akademik",
+    "metin": "Doçent unvanını Üniversitelerarası Kurulun sözlü sınavına girmeden almış olanlar, Üniversitelerarası Kurulun oluşturacağı jüri tarafından sözlü sınava alınır; bu sınavda başarılı olamayanların ataması yapılmaz.",
+    "kaynak": "Doçent ünvanını Üniversitelerarası Kurul tarafından sözlü sınava tabi tutulmadan almış olanlar; ... jüri tarafından sözlü sınava tabi tutulacaklardır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "dil",
+    "metin": "Eğitim dili %100 İngilizce olan bu bölüm için, yabancı dille öğretim yapılmasına ilişkin yönetmeliğin 8/7 maddesinde öğretim elemanlarından istenen yabancı dil koşulunu sağlamak.",
+    "kaynak": "Eğitim dili %100 İngilizce olan bölümlerde ... Yönetmelik”in 8/7 maddesi hükümleri uygulanacaktır",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "Bilgisayar Bilimleri programından doktora mezunu olmak.",
+    "kaynak": "Bilgisayar Bilimleri programı doktora mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Bilimleri"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "Türkçe doğal dil işleme, makine öğrenmesi ve metin okunabilirliği konularında çalışmalar yapmış olmak.",
+    "kaynak": "Türkçe doğal dil işleme, makine öğrenmesi ve metin okunabilirliği konularında çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "Doçentliğini Felsefe bilim alanından almış olmak.",
+    "kaynak": "Doçentliğini Felsefe bilim alanından almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Felsefe"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "akademik",
+    "metin": "Antik Yunan felsefesinde teoloji, siyaset, adalet kavramları ve çağdaş hermeneutik üzerine çalışmalar yapmış olmak.",
+    "kaynak": "Antik Yunan felsefesinde teoloji, siyaset, adalet kavramları ve çağdaş hermeneutik üzerine çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "akademik",
+    "metin": "Doçentliğini Plastik Sanatlar bilim/sanat alanından almış olmak.",
+    "kaynak": "Doçentliğini Plastik Sanatlar bilim/sanat alanından almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Plastik Sanatlar"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "akademik",
+    "metin": "Sıcak cam ve alevde şekillendirme tekniklerinde farklı malzemelerin kullanımı ve camın renklendirilmesi konularında çalışmalar yapmış olmak.",
+    "kaynak": "Sıcak cam ve alevde şekillendirme tekniklerinde farklı malzemelerin kullanımı ve camın renklendirilmesi konularında çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "akademik",
+    "metin": "Doçentliğini Bilgisayar ve Öğretim Teknolojileri Eğitimi bilim alanından almış olmak.",
+    "kaynak": "Doçentliğini Bilgisayar ve Öğretim Teknolojileri Eğitimi bilim alanından almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar ve Öğretim Teknolojileri Eğitimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "akademik",
+    "metin": "Dijital oyun modifikasyonu, oyunlaştırma, artırılmış ve sanal gerçeklik konularında çalışmalar yapmış olmak.",
+    "kaynak": "Dijital oyun modifikasyonu, oyunlaştırma, artırılmış ve sanal gerçeklik konularında çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Çoklu görev ve görev karakteristiği, dijital istifleme, etkileşimli öğrenme ortamları ve üst bilişsel yargılar konularında çalışmalar yapmış olmak.",
+    "kaynak": "Çoklu görev ve görev karakteristiği, dijital istifleme, etkileşimli öğrenme ortamları ve üst bilişsel yargılar konularında çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "akademik",
+    "metin": "Kamu Hukuku programından doktora mezunu olmak.",
+    "kaynak": "Kamu Hukuku programı doktora mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kamu Hukuku"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "akademik",
+    "metin": "Anayasa yapımı ve değişiklikleri, dijital haklar ve anayasal güvenceler, seçim hukuku konularında çalışmalar yapmış olmak.",
+    "kaynak": "Anayasa yapımı ve değişiklikleri, dijital haklar ve anayasal güvenceler, seçim hukuku konularında çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "Doçentliğini Gazetecilik ve Medya Çalışmaları bilim alanından almış olmak.",
+    "kaynak": "Doçentliğini Gazetecilik ve Medya Çalışmaları bilim alanından almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Gazetecilik ve Medya Çalışmaları"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "baslik": "akademik",
+    "metin": "Karşılaştırmalı medya sistemleri, medyanın ekonomi politiği ve üretken yapay zeka konularında çalışmalar yapmış olmak.",
+    "kaynak": "Karşılaştırmalı medya sistemleri, medyanın ekonomi politiği ve üretken yapay zeka konularında çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "akademik",
+    "metin": "Sosyal Hizmet programından doktora mezunu olmak.",
+    "kaynak": "Sosyal Hizmet programı doktora mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Sosyal Hizmet"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "akademik",
+    "metin": "Çalışan yoksulluğu, yaşlı istismarı ve alzheimer konularında çalışmalar yapmış olmak.",
+    "kaynak": "Çalışan yoksulluğu, yaşlı istismarı ve alzheimer konularında çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 22,
+    "baslik": "akademik",
+    "metin": "Doçentliğini Müzik bilim/sanat alanından almış olmak.",
+    "kaynak": "Doçentliğini Müzik bilim/sanat alanından almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Müzik"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "baslik": "akademik",
+    "metin": "Yeni müziğin gelişimi, piyano başlangıç metodları ve icracıların hafıza problemleri konularında çalışmalar yapmış olmak.",
+    "kaynak": "Yeni müziğin gelişimi, piyano başlangıç metodları ve icracıların hafıza problemleri konularında çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 24,
+    "baslik": "akademik",
+    "metin": "Doçentliğini Sahne Sanatları bilim/sanat alanından almış olmak.",
+    "kaynak": "Doçentliğini Sahne Sanatları bilim/sanat alanından almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Sahne Sanatları"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "baslik": "akademik",
+    "metin": "Operada çağdaş reji yaklaşımları, metin-müzik ilişkisi ve sanat şarkıları üzerine çalışmalar yapmış olmak.",
+    "kaynak": "Operada çağdaş reji yaklaşımları, metin-müzik ilişkisi ve sanat şarkıları üzerine çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 26,
+    "baslik": "akademik",
+    "metin": "Geleneksel Türk tiyatrosu ögeleri, tiyatroda yönetmenlik ve sahnede anlatı konularında çalışmalar yapmış olmak.",
+    "kaynak": "Geleneksel Türk tiyatrosu ögeleri, tiyatroda yönetmenlik ve sahnede anlatı konularında çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 27,
+    "baslik": "akademik",
+    "metin": "Turizm İşletmeciliği programından doktora mezunu olmak.",
+    "kaynak": "Turizm İşletmeciliği programı doktora mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Turizm İşletmeciliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "akademik",
+    "metin": "Aşçılık ve gastronomi eğitimi, mutfak kültürü konularında çalışmalar yapmış olmak.",
+    "kaynak": "Aşçılık ve gastronomi eğitimi, mutfak kültürü konularında çalışmalar yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     9,
+     10
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     11,
+     12
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     13,
+     14
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     13,
+     15
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     16,
+     17
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     18,
+     19
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     20,
+     21
+    ]
+   },
+   {
+    "no": 8,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     22,
+     23
+    ]
+   },
+   {
+    "no": 9,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     24,
+     25
+    ]
+   },
+   {
+    "no": 10,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     24,
+     26
+    ]
+   },
+   {
+    "no": 11,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     27,
+     28
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listedeki 12 kadro belgeyle aynı. Belge, 2026-3-1 kadrosunda (İngilizce bölüm) uygulanacak yönetmeliğin 8/7 maddesindeki dil koşulunu ve puanını yazmıyor; bu yüzden kontrol olarak yazıldı. Yabancı dil belgesi yalnızca istenen belgeler arasında geçiyor, puan verilmemiş. Profesör kadroları için 2547 sayılı Kanundaki doçentlik sonrası çalışma süresi belgede ayrıca yazılmamış; kanun ve ölçütlere genel atıf bilgi olarak yazıldı. Askerlik için yalnızca durum belgesi isteniyor, ayrı bir şart yazılmamış. Belgede %30'luk kota kapsamında Dr. Öğr. Üyesi kadrosu bulunmadığı belirtiliyor."
+ }
+}
