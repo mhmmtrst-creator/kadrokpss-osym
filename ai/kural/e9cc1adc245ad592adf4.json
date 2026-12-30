@@ -1,0 +1,516 @@
+{
+ "imza": "e5c7ca8da83c2868",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T11:34:11Z",
+ "maliyet": 0.1245,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "Türk vatandaşı olmak.",
+    "kaynak": "Türk vatandaşı olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ozel",
+    "metin": "Kamu haklarından mahrum bulunmamak.",
+    "kaynak": "Kamu haklarından mahrum bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "ozel",
+    "metin": "Affa uğramış olsa bile Devletin şahsiyetine karşı suçlardan, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik gibi yüz kızartıcı suçlardan, kaçakçılık, ihaleye fesat karıştırma veya Devlet sırlarını açığa vurma suçlarından hükümlü bulunmamak.",
+    "kaynak": "Affa uğramış olsalar bile Devletin şahsiyetine karşı işlenen suçlarla, zimmet, ihtilas, irtikâp, rüşvet, hırsızlık",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "ozel",
+    "metin": "Güvenlik soruşturması ve/veya arşiv araştırması yapılmış olmak.",
+    "kaynak": "Güvenlik soruşturması ve/veya arşiv araştırması yapılmış olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Az tehlikeli işyerlerinde çalışanlar için gerekli işe giriş sağlık raporunu almaya engel bir durumu bulunmamak.",
+    "kaynak": "Az tehlikeli işyerlerinde çalışanlar için gerekli işe giriş sağlık raporunu almasına engel herhangi bir durumu bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak; askerlik çağına gelmişse askerliğini yapmış, muaf tutulmuş, erteletmiş (tecilli) veya yedek sınıfa geçirilmiş olmak.",
+    "kaynak": "Askerlikle ilgisi bulunmamak, askerlik çağına gelmişse muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI",
+         "CAGI_GELMEMIS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıllık lisans eğitimi veren Şehir ve Bölge Planlama bölümünden lisans düzeyinde mezun olmak.",
+    "kaynak": "en az dört yıllık lisans eğitimi veren yükseköğretim kurumlarının ... belirtilen bölümlerinden lisans düzeyinde mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "ogrenim",
+    "metin": "En az dört yıllık Ekonomi, Ekonometri, İşletme, Çalışma Ekonomisi ve Endüstri İlişkileri, Siyaset Bilimi ve Kamu Yönetimi, Bankacılık veya Finans ve Bankacılık bölümlerinin birinden lisans düzeyinde mezun olmak.",
+    "kaynak": "Ekonomi, Ekonometri, İşletme, Çalışma Ekonomisi ve Endüstri İlişkileri, Siyaset Bilimi ve Kamu Yönetimi, Bankacılık, Finans ve Bankacılık",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "ogrenim",
+    "metin": "Kadro için sayılan mühendislik bölümlerinin (Endüstri, Gıda, İşletme, Ziraat, Bilişim Sistemleri, Enerji Sistemleri, Yapay Zeka, Yapay Zeka ve Veri) veya Yönetim Bilişim Sistemleri bölümünün birinden en az dört yıllık lisans düzeyinde mezun olmak.",
+    "kaynak": "Endüstri Mühendisliği, Gıda Mühendisliği, İşletme Mühendisliği, Yapay Zeka ve Veri Mühendisliği, Ziraat Mühendisliği, Yönetim Bilişim Sistemleri, Bilişim Sistemleri Mühendisliği",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "ogrenim",
+    "metin": "Denk bir bölümden veya yurt dışındaki bir yükseköğretim kurumundan mezun olanların denkliği YÖK tarafından kabul edilmiş olmalı ve denklik belgesi başvuruda yüklenmelidir.",
+    "kaynak": "bunlara denkliği Yüksek Öğretim Kurulu (YÖK) tarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim kurumlarının",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "dil",
+    "metin": "İngilizceden YDS/e-YDS'de en az (C) düzeyinde (en az 70) puan almış veya ÖSYM'nin denk kabul ettiği uluslararası bir sınavdan eşdeğer puanı gösteren belgeye başvuru tarihinde sahip olmak. ÜDS ve YÖKDİL kabul edilmez.",
+    "kaynak": "(YDS/e-YDS) İngilizce dilinden en az (C) düzeyinde puan almış ... Mevzuat gereği ÜDS-YÖKDİL belgesi kabul edilmemektedir",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS, e-YDS veya ÖSYM'nin denk kabul ettiği uluslararası sınavlar",
+        "isler": [],
+        "kodlar": [
+         "yokdil_haric"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "dil",
+    "metin": "İngilizce sınav puanının, son başvuru tarihi olan 15.02.2027'den önceki 5 yıl içinde alınmış olması gerekir.",
+    "kaynak": "Son başvuru tarihinden önceki 5 (beş) yıl içinde ÖSYM tarafından düzenlenen Yabancı Dil Bilgisi Seviye Tespit Sınavı'ndan",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "dil",
+    "metin": "YDS/e-YDS dışında bir sınav belgesi sunanların sınavı ÖSYM'nin güncel denklik listesinde yer almalı ve ÖSYM'nin geçerlilik süresi, sınav yeri ve şekli kriterlerine uymalıdır.",
+    "kaynak": "sadece mevcutta ÖSYM tarafından denk kabul edilen belgeler değerlendirmeye alınır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 yılı KPSS'den P1, P2 veya P3 puan türlerinin en az birinden en az 80 puan almış olmak.",
+    "kaynak": "2025 yılı veya 2026 yılı KPSS' den Tablo 2'de verilen ilgili puan türlerinin en az birinden 80 (seksen) puan almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P1",
+         "P2",
+         "P3"
+        ],
+        "en_az": 80,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "kpss",
+    "metin": "2025 veya 2026 yılı KPSS'den P6, P7, P9, P13, P14, P15, P17, P18, P22, P23, P24, P25, P26, P27, P29, P30, P31, P32, P33, P34, P35, P36, P39, P40, P41, P42 veya P43 puan türlerinin en az birinden en az 80 puan almış olmak.",
+    "kaynak": "2025 yılı veya 2026 yılı KPSS' den Tablo 2'de verilen ilgili puan türlerinin en az birinden 80 (seksen) puan almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P6",
+         "P7",
+         "P9",
+         "P13",
+         "P14",
+         "P15",
+         "P17",
+         "P18",
+         "P22",
+         "P23",
+         "P24",
+         "P25",
+         "P26",
+         "P27",
+         "P29",
+         "P30",
+         "P31",
+         "P32",
+         "P33",
+         "P34",
+         "P35",
+         "P36",
+         "P39",
+         "P40",
+         "P41",
+         "P42",
+         "P43"
+        ],
+        "en_az": 80,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2025,2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "deneyim",
+    "metin": "Kamu veya özel kesimde planlama, proje, strateji, izleme-değerlendirme, tanıtım-danışmanlık, şehircilik ve çevre, Ar-Ge, bilgi ve iletişim teknolojileri, finansman, insan kaynakları, uluslararası ticaret veya hukuk konularında en az 5 yıl çalışmış olmak.",
+    "kaynak": "kamu kesimi veya özel kesimde aşağıdaki konularda en az 5 (beş) yıl fiilen başarılı olarak çalışmış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Planlama, programlama",
+         "Proje üretimi, tasarımı ve yönetimi",
+         "Strateji geliştirme, strateji yönetimi",
+         "İzleme ve değerlendirme",
+         "Tanıtım, danışmanlık",
+         "Şehircilik ve çevre",
+         "Araştırma-geliştirme",
+         "Bilgi ve iletişim teknolojileri",
+         "Finansman",
+         "İnsan kaynakları yönetimi",
+         "Uluslararası ticaret",
+         "Hukuk"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "buro",
+         "muhasebe",
+         "bilisim",
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "deneyim",
+    "metin": "İş tecrübesi fiilen ve başarılı olarak çalışılarak kazanılmış olmalı; barkodlu SGK hizmet dökümü ve iş yerlerinden alınmış, görev ve unvanı gösteren onaylı yazılarla belgelenmelidir.",
+    "kaynak": "doğrulanabilir SGK barkodlu belge eklemeyen adayların başvurusu geçersiz sayılacaktır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "yas",
+    "metin": "İş tecrübesi ile başvuracak adaylar için başvuru tarihi itibarıyla 50 yaşını doldurmamış olmak.",
+    "kaynak": "başvuru tarihi itibarıyla 50 yaşını doldurmamış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 50,
+        "gun": "son_gun",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "baslik": "ozel",
+    "metin": "Her aday yalnızca bir pozisyon için başvurabilir; birden fazla pozisyona yapılan başvurular değerlendirmeye alınmaz.",
+    "kaynak": "Her aday yalnızca bir pozisyon için başvuru yapabilecektir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "ozel",
+    "metin": "Aydın, Denizli ve Muğla illerinden Ajansın uygun göreceği herhangi birinde çalışmayı kabul etmek.",
+    "kaynak": "adaylar bu illerden Ajans'ın uygun göreceği herhangi birinde çalışmayı kabul ve taahhüt etmiş sayılırlar",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 21,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 01.02.2027 - 15.02.2027 (saat 23.59) arasında e-Devlet veya Kariyer Kapısı üzerinden, istenen belgeleri eksiksiz yükleyerek yapmak.",
+    "kaynak": "Son müracaat tarih ve saatinden sonra yapılan başvurular, eksik bilgi ve belgeyle yapılan başvurular ve ilgisiz başvurular kesinlikle geçersiz sayılacaktır",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10,
+     11,
+     12,
+     13,
+     14,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10,
+     11,
+     12,
+     13,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     13,
+     15,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     13,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     19,
+     20,
+     21
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Belgede 3 pozisyon var; liste ilk ikisini KPSS ile ve iş tecrübesi ile başvuru olarak ikiye ayırmış (0-1 ve 2-3 aynı birer kişilik pozisyondur). Bölüm listeleri belgeyle aynı. 50 yaş şartı yalnız iş tecrübesi ile başvuranlar için yazılmış; KPSS ile başvuranlara yaş sınırı verilmemiş. Yaş 'başvuru tarihi itibarıyla' sayılıyor; son başvuru günü esas alındı, başvuru günleri içinde 50 yaşını dolduranlar kontrol etmeli. (C) düzeyi belgede puan olarak yazılmamış, YDS'de 70 puan olarak alındı. Askerlikte 'muaf' Tablo 3'te geçiyor. Deneyim konuları geniş olduğundan iş başlıkları yaklaşık eşleştirildi."
+ }
+}
