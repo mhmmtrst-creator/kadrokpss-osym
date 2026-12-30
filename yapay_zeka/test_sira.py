@@ -423,6 +423,19 @@ class Trouble(Case):
         self.assertEqual([MAIN], self.claude.sent(m["id"])[:1])
         self.assertEqual({MAIN}, set(self.claude.sent(m["id"])))
 
+    def test_a_rescued_packet_is_written_with_its_institution(self):
+        """Bozuk durum dosyasından kurtarılan paketin ilan kaydı yoktur; kurum ve başlık portaldan gelir."""
+        self.shut(MAIN, 0, 20)
+        l = listing(ids(1)[0])
+        self.clock.off = self.t0 + 60
+        self.one_run([l])
+        s = okuyucu.load_state()
+        s["listings"] = {}
+        okuyucu.save_state(s)
+        self.play([(l, 0)], 45)
+        rec = okuyucu.stored(l["id"])
+        self.assertEqual((l["institution"], l["title"], l["range"]), (rec["institution"], rec["title"], rec["range"]))
+
     def test_the_main_queue_still_raises_its_own_errors(self):
         self.claude.refuse = {MAIN}
         with self.assertRaises(Refused):

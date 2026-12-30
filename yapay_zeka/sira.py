@@ -27,12 +27,13 @@ import datetime as dt
 import time
 
 ON = True
-LATE = 10           # dakika. Aralık'ın normal günlerinde 152 paketin 151'i daha kısa sürdü (ortanca 1,7). En uzun yanıtlar da sığar: saniyede 150-200 jeton
+LATE = 10           # dakika. Aralık'ın normal günlerinde 152 paketin 151'i daha kısa sürdü (ortanca 1,7). Sınıra yakın bir yanıt (128 bin
+                    # jeton) 11-14 dakika sürebilir: modele gitmiş istek iptalle kesilmez, yanıtı yine toplanır; GIVE_UP bunun için 20
 REST = 6            # saat
 CANCEL_WAIT = 90    # saniye: iptal, denemede 15 saniyede bitti
 STEP = 10           # saniye: iptal beklenirken iki bakış arası
 DAY = 24 * 60       # dakika: tıkanma işareti bekleyen paketler için bu kadar geçerli; sıradan dönen ilanın indirilemeyen belgesi bu kadar denenir
-GIVE_UP = 20        # dakika: iptali bu sürede bitmeyen paketin ilanları yine de öteki sıraya gider (modele gitmiş en uzun yanıt bile bundan önce biter)
+GIVE_UP = 20        # dakika: iptali bu sürede bitmeyen paketin ilanları yine de öteki sıraya gider
 UNSENT = ("canceled", "expired")    # modele hiç gitmemiş, ücreti olmayan istekler
 CLOSED = ("not_found_error", "permission_error")    # yedek model kalkmış ya da hesabımıza kapalı
 

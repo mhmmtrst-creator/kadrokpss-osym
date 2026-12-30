@@ -353,7 +353,8 @@ def main() -> None:
     argparse.ArgumentParser(description="Hangi ilanın kurala ihtiyacı olduğunu yazar; istek göndermez, dosya yazmaz.").parse_args()
     s, say = load_state(), {}
     for f in sorted(okuyucu.RESULTS.glob("*.json")):
-        why = why_not(okuyucu.stored(f.stem), f.stem, s) or "gönderilecek"
+        rec = okuyucu.stored(f.stem)
+        why = why_not(rec, f.stem, s) or ("ayın sınırına az kaldı, yeni ayı bekliyor" if waits(rec, s) else "gönderilecek")
         say.setdefault(why, []).append(f.stem[:8])
     for k, v in sorted(say.items(), key=lambda x: -len(x[1])):
         print(f"{len(v):4d} {k}")

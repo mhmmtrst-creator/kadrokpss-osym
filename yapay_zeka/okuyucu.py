@@ -1508,7 +1508,8 @@ def take_results(client, state: dict, p: dict) -> tuple:
                     failed.append(lid)  # hakkı aşağıda, toplu işin geri kalanına ve deneme isteğine göre yanar
                 else:
                     sira.undo(state, p, lid)  # geçici hata: bağlantılı belgeleriyle yeniden gönderilebilsin (ekler_denendi)
-                # Kariyer Kapısı sayfasıyla okunamadıysa ertesi gün yeniden aranıp denenir (kk_due).
+                # Asıl model Kariyer Kapısı sayfasıyla okuyamadıysa ertesi gün yeniden aranıp denenir (kk_due); geçici hatada ve yedek
+                # modelde işaret geri alındı (sira.undo), sonraki çalıştırma dener.
                 meta.pop("kk", None)
                 print(f"Okunamadı ({kind}{': ' + why if why else ''}): {meta.get('institution', lid)} - {meta.get('title', '')}")
                 continue
@@ -1877,6 +1878,11 @@ def unblock(client, state: dict) -> None:
 def run(client, state: dict, listings: list, wait_minutes: int, portal: bool = True) -> None:
     global _run_failures
     _run_failures = 0
+    waiting = {i for p in state["pending"] for i in p["ids"]}
+    for l in listings:
+        # Bozuk durumdan kurtarılan paketin (lost_batches) ilan kaydı yoktur: okuması kurumsuz, başlıksız yazılmasın.
+        if l["id"] in waiting and not state["listings"].get(l["id"], {}).get("title"):
+            state["listings"].setdefault(l["id"], {}).update({"institution": l["institution"], "title": l["title"], "range": l["range"], "seen": today()})
     collect(client, state)
     unblock(client, state)
     before = {p.get("batch") for p in state["pending"]}
