@@ -1,0 +1,167 @@
+{
+ "imza": "c40cd7f995264070",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T21:52:25Z",
+ "maliyet": 0.0874,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "En az lisans, en çok yüksek lisans mezunu olmak (doktora mezunları başvuramaz).",
+    "kaynak": "En az öğrenim: Lisans; en çok öğrenim: Yüksek Lisans",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS",
+         "YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "ust_olmaz",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Üniversitelerin Ziraat Fakültelerinin Bitkisel Üretim veya Tarım Teknolojileri bölümlerinin birinden mezun olmak.",
+    "kaynak": "Üniversitelerin Ziraat Fakültelerinin Bitkisel Üretim veya Tarım Teknolojileri bölümlerinin birinden mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "kpss",
+    "metin": "KPSS puanı bulunmak; adaylar KPSS puan sıralamasına göre belirlenir, ilanda puan türü ve en az puan yazılmamıştır.",
+    "kaynak": "Seçim yöntemi: KPSS puan sıralaması",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "askerlik",
+    "metin": "Erkek adayların askerlikle ilişiği bulunmamak (askerliğini yapmış, muaf ya da tecilli olmak).",
+    "kaynak": "Askerlik ile ilişiği bulunmamak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Türkiye Cumhuriyeti vatandaşı olmak.",
+    "kaynak": "Türkiye Cumhuriyeti vatandaşı olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "ozel",
+    "metin": "Kamu haklarından mahrum olmamak ve medeni haklarını kullanma ehliyetine sahip olmak.",
+    "kaynak": "Kamu haklarından mahrum olmamak, Medeni haklarını kullanma ehliyetine sahip olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ozel",
+    "metin": "Saha çalışmalarına engel sağlık problemi bulunmamak.",
+    "kaynak": "Saha çalışmalarına engel sağlık problemleri bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "ozel",
+    "metin": "Takım çalışmasına yatkın ve iletişim becerisi güçlü olmak.",
+    "kaynak": "Takım çalışmasına yatkın ve iletişim becerisi güçlü olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "ozel",
+    "metin": "MS Office programlarını etkin kullanabilmek (ilanda belge istenmemiştir).",
+    "kaynak": "MS Office programlarının etkin kullanmak",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "İlanda KPSS puan türü, sınav yılı ve taban puan yazmıyor; lisans düzeyinde genellikle P3 kullanılır, ancak belgede geçmediği için kurala yazılmadı. Belgede yaş şartı, başvuru tarihleri, kişi sayısı ve çalışma yeri yok. Bölüm listesi belgeyle uyumlu."
+ }
+}
