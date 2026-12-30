@@ -97,6 +97,19 @@ class Denetim(unittest.TestCase):
         # Toplam açıklanmamışsa başlıktaki sayıyla karşılaştırılır.
         self.assertIn("başlıktaki sayı 16, satırların toplamı 2", " | ".join(akademik.check(reading(declared_total=0), "16 ÖĞRETİM ÜYESİ ALACAK")[1]))
 
+    def test_grades_read_as_numbers_of_posts_are_put_right(self):
+        """Muğla Sıtkı Koçman f8d25a22: "DER." sütunu kadro sayısı sanılmıştı (78 kadro 141 olmuştu)."""
+        rows = [row(grade="2"), row(count=4, grade=""), row(count=1, grade=""), row(count=3, grade="")]
+        clean, problems, _ = akademik.check(reading(rows, declared_total=4), "4 ÖĞRETİM ÜYESİ ALACAK")
+        self.assertEqual([(1, "2"), (1, "4"), (1, "1"), (1, "3")], [(r["count"], r["grade"]) for r in clean["rows"]])
+        self.assertIn("derece sütunu", " | ".join(problems))
+        self.assertNotIn("satırların toplamı", " | ".join(problems))
+        # Toplam yalnız başlıkta yazıyorsa da; tablo adet yazıyorsa, satırlar toplamı tutuyorsa ya da tek tük satırsa dokunulmaz.
+        self.assertEqual([1, 1, 1, 1], [r["count"] for r in akademik.check(reading(rows, declared_total=0), "4 ÖĞRETİM ÜYESİ ALACAK")[0]["rows"]])
+        for kept, total in (([row(count=2), row()], 2), ([row(count=2, grade=""), row(grade="")], 3), ([row(count=2, grade="")] + [row(grade="")] * 9, 10)):
+            clean = akademik.check(reading([dict(r) for r in kept], declared_total=total))[0]
+            self.assertEqual([r["count"] for r in kept], [r["count"] for r in clean["rows"]])
+
     def test_a_unit_that_teaches_turkish_is_no_foreign_language_post(self):
         """Gebze c335497d, Türkçe Hazırlık: tablo 65 dil puanı istiyor, yabancı dil kadrosu sayılınca telefon 85 arardı."""
         units = ["Türkçe Hazırlık", "TÜRKÇE HAZIRLIK BÖLÜMÜ", "Türkçe Öğretimi Uygulama ve Araştırma Merkezi (TÖMER)", "Yabancı Diller", "İngilizce Hazırlık"]

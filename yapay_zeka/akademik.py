@@ -185,6 +185,20 @@ TURKISH = re.compile(r"t[üÜ]rk[çÇ]e\s+(?:haz[ıI]rl[ıI]k|[öÖ][ğĞ]ret[i�
 TITLE_COUNT = re.compile(r"(?<!\d)(\d{1,3})\s+(?:ADET\s+)?(?:UYGULAMALI\s+B[İI]R[İI]M\s+)?(?:ÖĞRET[İI]M|ARAŞTIRMA|AKADEM[İI]K)", re.I)
 
 
+def grades_as_counts(rows: list, declared: int) -> int:
+    """Adet sütunu olmayan tabloda derece sütunu kadro sayısı sanılabiliyor (Muğla Sıtkı Koçman f8d25a22, 30 Aralık 2026: 78 kadro 141
+    okundu). Satır sayısı açıklanan toplama eşit, sayıların toplamı ondan büyük, birden büyük sayılar satırların beşte birinden çok ve
+    hepsinin derecesi boşsa o rakamlar derecedir: her satır bir kadro olur. Tablo gerçekten adet yazıyorsa (Recep Tayyip Erdoğan
+    f144415d: derecesi dolu iki satır 2'şer kişilik) dokunulmaz. Düzeltilen satır sayısı."""
+    many = [r for r in rows if r["count"] > 1]
+    if declared != len(rows) or len(many) * 5 < len(rows) or not many or any(r["grade"] or r["count"] > 8 for r in many):
+        return 0
+    todo = [r for r in rows if not r["grade"]]
+    for r in todo:
+        r["grade"], r["count"] = str(r["count"]), 1
+    return len(todo)
+
+
 def check(result, title: str = "") -> tuple:
     """Modelin yanıtı: (temiz okuma, uyarılar, ölümcül hata ya da None). Ölümcül: nesne değil, rows liste değil, bir satırın
     unvanı kapalı listede değil, satır da not da yok. Uyarılar (Türkçe) okumayla yayımlanır, okumayı durdurmaz: açıklanan ya da
@@ -230,10 +244,13 @@ def check(result, title: str = "") -> tuple:
     out["rows"], out["notes"] = rows, _str(result.get("notes"))
     if not rows and not out["notes"]:
         return None, [], "satır da not da yok"
+    m = TITLE_COUNT.search(title or "")
+    fixed = grades_as_counts(rows, out["declared_total"] or (int(m[1]) if m else 0))
+    if fixed:
+        problems.append(f"derece sütunu kadro sayısı sanılmış; {fixed} satırda sayı 1, derece ilandaki rakam yapıldı")
     total = sum(r["count"] for r in rows)
     if rows and out["declared_total"] and out["declared_total"] != total:
         problems.append(f"açıklanan toplam {out['declared_total']}, satırların toplamı {total}")
-    m = TITLE_COUNT.search(title or "")
     if rows and m and int(m[1]) != total and int(m[1]) != out["declared_total"]:
         problems.append(f"başlıktaki sayı {m[1]}, satırların toplamı {total}")
     if out["apply_start"] and out["apply_end"] and out["apply_start"] > out["apply_end"]:
