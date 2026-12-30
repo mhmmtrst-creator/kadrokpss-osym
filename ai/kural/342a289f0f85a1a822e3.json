@@ -1,0 +1,388 @@
+{
+ "imza": "b2deb16e20fb69dc",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T09:35:46Z",
+ "maliyet": 0.0923,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki devlet memurluğuna alınma genel şartlarını (Türk vatandaşlığı, kamu haklarından mahrum olmamak, mahkûmiyet bulunmaması gibi) taşımak gerekir.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu’nun 48. maddesinde belirtilen genel şartlar",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "İngilizce öğretmenliği, İngiliz dili ve edebiyatı, çeviribilim, dilbilimi gibi kabul edilen İngilizce alanı lisans programlarının birinden mezun olmak gerekir.",
+    "kaynak": "İngiliz Filolojisi lisans programlarının birinden mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "İngilizce Öğretmenliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "İngiliz Dilbilimi",
+         "Dilbilimi (%100 İngilizce)",
+         "Çeviribilim (%100 İngilizce)",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Karşılaştırmalı Edebiyat (%100 İngilizce)",
+         "İngiliz Filolojisi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "Dilbilimi, Çeviribilim veya Karşılaştırmalı Edebiyat mezunuysanız, bitirdiğiniz lisans programının öğretim dilinin %100 İngilizce olması gerekir.",
+    "kaynak": "Dilbilimi (%100 İngilizce), Çeviribilim (%100 İngilizce), İngilizce Mütercim ve Tercümanlık, Karşılaştırmalı Edebiyat (%100 İngilizce)",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "ogrenim",
+    "metin": "Almanca Öğretmenliği, Alman Dili ve Edebiyatı veya Almanca Mütercim ve Tercümanlık programlarının birinden lisans derecesi almış olmak gerekir.",
+    "kaynak": "Almanca Öğretmenliği, Alman Dili ve Edebiyatı veya Almanca Mütercim ve Tercümanlık programlarından birinden lisans derecesi almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Almanca Öğretmenliği",
+         "Alman Dili ve Edebiyatı",
+         "Almanca Mütercim ve Tercümanlık"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ogrenim",
+    "metin": "Lisans mezunu olmak gerekir; bu kadroda lisans bölümü için bir sınırlama yoktur.",
+    "kaynak": "Lisans ve Lisansüstü diploma fotokopileri",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "En az tezli yüksek lisans derecesine sahip olmak gerekir; lisans ve yüksek lisans derecesini birlikte veren programların (tıp, diş hekimliği, eczacılık, veteriner) mezunları da bu şartı karşılar.",
+    "kaynak": "en az tezli yüksek lisans derecesine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "ALES'ten en az 70 puan almış olmak gerekir.",
+    "kaynak": "ALES 70",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "ALES sonucunun geçerli olması gerekir; sonuç, açıklandığı tarihten itibaren 5 yıl geçerlidir.",
+    "kaynak": "ALES sonuç belgesi fotokopisi (Sonuçların açıklanma tarihinden itibaren 5 yıl geçerlidir.)",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 9,
+    "baslik": "dil",
+    "metin": "İngilizceden YDS'de en az 93 puan veya eşdeğerliği kabul edilen bir sınavdan buna denk puan almış olmak gerekir.",
+    "kaynak": "YDS / EŞDEĞERİ 93; YDS veya eşdeğerliliği kabul edilen bir sınavdan alınan muadili puanı gösteren belge",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 93,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS veya eşdeğeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "dil",
+    "metin": "Almancadan YDS'de en az 93 puan veya eşdeğerliği kabul edilen bir sınavdan buna denk puan almış olmak gerekir.",
+    "kaynak": "YDS / EŞDEĞERİ 93; YDS veya eşdeğerliliği kabul edilen bir sınavdan alınan muadili puanı gösteren belge",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "Almanca"
+        ],
+        "en_az": 93,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS veya eşdeğeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "dil",
+    "metin": "Rusçadan, Yükseköğretim Kurulunun kabul ettiği merkezi yabancı dil sınavında en az 85 puan veya eşdeğerliği kabul edilen bir sınavdan buna denk puan almış olmak gerekir.",
+    "kaynak": "Rusça dilinde, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 85 puan veya eşdeğerliği kabul edilen bir sınavdan",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "Rusça"
+        ],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS veya eşdeğeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "askerlik",
+    "metin": "Erkek adayların askerliğini yapmış, tecilli veya muaf olması gerekir.",
+    "kaynak": "Erkek adaylar için askerlikle ilgili terhis, tecilli veya muaf olduğunu belirten belge",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Başvurunun eksiksiz belgelerle, şahsen veya posta ile en geç 20.01.2027 mesai bitimine kadar Yabancı Diller Yüksekokulu Müdürlüğüne ulaşmış olması gerekir.",
+    "kaynak": "Süresi içinde yapılmayan ve eksik belgeli başvurular dikkate alınmayacak; Son Başvuru Tarihi : 20.01.2027",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "Başvurunun eksiksiz belgelerle, şahsen veya posta ile en geç 29.01.2027 mesai bitimine kadar Yabancı Diller Yüksekokulu Müdürlüğüne ulaşmış olması gerekir.",
+    "kaynak": "Süresi içinde yapılmayan ve eksik belgeli başvurular dikkate alınmayacak; Son Başvuru Tarihi : 29.01.2027",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     6,
+     7,
+     8,
+     9,
+     12,
+     13
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     4,
+     6,
+     7,
+     8,
+     10,
+     12,
+     14
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     5,
+     6,
+     7,
+     8,
+     11,
+     12,
+     14
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listede başvuru sonu 20 Ocak görünüyor; belgede bu tarih yalnız İngilizce kadrosu (0) içindir, Almanca (1) ve Rusça (2) kadrolarında son gün 29.01.2027'dir. Listede bölüm bilgisi yoktu, bölümler belgeden yazıldı. Kadro 0 ve 1'in dil şartında dil adı tabloda yazmıyor; süreç takviminden ve istenen lisans programlarından İngilizce ve Almanca olarak alındı. ALES puan türü belgede belirtilmemiş. Belge ALES muafiyetinden söz etmiyor; anılan yönetmelikte doktora mezunları ve öğretim elemanı olarak çalışmış olanlar için muafiyet bulunabilir, kuruma sorulmalı. İstenen belgeler arasında 'İş tecrübesi belgesi' var, ancak hiçbir kadroda deneyim şartı veya süresi yazmıyor; deneyim şartı olarak yazılmadı. Rusça kadrosunda lisans bölümü sınırı yok."
+ }
+}

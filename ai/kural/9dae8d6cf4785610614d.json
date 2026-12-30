@@ -1,0 +1,1191 @@
+{
+ "imza": "bd1f897529aafadc",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T09:35:46Z",
+ "maliyet": 0.2249,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel memurluk şartlarını (vatandaşlık, kamu haklarından mahrum olmamak, mahkûmiyet, askerlik, sağlık gibi) taşımak.",
+    "kaynak": "Adayların 657 Sayılı Kanunun 48. maddesinde belirtilen şartları taşıyor olmaları gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "akademik",
+    "metin": "2547 sayılı Kanun'un öğretim üyeliğine atanma hükümlerine ve Ankara Hacı Bayram Veli Üniversitesi Akademik Yükseltilme ve Atanma Kriterleri Yönergesi'ne uygun olmak; uygun olmayan başvurular kabul edilmez.",
+    "kaynak": "Üniversitemiz Akademik Yükseltilme ve Atanma Kriterleri Yönergesi’ne uygun olmayan başvurular kabul edilmeyecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 3,
+    "baslik": "dil",
+    "metin": "Yabancı dille eğitim veren bölümlerde, yükseköğretimde yabancı dille öğretim yapılmasına ilişkin yönetmelik hükümleri uygulanır.",
+    "kaynak": "Yabancı dille eğitim veren bölümler için Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik hükümleri uygulanır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 4,
+    "baslik": "ozel",
+    "metin": "Başvuruyu, ilanın Resmî Gazete'de yayımından itibaren 15 gün içinde (son gün saat 17:30'a kadar) https://ilan.hacibayram.edu.tr üzerinden, belgeleri eksiksiz yükleyerek yapmak; şahsen veya postayla başvuru kabul edilmez.",
+    "kaynak": "Başvuru süresi ilanın Resmi Gazete’de yayım tarihi itibariyle 15 gündür. (Son başvuru günü saat: 17:30’da ilan başvuru sistemi kapanacaktır.)",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 5,
+    "baslik": "ogrenim",
+    "metin": "Diploması yurt dışından alınmışsa, denkliğinin Yükseköğretim Kurulu tarafından kabul edilmiş olması.",
+    "kaynak": "Yurtdışından alınmış diplomaların Yükseköğretim Kurulu Başkanlığı’nca denkliğinin kabul edildiğinin ibraz edilmesi gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "dil",
+    "metin": "Yabancı dil belgesine sahip olmak (ilanda dil ve en az puan yazılmamıştır).",
+    "kaynak": "Yabancı Dil Belgesi",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "Atatürk İnkılapları ve Türkiye Cumhuriyeti Tarihi alanında doçent ünvanına sahip olmak.",
+    "kaynak": "Atatürk İnkılapları ve Türkiye Cumhuriyeti Tarihi alanında Doçent ünvanına sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Atatürk İnkılapları ve Türkiye Cumhuriyeti Tarihi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOCENTLIK",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "deneyim",
+    "metin": "Alanında en az 5 yıl çalışmış olmak.",
+    "kaynak": "Doçent ünvanını aldıktan sonra alanında en az beş yıl çalışmış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Doçentlik alanında çalışma"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim",
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "deneyim",
+    "metin": "En az 5 yıllık çalışmanın, doçent ünvanı alındıktan sonra ve kendi alanında geçmiş olması.",
+    "kaynak": "Doçent ünvanını aldıktan sonra alanında en az beş yıl çalışmış",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 10,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında öğretim elemanı olarak ders vermiş olmak.",
+    "kaynak": "yükseköğretim kurumlarında en az iki yıl/dört yarıyıl kadrolu (Tam zamanlı) olarak ders vermiş olduklarını gösterir belge",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "deneyim",
+    "metin": "Doçentlikten sonraki çalışma süresi içinde yükseköğretim kurumlarında en az 2 yıl (dört yarıyıl) kadrolu ve tam zamanlı olarak ders vermiş olmak.",
+    "kaynak": "bu süre içerisinde yükseköğretim kurumlarında en az iki yıl/dört yarıyıl kadrolu (Tam zamanlı) olarak ders vermiş olduklarını gösterir belge",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "akademik",
+    "metin": "Atatürk dönemi siyasi, sosyal, kültürel hayat ve modern tarih metodolojisi konularında çalışmaları bulunmak.",
+    "kaynak": "Atatürk dönemi siyasi, sosyal, kültürel hayat ve modern tarih metodolojisi konularında çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ogrenim",
+    "metin": "Hukuk Fakültesi mezunu olmak.",
+    "kaynak": "Hukuk Fakültesi mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Hukuk Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "akademik",
+    "metin": "Kamu Hukuku alanında tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Kamu Hukuku alanında Tezli Yüksek Lisans ve Doktora yapmış olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kamu Hukuku"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "akademik",
+    "metin": "Kamu Hukuku alanında doktora yapmış olmak.",
+    "kaynak": "Kamu Hukuku alanında Tezli Yüksek Lisans ve Doktora yapmış olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Kamu Hukuku"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "akademik",
+    "metin": "İnsan haklarının uluslararası korunması, uluslararası hukukta nefret söylemi ve dijitalleşme konularında çalışmaları bulunmak.",
+    "kaynak": "insan haklarının uluslararası korunması, uluslararası hukukta nefret söylemi ve dijitalleşme konularında çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "akademik",
+    "metin": "Profesör olmamak ve kadro ünvanı doçent olmamak; bu kişiler doktor öğretim üyesi kadrosuna başvuramaz.",
+    "kaynak": "doktor öğretim üyesi kadrolarına profesör ve kadro ünvanı doçent olanlar müracaat edemez.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "ALES'ten en az 70 puan almış olmak. Doktora, sanatta yeterlik veya tıpta, diş hekimliğinde, eczacılıkta, veteriner hekimlikte uzmanlık eğitimini tamamlayanlar ile yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış veya çalışmakta olanlarda ALES aranmaz, puanları 70 sayılır.",
+    "kaynak": "merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL",
+         "SOZEL",
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK",
+         "DOCENTLIK",
+         "PROFESORLUK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "baslik": "akademik",
+    "metin": "ALES belgesinin geçerliliğinin sürüyor olması ve ALES ile yabancı dil sonuç belgelerinin üzerinde kontrol (doğrulama) kodu bulunması.",
+    "kaynak": "Üzerinde kontrol kodu olmayan ALES ve Yabancı Dil sonuç belgeleri geçersizdir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "dil",
+    "metin": "YDS'den veya eşdeğerliği Yükseköğretim Kurulu tarafından kabul edilen bir yabancı dil sınavından en az 85 puan almış olmak.",
+    "kaynak": "Y.DİL 85; YDS veya eşdeğerliliği Yükseköğretim Kurulu tarafından kabul edilen dil belgesi",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS veya eşdeğeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "baslik": "dil",
+    "metin": "YDS'den veya eşdeğerliği Yükseköğretim Kurulu tarafından kabul edilen bir yabancı dil sınavından en az 50 puan almış olmak.",
+    "kaynak": "Y.DİL 50; YDS veya eşdeğerliliği Yükseköğretim Kurulu tarafından kabul edilen dil belgesi",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 50,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS veya eşdeğeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "dil",
+    "metin": "Rusça dilinde YDS, KPDS, ÜDS veya YÖKDİL'den en az 85 puan ya da eşdeğerliği ÖSYM tarafından kabul edilen bir sınavdan bu puana denk bir puan almış olmak.",
+    "kaynak": "Rusça dilinde YDS, KPDS, ÜDS veya YÖKDİL’den en az 85 puan veya eşdeğerliği ÖSYM",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "Rusça"
+        ],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YDS, KPDS, ÜDS, YÖKDİL veya eşdeğeri",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "baslik": "askerlik",
+    "metin": "Erkek adayların askerlik durumunu (terhis, tecil, muafiyet vb.) belgelemesi.",
+    "kaynak": "Erkek adaylar için askerlikle ilgili belge (Terhis, tecil, muafiyet vs.)",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 24,
+    "baslik": "ozel",
+    "metin": "Öğretim elemanı ilanındaki kadrolardan yalnızca birine başvurmak; birden fazla kadroya başvuranların başvuruları değerlendirilmez.",
+    "kaynak": "Birden fazla kadroya başvuran adayların her iki başvurusu da değerlendirmeye alınmayacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 25,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 30.12.2026 - 13.01.2027 tarihleri arasında ilgili birimin adresine şahsen veya posta yoluyla, belgeleri eksiksiz olarak yapmak; postadaki gecikmeler kabul edilmez.",
+    "kaynak": "Postada meydana gelen gecikmeler ve süresi içerisinde yapılmayan başvurular ile eksik belgeli müracaatlar kabul edilmeyecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 26,
+    "baslik": "ogrenim",
+    "metin": "Çin Dili ve Edebiyatı veya Sinoloji bölümü lisans mezunu olmak.",
+    "kaynak": "Çin Dili ve Edebiyatı veya Sinoloji Bölümü Lisans ve Tezli Yüksek Lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Çin Dili ve Edebiyatı",
+         "Sinoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "baslik": "akademik",
+    "metin": "Çin Dili ve Edebiyatı veya Sinoloji alanında tezli yüksek lisans mezunu olmak.",
+    "kaynak": "Çin Dili ve Edebiyatı veya Sinoloji Bölümü Lisans ve Tezli Yüksek Lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Çin Dili ve Edebiyatı",
+         "Sinoloji"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "akademik",
+    "metin": "Özel Hukuk alanında veya bu alandaki programlardan birinde hâlen tezli yüksek lisans yapıyor olmak.",
+    "kaynak": "Özel Hukuk alanında/bu alandaki programlardan birinde Tezli Yüksek Lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Özel Hukuk",
+         "Medeni Usul ve İcra İflas Hukuku",
+         "Ticaret Hukuku"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "baslik": "ogrenim",
+    "metin": "Lisans mezunu olmak (lisans bölümü için sınırlama yoktur).",
+    "kaynak": "Lisans diploması (Onaylı sureti veya karekodlu e-Devlet çıktısı)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "baslik": "akademik",
+    "metin": "Geleneksel Türk Sanatları alanında tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Geleneksel Türk Sanatları alanında Tezli Yüksek Lisans yapmış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Geleneksel Türk Sanatları"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "akademik",
+    "metin": "Tezhip alanında sanatsal ve bilimsel çalışmaları bulunmak.",
+    "kaynak": "Tezhip alanında sanatsal ve bilimsel çalışmaları bulunmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 32,
+    "baslik": "ogrenim",
+    "metin": "İngilizce Öğretmenliği veya İngiliz Dili ve Edebiyatı lisans mezunu olmak.",
+    "kaynak": "İngilizce Öğretmenliği/İngiliz Dili ve Edebiyatı Lisans mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "İngilizce Öğretmenliği",
+         "İngiliz Dili ve Edebiyatı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "baslik": "akademik",
+    "metin": "İngilizce Eğitimi, İngiliz Dil Bilimi veya İngiliz Edebiyatı ve Kültürü alanlarından birinde tezli yüksek lisans yapmış olmak.",
+    "kaynak": "İngilizce Eğitimi/İngiliz Dil Bilimi/ İngiliz Edebiyatı ve Kültürü alanlarının birinde Tezli Yüksek Lisans yapmış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İngilizce Eğitimi",
+         "İngiliz Dil Bilimi",
+         "İngiliz Edebiyatı ve Kültürü"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 34,
+    "baslik": "deneyim",
+    "metin": "Alanında (İngilizce) ders verme tecrübesine sahip olmak; süre belirtilmemiştir.",
+    "kaynak": "alanında ders verme tecrübesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "İngilizce alanında ders verme"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 35,
+    "baslik": "ogrenim",
+    "metin": "Fransızca Öğretmenliği veya Fransız Dili ve Edebiyatı lisans mezunu olmak.",
+    "kaynak": "Fransızca Öğretmenliği/Fransız Dili ve Edebiyatı Lisans mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Fransızca Öğretmenliği",
+         "Fransız Dili ve Edebiyatı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "baslik": "akademik",
+    "metin": "Fransızca Eğitimi veya Fransız Dili ve Edebiyatı alanında tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Fransızca Eğitimi/Fransız Dili ve Edebiyatı alanında Tezli Yüksek Lisans yapmış",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Fransızca Eğitimi",
+         "Fransız Dili ve Edebiyatı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 37,
+    "baslik": "deneyim",
+    "metin": "Alanında (Fransızca) ders verme tecrübesine sahip olmak; süre belirtilmemiştir.",
+    "kaynak": "alanında ders verme tecrübesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Fransızca alanında ders verme"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 38,
+    "baslik": "ogrenim",
+    "metin": "Mühendislik lisans mezunu olmak.",
+    "kaynak": "Mühendislik Lisans mezunu olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Mühendislik Fakültesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 39,
+    "baslik": "akademik",
+    "metin": "Tezli yüksek lisans mezunu olmak.",
+    "kaynak": "Tezli yüksek lisans diploması (Onaylı sureti veya karekodlu e-Devlet çıktısı)",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 40,
+    "baslik": "akademik",
+    "metin": "Tezli yüksek lisansı kendi mühendislik alanında yapmış olmak.",
+    "kaynak": "Mühendislik Lisans mezunu olup; alanında Tezli Yüksek lisans yapmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 41,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında tam zamanlı (kadrolu) çalışmış olmak.",
+    "kaynak": "Yükseköğretim kurumlarında tam zamanlı (kadrolu) çalışmış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 42,
+    "baslik": "deneyim",
+    "metin": "Belgelendirmek kaydıyla, kalite geliştirme süreçlerine ilişkin en az 1 yıl görevde bulunmuş olmak.",
+    "kaynak": "Belgelendirmek kaydıyla kalite geliştirme süreçlerine ilişkin en az 1 (bir) yıl görevde bulunmuş olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Kalite geliştirme süreçlerine ilişkin görev"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 43,
+    "baslik": "ogrenim",
+    "metin": "Lisans mezunu olmak.",
+    "kaynak": "Eğitim Bilimleri veya Sosyal Bilimler alanında lisans ve tezli yüksek lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 44,
+    "baslik": "ogrenim",
+    "metin": "Lisans mezuniyetinin Eğitim Bilimleri veya Sosyal Bilimler alanında olması.",
+    "kaynak": "Eğitim Bilimleri veya Sosyal Bilimler alanında lisans ve tezli yüksek lisans mezunu olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 45,
+    "baslik": "akademik",
+    "metin": "Tezli yüksek lisans mezuniyetinin Eğitim Bilimleri veya Sosyal Bilimler alanında olması.",
+    "kaynak": "Eğitim Bilimleri veya Sosyal Bilimler alanında lisans ve tezli yüksek lisans mezunu olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     5,
+     18,
+     19,
+     20,
+     23,
+     24,
+     25,
+     26,
+     27
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     5,
+     13,
+     18,
+     19,
+     21,
+     23,
+     24,
+     25,
+     28
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     5,
+     13,
+     18,
+     19,
+     21,
+     23,
+     24,
+     25,
+     28
+    ]
+   },
+   {
+    "no": 5,
+    "sartlar": [
+     1,
+     5,
+     18,
+     19,
+     21,
+     23,
+     24,
+     25,
+     29,
+     30,
+     31
+    ]
+   },
+   {
+    "no": 6,
+    "sartlar": [
+     1,
+     5,
+     18,
+     19,
+     20,
+     23,
+     24,
+     25,
+     32,
+     33,
+     34
+    ]
+   },
+   {
+    "no": 7,
+    "sartlar": [
+     1,
+     5,
+     18,
+     19,
+     20,
+     23,
+     24,
+     25,
+     35,
+     36,
+     37
+    ]
+   },
+   {
+    "no": 8,
+    "sartlar": [
+     1,
+     5,
+     18,
+     19,
+     21,
+     23,
+     24,
+     25,
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   {
+    "no": 9,
+    "sartlar": [
+     1,
+     5,
+     18,
+     19,
+     22,
+     23,
+     24,
+     25,
+     39,
+     43,
+     44,
+     45
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Belgede iki ayrı ilan var: öğretim üyesi (kadro 0-1) ve öğretim elemanı (kadro 2-9); kadro sayısı listeyle uyuşuyor. Listede bölüm bilgisi verilmediği için bölümler belgeden yazıldı. ALES puan türü ilanda yazmıyor, üç tür de kabul edildi. Kadro 2, 6 ve 7'de 85 dil puanının hangi dilden isteneceği yazmıyor; okutulan dil (Çince, İngilizce, Fransızca) olması muhtemel, birime sorulmalı. Kadro 0-1 için yabancı dil belgesi isteniyor ama puan yazmıyor. Kadro 3-4'te Özel Hukuk alanındaki programlar sayılmamış; tabloda geçen iki anabilim dalı eklendi, bu alandaki başka programlar da kabul edilebilir. Kadro 8'de 'Mühendislik Lisans mezunu' ifadesi Mühendislik Fakültesi olarak yazıldı; başka fakültelerdeki mühendislik programları da kapsama girebilir. Kadro 9'da Eğitim Bilimleri ve Sosyal Bilimler alanına giren bölümler sayılmadığı için alan şartı kontrol olarak yazıldı. Eczacılık ve veteriner hekimlikte uzmanlık ALES muafiyeti kuralda ölçülemiyor, yalnızca metinde yer alıyor."
+ }
+}
