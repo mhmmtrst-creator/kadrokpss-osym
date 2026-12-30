@@ -4,7 +4,7 @@
  "institution": "İSKENDERUN TEKNİK ÜNİVERSİTESİ",
  "title": "5 ÖĞRETİM ELEMANI ALACAK",
  "range": "30 Aralık - 13 Ocak",
- "read_at": "2026-12-30T08:30:15Z",
+ "read_at": "2026-12-30T09:06:36Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -42,10 +42,7 @@
     "grade": "5",
     "conditions": "İşletme, İktisat, Çalışma Ekonomisi ve Endüstri İlişkileri veya Uluslararası İlişkiler alanlarının birinde doktora mezunu olmak. Merkezî yabancı dil sınavından en az 85 puan veya ÖSYM tarafından eşdeğerliği kabul edilen bir sınavdan bu puana muadil bir puan almış olmak. Belgelendirmek kaydıyla yükseköğretim kurumlarında lisans mezuniyeti sonrası en az 1 (bir) yıl çalışmış olmak.",
     "fields": [
-     "İşletme",
-     "İktisat",
-     "Çalışma Ekonomisi ve Endüstri İlişkileri",
-     "Uluslararası İlişkiler"
+     "İşletme / İktisat / Çalışma Ekonomisi ve Endüstri İlişkileri / Uluslararası İlişkiler"
     ],
     "degree": "DOKTORA",
     "study": [],
@@ -58,7 +55,22 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     6,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "fields_ilan": [
+     "İşletme",
+     "İktisat",
+     "Çalışma Ekonomisi ve Endüstri İlişkileri",
+     "Uluslararası İlişkiler"
+    ]
    },
    {
     "no": "2026-46",
@@ -71,8 +83,7 @@
     "grade": "5",
     "conditions": "Türk Dili ve Edebiyatı veya Türkçe Öğretmenliği lisans programlarının birinden mezun olup Türk Dili ve Edebiyatı alanında en az tezli yüksek lisans mezunu olmak. Merkezî yabancı dil sınavından en az 50 puan veya ÖSYM tarafından eşdeğerliği kabul edilen bir sınavdan bu puana muadil bir puan almış olmak. Yabancılara Türkçe öğretimi sertifikasına sahip olmak. Belgelendirmek kaydıyla kamu kurumlarında lisans mezuniyeti sonrası Yabancılara Türkçe Öğretimi alanında en az 10 (on) yıl ders verme deneyimine sahip olmak.",
     "fields": [
-     "Türk Dili ve Edebiyatı",
-     "Türkçe Öğretmenliği"
+     "Türk Dili ve Edebiyatı"
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
     "study": [],
@@ -84,7 +95,23 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     15,
+     0,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "fields_ilan": [
+     "Türk Dili ve Edebiyatı",
+     "Türkçe Öğretmenliği"
+    ]
    },
    {
     "no": "2026-47",
@@ -117,7 +144,17 @@
     "foreign_language_post": false,
     "vocational": true,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     22,
+     0,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
    },
    {
     "no": "2026-48",
@@ -130,9 +167,7 @@
     "grade": "5",
     "conditions": "Almanca Öğretmenliği, Alman Dili ve Edebiyatı veya Almanca Mütercim Tercümanlık Bölümlerinin birinden lisans mezunu olmak ve bu alanlardan birinde en az tezli yüksek lisans derecesine sahip olmak.",
     "fields": [
-     "Almanca Öğretmenliği",
-     "Alman Dili ve Edebiyatı",
-     "Almanca Mütercim Tercümanlık"
+     "Almanca Öğretmenliği / Alman Dili ve Edebiyatı / Almanca Mütercim Tercümanlık / Almanca Mütercim ve Tercümanlık"
     ],
     "degree": "TEZLI_YUKSEK_LISANS",
     "study": [],
@@ -144,7 +179,21 @@
     "foreign_language_post": true,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     26,
+     0,
+     8,
+     9,
+     23,
+     24,
+     25
+    ],
+    "fields_ilan": [
+     "Almanca Öğretmenliği",
+     "Alman Dili ve Edebiyatı",
+     "Almanca Mütercim Tercümanlık"
+    ]
    },
    {
     "no": "2026-49",
@@ -169,15 +218,1127 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 0,
-    "age_rule": ""
+    "age_rule": "",
+    "kural": [
+     36,
+     0,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35
+    ]
    }
   ],
   "notes": "Belgede genel şartlar (ALES asgari puanı, yabancı dil puanı, yaş sınırı) yazılı değil; bu yüzden ales_min 0 bırakıldı. Son başvuru saati yazılı değil. İlan başlığı 5 kadro diyor, tabloda 5 satır var (her biri 1 kadro). Satır 2026-47'de ALES türü EA, kadro derecesi 5, adet 1 olarak okundu; \"51\" ifadesi derece 5 ve adet 1'dir. Başvuru yeri tabloda ilgili Yüksekokul Müdürlüğü olarak geçiyor, Rektörlük birimleri için ayrıca adres belirtilmemiş.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-30T08:30:15Z",
+  "read_at": "2026-12-30T09:06:36Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak, görevini yapmasına engel sağlık sorunu bulunmamak gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "İşletme, İktisat, Çalışma Ekonomisi ve Endüstri İlişkileri veya Uluslararası İlişkiler alanlarının birinde doktora mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten eşit ağırlık veya sözel puan türünde puan almış olmak. İlanın dayandığı Yönetmelik'e göre doktora mezunlarında ve yükseköğretim kurumlarında öğretim elemanı olarak çalışan ya da çalışmış olanlarda ALES aranmaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "ESIT_AGIRLIK",
+         "SOZEL"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Merkezî yabancı dil sınavından en az 85 puan veya ÖSYM'nin eşdeğer kabul ettiği bir sınavdan bu puana denk puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 85,
+        "ek": "Merkezî yabancı dil sınavı veya ÖSYM tarafından eşdeğerliği kabul edilen sınav"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yükseköğretim kurumlarında en az 1 yıl çalışmış olmak ve bunu belgelendirmek.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında çalışma"
+        ],
+        "en_az": 360,
+        "isler": [
+         "herhangi"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "En az 1 yıllık çalışmanın yükseköğretim kurumlarında ve lisans mezuniyetinden sonra geçmiş olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026-45",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Türk Dili ve Edebiyatı alanında en az tezli yüksek lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten sözel puan türünde puan almış olmak. İlanın dayandığı Yönetmelik'e göre doktora mezunlarında ve yükseköğretim kurumlarında öğretim elemanı olarak çalışan ya da çalışmış olanlarda ALES aranmaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SOZEL"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "İlanda ALES için taban puan yazmıyor; ilanın dayandığı Yönetmelik ALES'ten muaf olmayan adaylardan en az 70 puan ister. Puanınızın yeterli olduğunu kontrol edin.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "dil",
+     "metin": "Merkezî yabancı dil sınavından en az 50 puan veya ÖSYM'nin eşdeğer kabul ettiği bir sınavdan bu puana denk puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "en_az": 50,
+        "ek": "Merkezî yabancı dil sınavı veya ÖSYM tarafından eşdeğerliği kabul edilen sınav"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Yabancılara Türkçe öğretimi sertifikasına sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Yabancılara Türkçe öğretimi sertifikası"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Kamu kurumlarında Yabancılara Türkçe Öğretimi alanında en az 10 yıl ders verme deneyimine sahip olmak ve bunu belgelendirmek.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yabancılara Türkçe Öğretimi alanında ders verme"
+        ],
+        "en_az": 3600,
+        "ek": "KAMU",
+        "isler": [
+         "egitim"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yabancılara Türkçe Öğretimi alanındaki en az 10 yıllık ders verme deneyiminin tamamının lisans mezuniyetinden sonra kazanılmış olması gerekir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yabancılara Türkçe Öğretimi alanında ders verme"
+        ],
+        "en_az": 3600,
+        "ek": "KAMU",
+        "isler": [
+         "egitim"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Türk Dili ve Edebiyatı veya Türkçe Öğretmenliği lisans programlarının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Türk Dili ve Edebiyatı lisans diploması",
+         "Türkçe Öğretmenliği lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026-46",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Muhasebe, Finans, Muhasebe ve Finansman, Ekonomi ve Finans veya İşletme alanlarının birinden tezli yüksek lisans yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Muhasebe",
+         "Finans",
+         "Muhasebe ve Finansman",
+         "Ekonomi ve Finans",
+         "İşletme",
+         "Muhasebe Anabilim Dalı/Muhasebe Ana Bilim Dalı/Muhasebe Bilim Dalı/Muhasebe ABD/Muhasebe Bölümü/Muhasebe Lisans/Muhasebe Yüksek Lisans/Muhasebe Doktora",
+         "Finans Anabilim Dalı/Finans Ana Bilim Dalı/Finans Bilim Dalı/Finans ABD/Finans Bölümü/Finans Lisans/Finans Yüksek Lisans/Finans Doktora",
+         "Muhasebe ve Finansman Anabilim Dalı/Muhasebe ve Finansman Ana Bilim Dalı/Muhasebe ve Finansman Bilim Dalı/Muhasebe ve Finansman ABD/Muhasebe ve Finansman Bölümü/Muhasebe ve Finansman Lisans/Muhasebe ve Finansman Yüksek Lisans/Muhasebe ve Finansman Doktora",
+         "Ekonomi ve Finans Anabilim Dalı/Ekonomi ve Finans Ana Bilim Dalı/Ekonomi ve Finans Bilim Dalı/Ekonomi ve Finans ABD/Ekonomi ve Finans Bölümü/Ekonomi ve Finans Lisans/Ekonomi ve Finans Yüksek Lisans/Ekonomi ve Finans Doktora",
+         "İşletme Anabilim Dalı/İşletme Ana Bilim Dalı/İşletme Bilim Dalı/İşletme ABD/İşletme Bölümü/İşletme Lisans/İşletme Yüksek Lisans/İşletme Doktora"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Muhasebe, Finans, Muhasebe ve Finansman, Ekonomi ve Finans veya İşletme alanlarının birinden doktora yapmış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Muhasebe",
+         "Finans",
+         "Muhasebe ve Finansman",
+         "Ekonomi ve Finans",
+         "İşletme",
+         "Muhasebe Anabilim Dalı/Muhasebe Ana Bilim Dalı/Muhasebe Bilim Dalı/Muhasebe ABD/Muhasebe Bölümü/Muhasebe Lisans/Muhasebe Yüksek Lisans/Muhasebe Doktora",
+         "Finans Anabilim Dalı/Finans Ana Bilim Dalı/Finans Bilim Dalı/Finans ABD/Finans Bölümü/Finans Lisans/Finans Yüksek Lisans/Finans Doktora",
+         "Muhasebe ve Finansman Anabilim Dalı/Muhasebe ve Finansman Ana Bilim Dalı/Muhasebe ve Finansman Bilim Dalı/Muhasebe ve Finansman ABD/Muhasebe ve Finansman Bölümü/Muhasebe ve Finansman Lisans/Muhasebe ve Finansman Yüksek Lisans/Muhasebe ve Finansman Doktora",
+         "Ekonomi ve Finans Anabilim Dalı/Ekonomi ve Finans Ana Bilim Dalı/Ekonomi ve Finans Bilim Dalı/Ekonomi ve Finans ABD/Ekonomi ve Finans Bölümü/Ekonomi ve Finans Lisans/Ekonomi ve Finans Yüksek Lisans/Ekonomi ve Finans Doktora",
+         "İşletme Anabilim Dalı/İşletme Ana Bilim Dalı/İşletme Bilim Dalı/İşletme ABD/İşletme Bölümü/İşletme Lisans/İşletme Yüksek Lisans/İşletme Doktora"
+        ],
+        "ek": "DOKTORA"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten eşit ağırlık puan türünde puan almış olmak. İlanın dayandığı Yönetmelik'e göre doktora mezunlarında ve yükseköğretim kurumlarında öğretim elemanı olarak çalışan ya da çalışmış olanlarda ALES aranmaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "ESIT_AGIRLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "Yükseköğretim kurumlarında, ilan edilen alanda (Muhasebe ve Vergi Uygulamaları) en az 5 yıl ders verme tecrübesine sahip olmak ve bunu belgelendirmek.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında Muhasebe ve Vergi Uygulamaları alanında ders verme"
+        ],
+        "en_az": 1800,
+        "isler": [
+         "egitim"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "deneyim",
+     "metin": "En az 5 yıllık ders verme tecrübesinin lisans mezuniyetinden sonra ve yükseköğretim kurumlarında kazanılmış olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "İşletme, İktisat, Ekonomi, Maliye, Finans, Bankacılık veya Muhasebe lisans programlarının birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İşletme",
+         "İktisat",
+         "Ekonomi",
+         "Maliye",
+         "Finans",
+         "Bankacılık",
+         "Muhasebe",
+         "İşletme Anabilim Dalı/İşletme Ana Bilim Dalı/İşletme Bilim Dalı/İşletme ABD/İşletme Bölümü/İşletme Lisans/İşletme Yüksek Lisans/İşletme Doktora",
+         "İktisat Anabilim Dalı/İktisat Ana Bilim Dalı/İktisat Bilim Dalı/İktisat ABD/İktisat Bölümü/İktisat Lisans/İktisat Yüksek Lisans/İktisat Doktora",
+         "Ekonomi Anabilim Dalı/Ekonomi Ana Bilim Dalı/Ekonomi Bilim Dalı/Ekonomi ABD/Ekonomi Bölümü/Ekonomi Lisans/Ekonomi Yüksek Lisans/Ekonomi Doktora",
+         "Maliye Anabilim Dalı/Maliye Ana Bilim Dalı/Maliye Bilim Dalı/Maliye ABD/Maliye Bölümü/Maliye Lisans/Maliye Yüksek Lisans/Maliye Doktora",
+         "Finans Anabilim Dalı/Finans Ana Bilim Dalı/Finans Bilim Dalı/Finans ABD/Finans Bölümü/Finans Lisans/Finans Yüksek Lisans/Finans Doktora",
+         "Bankacılık Anabilim Dalı/Bankacılık Ana Bilim Dalı/Bankacılık Bilim Dalı/Bankacılık ABD/Bankacılık Bölümü/Bankacılık Lisans/Bankacılık Yüksek Lisans/Bankacılık Doktora",
+         "Muhasebe Anabilim Dalı/Muhasebe Ana Bilim Dalı/Muhasebe Bilim Dalı/Muhasebe ABD/Muhasebe Bölümü/Muhasebe Lisans/Muhasebe Yüksek Lisans/Muhasebe Doktora"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Alman Dili ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Almanca Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Almanca Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "İşletme",
+         "İktisat",
+         "Ekonomi",
+         "Maliye",
+         "Finans",
+         "Bankacılık",
+         "Muhasebe",
+         "İşletme Anabilim Dalı/İşletme Ana Bilim Dalı/İşletme Bilim Dalı/İşletme ABD/İşletme Bölümü/İşletme Lisans/İşletme Yüksek Lisans/İşletme Doktora",
+         "İktisat Anabilim Dalı/İktisat Ana Bilim Dalı/İktisat Bilim Dalı/İktisat ABD/İktisat Bölümü/İktisat Lisans/İktisat Yüksek Lisans/İktisat Doktora",
+         "Ekonomi Anabilim Dalı/Ekonomi Ana Bilim Dalı/Ekonomi Bilim Dalı/Ekonomi ABD/Ekonomi Bölümü/Ekonomi Lisans/Ekonomi Yüksek Lisans/Ekonomi Doktora",
+         "Maliye Anabilim Dalı/Maliye Ana Bilim Dalı/Maliye Bilim Dalı/Maliye ABD/Maliye Bölümü/Maliye Lisans/Maliye Yüksek Lisans/Maliye Doktora",
+         "Finans Anabilim Dalı/Finans Ana Bilim Dalı/Finans Bilim Dalı/Finans ABD/Finans Bölümü/Finans Lisans/Finans Yüksek Lisans/Finans Doktora",
+         "Bankacılık Anabilim Dalı/Bankacılık Ana Bilim Dalı/Bankacılık Bilim Dalı/Bankacılık ABD/Bankacılık Bölümü/Bankacılık Lisans/Bankacılık Yüksek Lisans/Bankacılık Doktora",
+         "Muhasebe Anabilim Dalı/Muhasebe Ana Bilim Dalı/Muhasebe Bilim Dalı/Muhasebe ABD/Muhasebe Bölümü/Muhasebe Lisans/Muhasebe Yüksek Lisans/Muhasebe Doktora"
+        ]
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "İşletme lisans diploması",
+         "İktisat lisans diploması",
+         "Ekonomi lisans diploması",
+         "Maliye lisans diploması",
+         "Finans lisans diploması",
+         "Bankacılık lisans diploması",
+         "Muhasebe lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         [],
+         [],
+         [],
+         [],
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026-47",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Almanca Öğretmenliği, Alman Dili ve Edebiyatı veya Almanca Mütercim Tercümanlık alanlarından birinde en az tezli yüksek lisans derecesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "İlanda bu kadro için yabancı dil puanı yazmıyor; ancak ilanın dayandığı Yönetmelik yabancı dil dersi verecek öğretim görevlilerinden merkezî yabancı dil sınavı puanı isteyebilir. Gereken puanı üniversiteden teyit edin.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Almanca Öğretmenliği, Alman Dili ve Edebiyatı veya Almanca Mütercim Tercümanlık bölümlerinin birinden lisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Ekonometri",
+         "Bankacılık ve Finans",
+         "Muhasebe ve Finans Yönetimi",
+         "Uluslararası Ticaret",
+         "Uluslararası Ticaret ve Lojistik",
+         "Uluslararası Ticaret ve Finansman",
+         "İnsan Kaynakları Yönetimi",
+         "Hukuk",
+         "Psikoloji",
+         "Coğrafya",
+         "Arkeoloji",
+         "Sanat Tarihi",
+         "Antropoloji",
+         "Gazetecilik",
+         "Radyo, Televizyon ve Sinema",
+         "Bilgi ve Belge Yönetimi",
+         "İslami İlimler",
+         "Turizm İşletmeciliği ve Otelcilik",
+         "Konaklama İşletmeciliği",
+         "Gastronomi ve Mutfak Sanatları",
+         "Halkbilimi",
+         "Spor Yöneticiliği",
+         "İngiliz Dili ve Edebiyatı",
+         "Amerikan Kültürü ve Edebiyatı",
+         "Fransız Dili ve Edebiyatı",
+         "Rus Dili ve Edebiyatı",
+         "Arap Dili ve Edebiyatı",
+         "Çağdaş Türk Lehçeleri ve Edebiyatları",
+         "Karşılaştırmalı Edebiyat",
+         "Dilbilim",
+         "Mütercim-tercümanlık",
+         "İngilizce Mütercim ve Tercümanlık",
+         "Sınıf Öğretmenliği",
+         "Okul Öncesi Öğretmenliği",
+         "Türkçe Öğretmenliği",
+         "Türk Dili ve Edebiyatı Öğretmenliği",
+         "Sosyal Bilgiler Öğretmenliği",
+         "Tarih Öğretmenliği",
+         "Coğrafya Öğretmenliği",
+         "Felsefe Grubu Öğretmenliği",
+         "İngilizce Öğretmenliği",
+         "Fransızca Öğretmenliği",
+         "Rehberlik ve Psikolojik Danışmanlık",
+         "Özel Eğitim Öğretmenliği",
+         "Zihin Engelliler Öğretmenliği",
+         "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+         "Beden Eğitimi ve Spor Öğretmenliği",
+         "Müzik Öğretmenliği",
+         "Resim-iş Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "İşletme Öğretmenliği",
+         "Muhasebe ve Finansman Öğretmenliği",
+         "İşletme",
+         "İktisat",
+         "Maliye",
+         "Kamu Yönetimi",
+         "Siyaset Bilimi ve Kamu Yönetimi",
+         "Uluslararası İlişkiler",
+         "Siyaset Bilimi ve Uluslararası İlişkiler",
+         "Yönetim Bilişim Sistemleri",
+         "Turizm İşletmeciliği",
+         "Havacılık Yönetimi",
+         "Lojistik Yönetimi",
+         "Sosyoloji",
+         "Felsefe",
+         "Tarih",
+         "Türk Dili ve Edebiyatı",
+         "Matematik",
+         "İstatistik",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "Gıda Mühendisliği",
+         "Mimarlık",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Almanca Öğretmenliği lisans diploması",
+         "Alman Dili ve Edebiyatı lisans diploması",
+         "Almanca Mütercim Tercümanlık lisans diploması"
+        ],
+        "kimlik": [
+         [],
+         [],
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026-48",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Yüksek lisans derecesini Su Ürünleri alanında almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Doktora derecesini Su Ürünleri alanında almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES'ten sayısal puan türünde puan almış olmak. İlanın dayandığı Yönetmelik'e göre doktora mezunlarında ve yükseköğretim kurumlarında öğretim elemanı olarak çalışan ya da çalışmış olanlarda ALES aranmaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "En az 1 TÜBİTAK projesinde görev almış olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "belge",
+     "metin": "Uluslararası sosyal projelerde uygulamalı deneyim sahibi olmak.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "belge",
+     "metin": "Yapay zekâ ve makine öğrenmesi konularında eğitim almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Yapay zekâ ve makine öğrenmesi eğitimi belgesi"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "ISO 17025 Laboratuvar Akreditasyonu konusunda eğitim almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "ISO 17025 Laboratuvar Akreditasyonu eğitimi belgesi"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "belge",
+     "metin": "Proje yönetimi eğitimi almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Proje yönetimi eğitimi belgesi"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Lisans derecesini Su Ürünleri alanında almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true,
+        "haric": [
+         "Fizik",
+         "Kimya",
+         "Matematik",
+         "Biyoloji",
+         "İstatistik",
+         "Biyokimya",
+         "Moleküler Biyoloji ve Genetik",
+         "Astronomi ve Uzay Bilimleri",
+         "Matematik ve Bilgisayar",
+         "Biyoteknoloji",
+         "Jeoloji",
+         "Bilgisayar Mühendisliği",
+         "Yazılım Mühendisliği",
+         "Yapay Zeka Mühendisliği",
+         "Bilişim Sistemleri Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektrik-elektronik Mühendisliği",
+         "Elektronik Mühendisliği",
+         "Elektronik ve Haberleşme Mühendisliği",
+         "Kontrol ve Otomasyon Mühendisliği",
+         "Mekatronik Mühendisliği",
+         "Biyomedikal Mühendisliği",
+         "Makine Mühendisliği",
+         "Otomotiv Mühendisliği",
+         "İmalat Mühendisliği",
+         "Enerji Sistemleri Mühendisliği",
+         "Nükleer Enerji Mühendisliği",
+         "Uçak Mühendisliği",
+         "Uzay Mühendisliği",
+         "Havacılık ve Uzay Mühendisliği",
+         "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+         "Deniz Ulaştırma İşletme Mühendisliği",
+         "Endüstri Mühendisliği",
+         "İşletme Mühendisliği",
+         "İnşaat Mühendisliği",
+         "Çevre Mühendisliği",
+         "Harita Mühendisliği",
+         "Jeoloji Mühendisliği",
+         "Jeofizik Mühendisliği",
+         "Maden Mühendisliği",
+         "Petrol ve Doğalgaz Mühendisliği",
+         "Metalurji ve Malzeme Mühendisliği",
+         "Malzeme Bilimi ve Mühendisliği",
+         "Seramik Mühendisliği",
+         "Kimya Mühendisliği",
+         "Gıda Mühendisliği",
+         "Biyomühendislik",
+         "Genetik ve Biyomühendislik",
+         "Tekstil Mühendisliği",
+         "Fizik Mühendisliği",
+         "Matematik Mühendisliği",
+         "Meteoroloji Mühendisliği",
+         "Orman Mühendisliği",
+         "Orman Endüstrisi Mühendisliği",
+         "Ziraat Mühendisliği",
+         "Bahçe Bitkileri",
+         "Bitki Koruma",
+         "Tarla Bitkileri",
+         "Zootekni",
+         "Toprak Bilimi ve Bitki Besleme",
+         "Tarım Ekonomisi",
+         "Peyzaj Mimarlığı",
+         "Mimarlık",
+         "İç Mimarlık",
+         "İç Mimarlık ve Çevre Tasarımı",
+         "Şehir ve Bölge Planlama",
+         "Endüstri Ürünleri Tasarımı",
+         "Görsel İletişim Tasarımı",
+         "Heykel",
+         "Sanat Tarihi",
+         "Tekstil ve Moda Tasarımı",
+         "Tıp",
+         "Diş Hekimliği",
+         "Eczacılık",
+         "Veteriner",
+         "Hemşirelik",
+         "Ebelik",
+         "Fizyoterapi ve Rehabilitasyon",
+         "Beslenme ve Diyetetik",
+         "Sağlık Yönetimi",
+         "Odyoloji",
+         "Dil ve Konuşma Terapisi",
+         "Ergoterapi",
+         "Acil Yardım ve Afet Yönetimi",
+         "Sağlık Memurluğu",
+         "Fizik Öğretmenliği",
+         "Kimya Öğretmenliği",
+         "Biyoloji Öğretmenliği",
+         "Matematik Öğretmenliği",
+         "İlköğretim Matematik Öğretmenliği",
+         "Fen Bilgisi Öğretmenliği",
+         "Bilgisayar ve Öğretim Teknolojileri Öğretmenliği",
+         "Bilgisayar Sistemleri Öğretmenliği",
+         "Bilgisayar Öğretmenliği",
+         "Elektrik Öğretmenliği",
+         "Elektronik Öğretmenliği",
+         "Elektronik ve Haberleşme Öğretmenliği",
+         "Makine Öğretmenliği",
+         "Makine Resim ve Konstrüksiyonu Öğretmenliği",
+         "Talaşlı Üretim Öğretmenliği",
+         "Otomotiv Öğretmenliği",
+         "Metal Öğretmenliği",
+         "Mekatronik Öğretmenliği",
+         "Enerji Öğretmenliği",
+         "Tesisat Öğretmenliği",
+         "Yapı Öğretmenliği",
+         "Mobilya ve Dekorasyon Öğretmenliği",
+         "Tekstil Öğretmenliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       },
+       {
+        "alan": "belge",
+        "degerler": [
+         "Su Ürünleri lisans diploması"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Resmî ilandaki kadro numarası: 2026-49",
+     "sinif": "kontrol"
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-30T08:30:15Z"
 }

@@ -1,0 +1,484 @@
+{
+ "imza": "bfcd30b5a43abeda",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T09:06:22Z",
+ "maliyet": 0.0998,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak gibi) taşımak.",
+    "kaynak": "Adayların 657 Sayılı Kanunun 48. maddesindeki şartları taşıması gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "yas",
+    "metin": "Giriş sınavının yapıldığı yılın 1 Ocak günü (1 Ocak 2027) itibarıyla 35 yaşını doldurmamış olmak.",
+    "kaynak": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak gerekir",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 35,
+        "gun": "2027-01-01",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "En az lisans mezunu olmak (yüksek lisans öğrencisi olma şartının gereği; lisans bölümü ayrıca sınırlanmamıştır).",
+    "kaynak": "alanlarından birinde yüksek lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "her",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "ogrenim",
+    "metin": "Bilgisayar Mühendisliği lisans derecesine sahip olmak.",
+    "kaynak": "Bilgisayar Mühendisliği lisans derecesine sahip olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Bilgisayar Mühendisliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "akademik",
+    "metin": "Alman Dili ve Edebiyatı, Alman Dili Eğitimi veya Yabancı Dil Olarak Almanca Öğretimi alanlarından birinde tezli yüksek lisans öğrencisi olmak.",
+    "kaynak": "Alman Dili ve Edebiyatı/ Alman Dili Eğitimi veya Yabancı Dil Olarak Almanca Öğretimi alanlarından birinde yüksek lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Alman Dili ve Edebiyatı",
+         "Alman Dili Eğitimi",
+         "Yabancı Dil Olarak Almanca Öğretimi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "akademik",
+    "metin": "Bilgisayar Bilimleri alanında tezli yüksek lisans öğrencisi olmak.",
+    "kaynak": "Bilgisayar Bilimleri alanında yüksek lisans yapıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Bilimleri"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "akademik",
+    "metin": "Lisansüstü öğrenim kaydının İstanbul'da bulunan üniversitelerden birinde olması gerekir.",
+    "kaynak": "yüksek lisans veya doktora kayıtlarının İstanbul'da bulunan Üniversitelerin birinde olması gerekmektedir.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "ALES sözel puanı en az 70 olmak. Doktora, sanatta yeterlik veya tıpta, diş hekimliğinde, eczacılıkta, veteriner hekimlikte uzmanlık eğitimini tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış ya da çalışanlarda ALES aranmaz.",
+    "kaynak": "SÖZ:70 … öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda … merkezi sınav şartı aranmaz.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SOZEL"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "ALES sayısal puanı en az 70 olmak. Doktora, sanatta yeterlik veya tıpta, diş hekimliğinde, eczacılıkta, veteriner hekimlikte uzmanlık eğitimini tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış ya da çalışanlarda ALES aranmaz.",
+    "kaynak": "SAY:70 … öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda … merkezi sınav şartı aranmaz.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "dil",
+    "metin": "Almanca yabancı dil puanı en az 65 olmak.",
+    "kaynak": "Üniversitemiz Senato Kararı gereği başvuran adayların yabancı dil (Almanca) puanının en az 65 olması gerekmektedir.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "Almanca"
+        ],
+        "en_az": 65,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "dil",
+    "metin": "Almancadan en az 65 puan ya da İngilizceden YÖKDİL ile en az 85, eşdeğerliği kabul edilen diğer dil sınavlarıyla en az 80 puan almış olmak.",
+    "kaynak": "yabancı dil (İngilizce) puanının YÖKDİL sınav sonuç belgesi sunmaları halinde en az 85, diğer eşdeğerliliği kabul edilen dil belgelerinde en az 80 olması",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "Almanca"
+        ],
+        "en_az": 65,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 80,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YÖKDİL dışında eşdeğerliği kabul edilen dil sınavları",
+        "isler": [],
+        "kodlar": [
+         "yokdil_haric"
+        ]
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YÖKDİL",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerliğini yapmış (terhis), tecilli veya muaf olmak.",
+    "kaynak": "Erkek Adayların askerlikle ilgili terhis, tecil veya muaf olduklarını gösterir belge",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "İlan edilen kadrolardan yalnızca birine başvurmak; birden fazla kadroya başvuranların başvuruları değerlendirmeye alınmaz.",
+    "kaynak": "Adaylar ilan edilen kadrolardan ancak birine başvuru yapabilir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ogrenim",
+    "metin": "Diplomasını yabancı ülkeden almış olanların, diplomalarının onaylanmış denklik belgesine sahip olması gerekir.",
+    "kaynak": "Yabancı ülkelerden alınmış diplomaların Üniversitelerarası Kurul tarafından onaylanmış denklik belgeleri",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ozel",
+    "metin": "Başvurunun şahsen veya posta yoluyla, en geç 13 Ocak 2027 mesai bitimine kadar kadronun ilan edildiği fakülteye ulaşmış olması gerekir; postadaki gecikmeler dikkate alınmaz.",
+    "kaynak": "Başvuruların ilanda belirtilen son başvuru tarihinde Üniversitemize ulaşmış olması gerekmektedir.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     7,
+     8,
+     10,
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     4,
+     6,
+     7,
+     9,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Kadro listesi belgeyle uyumlu; listede bölüm bilgisi yoktu, belgeden yazıldı. Genel bölüm tezli yüksek lisans, doktora veya sanatta yeterlik öğrencisi olmayı kabul ediyor, ancak iki kadronun niteliğinde yalnız 'yüksek lisans yapıyor olmak' yazıyor; kural buna göre yazıldı, doktora öğrencilerinin durumu üniversiteye sorulmalı. Alman Dili kadrosunda lisans bölümü belirtilmemiş. ALES muafiyetindeki eczacılık ve veteriner hekimlikte uzmanlık için ölçü değeri yok, yalnız metinde yazıldı. Askerlik şartı istenen belgeler listesinden çıkarıldı. İngilizce belgesiyle atanacakların 1 yıl içinde Almanca TestDaF 14 veya eşdeğer sınavdan 70 puan alma taahhüdü atama sonrası yükümlülük olduğundan şart yazılmadı."
+ }
+}

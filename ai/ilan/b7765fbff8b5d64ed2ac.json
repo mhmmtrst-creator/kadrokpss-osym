@@ -4,7 +4,7 @@
  "institution": "TÜRK-ALMAN ÜNİVERSİTESİ",
  "title": "2 ÖĞRETİM ELEMANI ALACAK",
  "range": "30 Aralık - 13 Ocak",
- "read_at": "2026-12-30T08:30:54Z",
+ "read_at": "2026-12-30T09:06:42Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -59,9 +59,7 @@
     "grade": "",
     "conditions": "Alman Dili ve Edebiyatı/ Alman Dili Eğitimi veya Yabancı Dil Olarak Almanca Öğretimi alanlarından birinde yüksek lisans yapıyor olmak.",
     "fields": [
-     "Alman Dili ve Edebiyatı",
-     "Alman Dili Eğitimi",
-     "Yabancı Dil Olarak Almanca Öğretimi"
+     "Alman Dili ve Edebiyatı / Alman Dili Eğitimi / Yabancı Dil Olarak Almanca Öğretimi"
     ],
     "degree": "",
     "study": [
@@ -75,7 +73,24 @@
     "foreign_language_post": true,
     "vocational": false,
     "age_limit": 35,
-    "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+    "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak",
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "fields_ilan": [
+     "Alman Dili ve Edebiyatı",
+     "Alman Dili Eğitimi",
+     "Yabancı Dil Olarak Almanca Öğretimi"
+    ]
    },
    {
     "no": "2",
@@ -103,15 +118,252 @@
     "foreign_language_post": false,
     "vocational": false,
     "age_limit": 35,
-    "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak"
+    "age_rule": "giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak",
+    "kural": [
+     0,
+     1,
+     3,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13
+    ]
    }
   ],
   "notes": "Son başvuru günü için saat yazılmamış, yalnızca 'mesai bitimine kadar' denmiştir; 17:00 varsayımdır. Satır 2'de aranan yabancı dil Almanca veya İngilizce; Almanca için en az 65, İngilizce için YÖKDİL'de en az 85 (diğer belgelerde 80), language_min en düşük değer olan 65 alınmıştır. Doktora, uzmanlık vb. tamamlayanlara ve MYO'lara ilişkin yabancı dil/merkezi sınav muafiyetleri bu iki kadroya uygulanmaz.",
   "surum": 1,
   "talimat": 2,
-  "read_at": "2026-12-30T08:30:54Z",
+  "read_at": "2026-12-30T09:06:42Z",
   "model": "claude-sonnet-5-5",
-  "uyarilar": []
+  "uyarilar": [],
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ozel",
+     "metin": "657 sayılı Devlet Memurları Kanununun 48. maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak gibi) taşımak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "yas",
+     "metin": "Giriş sınavının yapıldığı yılın 1 Ocak günü (1 Ocak 2027) itibarıyla 35 yaşını doldurmamış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 34,
+        "gun": "2027-01-01"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Alman Dili ve Edebiyatı, Alman Dili Eğitimi veya Yabancı Dil Olarak Almanca Öğretimi alanlarından birinde tezli yüksek lisans öğrencisi olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Lisansüstü öğrenim kaydının İstanbul'da bulunan üniversitelerden birinde olması gerekir.",
+     "sinif": "kontrol"
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES sözel puanı en az 70 olmak. Doktora, sanatta yeterlik veya tıpta, diş hekimliğinde, eczacılıkta, veteriner hekimlikte uzmanlık eğitimini tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış ya da çalışanlarda ALES aranmaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SOZEL"
+        ],
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerliğini yapmış (terhis), tecilli veya muaf olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "İlan edilen kadrolardan yalnızca birine başvurmak; birden fazla kadroya başvuranların başvuruları değerlendirmeye alınmaz.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Diplomasını yabancı ülkeden almış olanların, diplomalarının onaylanmış denklik belgesine sahip olması gerekir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Başvurunun şahsen veya posta yoluyla, en geç 13 Ocak 2027 mesai bitimine kadar kadronun ilan edildiği fakülteye ulaşmış olması gerekir; postadaki gecikmeler dikkate alınmaz.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az lisans mezunu olmak (yüksek lisans öğrencisi olma şartının gereği; lisans bölümü ayrıca sınırlanmamıştır).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "her": true
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "Bilgisayar Bilimleri alanında tezli yüksek lisans öğrencisi olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "akademik_ogrenci",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ]
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Bilgisayar Bilimleri"
+        ],
+        "ek": "YUKSEK_LISANS"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "akademik",
+     "metin": "ALES sayısal puanı en az 70 olmak. Doktora, sanatta yeterlik veya tıpta, diş hekimliğinde, eczacılıkta, veteriner hekimlikte uzmanlık eğitimini tamamlayanlarda ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış ya da çalışanlarda ALES aranmaz.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": 70
+       }
+      ],
+      [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "ogretim_elemani"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "dil",
+     "metin": "Almancadan en az 65 puan ya da İngilizceden YÖKDİL ile en az 85, eşdeğerliği kabul edilen diğer dil sınavlarıyla en az 80 puan almış olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "Almanca"
+        ],
+        "en_az": 65
+       }
+      ],
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 80,
+        "ek": "YÖKDİL dışında eşdeğerliği kabul edilen dil sınavları",
+        "kodlar": [
+         "yokdil_haric"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "dil",
+        "degerler": [
+         "İngilizce"
+        ],
+        "en_az": 85,
+        "ek": "YÖKDİL"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Bilgisayar Mühendisliği lisans derecesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Bilgisayar Mühendisliği"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
- "akademik_yalniz": true
+ "akademik_yalniz": true,
+ "okuyucu_read_at": "2026-12-30T08:30:54Z"
 }

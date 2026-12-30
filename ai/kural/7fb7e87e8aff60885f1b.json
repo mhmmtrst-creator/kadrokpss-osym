@@ -1,0 +1,1089 @@
+{
+ "imza": "19c53e987a2aa78b",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-30T09:06:22Z",
+ "maliyet": 0.1548,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları (Türk vatandaşı olmak, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak, görevini yapmasına engel sağlık sorunu bulunmamak gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanununun 48. Maddesi ... ilgili hükümleri uyarınca öğretim elemanı alınacaktır",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "İşletme, İktisat, Çalışma Ekonomisi ve Endüstri İlişkileri veya Uluslararası İlişkiler alanlarının birinde doktora mezunu olmak.",
+    "kaynak": "İşletme, İktisat, Çalışma Ekonomisi ve Endüstri İlişkileri veya Uluslararası İlişkiler alanlarının birinde doktora mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "İşletme",
+         "İktisat",
+         "Çalışma Ekonomisi ve Endüstri İlişkileri",
+         "Uluslararası İlişkiler"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "akademik",
+    "metin": "ALES'ten eşit ağırlık veya sözel puan türünde puan almış olmak. İlanın dayandığı Yönetmelik'e göre doktora mezunlarında ve yükseköğretim kurumlarında öğretim elemanı olarak çalışan ya da çalışmış olanlarda ALES aranmaz.",
+    "kaynak": "ALES PUAN TÜRÜ: EA SÖZ",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "ESIT_AGIRLIK",
+         "SOZEL"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "dil",
+    "metin": "Merkezî yabancı dil sınavından en az 85 puan veya ÖSYM'nin eşdeğer kabul ettiği bir sınavdan bu puana denk puan almış olmak.",
+    "kaynak": "Merkezî yabancı dil sınavından en az 85 puan veya ÖSYM tarafından eşdeğerliği kabul edilen bir sınavdan bu puana muadil bir puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 85,
+        "en_cok": null,
+        "gun": "",
+        "ek": "Merkezî yabancı dil sınavı veya ÖSYM tarafından eşdeğerliği kabul edilen sınav",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında en az 1 yıl çalışmış olmak ve bunu belgelendirmek.",
+    "kaynak": "Belgelendirmek kaydıyla yükseköğretim kurumlarında lisans mezuniyeti sonrası en az 1 (bir) yıl çalışmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında çalışma"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "herhangi"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "deneyim",
+    "metin": "En az 1 yıllık çalışmanın yükseköğretim kurumlarında ve lisans mezuniyetinden sonra geçmiş olması gerekir.",
+    "kaynak": "yükseköğretim kurumlarında lisans mezuniyeti sonrası en az 1 (bir) yıl çalışmış olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 7,
+    "baslik": "ogrenim",
+    "metin": "Türk Dili ve Edebiyatı veya Türkçe Öğretmenliği lisans programlarının birinden mezun olmak.",
+    "kaynak": "Türk Dili ve Edebiyatı veya Türkçe Öğretmenliği lisans programlarının birinden mezun olup",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Türk Dili ve Edebiyatı",
+         "Türkçe Öğretmenliği"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "akademik",
+    "metin": "Türk Dili ve Edebiyatı alanında en az tezli yüksek lisans mezunu olmak.",
+    "kaynak": "Türk Dili ve Edebiyatı alanında en az tezli yüksek lisans mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Türk Dili ve Edebiyatı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Türk Dili ve Edebiyatı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "akademik",
+    "metin": "ALES'ten sözel puan türünde puan almış olmak. İlanın dayandığı Yönetmelik'e göre doktora mezunlarında ve yükseköğretim kurumlarında öğretim elemanı olarak çalışan ya da çalışmış olanlarda ALES aranmaz.",
+    "kaynak": "ALES PUAN TÜRÜ: SÖZ",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SOZEL"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "akademik",
+    "metin": "İlanda ALES için taban puan yazmıyor; ilanın dayandığı Yönetmelik ALES'ten muaf olmayan adaylardan en az 70 puan ister. Puanınızın yeterli olduğunu kontrol edin.",
+    "kaynak": "Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’in ilgili hükümleri uyarınca",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "dil",
+    "metin": "Merkezî yabancı dil sınavından en az 50 puan veya ÖSYM'nin eşdeğer kabul ettiği bir sınavdan bu puana denk puan almış olmak.",
+    "kaynak": "Merkezî yabancı dil sınavından en az 50 puan veya ÖSYM tarafından eşdeğerliği kabul edilen bir sınavdan bu puana muadil bir puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "dil",
+        "degerler": [],
+        "en_az": 50,
+        "en_cok": null,
+        "gun": "",
+        "ek": "Merkezî yabancı dil sınavı veya ÖSYM tarafından eşdeğerliği kabul edilen sınav",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "belge",
+    "metin": "Yabancılara Türkçe öğretimi sertifikasına sahip olmak.",
+    "kaynak": "Yabancılara Türkçe öğretimi sertifikasına sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Yabancılara Türkçe öğretimi sertifikası"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "baslik": "deneyim",
+    "metin": "Kamu kurumlarında Yabancılara Türkçe Öğretimi alanında en az 10 yıl ders verme deneyimine sahip olmak ve bunu belgelendirmek.",
+    "kaynak": "kamu kurumlarında lisans mezuniyeti sonrası Yabancılara Türkçe Öğretimi alanında en az 10 (on) yıl ders verme deneyimine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yabancılara Türkçe Öğretimi alanında ders verme"
+        ],
+        "en_az": 3600,
+        "en_cok": null,
+        "gun": "",
+        "ek": "KAMU",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "deneyim",
+    "metin": "Yabancılara Türkçe Öğretimi alanındaki en az 10 yıllık ders verme deneyiminin tamamının lisans mezuniyetinden sonra kazanılmış olması gerekir.",
+    "kaynak": "lisans mezuniyeti sonrası Yabancılara Türkçe Öğretimi alanında en az 10 (on) yıl ders verme deneyimine sahip olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ogrenim",
+    "metin": "İşletme, İktisat, Ekonomi, Maliye, Finans, Bankacılık veya Muhasebe lisans programlarının birinden mezun olmak.",
+    "kaynak": "İşletme, İktisat, Ekonomi, Maliye, Finans, Bankacılık veya Muhasebe lisans programlarının birinden mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "İşletme",
+         "İktisat",
+         "Ekonomi",
+         "Maliye",
+         "Finans",
+         "Bankacılık",
+         "Muhasebe"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "akademik",
+    "metin": "Muhasebe, Finans, Muhasebe ve Finansman, Ekonomi ve Finans veya İşletme alanlarının birinden tezli yüksek lisans yapmış olmak.",
+    "kaynak": "Muhasebe, Finans, Muhasebe ve Finansman, Ekonomi ve Finans veya İşletme alanlarının birinden tezli yüksek lisans ve doktora yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Muhasebe",
+         "Finans",
+         "Muhasebe ve Finansman",
+         "Ekonomi ve Finans",
+         "İşletme"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "baslik": "akademik",
+    "metin": "Muhasebe, Finans, Muhasebe ve Finansman, Ekonomi ve Finans veya İşletme alanlarının birinden doktora yapmış olmak.",
+    "kaynak": "Muhasebe, Finans, Muhasebe ve Finansman, Ekonomi ve Finans veya İşletme alanlarının birinden tezli yüksek lisans ve doktora yapmış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Muhasebe",
+         "Finans",
+         "Muhasebe ve Finansman",
+         "Ekonomi ve Finans",
+         "İşletme"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "baslik": "akademik",
+    "metin": "ALES'ten eşit ağırlık puan türünde puan almış olmak. İlanın dayandığı Yönetmelik'e göre doktora mezunlarında ve yükseköğretim kurumlarında öğretim elemanı olarak çalışan ya da çalışmış olanlarda ALES aranmaz.",
+    "kaynak": "ALES PUAN TÜRÜ: EA",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "ESIT_AGIRLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "baslik": "deneyim",
+    "metin": "Yükseköğretim kurumlarında, ilan edilen alanda (Muhasebe ve Vergi Uygulamaları) en az 5 yıl ders verme tecrübesine sahip olmak ve bunu belgelendirmek.",
+    "kaynak": "lisans mezuniyeti sonrası, yükseköğretim kurumlarında ilan edilen alanda en az 5 (beş) yıl ders verme tecrübesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Yükseköğretim kurumlarında Muhasebe ve Vergi Uygulamaları alanında ders verme"
+        ],
+        "en_az": 1800,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "egitim"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "baslik": "deneyim",
+    "metin": "En az 5 yıllık ders verme tecrübesinin lisans mezuniyetinden sonra ve yükseköğretim kurumlarında kazanılmış olması gerekir.",
+    "kaynak": "lisans mezuniyeti sonrası, yükseköğretim kurumlarında ilan edilen alanda en az 5 (beş) yıl ders verme tecrübesine sahip olmak",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 21,
+    "baslik": "ogrenim",
+    "metin": "Almanca Öğretmenliği, Alman Dili ve Edebiyatı veya Almanca Mütercim Tercümanlık bölümlerinin birinden lisans mezunu olmak.",
+    "kaynak": "Almanca Öğretmenliği, Alman Dili ve Edebiyatı veya Almanca Mütercim Tercümanlık Bölümlerinin birinden lisans mezunu olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Almanca Öğretmenliği",
+         "Alman Dili ve Edebiyatı",
+         "Almanca Mütercim Tercümanlık"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "baslik": "akademik",
+    "metin": "Almanca Öğretmenliği, Alman Dili ve Edebiyatı veya Almanca Mütercim Tercümanlık alanlarından birinde en az tezli yüksek lisans derecesine sahip olmak.",
+    "kaynak": "bu alanlardan birinde en az tezli yüksek lisans derecesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Almanca Öğretmenliği",
+         "Alman Dili ve Edebiyatı",
+         "Almanca Mütercim Tercümanlık"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Almanca Öğretmenliği",
+         "Alman Dili ve Edebiyatı",
+         "Almanca Mütercim Tercümanlık"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "baslik": "dil",
+    "metin": "İlanda bu kadro için yabancı dil puanı yazmıyor; ancak ilanın dayandığı Yönetmelik yabancı dil dersi verecek öğretim görevlilerinden merkezî yabancı dil sınavı puanı isteyebilir. Gereken puanı üniversiteden teyit edin.",
+    "kaynak": "Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’in ilgili hükümleri uyarınca öğretim elemanı alınacaktır",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 24,
+    "baslik": "ogrenim",
+    "metin": "Lisans derecesini Su Ürünleri alanında almış olmak.",
+    "kaynak": "Lisans, yüksek lisans ve doktora derecelerini Su Ürünleri alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [
+         "Su Ürünleri"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "baslik": "akademik",
+    "metin": "Yüksek lisans derecesini Su Ürünleri alanında almış olmak.",
+    "kaynak": "Lisans, yüksek lisans ve doktora derecelerini Su Ürünleri alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "TEZLI_YUKSEK_LISANS",
+         "TEZSIZ_YUKSEK_LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Su Ürünleri"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "YUKSEK_LISANS",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "baslik": "akademik",
+    "metin": "Doktora derecesini Su Ürünleri alanında almış olmak.",
+    "kaynak": "Lisans, yüksek lisans ve doktora derecelerini Su Ürünleri alanında almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "akademik_alan",
+        "degerler": [
+         "Su Ürünleri"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "DOKTORA",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "baslik": "akademik",
+    "metin": "ALES'ten sayısal puan türünde puan almış olmak. İlanın dayandığı Yönetmelik'e göre doktora mezunlarında ve yükseköğretim kurumlarında öğretim elemanı olarak çalışan ya da çalışmış olanlarda ALES aranmaz.",
+    "kaynak": "ALES PUAN TÜRÜ: SAY",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ales",
+        "degerler": [
+         "SAYISAL"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "akademik_derece",
+        "degerler": [
+         "DOKTORA",
+         "SANATTA_YETERLIK",
+         "TIPTA_UZMANLIK",
+         "DIS_HEKIMLIGINDE_UZMANLIK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     },
+     {
+      "hepsi": [
+       {
+        "alan": "ogretim_elemani",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "baslik": "deneyim",
+    "metin": "En az 1 TÜBİTAK projesinde görev almış olmak.",
+    "kaynak": "En az 1 (bir) TÜBİTAK projesinde görev almış olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 29,
+    "baslik": "deneyim",
+    "metin": "Uluslararası sosyal projelerde uygulamalı deneyim sahibi olmak.",
+    "kaynak": "Uluslararası sosyal projelerde uygulamalı deneyim sahibi olmak.",
+    "sinif": "kontrol",
+    "yollar": []
+   },
+   {
+    "id": 30,
+    "baslik": "belge",
+    "metin": "Yapay zekâ ve makine öğrenmesi konularında eğitim almış olmak.",
+    "kaynak": "Yapay zekâ ve makine öğrenmesi konularında eğitim almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Yapay zekâ ve makine öğrenmesi eğitimi belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "baslik": "belge",
+    "metin": "ISO 17025 Laboratuvar Akreditasyonu konusunda eğitim almış olmak.",
+    "kaynak": "ISO 17025 Laboratuvar Akreditasyonu konusunda eğitim almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "ISO 17025 Laboratuvar Akreditasyonu eğitimi belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "baslik": "belge",
+    "metin": "Proje yönetimi eğitimi almış olmak.",
+    "kaynak": "Proje yönetimi eğitimi almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Proje yönetimi eğitimi belgesi"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     21,
+     22,
+     9,
+     10,
+     23
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Listedeki 5 kadro belgeyle aynı; listede bölüm adları verilmemiş, belgeden yazıldı. İlan ALES için yalnız puan türünü veriyor; taban puan (70) ve ALES muafiyeti (doktora mezunları, öğretim elemanları) ilanda yazmıyor, atıf yapılan Yönetmelik'ten bilinerek eklendi, teyit edilmeli. 2026-47, 2026-48 ve 2026-49 için yabancı dil puanı yazılmamış; özellikle 2026-48 için Yönetmelik puan arayabilir. 2026-49'da 'Su Ürünleri alanı' deniyor; Su Ürünleri Mühendisliği gibi yakın adların kabulü belirtilmemiş. 2026-49'da yüksek lisansın tezli olması yazmıyor. 2026-47'de 'ilan edilen alan' Muhasebe ve Vergi Uygulamaları olarak anlaşıldı. Başvuru yeri 'ilgili Yüksekokul Müdürlüğü' yazılmış, Rektörlük kadroları için başvuru yeri belirsiz. İptal veya düzeltme notu yok."
+ }
+}
