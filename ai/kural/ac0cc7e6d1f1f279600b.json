@@ -1,0 +1,428 @@
+{
+ "imza": "693bd8463bf10416",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-31T06:22:33Z",
+ "maliyet": 0.0933,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Ağız ve diş sağlığı alanındaki kabul edilen ön lisans programlarından (Ağız Diş Sağlığı, Ağız ve Diş Sağlığı, Diş Hekimliği-Hijyen, Diş Teknik Sekreterliği) birinden mezun olmak.",
+    "kaynak": "Ağız Diş Sağlığı, Ağız ve Diş Sağlığı, Diş Hekimliği-Hijyen, Diş Teknik Sekreterliği ön lisans programlarının birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS'den P93 puanı almış olmak (en düşük puan belirtilmemiştir).",
+    "kaynak": "2026 KPSS P93",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "ogrenim",
+    "metin": "Lisenin Elektrik-Elektronik Teknolojisi alanından (bütün dalları) veya Endüstriyel Otomasyon Teknolojileri alanının Endüstriyel Elektronik ya da Endüstriyel Kontrol dalından mezun olmak.",
+    "kaynak": "Ortaöğretim Kurumlarının Elektrik-Elektronik Teknolojisi Alanı ve Dallarından, Endüstriyel Otomasyon Teknolojileri Alanı-Endüstriyel Elektronik Dalından veya Endüstriyel Otomasyon Teknolojileri Alanı- Endüstriyel Kontrol Dalından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Elektrik-Elektronik Teknolojisi Alanı",
+         "Endüstriyel Otomasyon Teknolojileri Alanı - Endüstriyel Elektronik Dalı",
+         "Endüstriyel Otomasyon Teknolojileri Alanı - Endüstriyel Kontrol Dalı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS'den P94 puanı almış olmak (en düşük puan belirtilmemiştir).",
+    "kaynak": "2026 KPSS P94",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "deneyim",
+    "metin": "Kamera ve güvenlik sistemleri alanında en az 1 yıl çalışmış olmak ve bunu SGK hizmet dökümü veya görev belgesiyle belgelendirmek.",
+    "kaynak": "Kamera ve güvenlik sistemleri alanında en az 1 (bir) yıl çalıştığını belgelendirmek.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Kamera ve güvenlik sistemleri"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "elektrik"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ogrencilik",
+    "metin": "Son başvuru tarihi (14.01.2027) itibarıyla üniversitelerin ön lisans ve lisans programlarında örgün öğrenci olmamak.",
+    "kaynak": "Son başvuru tarihi itibarıyla yükseköğretim kurumlarının ön lisans ve lisans programlarında örgün öğrenci olmamak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenci_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının (lise ve dengi) herhangi bir alanından mezun olmak.",
+    "kaynak": "Ortaöğretim kurumlarının herhangi bir alanından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS'den P94 puan türünden en az 60 puan almış olmak.",
+    "kaynak": "2026 yılı Kamu Personeli Seçme Sınavından P94 puan türünden en az 60 (altmış) puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "deneyim",
+    "metin": "Temizlik hizmetinde en az 90 gün çalışmış olmak ve bunu SGK hizmet dökümüyle belgelendirmek.",
+    "kaynak": "Temizlik hizmeti ile ilgili en az 90 (doksan) gün tecrübe sahibi olduğunu belgelendirmek.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Temizlik hizmeti"
+        ],
+        "en_az": 90,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "temizlik"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "ozel",
+    "metin": "Üniversitenin tüm yerleşkelerinin iç ve dış mekânlarında vardiyalı olarak çalışmaya engeli bulunmamak.",
+    "kaynak": "Üniversitenin tüm yerleşkelerinin iç ve dış mekânlarında vardiyalı olarak çalışabilmesine ilişkin herhangi bir engeli bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 11,
+    "baslik": "ozel",
+    "metin": "Mesai saatleri dışında ve hafta sonları çalışmaya engel bir durumu olmamak.",
+    "kaynak": "Yapılacak görev gereği mesai saatleri dışında ve hafta sonları çalışmaya engel herhangi bir durumu olmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Açık ve kapalı alanlarda temizlik, basit bakım ve onarım, yiyecek ve içecek dağıtımı ve servisi, bahçe bakımı, dağıtım, taşıma ve benzeri işleri yapabilecek durumda olmak.",
+    "kaynak": "Açık ve kapalı alanlardaki her türlü temizlik, basit bakım ve onarım, yiyecek ve içecek dağıtımı ve servis edilmesi, bahçe bakımı ve düzenlemesi",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanununun 48 inci maddesindeki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, belirli suçlardan mahkûm olmamak gibi) taşımak.",
+    "kaynak": "657 sayılı Kanunun 48 inci maddesinde belirtilen şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "kaynak": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "emekli_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerlik hizmetini yapmış, askerlikten muaf veya tecilli olmak.",
+    "kaynak": "Erkek adaylar için askerlik hizmetini yapmış, muaf veya tecilli olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "24 saat esasına dayalı çalışmaya engel olabilecek vücut veya akıl hastalığı bulunmamak (işe girişte tam teşekküllü hastane raporuyla tespit edilir).",
+    "kaynak": "24 saat esasına dayalı çalışmasına engel olabilecek vücut veya akıl hastalığı bulunmamak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "ozel",
+    "metin": "Daha önce kamuda sözleşmeli (4/B) çalışıp sözleşmesi feshedilen, sözleşmesini tek taraflı fesheden veya yenilemeyenler için, mevzuattaki istisnalar dışında, üzerinden 1 yıl geçmiş olmak.",
+    "kaynak": "1 (bir) yıl geçmedikçe kamu kurum ve kuruluşlarının sözleşmeli personel pozisyonlarında yeniden istihdam edilemez.\" hükmüne aykırı durumu bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "ozel",
+    "metin": "İlandaki pozisyonlardan yalnızca birine başvurmak; birden fazla başvuru yapılırsa bütün başvurular geçersiz sayılır.",
+    "kaynak": "Adaylar ilanda yer alan pozisyonlardan sadece birine başvuru yapabilecek olup, birden fazla başvuru yapıldığı takdirde tüm başvurular geçersiz sayılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "belge",
+    "metin": "İlanın Resmî Gazete'de yayımlandığı tarihte veya sonrasında alınan sertifikalar geçersiz sayılır.",
+    "kaynak": "İlanımızın Resmî Gazete’de yayımlandığı tarih ve sonrasında alınan sertifikalar geçersiz sayılacaktır.",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     3,
+     4,
+     5,
+     6,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     7,
+     8,
+     9,
+     6,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Liste ile belge uyumlu; eksik kadro yok. Sağlık Teknikeri ve Teknisyen için en düşük KPSS puanı yazılmamış; 60 puan yalnızca Destek Personeli için isteniyor. Öğrenci olmama şartı yalnızca 2. ve 3. sıradaki kadrolarda var ve örgün ön lisans ile lisans programlarını kapsıyor. İlan sertifikaların tarihine sınır koyuyor, ancak hiçbir kadroda sertifika istenmiyor. Kamera ve güvenlik sistemleri deneyimi için meslek kodu verilmemiş; en yakın iş başlığı olarak elektrik seçildi. Yaş şartı belgede ayrıca yazılmamış."
+ }
+}
