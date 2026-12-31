@@ -4,7 +4,7 @@
  "institution": "EMNİYET GENEL MÜDÜRLÜĞÜ",
  "title": "5 MEMUR ALACAK",
  "range": "9 Ocak - 17 Ocak",
- "read_at": "2026-12-30T17:34:34Z",
+ "read_at": "2026-12-31T09:19:05Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -22,8 +22,9 @@
     "count": null,
     "places": [
      {
-      "place": "Hukuk Müşavirliği",
-      "count": 4
+      "place": "Hukuk Müşavirliği (Ankara)",
+      "count": 4,
+      "yer_ilan": "Hukuk Müşavirliği"
      },
      {
       "place": "Mardin",
@@ -67,18 +68,6 @@
      "cutoff": null,
      "instead": null
     },
-    "kural": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9
-    ],
     "departments_ilan": [
      "Hukuk Fakültesi"
     ],
@@ -91,7 +80,19 @@
        ]
       }
      ]
-    }
+    },
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
    }
   ],
   "general_conditions": [
@@ -241,5 +242,6 @@
    "Emniyet Genel Müdürlüğünce yapılacak sözlü ve/veya uygulamalı sınavda başarılı olmak."
   ],
   "genel_iz": "169479a32bf5"
- }
+ },
+ "gorev_ili": "Ankara"
 }

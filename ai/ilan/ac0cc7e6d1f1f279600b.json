@@ -4,7 +4,7 @@
  "institution": "İNÖNÜ ÜNİVERSİTESİ",
  "title": "5 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "31 Aralık - 14 Ocak",
- "read_at": "2026-12-31T06:23:01Z",
+ "read_at": "2026-12-31T09:19:00Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": null,
@@ -41,6 +41,15 @@
     "license_classes": [],
     "other_conditions": [],
     "experience": null,
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -51,15 +60,6 @@
      6,
      7,
      8
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    },
    {
@@ -104,19 +104,6 @@
      "cutoff": null,
      "instead": null
     },
-    "kural": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     9,
-     10,
-     11,
-     12
-    ],
     "sozluk": {
      "yapilamadi": "kapali",
      "olu": [
@@ -133,6 +120,19 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12
     ]
    },
    {
@@ -177,6 +177,15 @@
      "cutoff": null,
      "instead": null
     },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      1,
      2,
@@ -192,15 +201,6 @@
      16,
      17,
      18
-    ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
     ]
    }
   ],
@@ -327,7 +327,7 @@
         ],
         "en_az": 360,
         "isler": [
-         "elektrik"
+         "diger"
         ]
        }
       ]

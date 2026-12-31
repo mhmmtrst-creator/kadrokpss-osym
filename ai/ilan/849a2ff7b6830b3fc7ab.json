@@ -4,7 +4,7 @@
  "institution": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
  "title": "171 TREN MAKİNİST İŞÇİSİ ALACAK",
  "range": "31 Aralık - 4 Ocak",
- "read_at": "2026-12-31T09:04:11Z",
+ "read_at": "2026-12-31T09:18:54Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 171,
@@ -153,6 +153,16 @@
      "Makinist işçiler 4857 sayılı İş Kanununa göre görev yapacaktır"
     ],
     "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
     "departments_ilan": [
      "ELEKTRİK",
      "ELEKTRONİK TEKNOLOJİSİ",
@@ -167,21 +177,146 @@
      "ikiz": [
       "Raylı Sistemler Makinistlik"
      ]
-    }
+    },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    }
   ],
   "general_conditions": [
    "Adaylar İŞKUR'da ilan edilen işgücü taleplerinden sadece birine başvurabilir",
    "İŞKUR işgücü talebinde belirtilen son başvuru tarihi itibarıyla belirtilen okul bölümlerinden mezun olmak gerekir"
   ],
-  "notes": "İlanlar 31.12.2026-04.01.2027 tarihlerinde İŞKUR internet sitesinde ilan edilecek; 25 satırın tamamı aynı unvan ve koşullarda olduğundan tek kadro olarak yerlere göre listelendi; toplam 171. KPSS türü ve asgari puan belirtilmemiş; KPSS yılı sonuç açıklama tarihinden (30.10.2026) alındı. Bölüm listesi İŞKUR kursuna başvuracak adaylar için istenen meslek yüksekokulu bölümleridir. Mezuniyet İŞKUR ilanındaki son başvuru tarihine göre aranır."
+  "notes": "İlanlar 31.12.2026-04.01.2027 tarihlerinde İŞKUR internet sitesinde ilan edilecek; 25 satırın tamamı aynı unvan ve koşullarda olduğundan tek kadro olarak yerlere göre listelendi; toplam 171. KPSS türü ve asgari puan belirtilmemiş; KPSS yılı sonuç açıklama tarihinden (30.10.2026) alındı. Bölüm listesi İŞKUR kursuna başvuracak adaylar için istenen meslek yüksekokulu bölümleridir. Mezuniyet İŞKUR ilanındaki son başvuru tarihine göre aranır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ogrenim",
+     "metin": "İstenen bölümden, İŞKUR ilanındaki son başvuru tarihi itibarıyla mezun olmuş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "Sonuçları 30.10.2026 tarihinde açıklanan 2026 KPSS'ye girmiş ve sonuç belgesine sahip olmak (önlisans mezunları için P93 puanı); en az puan şartı yazılmamıştır.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerliğini yapmış, askerlikten muaf veya tecilli olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "belge",
+     "metin": "MYK 11UY0035-4 Tren Makinisti (Seviye 4) Mesleki Yeterlilik Belgesine sahip olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "belge",
+        "degerler": [
+         "MYK 11UY0035-4 Tren Makinisti (Seviye 4) Belgesi"
+        ],
+        "kimlik": [
+         []
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Tren makinisti sağlık raporu düzenlemeye yetkili bir hastaneden son 1 yıl içinde alınmış, uyuşturucu testi yapılmış ve \"Tren Makinisti olarak çalışır\" ibaresi bulunan sağlık kurulu raporu sunmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kurumun İŞKUR'da yayımlanan işgücü taleplerinden yalnızca birine başvurmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Nihai listeye giren adayların istenen belgeleri kurumun internet sitesinde duyurulacak tarihte Genel Müdürlüğe şahsen teslim etmesi gerekir; postayla teslim kabul edilmez.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "Önlisans (meslek yüksekokulu) mezunu olmak. Meslek yüksekokulunun elektrik, elektronik, otomotiv, mekatronik, makine veya raylı sistemler alanındaki kabul edilen bölümlerinden birinden mezun olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "ELEKTRİK",
+         "ELEKTRONİK TEKNOLOJİSİ",
+         "OTOMOTİV TEKNOLOJİSİ",
+         "MEKATRONİK",
+         "MAKİNE",
+         "RAYLI SİSTEMLER MAKİNE TEKNOLOJİSİ",
+         "RAYLI SİSTEMLER ELEKTRİK VE ELEKTRONİK",
+         "RAYLI SİSTEMLER MAKİNİSTLİĞİ",
+         "Raylı Sistemler Makinistlik"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Elektrik Teknolojisi",
+         "Mekatronik Teknolojisi",
+         "Elektronik",
+         "Endüstriyel Elektronik"
+        ],
+        "ek": "ust_olmaz"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "ELEKTRİK MEKATRONİK ELEKTRONİK TEKNOLOJİSİ Elektrik Teknolojisi Mekatronik Teknolojisi Elektronik Endüstriyel Elektronik"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    }
+   ]
+  }
  },
  "reading": 3,
+ "okuyucu_read_at": "2026-12-30T21:05:35Z",
  "sozluk": {
   "tarih": "2026-12-31",
   "cevrilen_satir": 0,
   "geri_donulen": [],
   "olu": []
- },
- "okuyucu_read_at": "2026-12-30T21:05:35Z"
+ }
 }

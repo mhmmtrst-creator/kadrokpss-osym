@@ -4,7 +4,7 @@
  "institution": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
  "title": "51 ESKİ HÜKÜMLÜ İŞÇİ ALACAK",
  "range": "31 Aralık - 4 Ocak",
- "read_at": "2026-12-31T09:04:11Z",
+ "read_at": "2026-12-31T09:19:02Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 51,
@@ -128,7 +128,30 @@
      "Askerlik durumu: terhis, tecil veya muaf olmak",
      "İl düzeyinde KPSS puanıyla başvuru yapmak"
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ]
    }
   ],
   "general_conditions": [
@@ -139,9 +162,206 @@
    "Adaylar İŞKUR'da ilan edilen işgücü taleplerinden yalnızca birine başvurabilir",
    "Adaylar son başvuru tarihi itibarıyla belirtilen okul bölümlerinden mezun olmalıdır",
    "Askerlik durumu: terhis, tecil veya muaf olmak",
+   "Sözlü sınavda başarılı olanlardan tam teşekküllü Devlet Hastaneleri veya resmi üniversite hastanelerinden sağlık kurulu raporu istenir",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
+  ],
+  "notes": "Başvuru İŞKUR üzerinden 31.12.2026-04.01.2027 arasında yapılır; İŞKUR nihai listesindeki adaylar sonra TCDD Taşımacılık'a evrak teslim eder (tarihler sonradan ilan edilecek). Tüm satırlar aynı unvan olduğundan tek kayıtta 19 görev yeri toplanmıştır (toplam 51). Program listesindeki virgüllü isimler metindeki biçimiyle kopyalanmıştır; 'Makine, Elektrik, Elektronik Teknolojisi' ayrımı belirsiz olabilir. KPSS puan türü ve asgari puan belirtilmemiştir.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "ogrenim",
+     "metin": "Son başvuru tarihi olan 04.01.2027 itibarıyla istenen programdan mezun olmuş olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "kpss",
+     "metin": "30.10.2026 tarihinde açıklanan 2026 KPSS önlisans sonucuna (P93) sahip olmak; en az puan belirtilmemiştir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "ek": "2026"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "En az 18 yaşında olmak (18 yaşını doldurmuş olmak).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_az": 18
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "yas",
+     "metin": "En çok 50 yaşında olmak (18-50 yaş arası).",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "yas",
+        "en_cok": 49,
+        "ek": "sinir"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Erkek olmak; yalnızca erkek adaylar başvurabilir.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Askerliğini yapmış (terhis), tecilli veya askerlikten muaf olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Eski hükümlü olmak ve bunu Cumhuriyet Savcılığından alınan eski hükümlü belgesiyle gösterebilmek.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "grup",
+        "degerler": [
+         "ESKI_HUKUMLU"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ikamet",
+     "metin": "Başvurular il düzeyinde kabul edildiğinden, başvurulan işyerinin bulunduğu ilde ikamet etmek.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "ikamet",
+        "ek": "isyeri"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "İŞKUR'da yayımlanan bu işgücü taleplerinden yalnızca birine başvurmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Sağlık durumu ağır ve tehlikeli işlerde kol gücüyle çalışmaya elverişli olmak; sözlü sınavı kazananlardan sağlık kurulu raporu istenir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Nihai listede yer alanlar için istenen belgeleri duyurulan tarihlerde eksiksiz olarak ve şahsen teslim etmek; teslim etmeyenler sözlü sınava alınmaz.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "İlanda sayılan makine, elektrik, elektronik, raylı sistemler, mekatronik, haberleşme, enerji ve iklimlendirme programlarından birinden önlisans mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Makine",
+         "Elektrik",
+         "Elektronik Teknolojisi",
+         "Raylı Sistemler Elektrik-Elektronik Teknolojisi",
+         "Raylı Sistemler Makine Teknolojisi",
+         "Mekatronik",
+         "Elektronik Haberleşme Teknolojisi",
+         "Elektrik Enerjisi Üretim İletim Dağıtımı",
+         "İklimlendirme ve Soğutma Teknolojisi"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "İklimlendirme-soğutma",
+         "Soğutma ve Havalandırma",
+         "Soğutma Tesisatçılığı / Soğutma Tesisatı",
+         "Elektrik Teknolojisi",
+         "Mekatronik Teknolojisi",
+         "Elektronik",
+         "Endüstriyel Elektronik",
+         "Elektronik Haberleşme",
+         "Haberleşme Teknolojisi",
+         "Haberleşme",
+         "Telekomünikasyon"
+        ],
+        "ek": "ust_olmaz"
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "bolum": [
+         "Raylı Sistemler Elektrik Elektronik Teknolojisi İklimlendirme ve Soğutma Teknolojisi Elektrik Mekatronik Elektronik Teknolojisi Elektronik Haberleşme Teknolojisi İklimlendirme soğutma Soğutma ve Havalandırma Soğutma Tesisatçılığı Soğutma Tesisatı Elektrik Teknolojisi Mekatronik Teknolojisi Elektronik Endüstriyel Elektronik Elektronik Haberleşme Haberleşme Teknolojisi Haberleşme Telekomünikasyon"
+        ],
+        "ek": "ust_olmaz"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-31",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Eski hükümlü olmak",
+   "Sadece 18-50 yaş arası erkek adaylar başvurabilir",
+   "KPSS sonuç belgesi 30.10.2026 açıklama tarihli olmalıdır",
+   "İlanlara il düzeyinde KPSS puanıyla başvuru kabul edilir",
+   "Adaylar İŞKUR'da ilan edilen işgücü taleplerinden yalnızca birine başvurabilir",
+   "Adaylar son başvuru tarihi itibarıyla belirtilen okul bölümlerinden mezun olmalıdır",
+   "Askerlik durumu: terhis, tecil veya muaf olmak",
    "Sözlü sınavda başarılı olanlardan tam teşekküllü Devlet Hastaneleri veya resmi üniversite hastanelerinden sağlık kurulu raporu istenir"
   ],
-  "notes": "Başvuru İŞKUR üzerinden 31.12.2026-04.01.2027 arasında yapılır; İŞKUR nihai listesindeki adaylar sonra TCDD Taşımacılık'a evrak teslim eder (tarihler sonradan ilan edilecek). Tüm satırlar aynı unvan olduğundan tek kayıtta 19 görev yeri toplanmıştır (toplam 51). Program listesindeki virgüllü isimler metindeki biçimiyle kopyalanmıştır; 'Makine, Elektrik, Elektronik Teknolojisi' ayrımı belirsiz olabilir. KPSS puan türü ve asgari puan belirtilmemiştir."
+  "genel_iz": "5843018e8c0a"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-12-31T09:04:11Z"
 }

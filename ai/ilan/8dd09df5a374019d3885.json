@@ -4,7 +4,7 @@
  "institution": "DANIŞTAY BAŞKANLIĞI",
  "title": "1 HİZMETLİ (KASAP) (ORTAÖĞRETİM), 4 HİZMETLİ (ORTAÖĞRETİM) VE 1 TEKNİSYEN (SIHHİ TESİSAT) (ORTAÖĞRETİM) MEMUR ALACAK",
  "range": "4 Ocak - 15 Ocak",
- "read_at": "2026-12-31T07:19:22Z",
+ "read_at": "2026-12-31T09:18:55Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 6,
@@ -18,7 +18,7 @@
    {
     "code": null,
     "title": "HİZMETLİ",
-    "place": null,
+    "place": "Ankara",
     "count": 4,
     "places": [],
     "education": [
@@ -53,6 +53,15 @@
      "cutoff": null,
      "instead": null
     },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -62,20 +71,12 @@
      5,
      6
     ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
-    ]
+    "yer_ilan": null
    },
    {
     "code": null,
     "title": "HİZMETLİ (KASAP)",
-    "place": null,
+    "place": "Ankara",
     "count": 1,
     "places": [],
     "education": [
@@ -114,15 +115,6 @@
      "cutoff": null,
      "instead": null
     },
-    "kural": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     7,
-     8
-    ],
     "sozluk": {
      "yapilamadi": "kapali",
      "olu": [
@@ -138,12 +130,22 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
-    ]
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     7,
+     8
+    ],
+    "yer_ilan": null
    },
    {
     "code": null,
     "title": "HİZMETLİ (KASAP, SERTİFİKA İLE)",
-    "place": null,
+    "place": "Ankara",
     "count": null,
     "places": [],
     "education": [
@@ -179,6 +181,15 @@
      "cutoff": null,
      "instead": null
     },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -190,20 +201,12 @@
      9,
      10
     ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
-    ]
+    "yer_ilan": null
    },
    {
     "code": null,
     "title": "TEKNİSYEN (SIHHİ TESİSAT)",
-    "place": null,
+    "place": "Ankara",
     "count": 1,
     "places": [],
     "education": [
@@ -241,6 +244,15 @@
      "cutoff": null,
      "instead": null
     },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -250,20 +262,12 @@
      12,
      13
     ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
-    ]
+    "yer_ilan": null
    },
    {
     "code": null,
     "title": "TEKNİSYEN (SIHHİ TESİSAT, SERTİFİKA İLE)",
-    "place": null,
+    "place": "Ankara",
     "count": null,
     "places": [],
     "education": [
@@ -299,6 +303,15 @@
      "cutoff": null,
      "instead": null
     },
+    "kodlu": [
+     "ust_ogrenim_yok"
+    ],
+    "kod": [
+     {
+      "tur": "ust_ogrenim_yok",
+      "metin": ""
+     }
+    ],
     "kural": [
      0,
      1,
@@ -310,15 +323,7 @@
      12,
      14
     ],
-    "kodlu": [
-     "ust_ogrenim_yok"
-    ],
-    "kod": [
-     {
-      "tur": "ust_ogrenim_yok",
-      "metin": ""
-     }
-    ]
+    "yer_ilan": null
    }
   ],
   "general_conditions": [
@@ -579,5 +584,6 @@
    "Başvurunun son günü itibarıyla bir yükseköğretim kurumunda örgün eğitime kayıtlı öğrenci olmamak."
   ],
   "genel_iz": "8d14f4b44943"
- }
+ },
+ "gorev_ili": "Ankara"
 }

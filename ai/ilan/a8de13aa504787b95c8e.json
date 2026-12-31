@@ -4,7 +4,7 @@
  "institution": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI",
  "title": "5 TİKA UZMAN YARDIMCISI ALACAK",
  "range": "4 Ocak - 19 Şubat",
- "read_at": "2026-12-30T21:09:35Z",
+ "read_at": "2026-12-31T09:19:00Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 5,
@@ -18,7 +18,7 @@
    {
     "code": null,
     "title": "TİKA UZMAN YARDIMCISI (1. GRUP)",
-    "place": null,
+    "place": "Ankara",
     "count": 3,
     "places": [],
     "education": [
@@ -88,12 +88,13 @@
      7,
      8,
      9
-    ]
+    ],
+    "yer_ilan": null
    },
    {
     "code": null,
     "title": "TİKA UZMAN YARDIMCISI (2. GRUP)",
-    "place": null,
+    "place": "Ankara",
     "count": 1,
     "places": [],
     "education": [
@@ -105,9 +106,9 @@
     "department_kpss": [],
     "min_score": 75,
     "departments": [
-     "Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği",
-     "Mühendislik Fakültesi Elektrik Mühendisliği",
-     "Mühendislik Fakültesi Elektronik Mühendisliği"
+     "Elektrik-Elektronik Mühendisliği",
+     "Elektrik Mühendisliği",
+     "Elektronik Mühendisliği"
     ],
     "any_department": false,
     "gender": null,
@@ -122,15 +123,34 @@
      "Sağlık: Görevini devamlı yapmaya engel olabilecek ruh ve beden sağlığı bakımından bir engelinin bulunmadığına dair beyan verilmelidir."
     ],
     "experience": null,
+    "departments_ilan": [
+     "Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği",
+     "Mühendislik Fakültesi Elektrik Mühendisliği",
+     "Mühendislik Fakültesi Elektronik Mühendisliği"
+    ],
     "sozluk": {
-     "yapilamadi": "kapali",
-     "olu": [
-      "Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği",
-      "Mühendislik Fakültesi Elektrik Mühendisliği",
-      "Mühendislik Fakültesi Elektronik Mühendisliği"
+     "cevrildi": [
+      {
+       "ilan": "Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği",
+       "telefon": [
+        "Elektrik-Elektronik Mühendisliği"
+       ]
+      },
+      {
+       "ilan": "Mühendislik Fakültesi Elektrik Mühendisliği",
+       "telefon": [
+        "Elektrik Mühendisliği"
+       ]
+      },
+      {
+       "ilan": "Mühendislik Fakültesi Elektronik Mühendisliği",
+       "telefon": [
+        "Elektronik Mühendisliği"
+       ]
+      }
      ]
     },
-    "kural_denendi": [
+    "kural": [
      0,
      1,
      2,
@@ -141,12 +161,13 @@
      8,
      10,
      11
-    ]
+    ],
+    "yer_ilan": null
    },
    {
     "code": null,
     "title": "TİKA UZMAN YARDIMCISI (3. GRUP)",
-    "place": null,
+    "place": "Ankara",
     "count": 1,
     "places": [],
     "education": [
@@ -158,7 +179,7 @@
     "department_kpss": [],
     "min_score": 75,
     "departments": [
-     "Mühendislik Fakültesi Makina Mühendisliği"
+     "Makine Mühendisliği"
     ],
     "any_department": false,
     "gender": null,
@@ -173,13 +194,20 @@
      "Sağlık: Görevini devamlı yapmaya engel olabilecek ruh ve beden sağlığı bakımından bir engelinin bulunmadığına dair beyan verilmelidir."
     ],
     "experience": null,
+    "departments_ilan": [
+     "Mühendislik Fakültesi Makina Mühendisliği"
+    ],
     "sozluk": {
-     "yapilamadi": "kapali",
-     "olu": [
-      "Mühendislik Fakültesi Makina Mühendisliği"
+     "cevrildi": [
+      {
+       "ilan": "Mühendislik Fakültesi Makina Mühendisliği",
+       "telefon": [
+        "Makine Mühendisliği"
+       ]
+      }
      ]
     },
-    "kural_denendi": [
+    "kural": [
      0,
      1,
      2,
@@ -190,7 +218,8 @@
      8,
      10,
      12
-    ]
+    ],
+    "yer_ilan": null
    }
   ],
   "general_conditions": [
@@ -655,9 +684,9 @@
          "LISANS"
         ],
         "bolum": [
-         "Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği",
-         "Mühendislik Fakültesi Elektrik Mühendisliği",
-         "Mühendislik Fakültesi Elektronik Mühendisliği"
+         "Elektrik-Elektronik Mühendisliği",
+         "Elektrik Mühendisliği",
+         "Elektronik Mühendisliği"
         ]
        }
       ]
@@ -675,7 +704,29 @@
          "LISANS"
         ],
         "bolum": [
-         "Mühendislik Fakültesi Makina Mühendisliği"
+         "Makine Mühendisliği"
+        ]
+       }
+      ],
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Makine ve İmalat Mühendisliği",
+         "Makine ve Üretim Mühendisliği",
+         "Makine ve Malzeme Mühendisliği"
+        ]
+       },
+       {
+        "alan": "egitim",
+        "degerler": [
+         "LISANS"
+        ],
+        "bolum": [
+         "Makine Mühendisliği Makine ve İmalat Mühendisliği Makine ve Üretim Mühendisliği Makine ve Malzeme Mühendisliği"
         ]
        }
       ]
@@ -688,18 +739,9 @@
  "okuyucu_read_at": "2026-12-30T21:05:35Z",
  "sozluk": {
   "tarih": "2026-12-31",
-  "cevrilen_satir": 0,
+  "cevrilen_satir": 2,
   "geri_donulen": [],
-  "olu": [
-   "Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği",
-   "Mühendislik Fakültesi Elektrik Mühendisliği",
-   "Mühendislik Fakültesi Elektronik Mühendisliği",
-   "Mühendislik Fakültesi Makina Mühendisliği"
-  ],
-  "yapilamadi": [
-   1,
-   2
-  ],
+  "olu": [],
   "genel": [
    "askerlik"
   ],
@@ -710,5 +752,6 @@
    "Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak."
   ],
   "genel_iz": "aeacf4a5b307"
- }
+ },
+ "gorev_ili": "Ankara"
 }

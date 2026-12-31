@@ -4,7 +4,7 @@
  "institution": "EMNİYET GENEL MÜDÜRLÜĞÜ",
  "title": "20 ELEKTRİK TEKNİSYENİ ALACAK",
  "range": "9 Ocak - 17 Ocak",
- "read_at": "2026-12-30T17:50:29Z",
+ "read_at": "2026-12-31T09:19:04Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 20,
@@ -22,12 +22,14 @@
     "count": null,
     "places": [
      {
-      "place": "Havacılık Daire Başkanlığı",
-      "count": 1
+      "place": "Havacılık Daire Başkanlığı (Ankara)",
+      "count": 1,
+      "yer_ilan": "Havacılık Daire Başkanlığı"
      },
      {
-      "place": "Kriminal Daire Başkanlığı",
-      "count": 1
+      "place": "Kriminal Daire Başkanlığı (Ankara)",
+      "count": 1,
+      "yer_ilan": "Kriminal Daire Başkanlığı"
      },
      {
       "place": "Artvin",
@@ -136,17 +138,6 @@
      "cutoff": null,
      "instead": null
     },
-    "kural": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8
-    ],
     "sozluk": {
      "yapilamadi": "kapali",
      "olu": [
@@ -161,6 +152,17 @@
       "tur": "ust_ogrenim_yok",
       "metin": ""
      }
+    ],
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
     ]
    }
   ],
@@ -297,5 +299,6 @@
    "Emniyet Genel Müdürlüğünce yapılacak sözlü ve/veya uygulamalı sınavda başarılı olmak."
   ],
   "genel_iz": "01f9f689790a"
- }
+ },
+ "gorev_ili": "Ankara"
 }

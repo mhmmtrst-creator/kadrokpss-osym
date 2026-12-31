@@ -4,7 +4,7 @@
  "institution": "TRABZON ÜNİVERSİTESİ",
  "title": "2 SÖZLEŞMELİ PERSONEL ALACAK",
  "range": "31 Aralık - 14 Ocak",
- "read_at": "2026-12-31T09:04:11Z",
+ "read_at": "2026-12-31T09:18:50Z",
  "model": "claude-sonnet-5-5",
  "result": {
   "declared_total": 2,
@@ -37,7 +37,19 @@
      "Vücut bütünlüğüne sahip olmak.",
      "Uzun ve hareketsiz duruşlar için elverişli sağlık durumuna sahip ve dayanıklı olmak (tam teşekküllü hastaneden alınmış sağlık raporu ile belgelenmesi gerekir; rapor göreve başlaması uygun görülen adaylardan istenecektir)."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
    },
    {
     "code": null,
@@ -62,7 +74,20 @@
      "Vücut bütünlüğüne sahip olmak.",
      "Uzun ve hareketsiz duruşlar için elverişli sağlık durumuna sahip ve dayanıklı olmak (tam teşekküllü hastaneden alınmış sağlık raporu ile belgelenmesi gerekir; rapor göreve başlaması uygun görülen adaylardan istenecektir)."
     ],
-    "experience": null
+    "experience": null,
+    "kural": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
    }
   ],
   "general_conditions": [
@@ -72,9 +97,137 @@
    "Erkek aday için askerlik durumu itibarıyla askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş veya askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya göreve başlamasına engel hali bulunmamak.",
    "657 sayılı Kanunun 53. maddesi hükümleri saklı kalmak kaydıyla, görevini devamlı yapmasına engel olabilecek akıl/ruh sağlığı ve vücut hastalığı ile ilgili özrü bulunmamak.",
    "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+   "Asıl ve yedek olarak yerleşmeye hak kazanan adaylara ilgili mevzuat gereği arşiv araştırması yapılacak olup sonucun olumlu olması halinde görevlerine başlayış işlemleri yapılacaktır.",
+   "Kadronun kendi şartında ayrıca istenmedikçe askerlik yapmış olma şartı aranmaz: askerliğini ertelemiş (tecilli), askerlik çağına gelmemiş ya da muaf olanlar da başvurabilir; yoklama kaçağı ve bakayalar alınmaz. Askerlik durum belgesi istenir."
+  ],
+  "notes": "Kadro 1 yıldan az süreli veya mevsimlik sözleşmeli çalışma kapsamındadır; 2027 yılı içinde eğitim-öğretim süresi ile sınırlı, günde 5 saati geçmemek kaydıyla çalıştırılacaktır. Başvuru ilanın Resmî Gazete'de yayımlandığı tarihten itibaren 15 gün içinde (mesai bitimine kadar) şahsen yapılır; posta yoluyla başvuru kabul edilmez. Başvuru takvimi tablosunda ilan başvuru tarihleri 31.12.2026-14.01.2027 olarak yazılıdır. Mülakat 22.01.2027 saat 10:00, Güzel Sanatlar ve Tasarım Fakültesi Dekanlık Toplantı Salonu; nihai sonuçlar 29.01.2027. Kadınlar ve erkekler için ayrı kadro satırları vardır, ancak ilanda cinsiyet şartı açıkça yazılmamıştır; unvan (Kadın/Erkek) parantez içinde belirtilmiştir, bu nedenle gender alanı null bırakılmıştır.",
+  "kurallar": {
+   "surum": 1,
+   "sartlar": [
+    {
+     "baslik": "cinsiyet",
+     "metin": "Kadın olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "KADIN"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "emekli_degil"
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Vücut bütünlüğüne sahip olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Uzun ve hareketsiz duruşlar için elverişli sağlık durumuna sahip ve dayanıklı olmak; göreve başlaması uygun görülenlerden tam teşekküllü hastaneden sağlık raporu istenir.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Türkiye Cumhuriyeti vatandaşı olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kamu haklarından mahrum bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, zimmet, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, kaçakçılık gibi suçlardan mahkûm olmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Görevini devamlı yapmasına engel olabilecek akıl/ruh sağlığı ve vücut hastalığı ile ilgili özrü bulunmamak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ozel",
+     "metin": "Yerleşmeye hak kazananlar hakkında yapılacak arşiv araştırmasının sonucu olumlu olmak.",
+     "sinif": "bilgi"
+    },
+    {
+     "baslik": "ogrenim",
+     "metin": "En az lise mezunu olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "egitim",
+        "degerler": [
+         "ORTAOGRETIM",
+         "ONLISANS",
+         "LISANS",
+         "YUKSEK_LISANS",
+         "DOKTORA"
+        ],
+        "her": true
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "cinsiyet",
+     "metin": "Erkek olmak.",
+     "sinif": "karsilastir",
+     "yollar": [
+      [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "baslik": "askerlik",
+     "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş olmak veya çağa gelmişse askerliğini yapmış, ertelenmiş ya da göreve başlamasına engel hâli bulunmamak.",
+     "sinif": "bilgi"
+    }
+   ]
+  }
+ },
+ "reading": 3,
+ "sozluk": {
+  "tarih": "2026-12-31",
+  "cevrilen_satir": 0,
+  "geri_donulen": [],
+  "olu": [],
+  "genel": [
+   "askerlik"
+  ],
+  "genel_ilan": [
+   "Türkiye Cumhuriyeti vatandaşı olmak.",
+   "Kamu haklarından mahrum bulunmamak.",
+   "Türk Ceza Kanunu'nun 53. maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikap, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkum olmamak.",
+   "Erkek aday için askerlik durumu itibarıyla askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş veya askerlik çağına gelmiş ise muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya göreve başlamasına engel hali bulunmamak.",
+   "657 sayılı Kanunun 53. maddesi hükümleri saklı kalmak kaydıyla, görevini devamlı yapmasına engel olabilecek akıl/ruh sağlığı ve vücut hastalığı ile ilgili özrü bulunmamak.",
+   "Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
    "Asıl ve yedek olarak yerleşmeye hak kazanan adaylara ilgili mevzuat gereği arşiv araştırması yapılacak olup sonucun olumlu olması halinde görevlerine başlayış işlemleri yapılacaktır."
   ],
-  "notes": "Kadro 1 yıldan az süreli veya mevsimlik sözleşmeli çalışma kapsamındadır; 2027 yılı içinde eğitim-öğretim süresi ile sınırlı, günde 5 saati geçmemek kaydıyla çalıştırılacaktır. Başvuru ilanın Resmî Gazete'de yayımlandığı tarihten itibaren 15 gün içinde (mesai bitimine kadar) şahsen yapılır; posta yoluyla başvuru kabul edilmez. Başvuru takvimi tablosunda ilan başvuru tarihleri 31.12.2026-14.01.2027 olarak yazılıdır. Mülakat 22.01.2027 saat 10:00, Güzel Sanatlar ve Tasarım Fakültesi Dekanlık Toplantı Salonu; nihai sonuçlar 29.01.2027. Kadınlar ve erkekler için ayrı kadro satırları vardır, ancak ilanda cinsiyet şartı açıkça yazılmamıştır; unvan (Kadın/Erkek) parantez içinde belirtilmiştir, bu nedenle gender alanı null bırakılmıştır."
+  "genel_iz": "1f021a16deec"
  },
- "reading": 3
+ "okuyucu_read_at": "2026-12-31T09:04:11Z"
 }
