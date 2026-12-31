@@ -1,0 +1,108 @@
+{
+ "schema": 2,
+ "id": "3185d1c093423101569f",
+ "institution": "TRAKYA ÜNİVERSİTESİ",
+ "title": "2 ÖĞRETİM ELEMANI ALACAK",
+ "range": "31 Aralık - 14 Ocak",
+ "read_at": "2026-12-31T05:48:25Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": 2,
+  "academic": true,
+  "kpss_year": null,
+  "apply_start": "2026-12-31",
+  "apply_end": "2027-01-14",
+  "apply_end_hour": null,
+  "positions": [],
+  "general_conditions": [],
+  "notes": "Akademik kadro ilanı: satırlar \"akademik\" alanında."
+ },
+ "reading": 3,
+ "akademik": {
+  "declared_total": 2,
+  "apply_start": "2026-12-31",
+  "apply_end": "2027-01-14",
+  "apply_end_hour": "",
+  "pre_eval_date": "2027-01-19",
+  "exam_date": "2027-01-22",
+  "result_date": "2027-01-26",
+  "apply_method": "Şahsen veya posta yolu ile",
+  "apply_where": "İlan edilen kadronun bulunduğu birim",
+  "general_conditions": [
+   "657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki şartları taşımak gerekir.",
+   "Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik'te belirtilen genel ve özel şartları taşımak gerekir.",
+   "Yabancı ülkelerden alınan diplomaların denkliğinin YÖK tarafından onaylanmış olması gerekir.",
+   "Araştırma görevlisi kadrolarına 2547 sayılı Kanun'un 50. maddesinin (d) fıkrası kapsamında atama yapılacaktır.",
+   "Yönetmeliğin 14. maddesi kapsamındaki adaylarda merkezi sınav ve yabancı dil şartı aranmaz; muafiyet belgesi sunanların ALES puanı 70 kabul edilir."
+  ],
+  "application_rules": [
+   "Adaylar sadece bir kadroya başvuru yapabilir; birden fazla kadroya başvuranların başvuruları değerlendirmeye alınmaz.",
+   "Başvurular ilan edilen kadronun bulunduğu birime şahsen veya posta yolu ile yapılmalıdır.",
+   "Süresi içinde yapılmayan başvurular, eksik belgeli müracaatlar ve postadaki gecikmeler dikkate alınmaz."
+  ],
+  "rows": [
+   {
+    "no": "",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "ARŞ.GÖR.",
+    "faculty": "İLAHİYAT FAKÜLTESİ",
+    "department": "",
+    "division": "İSLAM HUKUKU",
+    "count": 1,
+    "grade": "",
+    "conditions": "Temel İslam Bilimleri anabilim dalında veya İslam Hukuku anabilim dalında tezli yüksek lisans yapıyor olmak.",
+    "fields": [
+     "Temel İslam Bilimleri",
+     "İslam Hukuku"
+    ],
+    "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
+    "ales_types": [
+     "SOZEL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": ""
+   },
+   {
+    "no": "",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "ARŞ.GÖR.",
+    "faculty": "MÜHENDİSLİK FAKÜLTESİ",
+    "department": "",
+    "division": "BİLGİSAYAR DONANIMI",
+    "count": 1,
+    "grade": "",
+    "conditions": "Bilgisayar Mühendisliği anabilim dalında doktora yapıyor olmak.",
+    "fields": [
+     "Bilgisayar Mühendisliği"
+    ],
+    "degree": "LISANS",
+    "study": [
+     "DOKTORA"
+    ],
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": ""
+   }
+  ],
+  "notes": "Son başvuru saati belgede yazmıyor, apply_end_hour boş bırakıldı. ALES asgari puanı tabloda yazmıyor; yalnızca muafiyet metnindeki 70 değeri kullanıldı, bu değer doubtful. Lisans derecesi ilanın genel kısmında (lisans mezuniyet belgesi istenmesi) dolaylı olarak anlaşılıyor. Ön değerlendirme sonucu ilan edilen birimlerin internet sitelerinde duyurulacak.",
+  "surum": 1,
+  "talimat": 2,
+  "read_at": "2026-12-31T05:48:25Z",
+  "model": "claude-sonnet-5-5",
+  "uyarilar": []
+ },
+ "akademik_yalniz": true
+}
