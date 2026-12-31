@@ -1,0 +1,415 @@
+{
+ "imza": "528b1c67da7c4564",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-31T07:05:02Z",
+ "maliyet": 0.0892,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ogrenim",
+    "metin": "Otobüs kaptanlığı, ulaştırma ve trafik hizmetleri, lojistik veya ulaştırma ön lisans programlarından birinden mezun olmak.",
+    "kaynak": "Otobüs kaptanlığı, ulaştırma ve trafik hizmetleri, lojistik veya ulaştırma ön lisans programlarından mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ONLISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "baslik": "ogrenim",
+    "metin": "Fakültelerin lisans düzeyindeki kamu yönetimi, yerel yönetimler veya siyaset bilimi ve kamu yönetimi programlarından birinden mezun olmak.",
+    "kaynak": "Lisans düzeyinde eğitim veren fakültelerin kamu yönetimi, yerel yönetimler, siyaset bilimi ve kamu yönetimi programlarının herhangi birinden mezun olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "LISANS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       },
+       {
+        "alan": "bolum",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "okuma",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS'den P93 puan türünde en az 60 puan almış olmak.",
+    "kaynak": "2026 yılı Kamu Personel Seçme Sınavından (KPSS) alım yapılacak kadroların karşısındaki puan türünden, belirtilen asgari KPSS puanını almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P93"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "kpss",
+    "metin": "2026 yılı KPSS'den P3 puan türünde en az 70 puan almış olmak.",
+    "kaynak": "2026 yılı Kamu Personel Seçme Sınavından (KPSS) alım yapılacak kadroların karşısındaki puan türünden, belirtilen asgari KPSS puanını almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P3"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ehliyet",
+    "metin": "En az C sınıfı sürücü belgesine sahip olmak.",
+    "kaynak": "En az (C) sınıfı sürücü belgesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "C"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "baslik": "ehliyet",
+    "metin": "En az B sınıfı sürücü belgesine sahip olmak.",
+    "kaynak": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ehliyet",
+        "degerler": [
+         "B"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "cinsiyet",
+    "metin": "İtfaiye eri kadrosuna yalnızca erkek adaylar başvurabilir.",
+    "kaynak": "İtfaiye Eri ... Cinsiyeti: Erkek",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "cinsiyet",
+        "degerler": [
+         "ERKEK"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "yas",
+    "metin": "Sınavın yapıldığı 26/02/2027 tarihinde 30 yaşını doldurmamış olmak.",
+    "kaynak": "İtfaiye eri kadrolarına başvuracaklar için sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 30,
+        "gun": "2027-02-26",
+        "ek": "doldurmamis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "boy_kilo",
+    "metin": "Aç karnına, soyunuk ve çıplak ayakla ölçüldüğünde en az 1,67 metre boyunda olmak (erkek adaylar).",
+    "kaynak": "tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "boy",
+        "degerler": [],
+        "en_az": 167,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "boy_kilo",
+    "metin": "Boyun 1 metreden fazla olan kısmı (cm) ile kilo arasında 10 kg'dan fazla fark (eksik veya fazla) olmamak.",
+    "kaynak": "boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg’dan fazla fark olmamak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kilo_farki",
+        "degerler": [],
+        "en_az": -10,
+        "en_cok": 10,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "askerlik",
+    "metin": "Erkek adaylar için askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş olmak ya da askerlik çağına gelmişse askerliğini yapmış, ertelemiş veya yedek sınıfa geçirilmiş olmak.",
+    "kaynak": "askerlikle ilgisi bulunmamak veya askerlik çağına gelmemiş bulunmak ya da ... muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "askerlik",
+        "degerler": [
+         "YAPTI",
+         "MUAF",
+         "TECILLI",
+         "CAGI_GELMEMIS"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "ozel",
+    "metin": "Kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak ve sağlık açısından itfaiye teşkilatının çalışma şartlarına uygun olmak.",
+    "kaynak": "kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla itfaiye teşkilatının çalışma şartlarına uygun olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "ozel",
+    "metin": "Türk vatandaşı olmak.",
+    "kaynak": "Türk vatandaşı olmak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 14,
+    "baslik": "ozel",
+    "metin": "Kamu haklarından mahrum bulunmamak.",
+    "kaynak": "Kamu haklarından mahrum bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 15,
+    "baslik": "ozel",
+    "metin": "Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine ve anayasal düzene karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye veya edimin ifasına fesat karıştırma, suç gelirini aklama veya kaçakçılık suçlarından mahkûm olmamak.",
+    "kaynak": "kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da ... kaçakçılık suçlarından mahkûm olmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 16,
+    "baslik": "ozel",
+    "metin": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak.",
+    "kaynak": "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 17,
+    "baslik": "ozel",
+    "metin": "Devlet memurluğuna atanmak için 657 sayılı Kanunun 40'ıncı maddesindeki yaş şartını ve 48'inci maddesindeki genel şartları taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanununun 40 ıncı maddesi ile 48 inci maddesinin birinci fıkrasının (A) bendinde belirtilen aşağıdaki genel şartlara sahip olmaları",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 18,
+    "baslik": "ozel",
+    "metin": "Adaylar, şartlarını sağladıkları yalnızca bir kadroya başvurabilir.",
+    "kaynak": "Adaylar şartlarını sağladığı yalnızca bir kadroya başvuru yapabileceklerdir",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 19,
+    "baslik": "ozel",
+    "metin": "İtfaiye eri başvurusunu 08/02/2027 - 10/02/2027 tarihleri arasında, mesai günlerinde 08.30-17.30 saatlerinde, boy ve kilo ölçümü için Akdağmadeni Belediyesi Yazı İşleri Müdürlüğüne şahsen giderek yapmak; posta veya diğer yollarla başvuru kabul edilmez.",
+    "kaynak": "Başvurular şahsen yapılacaktır. Posta veya diğer şekillerde yapılan başvurular kabul edilmeyecektir.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 20,
+    "baslik": "ozel",
+    "metin": "Başvuruyu 08/02/2027 - 10/02/2027 tarihleri arasında belediyenin internet sitesinden, şahsen veya iadeli taahhütlü postayla, istenen belgelerle eksiksiz yapmak.",
+    "kaynak": "Başvurular elektronik ortamda, 08/02/2027 - 10/02/2027 tarihleri arasında istenilen belgeler eklenmek suretiyle",
+    "sinif": "bilgi",
+    "yollar": []
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     3,
+     5,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     2,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Liste ile belge arasında kadro ve bölüm farkı yok; belgede sıra no 1 ve 2 olan kadrolar listede 0 ve 1 numaralıdır. İtfaiye eri kadrosu tabloda yalnızca erkeklere açık olduğu hâlde özel şartlarda kadınlar için de 1,60 m boy yazılmıştır; tablo esas alındı. 657 sayılı Kanunun 40'ıncı maddesindeki 18 yaş şartı belgede açıkça yazılmadığı için ayrı kural yapılmadı. İtfaiye eri uygulamalı sınavının tarihi 26/02/2027 olarak verilmiş, sözlü sınavının tarihi ayrıca yazılmamıştır; yaş hesabında 26/02/2027 kullanıldı."
+ }
+}
