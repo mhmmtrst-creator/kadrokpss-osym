@@ -27,6 +27,7 @@ import hashlib
 import json
 import re
 
+import kredi
 import sira
 
 AKADEMIK = True   # 2026-12-19 22:55 açıldı (kullanıcı: "100 dolar kolay kolay bitmez"); kapatmak: False
@@ -330,7 +331,11 @@ def submit(client, state: dict, listings: list, dry: bool, room: int, skip=()) -
     import okuyucu
     if not AKADEMIK or room <= 0:
         return 0
-    todo = [l for l in listings if l["id"] not in skip and due(l, okuyucu.stored(l["id"]), state)][:min(room, MAX_PER_RUN)]
+    todo = [l for l in listings if l["id"] not in skip and due(l, okuyucu.stored(l["id"]), state)]
+    may = kredi.first_readings(state)      # yenilenene kadar para önce memur ve İŞKUR ilanlarının
+    if len(todo) > may:
+        print(f"{len(todo) - may:.0f} üniversite ilanının ilk okuması bekliyor (kredi)")
+    todo = todo[:int(min(room, MAX_PER_RUN, may))]
     if not todo:
         return 0
     spent = state["spent"].get(okuyucu.month(), 0.0)
@@ -468,7 +473,7 @@ def status(l: dict, state: dict) -> str:
         return "okundu"
     if any(l["id"] in p.get("ids", []) for p in state.get("pending", []) if p.get("kip") == "akademik"):
         return "okunuyor"
-    return "okunuyor" if due(l, rec, state) and state.get("spent", {}).get(okuyucu.month(), 0.0) < okuyucu.MONTHLY_LIMIT_USD else "okunmayacak"
+    return "okunuyor" if due(l, rec, state) and state.get("spent", {}).get(okuyucu.month(), 0.0) < okuyucu.MONTHLY_LIMIT_USD and kredi.first_readings(state) else "okunmayacak"
 
 
 def portal_fields(l: dict, state: dict) -> dict:

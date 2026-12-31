@@ -364,7 +364,7 @@ class RuleReader:
     def __call__(self, j: dict, rec: dict) -> dict:
         state = self.s.load_state()
         month = self.o.month()
-        if state["spent"].get(month, 0.0) >= self.s.MONTHLY_LIMIT_USD:
+        if state["spent"].get(month, 0.0) >= self.s.limit():
             raise Budget("kural işinin bu ayki harcama sınırı doldu")
         if self.client is None:
             import anthropic

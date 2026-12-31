@@ -20,6 +20,7 @@ import time
 import duzeltme
 import ikiz
 import il
+import kredi
 import kural
 import okuyucu
 import sinama
@@ -30,6 +31,7 @@ import yama
 DIR = okuyucu.OUT / "kural"
 STATE = DIR / "durum.json"
 MONTHLY_LIMIT_USD = 40.0        # bu işin kendi aylık sınırı (okuyucunun sınırı ayrıca geçerli)
+MONTH_LIMITS = {"2027-01": 90.0}        # kullanıcı 31 Aralık 2026: "90 dolar olsun" (üniversite ilanlarının hepsi de okunsun); krediyi aşamaz (kredi.py)
 RESERVE_USD = 4.0               # sınırın son bu kadarı memur ve İŞKUR ilanlarına ayrılır, üniversite ilanlarına harcanmaz (waits)
 DAY_USD = 1.0                   # ayın kalan her günü için de bu kadarı onlara ayrılır (günde ~8 memur ilanı 0,6 $, İŞKUR 0,3 $)
 ACADEMIC_USD = 0.2              # bir üniversite ilanının ortalama tutarı (Aralık 2026: 78 ilan 15,84 $)
@@ -45,6 +47,11 @@ LATE = 12                       # dakika: bitmeyen kural paketi sonraki çalış
 BYTES = 22_000_000              # belgelerin base64 öncesi toplamı (okuyucu.submit ile aynı)
 # $ / milyon token (girdi, çıktı, önbellek okuma, önbellek yazma); toplu işte yarısı.
 PRICES = {"claude-opus-5": (4.0, 20.0, 0.20, 5.0), "claude-sonnet-5": (2.0, 10.0, 0.10, 2.5)}
+
+
+def limit() -> float:
+    """İçinde bulunulan ayın sınırı."""
+    return MONTH_LIMITS.get(okuyucu.month(), MONTHLY_LIMIT_USD)
 
 
 def cost(model: str, u) -> float:
@@ -116,12 +123,13 @@ def why_not(rec: dict | None, lid: str, s: dict) -> str:
 
 
 def room(s: dict) -> int:
-    """Bugün daha kaç üniversite ilanı gönderilebilir. Ayın sınırından sınırın sonu (RESERVE_USD) ve kalan günlerin payı (DAY_USD) düşülür: ayın ilk
-    günü 30 ilan, sonra memur ve İŞKUR ilanlarının o gün harcamadığı kadar, son gün 36 $'a kadar kalan. 30-31 Aralık 2026'da 232 üniversite ilanı açıldı: 78'i bir günde 16 $ tuttu, 151'i
-    yeni aya kaldı; ay dönünce hepsi birden gitse 30 $ olur, memur ilanlarına bir ay boyunca 10 $ kalırdı."""
+    """Bugün daha kaç üniversite ilanı gönderilebilir. Ayın sınırından sınırın sonu (RESERVE_USD) ve kalan günlerin payı (DAY_USD) düşülür: 40 $'lık ayda
+    ilk gün 30 ilan, sonra memur ve İŞKUR ilanlarının o gün harcamadığı kadar, son gün 36 $'a kadar kalan. 30-31 Aralık 2026'da 232 üniversite ilanı
+    açıldı: 78'i bir günde 16 $ tuttu, 151'i yeni aya kaldı; hepsi birden gitse 30 $ olur, memur ilanlarına bir ay boyunca 10 $ kalırdı. Claude
+    kredisinin yenilenmesine kalan günlerin payı da böyle korunur (kredi.spare)."""
     now = okuyucu.tr_now()
     left = calendar.monthrange(now.year, now.month)[1] - now.day
-    usd = MONTHLY_LIMIT_USD - RESERVE_USD - left * DAY_USD - s["spent"].get(okuyucu.month(), 0.0)
+    usd = min(limit() - RESERVE_USD - left * DAY_USD - s["spent"].get(okuyucu.month(), 0.0), kredi.spare(kredi.NEED_USD + kredi.FIRST_USD, rules=s))
     return max(0, math.ceil(round(usd / ACADEMIC_USD, 6)) - sum(len(p["ids"]) for p in s.get("pending") or []))      # yoldakilerin parası henüz yazılmadı
 
 
@@ -133,7 +141,7 @@ def waits(rec: dict, s: dict) -> bool:
 def affordable(p: dict, s: dict) -> bool:
     """Paketin ilanları iptal edilirse bu ay yeniden gönderilebilir mi (sınır, waits)."""
     rest = {**s, "pending": [q for q in s.get("pending") or [] if q is not p]}
-    return s["spent"].get(okuyucu.month(), 0.0) < MONTHLY_LIMIT_USD and not any(waits(rec, rest) for lid in p["ids"] if (rec := okuyucu.stored(lid)))
+    return s["spent"].get(okuyucu.month(), 0.0) < limit() and not any(waits(rec, rest) for lid in p["ids"] if (rec := okuyucu.stored(lid)))
 
 
 def submit(client, listings: list, metas: dict, s: dict, dry: bool = False) -> list:
@@ -143,12 +151,12 @@ def submit(client, listings: list, metas: dict, s: dict, dry: bool = False) -> l
     ak.sort(key=lambda l: (okuyucu.round_days(l.get("range") or "", okuyucu.tr_now().date()) or [dt.date.max] * 2)[1])
     todo = [l for l in due if l not in ak] + ak[:room(s)]
     if len(todo) < len(due):
-        print(f"Kural: {len(due) - len(todo)} üniversite ilanı sırasını bekliyor (günlük pay)")
+        print(f"Kural: {len(due) - len(todo)} üniversite ilanı sırasını bekliyor (günlük pay ya da kredi)")
     if dry or not todo:
         return [l["id"] for l in todo]
     month = okuyucu.month()
-    if s["spent"].get(month, 0.0) >= MONTHLY_LIMIT_USD:
-        print(f"Kural: bu ayın sınırı doldu ({s['spent'][month]:.2f} $ / {MONTHLY_LIMIT_USD} $)")
+    if s["spent"].get(month, 0.0) >= limit():
+        print(f"Kural: bu ayın sınırı doldu ({s['spent'][month]:.2f} $ / {limit()} $)")
         return []
     o = okuyucu.opener()
     o.open(okuyucu.BASE, timeout=60).read()  # oturum çerezi

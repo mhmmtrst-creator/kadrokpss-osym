@@ -35,6 +35,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # python -I betiğin klasörünü yola eklemez (sozluk.py)
 import akademik  # noqa: E402  akademik kadro okuması (2026-12-19); akademik.AKADEMIK = False iken hiçbir şey değişmez
+import kredi  # noqa: E402  Claude kredisi yenilenene kadar yetsin (2026-12-31); kredi.ON = False iken hesaba katılmaz
 import sira  # noqa: E402  tıkanan toplu iş sırası (2026-12-30); sira.ON = False iken paketler eskisi gibi beklenir
 
 try:
@@ -1883,6 +1884,7 @@ def run(client, state: dict, listings: list, wait_minutes: int, portal: bool = T
         # Bozuk durumdan kurtarılan paketin (lost_batches) ilan kaydı yoktur: okuması kurumsuz, başlıksız yazılmasın.
         if l["id"] in waiting and not state["listings"].get(l["id"], {}).get("title"):
             state["listings"].setdefault(l["id"], {}).update({"institution": l["institution"], "title": l["title"], "range": l["range"], "seen": today()})
+    kredi.mark(state)
     collect(client, state)
     unblock(client, state)
     before = {p.get("batch") for p in state["pending"]}
@@ -1925,6 +1927,7 @@ def run(client, state: dict, listings: list, wait_minutes: int, portal: bool = T
         write_portal(listings, state)
         write_health(state, extension_warnings(listings))
         note_health("sira", sira.report(state, QUEUES))
+        note_health("kredi", kredi.report(state))
     print(f"Bu ay harcanan: {state['spent'].get(month(), 0.0):.2f} $")
 
 

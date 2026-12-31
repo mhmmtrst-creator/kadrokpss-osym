@@ -9,6 +9,7 @@ from types import SimpleNamespace as NS
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import kredi  # noqa: E402
 import kural  # noqa: E402
 import kural_is  # noqa: E402
 import okuyucu  # noqa: E402
@@ -66,6 +67,7 @@ class Job(unittest.TestCase):
         web = mock.Mock()
         for target, name, value in ((okuyucu, "RESULTS", root / "ilan"), (kural_is, "DIR", root / "kural"), (kural_is, "STATE", root / "kural/durum.json"), (okuyucu, "HEALTH", root / "saglik.json"),
                                     (okuyucu, "opener", lambda: web), (kural, "documents", lambda *_: [{"type": "document", "source": {"data": "x"}}]), (kural, "KURAL", True), (kural_is, "PAUSE", 0), (kural_is, "POLL", 0),
+                                    (kural_is, "MONTH_LIMITS", {}), (kredi, "ON", False),      # ayın olağan sınırı; kredi test_kredi.py'de
                                     (sinama, "motor_dir", lambda: root / "motor-yok")):      # testler telefonun motorunu hiç çalıştırmaz
             p = mock.patch.object(target, name, value)
             p.start()
@@ -293,6 +295,8 @@ class Job(unittest.TestCase):
         self.assertEqual([180, 1, 0, 0], [room(31, 0), room(31, 35.9), room(31, 36), room(31, 40)])        # ayın son günü: sınırın sonu dışında hepsi
         self.assertEqual(45, room(1, 0, month=2))
         self.assertEqual([20, 0], [room(1, 0, going="0123456789"), room(2, 6, going="01234")])             # yoldaki ilanların parası henüz yazılmadı
+        with mock.patch.object(kural_is, "MONTH_LIMITS", {"2027-01": 90.0}):                            # kullanıcı: "90 dolar olsun"; yalnızca Ocak
+            self.assertEqual([280, 295, 45], [room(1, 0), room(14, 10), room(1, 0, month=2)])
 
         rows = []
         for lid, academic, end in (("a" * 20, True, "20 Ocak"), ("b" * 20, True, "9 Ocak"), ("c" * 20, False, "25 Ocak"), ("d" * 20, True, "14 Ocak"), ("e" * 20, True, "")):
