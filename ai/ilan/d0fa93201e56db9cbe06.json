@@ -1,0 +1,244 @@
+{
+ "schema": 2,
+ "id": "d0fa93201e56db9cbe06",
+ "institution": "ERCİYES ÜNİVERSİTESİ",
+ "title": "1 ÖĞRETİM GÖREVLİSİ ALACAK",
+ "range": "31 Aralık - 15 Ocak",
+ "read_at": "2026-12-31T08:19:24Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": 6,
+  "academic": true,
+  "kpss_year": null,
+  "apply_start": "2026-12-31",
+  "apply_end": "2027-01-15",
+  "apply_end_hour": null,
+  "positions": [],
+  "general_conditions": [],
+  "notes": "Akademik kadro ilanı: satırlar \"akademik\" alanında."
+ },
+ "reading": 3,
+ "akademik": {
+  "declared_total": 6,
+  "apply_start": "2026-12-31",
+  "apply_end": "2027-01-15",
+  "apply_end_hour": "",
+  "pre_eval_date": "2027-01-22",
+  "exam_date": "2027-02-01",
+  "result_date": "2027-02-12",
+  "apply_method": "Şahsen veya posta yoluyla; internet aracılığıyla başvuru alınmaz",
+  "apply_where": "Kadronun ilan edildiği ilgili birim (Erciyes Üniversitesi)",
+  "general_conditions": [
+   "657 sayılı Kanunun 48. maddesinde belirtilen şartları taşımak.",
+   "Öğretim üyesi dışındaki öğretim elemanı kadrolarına ALES'ten en az 70 puan almış olmak.",
+   "Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğer bir sınavdan muadili puan almış olmak.",
+   "Eğitim dili yabancı dil olan birimlerde Araştırma Görevlisi adaylarının ilgili eğitim dilinden en az 70 puan almış olması aranır.",
+   "Öğretim Görevlisi adaylarının en az tezli yüksek lisans derecesine sahip olması veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olması gerekir.",
+   "Araştırma Görevlisi adaylarının lisansüstü öğrenci olması ve kayıt tarihi itibarıyla azami eğitim sürelerini aşmamış olması gerekir.",
+   "Araştırma Görevlisi adaylarının sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olması gerekir.",
+   "Yabancı ülkelerden alınan diplomaların denkliğinin onaylanmış olması gerekir.",
+   "Öğretim Görevlisi kadrolarına 2547 sayılı Kanunun 31. maddesi uyarınca atama yapılacaktır.",
+   "Araştırma Görevlisi kadrolarına 2547 sayılı Kanunun 50/d maddesi uyarınca atama yapılacaktır.",
+   "Adayların devlet hizmeti yükümlülüğünün bulunmaması gerekir.",
+   "Erkek adayların askerlik yönünden mahkeme veya bakaya durumunda olmaması gerekir.",
+   "Doktora, uzmanlık veya sanatta yeterlik eğitimini tamamlamış olanlar, MYO uzmanlık alanlarına atanacaklar ve yükseköğretim kurumlarında öğretim elemanı olarak çalışmış veya çalışanlar için merkezi sınav şartı aranmaz."
+  ],
+  "application_rules": [
+   "Adaylar ilan edilen yalnız bir kadroya başvurabilir.",
+   "Başvurular ilgili birime şahsen veya posta yoluyla yapılır.",
+   "İnternet aracılığıyla başvuru alınmaz.",
+   "Süresi içinde yapılmayan, postadaki gecikmeler ve eksik belgeli başvurular dikkate alınmaz.",
+   "Başvuru evrakları iade edilmez.",
+   "Atanmaya hak kazanan adaylar belgelerin asıllarını ibraz etmezse atamaları yapılmaz."
+  ],
+  "rows": [
+   {
+    "no": "3001",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "Öğretim Görevlisi (Ders Verecek)",
+    "faculty": "Turizm Fakültesi",
+    "department": "Gastronomi ve Mutfak Sanatları",
+    "division": "Gastronomi ve Mutfak Sanatları",
+    "count": 1,
+    "grade": "3",
+    "conditions": "Gastronomi ve Mutfak Sanatları Bölümü Lisans Mezunu Olmak. Gastronomi ve Mutfak Sanatları Ana Bilim Dalında Tezli Yüksek Lisans Yapmış Olmak. Yiyecek ve İçecek Sektöründe en az 2 (iki) Yıl İş Deneyimine Sahip Olmak ve Bunları Belgelendirmek.",
+    "fields": [
+     "Gastronomi ve Mutfak Sanatları"
+    ],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
+    "ales_types": [
+     "SOZEL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 0,
+    "age_rule": ""
+   }
+  ],
+  "notes": "Başlıkta '1 Öğretim Görevlisi' yazsa da tabloda 6 satır var (1 Öğretim Görevlisi, 5 Araştırma Görevlisi), her satırın adedi 1; declared_total satır toplamından alındı. Kapanış saati belirtilmemiş. Başvuru başlangıcı olarak ilan tarihi (31/12/2026) alındı. Dil puanı genel şartlardan (50) alındı; eğitim dili yabancı dil olan birimler için 70 şartı bu satırlarda geçerli görünmüyor. Gerekçe: Araştırma Görevlisi yaş sınırı genel şartlardandır. 3001'de 'Yapmış Olmak' ifadesi tamamlanmış tezli yüksek lisans anlamına gelir.",
+  "surum": 1,
+  "talimat": 2,
+  "read_at": "2026-12-31T08:19:24Z",
+  "model": "claude-sonnet-5-5",
+  "uyarilar": []
+ },
+ "akademik_yalniz": true,
+ "ikiz": {
+  "ilan": [
+   "0c1932d06ef042a5f8e7"
+  ],
+  "satirlar": {
+   "1": {
+    "no": "3002",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "Arş. Gör.",
+    "faculty": "Eczacılık Fakültesi",
+    "department": "Temel Eczacılık Bilimleri",
+    "division": "Biyokimya",
+    "count": 1,
+    "grade": "4",
+    "conditions": "Eczacılık Fakültesi Mezunu Olmak. Sağlık Bilimleri Enstitüsü Eczacılık Biyokimya Ana Bilim Dalında Tezli Yüksek Lisans Yapıyor Olmak.",
+    "fields": [
+     "Eczacılık Fakültesi",
+     "Eczacılık Biyokimya"
+    ],
+    "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 35,
+    "age_rule": "sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olması"
+   },
+   "2": {
+    "no": "3003",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "Arş. Gör.",
+    "faculty": "Fen Fakültesi",
+    "department": "Matematik",
+    "division": "Uygulamalı Matematik",
+    "count": 1,
+    "grade": "4",
+    "conditions": "Fen Fakültesi / Fen Edebiyat Fakültesi Matematik Lisans Mezunu Olmak. Matematik Ana Bilim Dalında Tezli Yüksek Lisans Yapıyor Olmak.",
+    "fields": [
+     "Matematik"
+    ],
+    "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 35,
+    "age_rule": "sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olması"
+   },
+   "3": {
+    "no": "3004",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "Arş. Gör.",
+    "faculty": "Havacılık ve Uzay Bilimleri Fakültesi",
+    "department": "Havacılık Elektrik ve Elektroniği",
+    "division": "Havacılık Elektrik ve Elektroniği",
+    "count": 1,
+    "grade": "4",
+    "conditions": "Havacılık Elektrik ve Elektroniği veya Uçak Elektrik-Elektroniği Lisans Mezunu Olmak. Havacılık Elektrik ve Elektroniği, Uçak Elektrik-Elektroniği, Havacılık Bilimi ve Teknolojileri veya Sivil Havacılık Ana Bilim Dallarından Birinde Tezli Yüksek Lisans Yapıyor Olmak.",
+    "fields": [
+     "Havacılık Elektrik ve Elektroniği",
+     "Uçak Elektrik-Elektroniği",
+     "Havacılık Bilimi ve Teknolojileri",
+     "Sivil Havacılık"
+    ],
+    "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 35,
+    "age_rule": "sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olması"
+   },
+   "4": {
+    "no": "3005",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "Arş. Gör.",
+    "faculty": "Hukuk Fakültesi",
+    "department": "Kamu Hukuku",
+    "division": "Genel Kamu Hukuku",
+    "count": 1,
+    "grade": "4",
+    "conditions": "Hukuk Fakültesi Mezunu Olmak. Kamu Hukuku Alanında Doktora Yapıyor Olmak.",
+    "fields": [
+     "Hukuk Fakültesi",
+     "Kamu Hukuku"
+    ],
+    "degree": "LISANS",
+    "study": [
+     "DOKTORA"
+    ],
+    "ales_types": [
+     "ESIT_AGIRLIK"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 35,
+    "age_rule": "sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olması"
+   },
+   "5": {
+    "no": "3006",
+    "rank": "ARASTIRMA_GOREVLISI",
+    "rank_text": "Arş. Gör.",
+    "faculty": "İlahiyat Fakültesi",
+    "department": "Felsefe ve Din Bilimleri",
+    "division": "Din Felsefesi",
+    "count": 1,
+    "grade": "4",
+    "conditions": "İlahiyat Fakültesi veya İslami İlimler Fakültesi Lisans Mezunu Olmak. Felsefe ve Din Bilimleri Ana Bilim Dalı (Din Felsefesi Bilim Dalı) veya Din Felsefesi Bilim Dalında Tezli Yüksek Lisans Yapıyor Olmak.",
+    "fields": [
+     "İlahiyat Fakültesi",
+     "İslami İlimler Fakültesi",
+     "Felsefe ve Din Bilimleri",
+     "Din Felsefesi"
+    ],
+    "degree": "LISANS",
+    "study": [
+     "YL"
+    ],
+    "ales_types": [
+     "SOZEL"
+    ],
+    "ales_min": 70,
+    "language_min": 50,
+    "foreign_language_post": false,
+    "vocational": false,
+    "age_limit": 35,
+    "age_rule": "sınavın yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olması"
+   }
+  },
+  "uyarilar": [
+   "başlıktaki sayı 1, satırların toplamı 6"
+  ],
+  "apply_end": "2027-01-15"
+ },
+ "okuyucu_read_at": "2026-12-31T08:17:16Z"
+}
