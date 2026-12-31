@@ -104,6 +104,16 @@ def key(s: str) -> str:
     return " ".join(w for w in _NONWORD.split(fold(s)) if w)
 
 
+FACULTY = re.compile(r"^[^,;/()]*\w\s+fak[üu]lte(?:si|leri)(?:nin)?\s+(\S.*?)(?:\s+(?:b[öo]l[üu]m[üu]|program[ıi]))?$", re.IGNORECASE)
+
+
+def after_faculty(name: str) -> str:
+    """"Mühendislik Fakültesi Makina Mühendisliği" → "Makina Mühendisliği" (TİKA, 2026-12-31). Fakültenin adı yoksa ("Fakültelerin ilgili bölümü")
+    ya da yalnız fakülte yazıyorsa boş."""
+    m = FACULTY.match(" ".join((name or "").split()))
+    return m[1] if m else ""
+
+
 class Vocab:
     """Telefonun kelimeleri: düzey başına bölüm seçicisinin programları, lise alanları ve dalları."""
 
@@ -207,6 +217,13 @@ class Dictionary:
                 field = self.vocab.fields.get(listed_name(plain)) if plain else None
                 if field and field != name.strip():
                     kind, names = "karsilik", [field]
+            if kind is None and g == "LISANS" and not self.vocab.exact(name, g):
+                # Bölümün önüne fakültesi yazılmış: bölümün kendi adı aranır; o da bilinmiyorsa ad yazıldığı gibi kalır.
+                inner = after_faculty(name)
+                if inner and self.vocab.exact(inner, g):
+                    kind, names = "karsilik", [inner]
+                elif inner and self.entries.get((g, key(inner)), (None,))[0] in ("karsilik", "karsilik_yazim"):
+                    kind, names = self.entries[(g, key(inner))]
             if kind in ("karsilik", "karsilik_yazim"):
                 out += [n for n in names if n not in out]  # çıktının satırda tuttuğuna resolve_post ayrıca bakar
             elif g == "LISE" and lise_line is False:

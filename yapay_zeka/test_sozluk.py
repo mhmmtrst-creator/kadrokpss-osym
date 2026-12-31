@@ -97,6 +97,18 @@ class Words(unittest.TestCase):
         # Birkaç düzeyli satırda her düzeyin girdisi birleşir.
         self.assertEqual(("cevir", ["Adalet"]), self.d.resolve("Adalet ön lisans programı", ["ONLISANS", "LISANS"]))
 
+    def test_a_department_behind_its_faculty(self):
+        """TİKA a8de13aa, 2026-12-31: "Mühendislik Fakültesi Makina Mühendisliği" telefonun hiçbir bölümüyle eşleşmiyor, kadro herkesi eliyordu."""
+        for name, want in (("Mühendislik Fakültesi Makine Mühendisliği", "Makine Mühendisliği"), ("MÜHENDİSLİK FAKÜLTESİ MAKİNE MÜHENDİSLİĞİ BÖLÜMÜ", "MAKİNE MÜHENDİSLİĞİ"),
+                           ("Mühendislik Fakültelerinin Elektrik-Elektronik Mühendisliği", "Elektrik-Elektronik Mühendisliği"),
+                           ("Mühendislik Fakültesi Petrol ve Doğal Gaz Mühendisliği", "Petrol ve Doğalgaz Mühendisliği")):
+            self.assertEqual(("cevir", [want]), self.d.resolve(name, ["LISANS"]), name)
+        # Yalnız fakülte yazan, fakültesinin adı olmayan, birkaç fakülte sayan ya da bölümü bilinmeyen ad olduğu gibi kalır.
+        self.assertEqual(("yazildigi_gibi", []), self.d.resolve("Hukuk Fakültesi", ["LISANS"]))
+        for name in ("Fakültelerin ilgili bölümü", "Fakültesi Hemşirelik", "Mühendislik Fakültesi", "Mühendislik, Mimarlık Fakültesi Makine Mühendisliği", "Sağlık Bilimleri Fakültesi Uçan Hemşirelik"):
+            self.assertEqual("olu", self.d.resolve(name, ["LISANS"])[0], name)
+        self.assertEqual("olu", self.d.resolve("Sağlık Fakültesi Hemşirelik", ["ONLISANS"])[0])
+
     def test_entries_whose_phone_words_are_unknown_are_dropped(self):
         bad = {"girdiler": [entry("LISANS", "X Bölümü", karsilik=["Böyle Bir Program Yok"]), entry("LISANS", "Y", karsilik=[])]}
         d = sozluk.Dictionary(bad, self.v)

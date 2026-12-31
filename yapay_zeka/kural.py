@@ -1827,10 +1827,29 @@ FIRST = [   # ilk okumanın alanı, kuralda karşılığı olması gereken ölç
 ]
 
 
-def differences(p: dict, sartlar: list, kpss_free: bool = False) -> list:
+# İlk okuma KPSS'nin istendiğini yazmış, türünü yazmamış olabilir ("KPSS sonuç belgesi (30.10.2026 açıklama tarihli)", TCDD Taşımacılık, 2026-12-31).
+# Lise ve ön lisans kadrosunda tür düzeyden bellidir (P94, P93): kuralın söylemesi ayrılık değildir. Lisansta onlarca tür var, orada ayrılıktır.
+NO_KPSS = re.compile(r"aranm|istenme|gerekme|gerek\s+yok|şart[ıi]?\s+(?:yok|değil)|şarts[ıi]z|muaf|olmayan|bulunmayan")
+LEVEL_TYPE = {"P94": "ORTAOGRETIM", "P93": "ONLISANS"}
+SEXES = {"kadın": "KADIN", "bayan": "KADIN", "erkek": "ERKEK", "bay": "ERKEK"}
+
+
+def level_types(p: dict, ruled: set, texts: list) -> bool:
+    """Kuralın KPSS türleri kadronun kendi düzeylerinin tek türü ve ilk okumanın bir cümlesi KPSS istiyor mu."""
+    return all(LEVEL_TYPE.get(t) in (p.get("education") or []) for t in ruled) and any(
+        "kpss" in x and not NO_KPSS.search(x) for x in (kalip.lower(s) for s in texts if isinstance(s, str)))
+
+
+def titled_sexes(title) -> set:
+    """Unvanın ayraç içinde söylediği cinsiyet: "CANLI MODEL (KADIN)", "DESTEK PERSONELİ (TEMİZLİK/ERKEK)". "(KADIN DOĞUM)" değildir."""
+    return {SEXES[w] for box in re.findall(r"\(([^()]*)\)", kalip.lower(title or "")) for w in map(str.strip, re.split(r"[/,;-]", box)) if w in SEXES}
+
+
+def differences(p: dict, sartlar: list, kpss_free: bool = False, texts: list = ()) -> list:
     """İki bağımsız okumanın bir kadroda ayrıldığı yerler (yalnız sınava dönük kadrolar). Boş değilse kadro kuralsız kalır:
     yanlış olanın hangisi olduğu ilana bakılmadan bilinemez, telefon bugünkü yolundan okur ve ayrılık rapora yazılır.
-    kpss_free: ilan KPSS puanı olmayanı da alıyor (kpss_optional); ilk okumanın yazdığı tür şart değildir."""
+    kpss_free: ilan KPSS puanı olmayanı da alıyor (kpss_optional); ilk okumanın yazdığı tür şart değildir.
+    texts: ilk okumanın bu kadroyu bağlayan cümleleri (level_types)."""
     out = []
     ms = [m for s in sartlar for y in s["yollar"] for m in y["hepsi"]]
     for name, first, fields, head in FIRST:
@@ -1845,13 +1864,13 @@ def differences(p: dict, sartlar: list, kpss_free: bool = False) -> list:
     ruled = {t for m in ms if m["alan"] == "kpss" for t in m["degerler"]}
     if ruled and types and ruled != types:
         out.append(f"KPSS türü: {sorted(types)} / {sorted(ruled)}")
-    if ruled and not types and not p.get("min_score"):
+    if ruled and not types and not p.get("min_score") and not level_types(p, ruled, texts):
         out.append(f"KPSS: kuralda var, ilk okumada yok {sorted(ruled)}")
     lows = {m["en_az"] for m in ms if m["alan"] == "kpss" and m["en_az"] is not None}
     if lows and len(lows) == 1 and lows != {p.get("min_score")} or p.get("min_score") and ruled and not lows:
         out.append(f"KPSS taban: {p.get('min_score')} / {sorted(lows)}")
     sexes = {v for m in ms if m["alan"] == "cinsiyet" for v in m["degerler"]}
-    if p.get("gender") and sexes and p["gender"] not in sexes or not p.get("gender") and len(sexes) == 1 and all(len(s["yollar"]) == 1 for s in sartlar if any(m["alan"] == "cinsiyet" for y in s["yollar"] for m in y["hepsi"])):
+    if p.get("gender") and sexes and p["gender"] not in sexes or not p.get("gender") and len(sexes) == 1 and sexes != titled_sexes(p.get("title")) and all(len(s["yollar"]) == 1 for s in sartlar if any(m["alan"] == "cinsiyet" for y in s["yollar"] for m in y["hepsi"])):
         out.append(f"cinsiyet: {p.get('gender')} / {sorted(sexes)}")
     # Aynı şart iki okumada başka sayıyla: hangisinin doğru olduğu ilana bakılmadan bilinemez (2026-12-22 bağımsız inceleme:
     # ilk okuma 40 yaş, kural 35 derken fark yazılmıyordu; 37 yaşındaki aday "Uygun Değil"e dönüyordu).
@@ -1895,7 +1914,7 @@ def compiled(rec: dict, clean: dict, d=None, table: dict = None) -> tuple:
         if not ids:
             continue
         free = not ak and kpss_optional(general + (p.get("other_conditions") or []) + [clean.get("notlar")])
-        apart = [] if ak else differences(p, [c.clean[k] for k in ids], free)
+        apart = [] if ak else differences(p, [c.clean[k] for k in ids], free, general + (p.get("other_conditions") or []))
         if apart:
             c.warn.append(f"kadro {i} kuralsız kaldı ({p.get('title')}): {'; '.join(apart)}")
             continue

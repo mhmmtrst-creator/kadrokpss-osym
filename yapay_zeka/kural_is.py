@@ -11,8 +11,10 @@ sözlük, belge listesi ya da derleme düzelince ilan yeniden okutulmaz. Kadro l
 from __future__ import annotations
 
 import argparse
+import calendar
 import datetime as dt
 import json
+import math
 import time
 
 import duzeltme
@@ -29,6 +31,8 @@ DIR = okuyucu.OUT / "kural"
 STATE = DIR / "durum.json"
 MONTHLY_LIMIT_USD = 40.0        # bu işin kendi aylık sınırı (okuyucunun sınırı ayrıca geçerli)
 RESERVE_USD = 4.0               # sınırın son bu kadarı memur ve İŞKUR ilanlarına ayrılır, üniversite ilanlarına harcanmaz (waits)
+DAY_USD = 1.0                   # ayın kalan her günü için de bu kadarı onlara ayrılır (günde ~8 memur ilanı 0,6 $, İŞKUR 0,2 $)
+ACADEMIC_USD = 0.2              # bir üniversite ilanının ortalama tutarı (Aralık 2026: 78 ilan 15,84 $)
 PER_RUN = 10                    # bir çalıştırmada en çok bu kadar ilan gönderilir
 BIND_PER_RUN = 25               # bir çalıştırmada en çok bu kadar okuma yeni read_at alır: telefonlar hepsini birden indirmesin
 ATTEMPTS = 2
@@ -111,23 +115,35 @@ def why_not(rec: dict | None, lid: str, s: dict) -> str:
     return ""
 
 
+def room(s: dict) -> int:
+    """Bugün daha kaç üniversite ilanı gönderilebilir. Ayın sınırından sınırın sonu (RESERVE_USD) ve kalan günlerin payı (DAY_USD) düşülür: ayın ilk
+    günü 30 ilan, sonra her gün beş kadar, son gün sınırın 36 $'ı. 30-31 Aralık 2026'da 232 üniversite ilanı açıldı: 78'i bir günde 16 $ tuttu, 151'i
+    yeni aya kaldı; ay dönünce hepsi birden gitse 30 $ olur, memur ilanlarına bir ay boyunca 10 $ kalırdı."""
+    now = okuyucu.tr_now()
+    left = calendar.monthrange(now.year, now.month)[1] - now.day
+    usd = MONTHLY_LIMIT_USD - RESERVE_USD - left * DAY_USD - s["spent"].get(okuyucu.month(), 0.0)
+    return max(0, math.ceil(round(usd / ACADEMIC_USD, 6)) - sum(len(p["ids"]) for p in s.get("pending") or []))      # yoldakilerin parası henüz yazılmadı
+
+
 def waits(rec: dict, s: dict) -> bool:
-    """Ayın sınırına RESERVE_USD kala üniversite ilanları yeni ayı bekler (30 Aralık 2026: bir günde açılan 78 üniversite ilanı 16 $ tuttu,
-    arkalarından açılacak memur ilanlarına 2 $ kaldı). Telefon onları o güne kadar akademik okumalarıyla değerlendirir."""
-    return bool(rec["result"].get("academic")) and s["spent"].get(okuyucu.month(), 0.0) >= MONTHLY_LIMIT_USD - RESERVE_USD
+    """Üniversite ilanı sırasını (room) bekliyor mu. Telefon onu o güne kadar akademik okumasıyla değerlendirir."""
+    return bool(rec["result"].get("academic")) and not room(s)
 
 
 def affordable(p: dict, s: dict) -> bool:
     """Paketin ilanları iptal edilirse bu ay yeniden gönderilebilir mi (sınır, waits)."""
-    return s["spent"].get(okuyucu.month(), 0.0) < MONTHLY_LIMIT_USD and not any(waits(rec, s) for lid in p["ids"] if (rec := okuyucu.stored(lid)))
+    rest = {**s, "pending": [q for q in s.get("pending") or [] if q is not p]}
+    return s["spent"].get(okuyucu.month(), 0.0) < MONTHLY_LIMIT_USD and not any(waits(rec, rest) for lid in p["ids"] if (rec := okuyucu.stored(lid)))
 
 
 def submit(client, listings: list, metas: dict, s: dict, dry: bool = False) -> list:
     due = [l for l in listings if not why_not(okuyucu.stored(l["id"]), l["id"], s)]
-    todo = [l for l in due if not waits(okuyucu.stored(l["id"]), s)]
+    # Memur ilanları önce: akademik ilanların çok olduğu günde beklemesinler. Üniversite ilanlarının günlük payı var; başvurusu önce biten önce gider.
+    ak = [l for l in due if okuyucu.stored(l["id"])["result"].get("academic")]
+    ak.sort(key=lambda l: (okuyucu.round_days(l.get("range") or "", okuyucu.tr_now().date()) or [dt.date.max] * 2)[1])
+    todo = [l for l in due if l not in ak] + ak[:room(s)]
     if len(todo) < len(due):
-        print(f"Kural: ayın sınırına az kaldı, {len(due) - len(todo)} üniversite ilanı yeni ayı bekliyor")
-    todo.sort(key=lambda l: bool(okuyucu.stored(l["id"])["result"].get("academic")))      # memur ilanları önce: akademik ilanların çok olduğu günde beklemesinler
+        print(f"Kural: {len(due) - len(todo)} üniversite ilanı sırasını bekliyor (günlük pay)")
     if dry or not todo:
         return [l["id"] for l in todo]
     month = okuyucu.month()
@@ -288,7 +304,7 @@ def bind(d=None, table: dict = None, dry: bool = False, tested: dict = None, unt
 def unruled(listings: list, s: dict, tested: dict, told: dict, moving: bool = False) -> str:
     """Portaldaki açık ilanlardan okuması üç saati geçtiği halde bir kadrosu bile kuralsız duranlar, nedeniyle; yoksa boş. Telefon o kadroyu
     eski yolundan değerlendirir: sonucu yanlış değildir ama kimsenin haberi olmadan sürmesin. Elle yazılmış okumalar sayılmaz.
-    moving: bu çalıştırmada paket gönderildi; kalanlar yalnızca sırasını bekliyor (PER_RUN; ay başında, waits'ten çıkan ilanlar)."""
+    moving: bu çalıştırmada paket gönderildi; kalanlar yalnızca sırasını bekliyor (PER_RUN)."""
     out, now = [], dt.datetime.now(dt.timezone.utc)
     sent = {lid for p in s["pending"] if sira.minutes(p.get("sent")) < 180 for lid in p["ids"]}     # kuralları yeni istendi
     for l in listings:
@@ -354,7 +370,7 @@ def main() -> None:
     s, say = load_state(), {}
     for f in sorted(okuyucu.RESULTS.glob("*.json")):
         rec = okuyucu.stored(f.stem)
-        why = why_not(rec, f.stem, s) or ("ayın sınırına az kaldı, yeni ayı bekliyor" if waits(rec, s) else "gönderilecek")
+        why = why_not(rec, f.stem, s) or ("günlük payını bekliyor" if waits(rec, s) else "gönderilecek")
         say.setdefault(why, []).append(f.stem[:8])
     for k, v in sorted(say.items(), key=lambda x: -len(x[1])):
         print(f"{len(v):4d} {k}")

@@ -132,7 +132,9 @@ class Job(unittest.TestCase):
         p = {"ids": [LID]}
         for rec, spent, may in ((reading(), 0, True), (reading(), 39, True), (reading(), 40, False), (academic, 35, True), (academic, 39, False)):
             (okuyucu.RESULTS / f"{LID}.json").write_text(json.dumps(rec, ensure_ascii=False), encoding="utf-8")
-            self.assertEqual(may, kural_is.affordable(p, {"spent": {okuyucu.month(): spent}}), spent)
+            with mock.patch.object(okuyucu, "tr_now", lambda: dt.datetime(2026, 12, 31, 12, tzinfo=okuyucu.TR)):
+                # Paketin kendi ilanları günlük paydan sayılmaz: yoksa tıkanan üniversite paketi öteki sıraya hiç geçemezdi.
+                self.assertEqual(may, kural_is.affordable(p, {"spent": {okuyucu.month(): spent}, "pending": [p]}), spent)
 
     def test_a_stuck_packet_moves_to_the_other_model(self):
         """Opus'un sırası tıkanırsa (30 Aralık 2026'da Sonnet'inki tıkandı) kural paketi sonraki çalıştırmada aynı fiyattaki öteki modele geçer."""
@@ -281,6 +283,29 @@ class Job(unittest.TestCase):
         s["spent"] = {"2026-11": 40.0}                                              # yeni ay: hepsi gider
         self.assertEqual({ids[0], ids[2]}, set(kural_is.submit(c, rows, {}, s)))
         self.assertIn(ids[0][:8], kural_is.unruled([rows[0]], dict(s, pending=[]), {}, {}))
+
+    def test_university_listings_have_a_share_of_each_day(self):
+        """31 Aralık 2026: 151 üniversite ilanı ay dönünce birden gitse Ocak'ın 40 $'ının 30'u ilk gece biterdi."""
+        def room(day, spent, month=1, going=()):
+            with mock.patch.object(okuyucu, "tr_now", lambda: dt.datetime(2027, month, day, 0, 5, tzinfo=okuyucu.TR)):
+                return kural_is.room({"spent": {f"2027-{month:02}": spent}, "pending": [{"ids": list(going)}]})
+        self.assertEqual([30, 0, 5, 1, 80, 0], [room(1, 0), room(1, 6), room(2, 6), room(1, 5.99), room(15, 4), room(20, 25)])
+        self.assertEqual([180, 1, 0, 0], [room(31, 0), room(31, 35.9), room(31, 36), room(31, 40)])        # ayın son günü: sınırın sonu dışında hepsi
+        self.assertEqual(45, room(1, 0, month=2))
+        self.assertEqual([20, 0], [room(1, 0, going="0123456789"), room(2, 6, going="01234")])             # yoldaki ilanların parası henüz yazılmadı
+
+        rows = []
+        for lid, academic, end in (("a" * 20, True, "20 Ocak"), ("b" * 20, True, "9 Ocak"), ("c" * 20, False, "25 Ocak"), ("d" * 20, True, "14 Ocak"), ("e" * 20, True, "")):
+            rec = reading(id=lid, okuyucu_read_at="2026-12-20T00:00:00Z", range=f"30 Aralık - {end}" if end else "")
+            rec["result"]["academic"] = academic
+            (okuyucu.RESULTS / f"{lid}.json").write_text(json.dumps(rec, ensure_ascii=False), encoding="utf-8")
+            rows.append(dict(self.listings[0], id=lid, range=rec["range"]))
+        c = Client(json.dumps(raw()))
+        with mock.patch.object(okuyucu, "tr_now", lambda: dt.datetime(2027, 1, 1, 0, 5, tzinfo=okuyucu.TR)):
+            s = dict(kural_is.load_state(), spent={"2027-01": 5.7})
+            self.assertEqual(["c" * 20, "b" * 20, "d" * 20], kural_is.submit(c, rows, {}, s))              # memur önce, sonra başvurusu önce bitenler
+            self.assertEqual(("", []), (kural_is.unruled(rows, s, {}, {}), kural_is.submit(c, rows, {}, s)))
+        self.assertEqual(1, len(c.sent))
 
     def test_the_rest_of_a_long_line_is_not_a_warning(self):
         """Yeni ay başlayınca bekletilmiş üniversite ilanları onar onar gider: yalnızca sırasını bekleyen ilan için e-posta gitmez."""

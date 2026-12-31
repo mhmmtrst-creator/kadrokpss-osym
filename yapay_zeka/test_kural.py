@@ -879,6 +879,34 @@ class Guard(unittest.TestCase):
         self.assertIn("cinsiyet", self.apart(man, gender="KADIN"))
         self.assertIn("cinsiyet", self.apart(man))
 
+    def test_a_type_the_level_already_says(self):
+        """TCDD Taşımacılık 849a2ff7, 2026-12-31: ilk okuma "KPSS sonuç belgesi" yazmış, türünü yazmamış; kadro kuralsız kalıyor, telefon "KPSS genellikle
+        aranmaz" diyordu. Ön lisansta P93, lisede P94 düzeyden bellidir."""
+        p93 = s(2, [m("kpss", "P93", ek="2026")], baslik="kpss")
+        two = s(1, [m("ogrenim", "ONLISANS")], baslik="ogrenim")
+        def apart(*texts, rule=p93, level=two, general=(), **k):
+            rec = {"result": {"positions": [post(**dict({"education": ["ONLISANS"], "other_conditions": list(texts)}, **k))], "general_conditions": list(general)}}
+            done, warn = kural.compiled(rec, kural.check(raw(level, rule), 1)[0], D, TABLE)
+            self.assertEqual(bool(warn), "kural" not in done["result"]["positions"][0])
+            return " ".join(warn)
+        paper = "Belge: KPSS sonuç belgesi (30.10.2026 açıklama tarihli)"
+        self.assertEqual("", apart(paper))
+        self.assertEqual("", apart(general=["İlanlara il düzeyinde KPSS puanıyla başvuru kabul edilir"]))
+        self.assertIn("ilk okumada yok", apart("Belge: diploma"))
+        for no in ("KPSS şartı aranmamaktadır.", "KPSS puanı istenmemektedir.", "KPSS şartı yoktur.", "KPSS puanı olmayan adaylar da başvurabilir."):
+            self.assertIn("ilk okumada yok", apart(no), no)
+        # Tür kadronun düzeyinin değilse ya da düzeyin tek türü değilse (lisans) ayrılıktır.
+        self.assertIn("ilk okumada yok", apart(paper, education=["ORTAOGRETIM"], level=self.LISE))
+        self.assertIn("ilk okumada yok", apart(paper, education=["LISANS"], level=s(1, [m("ogrenim", "LISANS")], baslik="ogrenim"), rule=s(2, [m("kpss", "P3")], baslik="kpss")))
+
+    def test_a_sex_the_title_says(self):
+        """Trabzon Üniversitesi 6f8e77eb, 2026-12-31: "CANLI MODEL (KADIN)"; ilk okuma cinsiyeti unvanda bırakmış."""
+        woman, man = (s(2, [m("cinsiyet", x)], baslik="cinsiyet") for x in ("KADIN", "ERKEK"))
+        self.assertEqual("", self.apart(woman, title="CANLI MODEL (KADIN)"))
+        self.assertEqual("", self.apart(man, title="Destek Personeli (Temizlik/Erkek)"))
+        for title in ("CANLI MODEL (ERKEK)", "HEMŞİRE (KADIN/ERKEK)", "UZMAN (KADIN DOĞUM)", "KADIN SAĞLIĞI EBESİ", "EBE"):
+            self.assertIn("cinsiyet", self.apart(woman, title=title), title)
+
     def test_the_same_condition_with_another_number(self):
         """2026-12-22 bağımsız inceleme: ilk okuma 40 yaş, kural 35 derken fark yazılmıyordu."""
         age = s(2, [m("yas", en_cok=35, ek="doldurmamis", gun="ilk_gun")], baslik="yas")
