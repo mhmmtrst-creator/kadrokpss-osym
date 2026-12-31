@@ -1,0 +1,407 @@
+{
+ "imza": "e032d4a1481a58c7",
+ "model": "claude-opus-5-6",
+ "okundu": "2026-12-31T07:18:59Z",
+ "maliyet": 0.0834,
+ "yanit": {
+  "sartlar": [
+   {
+    "id": 1,
+    "baslik": "ozel",
+    "metin": "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesindeki genel şartları (Türk vatandaşlığı, kamu haklarından mahrum olmamak, mahkûmiyet bulunmaması gibi) taşımak.",
+    "kaynak": "657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinde belirtilen genel şartları taşımak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 2,
+    "baslik": "yas",
+    "metin": "31.12.2027 tarihi itibarıyla 35 yaşını bitirmemiş olmak.",
+    "kaynak": "31.12.2027 tarihi itibarıyla 35 yaşını bitirmemiş olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "yas",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": 35,
+        "gun": "2027-12-31",
+        "ek": "bitirmemis",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "baslik": "kpss",
+    "metin": "2026 KPSS (B) Grubu ortaöğretim sınavında KPSS-P94 puan türünden en az 60 puan almış olmak.",
+    "kaynak": "Hizmetli, Hizmetli (Kasap) için KPSS-P94 puan türünden en az 60 puan almış olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 60,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "baslik": "kpss",
+    "metin": "2026 KPSS (B) Grubu ortaöğretim sınavında KPSS-P94 puan türünden en az 70 puan almış olmak.",
+    "kaynak": "Teknisyen (Sıhhi Tesisat) için KPSS-P94 puan türünden en az 70 puan almış olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "kpss",
+        "degerler": [
+         "P94"
+        ],
+        "en_az": 70,
+        "en_cok": null,
+        "gun": "",
+        "ek": "2026",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "baslik": "ozel",
+    "metin": "Güvenlik soruşturması ve arşiv araştırması sonucu olumlu olmak.",
+    "kaynak": "Güvenlik Soruşturması ve Arşiv Araştırması sonucu olumlu olmak.",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 6,
+    "baslik": "ogrencilik",
+    "metin": "Başvurunun son günü olan 15.01.2027 itibarıyla bir yükseköğretim kurumunda örgün eğitime kayıtlı öğrenci olmamak.",
+    "kaynak": "Başvurunun son günü itibarıyla bir yükseköğretim kurumunda örgün eğitime kayıtlı öğrenci olmamak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenci_degil",
+        "degerler": [],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "baslik": "ogrenim",
+    "metin": "Lise veya dengi okul (ortaöğretim) mezunu olmak.",
+    "kaynak": "Lise veya dengi okul mezunu olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "ogrenim",
+        "degerler": [
+         "ORTAOGRETIM"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının Yiyecek İçecek Hizmetleri alanının aşçılık veya kasaplık dalından mezun olmak.",
+    "kaynak": "Ortaöğretim kurumlarının Yiyecek İçecek Hizmetleri alanının aşçılık, kasaplık dallarından mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Yiyecek İçecek Hizmetleri Alanı - Aşçılık Dalı",
+         "Yiyecek İçecek Hizmetleri Alanı - Kasaplık Dalı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "baslik": "belge",
+    "metin": "Kasaplık ile ilgili bir belgeye sahip olmak.",
+    "kaynak": "Üniversiteler tarafından verilen kasaplık ile ilgili belgeye sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Kasaplık ile ilgili belge"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "baslik": "ogrenim",
+    "metin": "Ortaöğretim kurumlarının Tesisat Teknolojisi ve İklimlendirme alanından veya bu alanın dallarından mezun olmak.",
+    "kaynak": "Ortaöğretim Kurumlarının Tesisat Teknolojisi ve İklimlendirme Alanı ve Dallarından mezun olmak",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "lise_alani",
+        "degerler": [
+         "Tesisat Teknolojisi ve İklimlendirme Alanı"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "baslik": "belge",
+    "metin": "Sıhhi tesisat ile ilgili bir belgeye sahip olmak.",
+    "kaynak": "Üniversiteler tarafından verilen sıhhi tesisat ile ilgili belgeye sahip olmak.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "belge",
+        "degerler": [
+         "Sıhhi tesisat ile ilgili belge"
+        ],
+        "en_az": null,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "baslik": "belge",
+    "metin": "Mesleki belgenin İŞKUR, Milli Eğitim Bakanlığı, Mesleki Yeterlilik Kurumu veya üniversiteler tarafından verilmiş olması gerekir.",
+    "kaynak": "İŞKUR, Milli Eğitim Bakanlığı, Mesleki Yeterlilik Kurumu veya Üniversiteler tarafından verilen",
+    "sinif": "bilgi",
+    "yollar": []
+   },
+   {
+    "id": 13,
+    "baslik": "deneyim",
+    "metin": "En az altı ay süreyle sigortalı olarak çalışmış olmak ve bunu SGK hizmet dökümü ile belgelemek.",
+    "kaynak": "Hizmetli için başvuran adaylardan en az altı ay süreyle sigortalı olarak çalışmış olduğunu gösterir belge.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Sigortalı olarak herhangi bir iş"
+        ],
+        "en_az": 180,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "herhangi"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "baslik": "deneyim",
+    "metin": "Kasaplık ile ilgili işlerde en az bir yıl süreyle sigortalı olarak çalışmış olmak ve bunu SGK hizmet dökümü ile belgelemek.",
+    "kaynak": "kasaplık ile ilgili işlerde en az bir yıl süreyle çalışmış olduğunu gösterir belge.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Kasaplık ile ilgili işler"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "diger"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "baslik": "deneyim",
+    "metin": "Sıhhi tesisat ile ilgili işlerde en az bir yıl süreyle çalışmış olmak ve bunu SGK hizmet dökümü ile belgelemek.",
+    "kaynak": "sıhhi tesisat ile ilgili işlerde en az bir yıl süreyle çalışmış olduğunu gösterir belge.",
+    "sinif": "karsilastir",
+    "yollar": [
+     {
+      "hepsi": [
+       {
+        "alan": "deneyim",
+        "degerler": [
+         "Sıhhi tesisat ile ilgili işler"
+        ],
+        "en_az": 360,
+        "en_cok": null,
+        "gun": "",
+        "ek": "",
+        "isler": [
+         "tesisat"
+        ],
+        "kodlar": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "kadrolar": [
+   {
+    "no": 0,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     13
+    ]
+   },
+   {
+    "no": 1,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     14
+    ]
+   },
+   {
+    "no": 2,
+    "sartlar": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     9,
+     12,
+     14
+    ]
+   },
+   {
+    "no": 3,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     10,
+     15
+    ]
+   },
+   {
+    "no": 4,
+    "sartlar": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     11,
+     12,
+     15
+    ]
+   }
+  ],
+  "eksik_kadro": [],
+  "notlar": "Belgede Hizmetli (Kasap) ve Teknisyen (Sıhhi Tesisat) birer kadrodur; listede alan mezunları ve belge sahipleri için ikiye ayrılmıştır (1-2 ve 3-4), aynı tek kişilik kadroya iki ayrı başvuru yoludur. Yaş şartının dayandığı yönetmelik hükmü \"ilk defa devlet memurluğuna atanacaklar\" içindir; ilan sınırı ayrım yapmadan yazdığı için herkese uygulandı, daha önce memur olanlar için kuruma sorulmalıdır. Kasaplık deneyimi özel şartlarda \"kasaplık ile ilgili işlerde\", istenen belgelerde \"sigortalı kasap olarak\" diye geçiyor."
+ }
+}

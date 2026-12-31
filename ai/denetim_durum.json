@@ -30,6 +30,11 @@
    "sonuc": "reddedildi",
    "usd": 0.0406
   },
+  "8dd09df5a374019d3885|2026-12-31T07:16:41Z": {
+   "at": "2026-12-31T07:19:46Z",
+   "sonuc": "reddedildi",
+   "usd": 0.0872
+  },
   "8e42b3b1f9203c6ec191|2026-12-01T07:23:32Z": {
    "at": "2026-12-01T20:49:42Z",
    "sonuc": "kabul",
@@ -1729,6 +1734,16 @@
    "read_at": "2026-12-30T21:05:33Z",
    "sonuc": "atlandi"
   },
+  "8dd09df5a374019d3885": {
+   "at": "2026-12-31T07:19:40Z",
+   "flags": [
+    "Notlara göre 2026 ve 2027 KPSS'si kabul ediliyor, ama okumada yalnızca 2026 yazıyor ve şartlarda iki yılı birlikte yazan bir cümle yok.",
+    "\"HİZMETLİ (KASAP)\" kadrosunda ilandaki 2 ad telefonun sözlüğünde yok (Yiyecek İçecek Hizmetleri alanı - Aşçılık dalı; Yiyecek İçecek Hizmetleri alanı - Kasaplık dalı): güvenli geri dönüş yok (geri dönüş kapalı (sozluk.GERI_DONUS)), okuma olduğu gibi bırakıldı: adı listede tutmayan bölümün mezunu \"Uygun Değil\" görebilir. Elle düzeltin ya da yapay_zeka/sozluk/es-anlam.json'a girdi ekleyin."
+   ],
+   "neden": "düzeltme denendi (0.09 $), kabul edilmedi: kural denetiminden geçmedi: Notlara göre 2026 ve 2027 KPSS'si kabul ediliyor, ama okumada yalnızca 2026 yazıyor ve şartlarda iki yılı birlikte yazan bir cümle yok.",
+   "read_at": "2026-12-31T07:19:22Z",
+   "sonuc": "cozulemedi"
+  },
   "8e42b3b1f9203c6ec191": {
    "at": "2026-12-18T05:00:09Z",
    "read_at": "2026-12-18T05:00:09Z",
@@ -2634,6 +2649,11 @@
    "read_at": "2026-12-26T09:52:50Z",
    "sonuc": "atlandi"
   },
+  "dd80cd6b1d2fdad75169": {
+   "at": "2026-12-31T07:19:39Z",
+   "read_at": "2026-12-31T07:16:41Z",
+   "sonuc": "atlandi"
+  },
   "dd9b196d494372f3606b": {
    "at": "2026-12-30T21:23:19Z",
    "read_at": "2026-12-30T21:23:10Z",
@@ -3093,6 +3113,7 @@
   "3f77ce9414069bcb0dec": 2,
   "85bf9ac883451ee2b8c2": 1,
   "8a9a31083259255fd565": 1,
+  "8dd09df5a374019d3885": 1,
   "8e42b3b1f9203c6ec191": 1,
   "954c84fdc20880b3dfb7": 1,
   "9b37e171feb4524389e3": 1,
@@ -3101,6 +3122,6 @@
  },
  "schema": 1,
  "spent": {
-  "2026-12": 2.4598
+  "2026-12": 2.547
  }
 }
