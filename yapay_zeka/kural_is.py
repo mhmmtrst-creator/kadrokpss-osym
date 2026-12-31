@@ -31,7 +31,7 @@ DIR = okuyucu.OUT / "kural"
 STATE = DIR / "durum.json"
 MONTHLY_LIMIT_USD = 40.0        # bu işin kendi aylık sınırı (okuyucunun sınırı ayrıca geçerli)
 RESERVE_USD = 4.0               # sınırın son bu kadarı memur ve İŞKUR ilanlarına ayrılır, üniversite ilanlarına harcanmaz (waits)
-DAY_USD = 1.0                   # ayın kalan her günü için de bu kadarı onlara ayrılır (günde ~8 memur ilanı 0,6 $, İŞKUR 0,2 $)
+DAY_USD = 1.0                   # ayın kalan her günü için de bu kadarı onlara ayrılır (günde ~8 memur ilanı 0,6 $, İŞKUR 0,3 $)
 ACADEMIC_USD = 0.2              # bir üniversite ilanının ortalama tutarı (Aralık 2026: 78 ilan 15,84 $)
 PER_RUN = 10                    # bir çalıştırmada en çok bu kadar ilan gönderilir
 BIND_PER_RUN = 25               # bir çalıştırmada en çok bu kadar okuma yeni read_at alır: telefonlar hepsini birden indirmesin
@@ -117,7 +117,7 @@ def why_not(rec: dict | None, lid: str, s: dict) -> str:
 
 def room(s: dict) -> int:
     """Bugün daha kaç üniversite ilanı gönderilebilir. Ayın sınırından sınırın sonu (RESERVE_USD) ve kalan günlerin payı (DAY_USD) düşülür: ayın ilk
-    günü 30 ilan, sonra her gün beş kadar, son gün sınırın 36 $'ı. 30-31 Aralık 2026'da 232 üniversite ilanı açıldı: 78'i bir günde 16 $ tuttu, 151'i
+    günü 30 ilan, sonra memur ve İŞKUR ilanlarının o gün harcamadığı kadar, son gün 36 $'a kadar kalan. 30-31 Aralık 2026'da 232 üniversite ilanı açıldı: 78'i bir günde 16 $ tuttu, 151'i
     yeni aya kaldı; ay dönünce hepsi birden gitse 30 $ olur, memur ilanlarına bir ay boyunca 10 $ kalırdı."""
     now = okuyucu.tr_now()
     left = calendar.monthrange(now.year, now.month)[1] - now.day
