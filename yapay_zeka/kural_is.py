@@ -109,7 +109,7 @@ def why_not(rec: dict | None, lid: str, s: dict) -> str:
         return "elle yazılmış okuma"
     now = okuyucu.tr_now().date()
     days = okuyucu.round_days(rec.get("range") or "", now)
-    if days and days[1] < now:
+    if days and (days[1] < now or days[1] == now and rec["result"].get("academic")):      # üniversite ilanı son gününde artık okutulmaz (0,2 $)
         return "başvurusu bitmiş"
     if any(lid in p["ids"] for p in s["pending"]):
         return "sırada"

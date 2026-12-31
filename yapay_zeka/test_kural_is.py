@@ -334,6 +334,11 @@ class Job(unittest.TestCase):
         self.assertEqual("elle yazılmış okuma", kural_is.why_not(reading(korunsun=True), LID, s))
         self.assertEqual("okuması ya da kadrosu yok", kural_is.why_not(None, LID, s))
         self.assertEqual("", kural_is.why_not(reading(), LID, s))
+        with mock.patch.object(okuyucu, "tr_now", lambda: dt.datetime(2027, 1, 14, 20, 30, tzinfo=okuyucu.TR)):   # kredi yenilenir; o gece 100 üniversite ilanı bitiyor
+            last, later = reading(range="31 Aralık - 14 Ocak"), reading(range="31 Aralık - 15 Ocak")
+            self.assertEqual("", kural_is.why_not(last, LID, s), "memur ilanı son gününde de okunur")
+            last["result"]["academic"] = later["result"]["academic"] = True
+            self.assertEqual(["başvurusu bitmiş", ""], [kural_is.why_not(x, LID, s) for x in (last, later)])
 
     def test_a_hand_written_reading_takes_only_a_hand_written_answer(self):
         """2026-12-25: taranmış belgeli ilanın (Emniyet, Trabzon, Kadıköy) okuması elle yazıldı; kuralları da elle yazılınca bağlanır."""
