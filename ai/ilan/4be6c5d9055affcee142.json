@@ -1,0 +1,82 @@
+{
+ "schema": 2,
+ "id": "4be6c5d9055affcee142",
+ "institution": "İNÖNÜ ÜNİVERSİTESİ",
+ "title": "1 ÖĞRETİM ELEMANI ALACAK",
+ "range": "31 Aralık - 14 Ocak",
+ "read_at": "2027-01-01T07:32:23Z",
+ "model": "claude-sonnet-5-5",
+ "result": {
+  "declared_total": 1,
+  "academic": true,
+  "kpss_year": null,
+  "apply_start": "2026-12-31",
+  "apply_end": "2027-01-14",
+  "apply_end_hour": null,
+  "positions": [],
+  "general_conditions": [],
+  "notes": "Akademik kadro ilanı: satırlar \"akademik\" alanında."
+ },
+ "reading": 3,
+ "akademik": {
+  "declared_total": 1,
+  "apply_start": "2026-12-31",
+  "apply_end": "2027-01-14",
+  "apply_end_hour": "",
+  "pre_eval_date": "2027-01-18",
+  "exam_date": "2027-01-21",
+  "result_date": "2027-01-22",
+  "apply_method": "Şahsen veya posta ile",
+  "apply_where": "Kadronun bulunduğu ilgili birimlere yapılacaktır.",
+  "general_conditions": [
+   "657 sayılı Kanunun 48. maddesinde belirtilen şartları taşımak.",
+   "ALES'ten en az 70 puan almış olmak.",
+   "Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak.",
+   "Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir.",
+   "Yabancı dille eğitim yapılan programlardaki, bilim alanı yabancı dille ilgili ve zorunlu yabancı dil dersi veren öğretim görevlisi kadrolarında ilgili dilde en az 85 puan veya eşdeğeri yabancı dil puanı aranır.",
+   "Doktora, tıpta/diş hekimliğinde/eczacılıkta/veteriner hekimlikte uzmanlık veya sanatta yeterliği tamamlayanlar, MYO uzmanlık alanlarına atananlar ve yükseköğretim kurumlarında öğretim elemanı kadrosunda çalışmış veya çalışanlar için merkezi sınav şartı aranmaz.",
+   "Genel şart 4 kapsamındaki kadrolar dışında Meslek Yüksekokullarının öğretim elemanı kadrolarına başvurularda yabancı dil şartı aranmaz.",
+   "Araştırma görevlisi kadrolarına başvuranlar için ilan süresi içinde alınmış kare kodlu öğrenci belgesi gerekir."
+  ],
+  "application_rules": [
+   "Adaylar sadece bir ana bilim dalı/programa başvurabilir; birden fazla kadroya başvuranların tüm başvuruları geçersiz sayılır.",
+   "Süresi içinde yapılmayan başvurular ve eksik belgeli dosyalar değerlendirmeye alınmaz.",
+   "Başvurular şahsen veya posta ile kadronun bulunduğu birime yapılır; postadaki gecikmelerden üniversite sorumlu değildir."
+  ],
+  "rows": [
+   {
+    "no": "1",
+    "rank": "OGRETIM_GOREVLISI",
+    "rank_text": "Öğretim Görevlisi",
+    "faculty": "Malatya OSB Meslek Yüksekokulu",
+    "department": "Elektrik ve Enerji",
+    "division": "Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr.",
+    "count": 1,
+    "grade": "1",
+    "conditions": "Elektrik mühendisliği lisans mezunu olmak. Elektrik tesisleri alanında tezli yüksek lisans yapmış olup alanında yükseköğretim kurumlarında en az on yıl iş deneyimine olmak.",
+    "fields": [
+     "Elektrik Mühendisliği",
+     "Elektrik Tesisleri"
+    ],
+    "degree": "TEZLI_YUKSEK_LISANS",
+    "study": [],
+    "ales_types": [
+     "SAYISAL"
+    ],
+    "ales_min": 70,
+    "language_min": 0,
+    "foreign_language_post": false,
+    "vocational": true,
+    "age_limit": 0,
+    "age_rule": ""
+   }
+  ],
+  "notes": "Son başvuru günü için kapanış saati belgede yazılmamıştır, boş bırakıldı. Tabloda YDS sütunu boş; MYO öğretim görevlisi kadrosunda genel muafiyet maddesi gereği yabancı dil şartı aranmadığı için language_min 0 alındı. İlan başlığı 1 kadro bildiriyor; tabloda tek satır var. İş deneyimi cümlesi belgede 'deneyimine olmak' şeklinde yazılmıştır (aynen aktarıldı).",
+  "surum": 1,
+  "talimat": 2,
+  "read_at": "2027-01-01T07:32:23Z",
+  "model": "claude-sonnet-5-5",
+  "uyarilar": []
+ },
+ "akademik_yalniz": true
+}
