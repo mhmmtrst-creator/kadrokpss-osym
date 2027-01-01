@@ -871,15 +871,40 @@ def typed(name: str) -> list:
     return whole[:1] if len(whole[0]) <= 300 else whole[1:]
 
 
+# Bu kadar ve daha çok adlı listede her adın dokuz yazılışı ayrı ayrı durmaz (once_each).
+UZUN = 20
+
+
+def once_each(names: list) -> list:
+    """Uzun listenin adları, her biri bir kez (2027-01-01). "Mühendislik" isteyen satırın 161 adı dokuzar biçimiyle 50 bin harf tutuyordu;
+    beş üniversitenin ilanı bütün okumaların onda biriydi, belleği az telefona ağır geliyordu.
+    Telefon "Kimya Anabilim Dalı" maddesini hem öyle hem "Kimya" diye okur (Matcher.listedNames): ikisi için bir yazılış yeter. İçinde
+    çerçeve sözcüğü olan ad ("Okul Öncesi Öğretmenliği") orada parçalanır, kendisi de kalır. "ABD" ya da "Doktora" yazan, yalnız bu uzun
+    listelerde "alanınızı kontrol edin" görür."""
+    out = []
+    for n in names:
+        parts = [p for p in (" ".join(x.split()) for x in re.sub(r"\([^)]*\)", " ", n).split("/")) if p]
+        whole = "/".join(f"{p} {FORMS[0]}" for p in parts)
+        if TITLED.search(kalip.lower(n)) or not parts or len(whole) > 300:
+            out.append(n)
+        elif any(CERCEVE.fullmatch(w) for p in [n, *parts] for w in phone_name(p).split()):
+            out += [n, whole]
+        else:
+            out.append(whole)
+    return list(dict.fromkeys(out))
+
+
 def typed_names(rec: dict) -> dict:
     """Akademik kuralların iki ve daha çok adlı listelerine, adların profile yazılan öteki biçimleri de konur. Telefon tek adda bu
     sözleri adın parçası saymaz, listede ise adın kendisini arar (Matcher.anyListed): "Tıbbi Mikrobiyoloji Anabilim Dalı" yazan uzman
-    40 puan düşüyordu (2026-12-25, bağımsız inceleme). Yalnız ekler; hiçbir adayın sonucu kötüleşmez, adlar ekranda yazmaz."""
+    40 puan düşüyordu (2026-12-25, bağımsız inceleme). Adlar ekranda yazmaz. Uzun listede her ad bir kez yazılır (once_each)."""
+    done = []       # bir şartın iki yolunda aynı ölçü durur: uzatılmış 13 adlık liste ikinci gelişte uzun liste sanılmaz
     for s in ((rec.get("akademik") or {}).get("kurallar") or {}).get("sartlar") or []:
         for m in (m for w in s.get("yollar") or [] for m in w if m["alan"] in ("akademik_alan", "egitim")):
             key = "degerler" if m["alan"] == "akademik_alan" else "bolum"
-            if len(m.get(key) or []) >= 2:
-                m[key] = list(dict.fromkeys(m[key] + [x for n in m[key] for x in typed(n)]))
+            if len(m.get(key) or []) >= 2 and not any(m is x for x in done):
+                done.append(m)
+                m[key] = once_each(m[key]) if len(m[key]) >= UZUN else list(dict.fromkeys(m[key] + [x for n in m[key] for x in typed(n)]))
     return rec
 
 

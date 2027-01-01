@@ -681,6 +681,21 @@ class Guard(unittest.TestCase):
         self.assertEqual([["Kardiyoloji"]], lists(s(1, [m("akademik_alan", "Kardiyoloji", ek="DOKTORA")], baslik="akademik")))
         self.assertEqual([["Fizik", "Kimya"]], lists(s(1, [m("bolum", "Fizik", "Kimya")], baslik="ogrenim"), academic=False))
 
+    def test_a_long_list_writes_each_name_once(self):
+        """640062c2, 543dee8e (2027-01-01): "Mühendislik" isteyen satırın 161 adı dokuzar biçimiyle 50 bin harf tutuyordu."""
+        many = [f"Kimya{chr(97 + k)}" for k in range(kural.UZUN - 1)]
+        rec = lambda names: {"akademik": {"rows": [{}], "kurallar": {"sartlar": [{"yollar": [[{"alan": "akademik_alan", "degerler": list(names)}]]}]}}}
+        done = lambda names: kural.typed_names(rec(names))["akademik"]["kurallar"]["sartlar"][0]["yollar"][0][0]["degerler"]
+        self.assertEqual(len(kural.FORMS) + 1, sum(len(x.split("/")) for x in done(many)) // len(many))
+        # Telefon "X Anabilim Dalı" maddesini hem öyle hem "X" diye okur; içinde çerçeve sözcüğü olan adın kendisi de kalır.
+        self.assertEqual([f"{x} Anabilim Dalı" for x in many] + ["Dil Bilimi Anabilim Dalı/Dilbilim Anabilim Dalı", "Okul Öncesi Öğretmenliği", "Okul Öncesi Öğretmenliği Anabilim Dalı", "Tıp Fakültesi"],
+                         done(many + ["Dil Bilimi / Dilbilim", "Okul Öncesi Öğretmenliği", "Tıp Fakültesi"]))
+        self.assertEqual(done(many + ["Hadis (Temel İslam)"])[-1], "Hadis Anabilim Dalı")
+        # Şartın iki yolunda aynı ölçü: birinci yolda uzatılan liste ikinci yolda uzun sayılmaz.
+        one = {"alan": "akademik_alan", "degerler": many[:13]}
+        kural.typed_names({"akademik": {"rows": [{}], "kurallar": {"sartlar": [{"yollar": [[one], [one]]}]}}})
+        self.assertEqual(many[:13], one["degerler"][:13])
+
     def test_every_engineer_where_the_field_is_engineering(self):
         """Boğaziçi 93d1b720: "Fizik, Kimya … veya Mühendislik alanlarından birinde"; hiçbir mühendisin alanı eşleşmiyordu."""
         def names(*asked):
